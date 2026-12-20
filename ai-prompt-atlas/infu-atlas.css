@@ -1331,3 +1331,21 @@ footer.site .fbrand .nm em{-webkit-text-fill-color:#FFF6E9!important;color:#FFF6
   html body .logo .nm{font-size:14px!important}
   html body .logo .sub{font-size:8.4px!important;letter-spacing:.22em!important}
 }
+
+/* ============ v38 · ai-prompt-atlas 首屏只留滿版圖、文字全撤 ============ */
+html body .hero.hero-clean{
+  min-height:min(56vh,440px)!important;
+  padding:0!important;
+  background-position:center 46%!important;
+  background-size:cover!important;
+}
+html body .hero.hero-clean .eyebrow,
+html body .hero.hero-clean>p,
+html body .hero.hero-clean .nums{display:none!important}
+html body .hero.hero-clean h1{
+  position:absolute!important;width:1px!important;height:1px!important;
+  overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;
+  border:0!important;padding:0!important;margin:-1px!important;
+}
+html body .hero.hero-clean::before,html body .hero.hero-clean::after{display:none!important}
+@media(max-width:640px){html body .hero.hero-clean{min-height:38vh!important}}
