@@ -546,3 +546,9 @@ h3{letter-spacing:.03em;line-height:1.35}
 .infu-title-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(95,63,168,.5)}
 .infu-title-btn h1{margin:0;font-size:1.8rem;color:#fff !important}
 .infu-title-btn .rl{color:#fff}
+
+/* shop-off:20261113 start */
+/* 測試期間隱藏商店入口；測試完成後刪除本段即可恢復 */
+#skShopEntry{display:none!important}
+a[href*="/shop/"],a[href$="/shop"],[href*="shop/index.html"]{display:none!important}
+/* shop-off:20261113 end */

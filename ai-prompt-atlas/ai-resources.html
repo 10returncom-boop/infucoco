@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/atlas-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/atlas-16.png">
+<link rel="alternate icon" href="/assets/icons/atlas.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/atlas-180.png">
+<meta name="theme-color" content="#2D1B69">
+<title>AI 資源庫 320 個｜infucoco</title>
+<meta name="description" content="從模型、工具到算力與學習資源，320 個整理好的 AI 入口，少走一點冤枉路。">
+<meta name="author" content="infucoco">
+<link rel="canonical" href="https://infucoco.com/ai-prompt-atlas/ai-resources">
+<link rel="alternate" hreflang="zh-TW" href="https://infucoco.com/ai-prompt-atlas/ai-resources">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="infucoco 文創數字的異想世界">
+<meta property="og:title" content="AI 資源庫 320 個｜infucoco">
+<meta property="og:description" content="從模型、工具到算力與學習資源，320 個整理好的 AI 入口，少走一點冤枉路。">
+<meta property="og:url" content="https://infucoco.com/ai-prompt-atlas/ai-resources">
+<meta property="og:image" content="https://infucoco.com/assets/og/bronze-atlas.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI 資源庫 320 個｜infucoco">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI 資源庫 320 個｜infucoco">
+<meta name="twitter:description" content="從模型、工具到算力與學習資源，320 個整理好的 AI 入口，少走一點冤枉路。">
+<meta name="twitter:image" content="https://infucoco.com/assets/og/bronze-atlas.jpg">
+
+<meta name="author" content="infucoco">
+
+<meta name="author" content="infucoco">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@600;700;900&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f6f8f8;--panel:#fff;--panel2:#eef3f2;--line:#e0e9e7;--line2:#c6d8d4;
+  --txt:#10201d;--txt2:#446057;--txt3:#7d948d;
+  --acc:#1f2b3d;--acc2:#3552cc;--code:#f5faf9;--code-t:#2d4a44;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --sans:'Noto Sans SC',-apple-system,'Microsoft JhengHei','PingFang TC',sans-serif;
+  --serif:'Noto Serif SC','Songti TC',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:var(--sans);line-height:1.65;
+  background-image:radial-gradient(820px 440px at 10% -10%,rgba(13,148,120,.10),transparent 60%),radial-gradient(700px 400px at 92% 0%,rgba(160,120,74,.05),transparent 60%);
+  background-attachment:fixed;}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{max-width:1280px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px}
+.mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#fff;font-family:var(--mono);font-size:12px;background:linear-gradient(135deg,#1f2b3d,#3552cc)}
+.nm{font-family:var(--serif);font-weight:900;font-size:16px}
+.nm em{font-style:normal;color:var(--acc)}
+.sub{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.5px}
+#q{flex:1;min-width:200px;padding:9px 13px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--txt);font-family:var(--sans);font-size:13px;outline:none}
+#q:focus{border-color:rgba(13,148,120,.5);box-shadow:0 0 0 3px rgba(31,43,61,.08)}
+.wrap{max-width:1280px;margin:0 auto;padding:22px 20px 70px}
+.hero{background:linear-gradient(160deg,#fff,#eef8f5);border:1px solid var(--line);border-radius:16px;padding:26px 24px;margin-bottom:16px}
+.hero h1{font-family:var(--serif);font-size:clamp(22px,3vw,32px);font-weight:900;line-height:1.32;margin-bottom:8px}
+.hero h1 span{background:linear-gradient(100deg,#1f2b3d,#3552cc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:13px;color:var(--txt2);max-width:720px}
+.stat{display:flex;gap:18px;margin-top:14px;flex-wrap:wrap}
+.stat div{font-family:var(--mono);font-size:11px;color:var(--txt3)}
+.stat b{display:block;font-family:var(--serif);font-size:20px;color:var(--acc);font-weight:900;line-height:1.2}
+.fwrap{position:sticky;top:56px;z-index:40;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:11px;padding:9px 12px;margin-bottom:18px;display:flex;flex-direction:column;gap:8px}
+.frow{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.chip{font-size:12px;padding:4px 10px;border-radius:7px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);transition:.15s;white-space:nowrap}
+.chip:hover{border-color:var(--line2);color:var(--txt)}
+.chip.on{background:#1f2b3d;border-color:#1f2b3d;color:var(--acc)}
+.lbl{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.4px}
+.spacer{flex:1}
+.count{font-family:var(--mono);font-size:11px;color:var(--txt3)}
+.sec{margin-bottom:32px}
+.ddc{font-family:var(--mono);font-size:9.5px;font-weight:500;color:var(--acc);background:rgba(31,43,61,.05);
+  border:1px solid rgba(13,148,120,.24);border-radius:4px;padding:2px 5px;flex-shrink:0;white-space:nowrap}
+.sechd{display:flex;align-items:baseline;gap:10px;padding-bottom:9px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.sechd h2{font-family:var(--serif);font-size:17.5px;font-weight:700}
+.sechd span{font-size:11.5px;color:var(--txt3)}
+.sechd b{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--txt3);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:11px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:13px 14px;display:flex;flex-direction:column;gap:6px;transition:.16s}
+.card:hover{border-color:rgba(13,148,120,.4);transform:translateY(-2px);box-shadow:0 14px 30px -20px rgba(16,32,29,.35)}
+.card h3{font-size:13.5px;font-weight:700;display:flex;align-items:center;gap:6px}
+.card h3 a{color:var(--txt);text-decoration:none}
+.card h3 a:hover{color:var(--acc)}
+.card .dm{font-family:var(--mono);font-size:10px;color:var(--txt3);margin-left:auto;font-weight:400}
+.card p{font-size:12px;color:var(--txt2);line-height:1.55}
+.tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:2px}
+.tg{font-size:9.5px;font-family:var(--mono);padding:1px 5px;border-radius:4px;background:var(--panel2);border:1px solid var(--line);color:var(--txt2)}
+.tg.free{color:#0b8a63;background:rgba(11,138,99,.09);border-color:rgba(11,138,99,.24)}
+.tg.open{color:#3552cc;background:rgba(160,120,74,.05);border-color:rgba(53,82,204,.22)}
+.tg.zh{color:#9a5a00;background:rgba(154,90,0,.07);border-color:rgba(154,90,0,.2)}
+.tg.paid{color:#8a3f6b;background:rgba(138,63,107,.07);border-color:rgba(138,63,107,.2)}
+.acts{display:flex;gap:8px;margin-top:auto;padding-top:4px}
+.acts a,.acts button{font-size:10.5px;color:var(--txt3);background:none;border:none;cursor:pointer;text-decoration:none;font-family:var(--sans);padding:0}
+.acts a:hover,.acts button:hover{color:var(--acc)}
+.empty{padding:60px 20px;text-align:center;color:var(--txt3);font-size:13px}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);background:var(--acc);color:#fff;font-size:12.5px;font-weight:700;padding:8px 16px;border-radius:8px;opacity:0;pointer-events:none;transition:.22s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+footer{text-align:center;padding:24px;font-size:11px;color:var(--txt3);font-family:var(--mono);line-height:1.9}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.bar{padding:10px 14px}.wrap{padding:16px 14px 60px}.fwrap{top:52px}}
+.xnav{border-bottom:1px solid var(--line);background:#fff}
+.xnav .in{max-width:1240px;margin:0 auto;padding:7px 20px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.xnav .lb{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.2px;margin-right:2px}
+.xnav a{font-size:12px;padding:3px 10px;border-radius:7px;border:1px solid var(--line);color:var(--txt2);text-decoration:none;background:#fff}
+.xnav a:hover{border-color:rgba(13,148,120,.5);color:var(--acc)}
+.xnav a.on{background:#1f2b3d;border-color:#1f2b3d;color:var(--acc);font-weight:700}
+</style>
+
+<style id="premium-ui">
+/* ===== 墨・紙・銅 設計層 v5.1（全元件皆有底色）===== */
+:root{
+  --bg:#efece4;--paper:#fbf9f3;--paper2:#f4f0e7;--paper3:#eeeade;
+  --panel:#fbf9f3;--panel2:#f2eee5;--line:#e2ddd1;--line2:#cdc7b9;
+  --txt:#16171a;--txt2:#23252a;--txt3:#33353b;
+  --acc:#1f2b3d;--acc2:#a0784a;
+  --shadow:0 1px 2px rgba(22,23,26,.05),0 10px 28px rgba(22,23,26,.05);
+  --sans:'Noto Sans SC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;
+  --serif:'Noto Serif SC','Songti TC',serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg)!important;
+  background-image:linear-gradient(180deg,#f2efe7 0%,#ebe7de 100%)!important;background-attachment:fixed!important;
+  color:var(--txt);font-family:var(--sans);line-height:1.72;letter-spacing:.005em;
+  -webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+::selection{background:#dde2ea;color:#16171a}
+a{color:var(--acc)}
+/* ---------- 頂欄 ---------- */
+header{background:rgba(251,249,243,.92)!important;backdrop-filter:blur(18px) saturate(140%);
+  border-bottom:1px solid var(--line)!important;box-shadow:none!important}
+.mark{background:var(--txt)!important;background-image:none!important;border-radius:9px!important;
+  font-weight:600;letter-spacing:.06em;box-shadow:none!important}
+.nm{font-family:var(--serif);font-weight:700!important;letter-spacing:.01em;color:var(--txt)}
+.nm em{color:var(--acc2)!important;font-style:normal;font-weight:700}
+.sub{font-family:var(--mono);font-size:9.5px!important;letter-spacing:.16em;color:var(--txt3)!important;text-transform:uppercase}
+.stat{color:var(--txt3)!important;font-size:10.5px!important;letter-spacing:.04em}
+.stat b{color:var(--txt)!important;font-weight:600}
+/* ---------- 版面 ---------- */
+.wrap{padding:22px 20px 64px}
+.hero{background:var(--paper)!important;background-image:none!important;border:1px solid var(--line)!important;
+  border-radius:18px!important;padding:26px 28px!important;box-shadow:var(--shadow)}
+.hero h1{font-family:var(--serif);font-size:clamp(22px,2.5vw,30px)!important;font-weight:700!important;
+  line-height:1.34;letter-spacing:-.01em;margin-bottom:10px}
+.hero h1 span{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--acc2)!important;font-weight:700}
+.hero p{font-size:13px!important;line-height:1.85;color:var(--txt2)!important;max-width:900px}
+h1,h2,h3,h4,h5,.nm,.hero h1,.det h4,.bx h3,.modal h3,.sechd{font-weight:700!important;letter-spacing:-.005em}
+/* ---------- 分頁：分段控制器 ---------- */
+.tabs{background:#e7e3d8!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  padding:5px!important;gap:3px!important;box-shadow:inset 0 1px 2px rgba(22,23,26,.04)!important;backdrop-filter:blur(12px)}
+.tab{background:#f7f3ea!important;border:1px solid transparent!important;color:var(--txt2)!important;
+  border-radius:10px!important;padding:6px 12px!important;font-weight:500!important;letter-spacing:.01em;
+  transition:background .16s,color .16s,box-shadow .16s!important}
+.tab:hover{background:#fdfbf5!important;color:var(--txt)!important}
+.tab.on{background:#fffdf8!important;border-color:var(--line)!important;color:var(--txt)!important;font-weight:600!important;
+  box-shadow:0 1px 2px rgba(22,23,26,.07),0 2px 6px rgba(22,23,26,.04)!important}
+.tab.on i{color:var(--acc2)!important}
+.tab i{font-size:9.5px!important;color:var(--txt3)!important;letter-spacing:.03em}
+.tab .caret{opacity:.55!important;font-size:0!important;width:5px;height:5px;margin-left:7px;display:inline-block;
+  border-right:1.4px solid #3a3c42;border-bottom:1.4px solid #3a3c42;transform:rotate(45deg) translateY(-2px)}
+.tab:hover .caret{border-color:var(--txt)!important}
+/* ---------- 子分頁 chips ---------- */
+.subtabs{background:#f2eee4!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 10px!important;margin:2px 0 10px!important}
+.fchip{background:#fdfbf6!important;border:1px solid var(--line)!important;color:var(--txt2)!important;
+  border-radius:999px!important;font-weight:500!important;font-size:12px!important;padding:5px 13px!important;
+  transition:background .14s,color .14s,border-color .14s!important}
+.fchip:hover{background:#fff!important;border-color:var(--line2)!important;color:var(--txt)!important}
+.fchip.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important;font-weight:600!important}
+.fchip.on b{color:rgba(255,255,255,.62)!important}
+.fchip b{color:var(--txt3)!important;font-weight:500!important;font-size:10.5px!important;margin-left:5px}
+/* ---------- 工具列／篩選／變數 ---------- */
+.tools{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 12px!important;margin:0 0 8px!important;color:var(--txt3)!important;font-size:11.5px!important;
+  gap:10px!important;box-shadow:0 1px 2px rgba(22,23,26,.03)}
+.tools button,.tools a{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important;padding:5px 11px!important}
+.tools button:hover,.tools a:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.tools button.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.filters{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 12px!important;margin:0 0 8px!important;color:var(--txt3)!important;font-size:11.5px!important;gap:8px!important}
+.filters select,.fsel,.vset input,.vset select{background:#fdfbf6!important;border:1px solid var(--line)!important;
+  border-radius:8px!important;color:var(--txt)!important;font-weight:500!important;font-size:11.5px!important}
+.filters button{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important;padding:5px 10px!important}
+.filters button:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.filters button.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.filters button.on i{color:rgba(255,255,255,.62)!important}
+.vset{margin:0 0 10px!important;flex-wrap:wrap!important;background:var(--paper)!important;
+  border:1px solid var(--line)!important;border-radius:12px!important;color:var(--txt2)!important;padding:9px 14px!important}
+.vset b{color:var(--txt)!important;font-size:10.5px!important;letter-spacing:.12em;text-transform:uppercase;font-weight:600!important}
+.vset label{color:var(--txt3)!important;font-size:11px!important}
+.vset .hint{color:var(--txt3)!important;font-size:10.5px!important}
+/* ---------- 列表 ---------- */
+.list{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:var(--shadow);overflow:hidden}
+.ghead{background:#f3efe6!important;border-bottom:1px solid var(--line2)!important;color:var(--txt3)!important;
+  font-size:9.5px!important;letter-spacing:.14em!important;text-transform:uppercase;padding:10px 16px!important;font-weight:600!important}
+.grp{background:#f6f2e9!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important;
+  color:var(--txt)!important;font-weight:600!important;font-size:12px!important;letter-spacing:.02em;padding:8px 16px!important}
+.grp b{color:var(--txt3)!important;font-weight:500!important;letter-spacing:.06em}
+.row{background:#fdfbf6!important;border-bottom:1px solid #eae5d9!important;border-left:0!important;
+  padding:9px 16px!important;font-size:13px!important;border-radius:0!important;transition:background .14s!important}
+.row:hover{background:#f7f3ea!important}
+.row.open{background:#fffdf8!important;box-shadow:inset 2px 0 0 var(--acc)!important}
+.row.cur{background:#f7f3ea!important;outline:1px solid var(--line2)!important;outline-offset:-1px!important}
+.row .no{color:#33353b!important;font-size:10px!important;letter-spacing:.04em}
+.row .tt{font-weight:600!important;color:var(--txt)!important;letter-spacing:.005em}
+.row .tt em{font-weight:400!important;color:var(--txt3)!important;font-size:12px!important}
+.row .ct{color:var(--txt3)!important;font-size:11.5px!important}
+.row .dd{color:var(--txt2)!important;font-size:10px!important;letter-spacing:.06em}
+.row .pn{color:#33353b!important;font-size:10px!important}
+.row .lv{color:var(--txt3)!important;font-size:10px!important;letter-spacing:.06em;border:1px solid var(--line)!important;
+  border-radius:5px;padding:0 5px;justify-self:center;background:#f4f0e6}
+.row .no .st{color:#c2beb2!important}
+.row .no .st.on{color:var(--acc2)!important}
+.row .tt .tgx{background:#efe9dc!important;color:#2b2d33!important;border:0!important;border-radius:5px!important;
+  font-weight:500!important;font-size:9px!important;padding:1px 5px!important;letter-spacing:.03em}
+.row .tt .tgx:hover{background:var(--txt)!important;color:#fff!important}
+.row .tt .lb{background:#f4ede2!important;color:#6b4a24!important;opacity:1!important;font-size:9px!important;
+  border-radius:4px!important;letter-spacing:.04em;padding:1px 5px!important}
+/* ---------- 展開詳情 ---------- */
+.det{background:#f6f2e9!important;border-bottom:1px solid #eae5d9!important;padding:14px 18px 20px 72px!important}
+.det .meta{color:var(--txt3)!important;font-size:10.5px!important;letter-spacing:.06em}
+.det .dh{color:var(--acc2)!important;font-size:10px!important;letter-spacing:.16em!important;text-transform:uppercase;font-weight:600}
+.det .dh span{color:var(--txt3)!important;letter-spacing:.02em;text-transform:none}
+.det .box,.det .pre{background:#fdfbf5!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  color:#33353b!important;font-size:12px!important;line-height:1.95!important;padding:16px 18px!important}
+.det .box.raw{background:#f3efe6!important}
+.det .smp{background:#f8f5ed!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  color:#3a3c42!important;font-size:12px!important;line-height:1.95!important;padding:16px 18px!important}
+.det .pc{background:#fdfbf5!important;border:1px solid var(--line)!important;border-radius:9px!important;
+  color:var(--txt2)!important;font-size:11px!important;padding:5px 10px!important}
+.det .pc b{color:var(--txt)!important;font-weight:600!important;letter-spacing:.04em}
+.det .pc i{color:var(--txt3)!important;font-size:10.5px!important}
+.det .acts button,.det .acts a{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important}
+.det .acts button:hover,.det .acts a:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.score>b{color:var(--txt)!important;font-size:15px!important;font-weight:600!important}
+.score i{color:var(--txt3)!important}
+.score .bad{color:#a4443c!important}
+/* ---------- 按鈕 ---------- */
+button{background:#f5f1e8!important;border:1px solid var(--line)!important;color:var(--txt)!important;
+  border-radius:9px!important;font-weight:500!important;letter-spacing:.01em;transition:background .14s,border-color .14s!important}
+button:hover{background:#fdfbf6!important;border-color:var(--line2)!important}
+button.pri,.cbar button.pri,.modal .ma button.pri{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important;font-weight:600!important}
+button.pri:hover{background:#000!important}
+button.on,.pv button.on,.chk.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.pv button{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:999px!important;
+  color:var(--txt3)!important;font-weight:500!important;font-size:11.5px!important}
+.pv button.on{background:var(--txt)!important;color:#fff!important;font-weight:600!important}
+.chk{background:#fdfbf6!important;border:1px solid var(--line2)!important;border-radius:4px!important}
+.chk.on{background:var(--acc)!important;border-color:var(--acc)!important}
+/* ---------- 輸入框 ---------- */
+input,select,textarea,.vin,.vfield{background:#fdfbf6!important;border:1px solid var(--line2)!important;
+  border-radius:9px!important;color:var(--txt)!important;font-size:13px!important}
+input::placeholder,textarea::placeholder{color:#3a3c42!important}
+input:focus,select:focus,textarea:focus,.vin:focus{background:#fff!important;border-color:var(--acc)!important;
+  box-shadow:0 0 0 3px rgba(31,43,61,.08)!important;outline:none!important}
+#q{border-radius:10px!important;font-size:13px!important;padding:10px 14px!important;background:#f6f2e9!important}
+#q:focus{background:#fffdf8!important}
+/* ---------- 標籤／徽章 ---------- */
+.tag,.tgx,.badge{background:#efe9dc!important;color:#2b2d33!important;border:0!important;border-radius:5px!important;
+  font-weight:500!important;letter-spacing:.03em}
+.ddc{background:#f4f0e6!important;color:var(--txt3)!important;border:1px solid var(--line)!important;
+  border-radius:5px!important;font-weight:500!important;letter-spacing:.08em;font-size:9.5px!important}
+.lv{background:#f4f0e6!important;color:var(--txt2)!important;border:1px solid var(--line)!important;border-radius:5px!important;font-weight:500!important}
+/* ---------- 卡片 ---------- */
+.card,.pe,.rc,[class*="card"],[class*="item"],[class*="tile"],[class*="cl-"],.vcl,.litem,.trow{
+  background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 1px 2px rgba(22,23,26,.04)!important;transition:box-shadow .18s,border-color .18s!important}
+.card:hover,.pe:hover,.rc:hover,[class*="card"]:hover{box-shadow:0 8px 24px rgba(22,23,26,.08)!important;border-color:var(--line2)!important}
+.card h3,.pe b,[class*="card"] h3{font-weight:600!important;letter-spacing:-.005em}
+.card{padding:18px!important}
+/* ---------- 下拉 ---------- */
+.tabdd{background:#fdfbf6!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  box-shadow:0 16px 40px rgba(22,23,26,.14)!important;padding:7px!important}
+.tabdd button{background:transparent!important;color:var(--txt2)!important;font-weight:500!important;border-radius:8px!important}
+.tabdd button:hover{background:#f3efe6!important;color:var(--txt)!important}
+.tabdd button b{color:var(--txt3)!important;font-weight:500!important}
+/* ---------- 區塊標題 ---------- */
+.sechd{display:flex!important;align-items:baseline!important;gap:12px!important;margin:28px 0 12px!important;
+  padding:8px 14px!important;background:#f3efe6!important;border:1px solid var(--line)!important;border-radius:10px!important;background-image:none!important}
+.sechd h2{font-size:15px!important;font-weight:600!important;letter-spacing:.01em!important;color:var(--txt)!important}
+.sechd span{font-size:11.5px!important;color:var(--txt3)!important;letter-spacing:.02em}
+.sechd b{margin-left:auto!important;font-family:var(--mono)!important;font-size:10.5px!important;color:var(--txt3)!important;font-weight:500!important;letter-spacing:.08em}
+/* ---------- 其他 ---------- */
+.grid{align-items:start!important}
+.cbar{background:rgba(251,249,243,.96)!important;border-top:1px solid var(--line)!important;
+  box-shadow:0 -6px 24px rgba(22,23,26,.08)!important;backdrop-filter:blur(16px)}
+.cbar b{color:var(--txt)!important}
+.modal{background:rgba(22,23,26,.38)!important;backdrop-filter:blur(3px)}
+.modal .bx{background:var(--paper)!important;border-radius:18px!important;box-shadow:0 32px 80px rgba(22,23,26,.22)!important}
+.modal .ob{background:#f4f0e7!important;border:1px solid var(--line)!important;border-radius:12px!important;color:#33353b!important}
+.modal .sub2{color:var(--txt3)!important}
+.empty{color:var(--txt2)!important}
+.more button{background:#f5f1e8!important;border:1px solid var(--line2)!important;color:var(--txt)!important;font-weight:500!important}
+footer.paft,.pah-ft,footer{background:#f4f0e7!important;border-top:1px solid var(--line)!important;
+  color:var(--txt3)!important;letter-spacing:.12em!important}
+#toast{background:var(--txt)!important;border-radius:10px!important;font-size:12.5px!important;letter-spacing:.02em}
+/* ---------- 站台導覽 ---------- */
+.pah-nav{background:#f7f3ea!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.pah-in a:not(.on),.pah-in .pah-btn:not(.on){background:#fdfbf6!important;border:1px solid var(--line)!important;
+  color:var(--txt2)!important;border-radius:8px!important;font-weight:500!important;padding:5px 10px!important}
+.pah-in a:not(.on):hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fff!important}
+.pah-in a.on,.pah-in .pah-btn.on{background:var(--txt)!important;border:1px solid var(--txt)!important;color:#fff!important;font-weight:600!important}
+.pah-mega,.pnav{background:#fbf9f3!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 18px 44px rgba(22,23,26,.14)!important}
+.mega-t,.pnav a:not(.on){background:transparent!important;border:0!important;color:var(--txt2)!important}
+.mega-t:hover,.pnav a:not(.on):hover{background:#f3efe6!important;color:var(--txt)!important}
+/* ---------- 側欄 ---------- */
+.side,.sidebar,aside{background:transparent!important}
+.side{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;padding:12px!important}
+.side .chip,.tb{background:transparent!important;border:0!important;border-radius:7px!important;color:var(--txt2)!important;
+  font-weight:500!important;font-size:11.5px!important;padding:5px 9px!important;line-height:1.6!important}
+.side .chip:hover,.tb:hover{background:#f3efe6!important;color:var(--txt)!important}
+.side .chip.on,.tb.on,.chip.on,.vchip.on{background:var(--txt)!important;border:0!important;color:#fff!important;font-weight:600!important}
+.chip,.vchip{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;font-weight:500!important}
+@media(max-width:760px){
+  .hero{padding:18px 16px!important;border-radius:14px!important}
+  .row{padding:10px 12px!important;font-size:12.5px!important}
+  .det{padding:12px 12px 18px 12px!important}
+  .det .box,.det .smp{padding:12px 12px!important;font-size:11.5px!important}
+  .sechd{margin:20px 0 10px!important}
+}
+
+/* ===== v5.2 非黑文字全部深色粗體 ===== */
+.row .ct,.row .dd,.row .pn,.row .no,.row .lv,.row .tt em,.row .no .st.on,
+.det .meta,.det .dh span,.det .pc i,.det .pc,.score i,.grp b,.sechd span,.sechd b,
+.tab i,.tab .caret,.fchip b,.tabdd button b,.vset label,.vset .hint,.vset b,
+.tools,.tools>span:last-child,.filters,.tools span,.stat,.sub,.hero p,
+.tag,.tgx,.ddc,.badge,.lv,.empty,.empty a,.pah-lb,.pah-bot,.pah-fc p,.pah-mg h4,
+.modal .sub2,.more button,.pv button,.pv button.on,.filters button i,.det .acts a,
+.card p,.card span,.card li,.pe p,.pe span,.rc p,.rc span{color:#23252a!important;font-weight:700!important}
+.row .tt em,.det .pc i,.fchip b,.tab i,.sechd b,.pah-bot,.sub,.stat{font-weight:600!important}
+.ddc,.lv,.badge,.tgx,.tag{font-weight:700!important;color:#2b2d33!important}
+
+/* ===== v5.3 元件色系區隔：卡片藍／按鈕藍灰／分頁綠／標籤橘／晶片黃 ===== */
+.card,.pe,.rc,[class*="card"],[class*="item"],[class*="tile"],[class*="cl-"],.vcl,.litem,.trow{
+  background:#f1f7fd!important;border:1px solid #d5e2f0!important}
+.card:hover,.pe:hover,.rc:hover,[class*="card"]:hover{background:#f8fbff!important;border-color:#c2d3e6!important}
+button,.tools button,.tools a,.filters button,.det .acts button,.det .acts a,.more button,#fClear,.pv button{
+  background:#e9eff8!important;border:1px solid #d2deee!important;color:#1b2a3d!important}
+button:hover,.tools button:hover,.tools a:hover,.filters button:hover,.det .acts button:hover,.det .acts a:hover,.pv button:hover{
+  background:#f4f8fd!important;border-color:#bccde2!important}
+button.pri,.cbar button.pri,.modal .ma button.pri,button.on,.pv button.on,.chk.on{
+  background:#1f2b3d!important;border-color:#1f2b3d!important;color:#fff!important}
+.tabs{background:#e2ece5!important;border:1px solid #cddfd4!important}
+.tab{background:#eef6f0!important;border:1px solid #d8e9de!important;color:#2b3a33!important}
+.tab:hover{background:#f7fcf9!important;border-color:#c3dccd!important;color:#1f3a2c!important}
+.tab.on{background:#1f3a2c!important;border-color:#1f3a2c!important;color:#fff!important;box-shadow:0 2px 8px rgba(31,58,44,.18)!important}
+.tab.on i,.tab.on .caret{color:rgba(255,255,255,.8)!important;border-color:#fff!important}
+.tab i{color:#3d5a4b!important}
+.tag,.tgx,.badge{background:#fbe6d2!important;color:#6b4423!important;border:1px solid #f0cfb0!important}
+.ddc{background:#fbe6d2!important;color:#6b4423!important;border:1px solid #f0cfb0!important}
+.lv{background:#fdf1e3!important;color:#6b4423!important;border:1px solid #f2d8c1!important}
+.row .tt .lb{background:#f7e0c9!important;color:#5f3a1a!important}
+.fchip{background:#fdf3d8!important;border:1px solid #ecdbae!important;color:#463f28!important}
+.fchip:hover{background:#fffdf3!important;border-color:#e3d09a!important;color:#332f22!important}
+.fchip.on{background:#1f2b3d!important;border-color:#1f2b3d!important;color:#fff!important}
+.fchip b{color:#77694a!important}
+.fchip.on b{color:rgba(255,255,255,.7)!important}
+.subtabs{background:#f2f0e2!important;border-color:#e6e1cd!important}
+.det .pc{background:#f3f7fc!important;border:1px solid #dce5f1!important}
+.det .box,.det .smp{background:#f8fafc!important;border:1px solid #e2e9f2!important}
+.chip,.vchip{background:#e9eff8!important;border:1px solid #d2deee!important}
+.side .chip.on,.tb.on,.chip.on,.vchip.on{background:#1f2b3d!important;color:#fff!important;border:1px solid #1f2b3d!important}
+</style>
+  
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="logo">
+      <div class="mark">◈</div>
+      <div>
+        <div class="nm">AI <em>資源庫</em></div>
+        <div class="sub">RESOURCE ATLAS · 320</div>
+      </div>
+    </div>
+    <input id="q" type="search" placeholder="搜尋名稱、網址或用途…（例：向量、影片、免費）">
+    <span class="count" id="count">320</span>
+  </div>
+</header>
+<div class="xnav"><div class="in">
+  <span class="lb">PROMPT ATLAS</span>
+  <a href="./ai-prompt-atlas.html">指令大全 1300</a>
+  <a href="./ai-prompts.html">主題庫 1000</a>
+  <a href="./story-atlas.html">創作包 100</a>
+  <a href="./ai-resources.html" class="on">資源庫 320</a>
+</div></div>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>從模型到算力，<span>320 個 AI 資源</span></h1>
+    <p>模型權重、推理託管、資料集、開發框架、Agent、RAG、圖像、影片、語音、程式碼、論文、課程、榜單、算力、生產力。像 Hugging Face 這類入口，全部集中在一頁。</p>
+    <div class="stat">
+      <div><b id="s1">320</b>資源</div>
+      <div><b id="s2">16</b>類別</div>
+      <div><b id="s3">-</b>免費</div>
+      <div><b id="s4">-</b>開源</div>
+    </div>
+  </div>
+
+  <div class="fwrap">
+    <div class="frow" id="catbar">
+      <span class="lbl">類別</span>
+      <button class="chip on" data-cat="all">全部</button>
+    </div>
+    <div class="frow">
+      <span class="lbl">篩選</span>
+      <button class="chip" data-filter="free">免費可用</button>
+      <button class="chip" data-filter="open">開源</button>
+      <button class="chip" data-filter="zh">中文介面</button>
+      <span class="spacer"></span>
+      <span class="count" id="shown">320 / 320</span>
+    </div>
+  </div>
+
+  <div id="sections"></div>
+</div>
+
+<footer>
+  RESOURCE ATLAS · 320 ENTRIES<br>
+  網址以官方主域名為準；若站方改版導致失效，點卡片右側「搜尋」可即時找到新位置。
+</footer>
+<div id="toast">已複製網址</div>
+
+<script>
+var CATS=[
+ {id:'chat',n:'對話與通用助理',d:'日常問答、寫作、分析的第一站',ddc:'006.3'},
+ {id:'models',n:'開源模型與權重',d:'下載、試用、比較模型本體',ddc:'006.3'},
+ {id:'infer',n:'模型託管與推理',d:'不用自己養 GPU 就能跑模型',ddc:'006.3'},
+ {id:'data',n:'資料集',d:'訓練與微調的原料',ddc:'005.74'},
+ {id:'fw',n:'開發框架',d:'訓練、推論、編排的程式庫',ddc:'005.1'},
+ {id:'agent',n:'Agent 與工作流',d:'讓模型自己動手、串接系統',ddc:'006.3'},
+ {id:'rag',n:'RAG 與向量',d:'外掛知識庫與檢索',ddc:'005.74'},
+ {id:'image',n:'圖像生成',d:'出圖、修圖、放大、去背',ddc:'006.6'},
+ {id:'video',n:'影片生成',d:'文生影片、數字人、剪輯',ddc:'777'},
+ {id:'audio',n:'語音與音樂',d:'TTS、轉錄、作曲、降噪',ddc:'780'},
+ {id:'code',n:'程式碼',d:'補全、重構、整包交付',ddc:'005.1'},
+ {id:'research',n:'研究與論文',d:'檢索、閱讀、追蹤前沿',ddc:'001.4'},
+ {id:'learn',n:'學習與課程',d:'從入門到實作的課表',ddc:'370'},
+ {id:'eval',n:'評測與榜單',d:'選型前先看客觀數據',ddc:'006.3'},
+ {id:'infra',n:'算力與 MLOps',d:'訓練、部署、監控、版本',ddc:'004'},
+ {id:'prod',n:'設計與生產力',d:'簡報、筆記、圖表、自動化',ddc:'650'}
+];
+
+var R=[
+/* chat */
+{n:'ChatGPT',u:'https://chatgpt.com',d:'最通用的對話助理，支援檔案、圖片、語音與自訂 GPT。',t:'免費,中文',c:'chat'},
+{n:'Claude',u:'https://claude.ai',d:'長文理解與寫作見長，適合長文件、程式與分析。',t:'免費,中文',c:'chat'},
+{n:'Gemini',u:'https://gemini.google.com',d:'Google 生態整合，支援超長上下文與多模態。',t:'免費,中文',c:'chat'},
+{n:'Microsoft Copilot',u:'https://copilot.microsoft.com',d:'結合 Bing 搜尋與 Office 的助理。',t:'免費,中文',c:'chat'},
+{n:'Perplexity',u:'https://www.perplexity.ai',d:'帶來源引用的搜尋式問答，適合查證。',t:'免費,中文',c:'chat'},
+{n:'Grok',u:'https://grok.com',d:'xAI 的助理，即時資訊與社群內容整合。',t:'免費',c:'chat'},
+{n:'DeepSeek',u:'https://chat.deepseek.com',d:'推理與程式表現強，中文友好、價格低。',t:'免費,中文',c:'chat'},
+{n:'Qwen Chat',u:'https://chat.qwen.ai',d:'阿里通義千問，多模態與長文本。',t:'免費,中文',c:'chat'},
+{n:'Kimi',u:'https://www.kimi.com',d:'月之暗面，超長文件閱讀與整理。',t:'免費,中文',c:'chat'},
+{n:'豆包',u:'https://www.doubao.com',d:'字節跳動助理，中文對話、寫作與圖片。',t:'免費,中文',c:'chat'},
+{n:'Le Chat',u:'https://chat.mistral.ai',d:'Mistral 官方助理，歐系模型、速度快。',t:'免費',c:'chat'},
+{n:'Poe',u:'https://poe.com',d:'一個介面聚合多家模型與自製 Bot。',t:'免費',c:'chat'},
+{n:'Meta AI',u:'https://www.meta.ai',d:'Llama 系列驅動，整合社群平台。',t:'免費',c:'chat'},
+{n:'You.com',u:'https://you.com',d:'可切換多模型的搜尋與研究助理。',t:'免費',c:'chat'},
+{n:'Phind',u:'https://www.phind.com',d:'專為工程師的搜尋與除錯問答。',t:'免費',c:'chat'},
+{n:'HuggingChat',u:'https://huggingface.co/chat',d:'開源模型試用入口，可換模型。',t:'免費,開源',c:'chat'},
+{n:'Pi',u:'https://pi.ai',d:'Inflection 的陪伴型對話，語氣溫和。',t:'免費',c:'chat'},
+{n:'Character.AI',u:'https://character.ai',d:'角色扮演與人格化對話。',t:'免費',c:'chat'},
+{n:'文心一言',u:'https://yiyan.baidu.com',d:'百度中文助理，檢索與創作。',t:'免費,中文',c:'chat'},
+{n:'騰訊元寶',u:'https://yuanbao.tencent.com',d:'騰訊助理，微信公眾號內容檢索。',t:'免費,中文',c:'chat'},
+
+/* models */
+{n:'Hugging Face',u:'https://huggingface.co',d:'全球最大模型／資料集／Space 社群，AI 的 GitHub。',t:'免費,開源',c:'models'},
+{n:'ModelScope 魔搭',u:'https://modelscope.cn',d:'阿里開源模型與資料集中文社群。',t:'免費,開源,中文',c:'models'},
+{n:'Llama',u:'https://www.llama.com',d:'Meta 開源模型系列與授權說明。',t:'免費,開源',c:'models'},
+{n:'Mistral AI',u:'https://mistral.ai',d:'歐系開源與商用模型。',t:'免費,開源',c:'models'},
+{n:'Qwen',u:'https://qwen.ai',d:'阿里通義系列，尺寸齊全、中文強。',t:'免費,開源,中文',c:'models'},
+{n:'DeepSeek',u:'https://www.deepseek.com',d:'開源推理模型與技術報告。',t:'免費,開源,中文',c:'models'},
+{n:'Gemma',u:'https://ai.google.dev/gemma',d:'Google 輕量開源模型，可本地跑。',t:'免費,開源',c:'models'},
+{n:'Phi',u:'https://azure.microsoft.com/en-us/products/phi',d:'微軟小型高效模型系列。',t:'免費,開源',c:'models'},
+{n:'Falcon',u:'https://falconllm.tii.ae',d:'阿聯 TII 開源模型。',t:'免費,開源',c:'models'},
+{n:'Yi',u:'https://www.01.ai',d:'零一萬物開源雙語模型。',t:'免費,開源,中文',c:'models'},
+{n:'GLM / 智譜',u:'https://www.zhipuai.cn',d:'清華系 GLM 系列與 API。',t:'免費,開源,中文',c:'models'},
+{n:'Baichuan',u:'https://www.baichuan-ai.com',d:'百川智能中文模型。',t:'免費,開源,中文',c:'models'},
+{n:'Kimi K2',u:'https://moonshot.ai',d:'月之暗面開源大模型與研究。',t:'免費,開源,中文',c:'models'},
+{n:'Stable Diffusion',u:'https://stability.ai',d:'開源圖像生成模型與工具鏈。',t:'免費,開源',c:'models'},
+{n:'FLUX',u:'https://blackforestlabs.ai',d:'Black Forest Labs 高品質圖像模型。',t:'免費,開源',c:'models'},
+{n:'Whisper',u:'https://github.com/openai/whisper',d:'OpenAI 開源語音轉文字模型。',t:'免費,開源',c:'models'},
+{n:'llama.cpp',u:'https://github.com/ggml-org/llama.cpp',d:'CPU／低資源推理引擎，量化模型標配。',t:'免費,開源',c:'models'},
+{n:'Ollama',u:'https://ollama.com',d:'一行指令在本機跑開源模型。',t:'免費,開源',c:'models'},
+{n:'Civitai',u:'https://civitai.com',d:'圖像模型與 LoRA 社群市集。',t:'免費',c:'models'},
+{n:'NVIDIA NGC',u:'https://catalog.ngc.nvidia.com',d:'NVIDIA 官方模型與容器目錄。',t:'免費',c:'models'},
+
+/* infer */
+{n:'OpenRouter',u:'https://openrouter.ai',d:'一個 API 打通數百個模型，比價與備援。',t:'免費',c:'infer'},
+{n:'Together AI',u:'https://www.together.ai',d:'開源模型推理與微調託管。',t:'免費',c:'infer'},
+{n:'Fireworks AI',u:'https://fireworks.ai',d:'低延遲推理，支援多種開源模型。',t:'免費',c:'infer'},
+{n:'Groq',u:'https://groq.com',d:'LPU 硬體，推理速度極快。',t:'免費',c:'infer'},
+{n:'Replicate',u:'https://replicate.com',d:'數千個現成模型的即用 API。',t:'免費',c:'infer'},
+{n:'DeepInfra',u:'https://deepinfra.com',d:'按用量計價的開源模型推理。',t:'免費',c:'infer'},
+{n:'Cerebras',u:'https://www.cerebras.ai',d:'晶圓級晶片，高速推理。',t:'免費',c:'infer'},
+{n:'SambaNova',u:'https://sambanova.ai',d:'企業級高速推理平台。',t:'免費',c:'infer'},
+{n:'Anyscale',u:'https://www.anyscale.com',d:'Ray 生態的分散式推理與訓練。',t:'免費',c:'infer'},
+{n:'Baseten',u:'https://www.baseten.co',d:'模型部署與自動擴縮。',t:'免費',c:'infer'},
+{n:'Modal',u:'https://modal.com',d:'無伺服器 GPU，Python 直接部署。',t:'免費',c:'infer'},
+{n:'RunPod',u:'https://www.runpod.io',d:'平價 GPU 租用與 Serverless。',t:'免費',c:'infer'},
+{n:'HF Inference Endpoints',u:'https://huggingface.co/inference-endpoints',d:'Hugging Face 一鍵部署託管。',t:'免費',c:'infer'},
+{n:'Cloudflare Workers AI',u:'https://developers.cloudflare.com/workers-ai',d:'邊緣節點上跑小模型，免維運。',t:'免費',c:'infer'},
+{n:'NVIDIA NIM',u:'https://build.nvidia.com',d:'NVIDIA 微服務化模型 API。',t:'免費',c:'infer'},
+{n:'Azure AI Foundry',u:'https://ai.azure.com',d:'微軟模型目錄與部署平台。',t:'免費,中文',c:'infer'},
+{n:'Vertex AI',u:'https://cloud.google.com/vertex-ai',d:'Google 訓練與部署平台。',t:'免費',c:'infer'},
+{n:'Amazon Bedrock',u:'https://aws.amazon.com/bedrock',d:'AWS 上的多模型 API 服務。',t:'免費',c:'infer'},
+{n:'阿里雲百煉',u:'https://bailian.console.aliyun.com',d:'通義與第三方模型 API 平台。',t:'免費,中文',c:'infer'},
+{n:'火山方舟',u:'https://www.volcengine.com/product/ark',d:'字節跳動模型服務平台。',t:'免費,中文',c:'infer'},
+
+/* data */
+{n:'Kaggle Datasets',u:'https://www.kaggle.com/datasets',d:'競賽與社群資料集，附 Notebook。',t:'免費',c:'data'},
+{n:'HF Datasets',u:'https://huggingface.co/datasets',d:'最大開源資料集庫，可用 datasets 套件直載。',t:'免費,開源',c:'data'},
+{n:'Papers with Code',u:'https://paperswithcode.com/datasets',d:'論文對應的資料集與基準。',t:'免費',c:'data'},
+{n:'Google Dataset Search',u:'https://datasetsearch.research.google.com',d:'跨站資料集搜尋引擎。',t:'免費',c:'data'},
+{n:'Common Crawl',u:'https://commoncrawl.org',d:'全球網頁爬取語料，訓練常用。',t:'免費,開源',c:'data'},
+{n:'LAION',u:'https://laion.ai',d:'大規模圖文對資料集。',t:'免費,開源',c:'data'},
+{n:'UCI ML Repository',u:'https://archive.ics.uci.edu',d:'經典機器學習資料集。',t:'免費',c:'data'},
+{n:'OpenML',u:'https://www.openml.org',d:'共享資料集與實驗結果。',t:'免費,開源',c:'data'},
+{n:'AWS Open Data',u:'https://registry.opendata.aws',d:'AWS 託管的開放資料集。',t:'免費',c:'data'},
+{n:'Data.gov',u:'https://data.gov',d:'美國政府開放資料。',t:'免費',c:'data'},
+{n:'政府資料開放平臺',u:'https://data.gov.tw',d:'台灣政府開放資料。',t:'免費,中文',c:'data'},
+{n:'阿里天池',u:'https://tianchi.aliyun.com',d:'中文競賽與資料集。',t:'免費,中文',c:'data'},
+{n:'百度 AI Studio',u:'https://aistudio.baidu.com',d:'中文資料集與線上算力。',t:'免費,中文',c:'data'},
+{n:'DataComp',u:'https://www.datacomp.ai',d:'多模態資料集基準與競賽。',t:'免費,開源',c:'data'},
+{n:'COCO',u:'https://cocodataset.org',d:'物件偵測、分割、 caption 標準集。',t:'免費',c:'data'},
+{n:'ImageNet',u:'https://www.image-net.org',d:'電腦視覺里程碑資料集。',t:'免費',c:'data'},
+{n:'Open Images',u:'https://storage.googleapis.com/openimages/web/index.html',d:'Google 大規模標註圖像集。',t:'免費',c:'data'},
+{n:'The Pile',u:'https://pile.eleuther.ai',d:'EleutherAI 大型文字語料。',t:'免費,開源',c:'data'},
+{n:'RedPajama',u:'https://www.together.ai/redpajama',d:'可重現的 LLM 訓練資料集。',t:'免費,開源',c:'data'},
+{n:'Data Commons',u:'https://datacommons.org',d:'公開統計資料的統一查詢層。',t:'免費',c:'data'},
+
+/* fw */
+{n:'PyTorch',u:'https://pytorch.org',d:'研究與生產主流深度學習框架。',t:'免費,開源',c:'fw'},
+{n:'TensorFlow',u:'https://www.tensorflow.org',d:'Google 端到端 ML 平台。',t:'免費,開源',c:'fw'},
+{n:'JAX',u:'https://github.com/jax-ml/jax',d:'可組合函數式數值計算，適合研究。',t:'免費,開源',c:'fw'},
+{n:'Keras',u:'https://keras.io',d:'高階 API，多後端切換。',t:'免費,開源',c:'fw'},
+{n:'scikit-learn',u:'https://scikit-learn.org',d:'傳統 ML 的標準工具箱。',t:'免費,開源',c:'fw'},
+{n:'Transformers',u:'https://github.com/huggingface/transformers',d:'模型載入與推論的事實標準。',t:'免費,開源',c:'fw'},
+{n:'Diffusers',u:'https://github.com/huggingface/diffusers',d:'擴散模型推論與訓練庫。',t:'免費,開源',c:'fw'},
+{n:'PEFT',u:'https://github.com/huggingface/peft',d:'LoRA 等參數高效微調。',t:'免費,開源',c:'fw'},
+{n:'TRL',u:'https://github.com/huggingface/trl',d:'RLHF／DPO 等對齊訓練。',t:'免費,開源',c:'fw'},
+{n:'Accelerate',u:'https://github.com/huggingface/accelerate',d:'多卡與混合精度訓練抽象層。',t:'免費,開源',c:'fw'},
+{n:'LangChain',u:'https://www.langchain.com',d:'LLM 應用編排框架。',t:'免費,開源',c:'fw'},
+{n:'LlamaIndex',u:'https://www.llamaindex.ai',d:'資料連接與 RAG 框架。',t:'免費,開源',c:'fw'},
+{n:'DSPy',u:'https://dspy.ai',d:'用程式化方式優化提示與流程。',t:'免費,開源',c:'fw'},
+{n:'Haystack',u:'https://haystack.deepset.ai',d:'生產級檢索與問答框架。',t:'免費,開源',c:'fw'},
+{n:'Semantic Kernel',u:'https://github.com/microsoft/semantic-kernel',d:'微軟 LLM 編排 SDK。',t:'免費,開源',c:'fw'},
+{n:'AutoGen',u:'https://github.com/microsoft/autogen',d:'多代理協作框架。',t:'免費,開源',c:'fw'},
+{n:'Pydantic AI',u:'https://ai.pydantic.dev',d:'型別安全的 Agent 框架。',t:'免費,開源',c:'fw'},
+{n:'vLLM',u:'https://github.com/vllm-project/vllm',d:'高吞吐推理引擎，PagedAttention。',t:'免費,開源',c:'fw'},
+{n:'ONNX',u:'https://onnx.ai',d:'跨框架模型交換格式與執行環境。',t:'免費,開源',c:'fw'},
+{n:'Gradio',u:'https://www.gradio.app',d:'幾十行做一個模型 Demo 網頁。',t:'免費,開源',c:'fw'},
+
+/* agent */
+{n:'n8n',u:'https://n8n.io',d:'視覺化自動化，內建 LLM 節點，可自架。',t:'免費,開源',c:'agent'},
+{n:'Dify',u:'https://dify.ai',d:'開源 LLM 應用平台，含 RAG 與工作流。',t:'免費,開源,中文',c:'agent'},
+{n:'Coze 扣子',u:'https://www.coze.com',d:'字節跳動 Bot 平台，插件與多渠道發布。',t:'免費,中文',c:'agent'},
+{n:'Flowise',u:'https://flowiseai.com',d:'拖拉式 LangChain 工作流。',t:'免費,開源',c:'agent'},
+{n:'Langflow',u:'https://www.langflow.org',d:'視覺化建 LLM 流程，可匯出 API。',t:'免費,開源',c:'agent'},
+{n:'CrewAI',u:'https://www.crewai.com',d:'角色分工的多代理框架。',t:'免費,開源',c:'agent'},
+{n:'OpenHands',u:'https://github.com/All-Hands-AI/OpenHands',d:'能自己寫程式、跑指令的開源代理。',t:'免費,開源',c:'agent'},
+{n:'smolagents',u:'https://github.com/huggingface/smolagents',d:'Hugging Face 極簡 Agent 框架。',t:'免費,開源',c:'agent'},
+{n:'MetaGPT',u:'https://github.com/FoundationAgents/MetaGPT',d:'模擬軟體公司的多代理。',t:'免費,開源',c:'agent'},
+{n:'AutoGPT',u:'https://github.com/Significant-Gravitas/AutoGPT',d:'自主任務代理的早期代表作。',t:'免費,開源',c:'agent'},
+{n:'Zapier AI',u:'https://zapier.com',d:'跨應用自動化，接入 AI 步驟。',t:'免費',c:'agent'},
+{n:'Make',u:'https://www.make.com',d:'視覺化自動化平台，流程彈性。',t:'免費',c:'agent'},
+{n:'Relevance AI',u:'https://relevanceai.com',d:'企業級 AI 工作力與代理團隊。',t:'免費',c:'agent'},
+{n:'Gumloop',u:'https://www.gumloop.com',d:'無程式碼 AI 流程自動化。',t:'免費',c:'agent'},
+{n:'Lindy',u:'https://www.lindy.ai',d:'郵件與行程類 AI 助理。',t:'免費',c:'agent'},
+{n:'Manus',u:'https://manus.im',d:'通用任務代理，能操作瀏覽器與檔案。',t:'免費,中文',c:'agent'},
+{n:'Browser Use',u:'https://github.com/browser-use/browser-use',d:'讓 LLM 操作瀏覽器的開源庫。',t:'免費,開源',c:'agent'},
+{n:'Playwright',u:'https://playwright.dev',d:'瀏覽器自動化，Agent 的手腳。',t:'免費,開源',c:'agent'},
+{n:'MCP',u:'https://modelcontextprotocol.io',d:'模型與外部工具連接的開放協議。',t:'免費,開源',c:'agent'},
+{n:'Composio',u:'https://composio.dev',d:'一站式工具授權與 Agent 整合。',t:'免費',c:'agent'},
+
+/* rag */
+{n:'Pinecone',u:'https://www.pinecone.io',d:'託管向量資料庫，免維運。',t:'免費',c:'rag'},
+{n:'Weaviate',u:'https://weaviate.io',d:'開源向量庫，支援混合搜尋。',t:'免費,開源',c:'rag'},
+{n:'Qdrant',u:'https://qdrant.tech',d:'Rust 實作，效能與過濾強。',t:'免費,開源',c:'rag'},
+{n:'Milvus',u:'https://milvus.io',d:'大規模向量檢索，雲原生。',t:'免費,開源',c:'rag'},
+{n:'Chroma',u:'https://www.trychroma.com',d:'輕量嵌入式向量庫，原型首選。',t:'免費,開源',c:'rag'},
+{n:'pgvector',u:'https://github.com/pgvector/pgvector',d:'Postgres 向量擴充，最省事的選擇。',t:'免費,開源',c:'rag'},
+{n:'FAISS',u:'https://github.com/facebookresearch/faiss',d:'Meta 的相似度搜尋函式庫。',t:'免費,開源',c:'rag'},
+{n:'Redis',u:'https://redis.io',d:'記憶體資料庫，支援向量索引。',t:'免費,開源',c:'rag'},
+{n:'Elasticsearch',u:'https://www.elastic.co',d:'全文＋向量混合檢索。',t:'免費,開源',c:'rag'},
+{n:'Vespa',u:'https://vespa.ai',d:'大規模搜尋與排序平台。',t:'免費,開源',c:'rag'},
+{n:'Zilliz',u:'https://zilliz.com',d:'Milvus 商業託管服務。',t:'免費',c:'rag'},
+{n:'txtai',u:'https://github.com/neuml/txtai',d:'語意搜尋與工作流一體化。',t:'免費,開源',c:'rag'},
+{n:'RAGFlow',u:'https://ragflow.io',d:'文件深度解析的 RAG 引擎。',t:'免費,開源,中文',c:'rag'},
+{n:'Unstructured',u:'https://unstructured.io',d:'PDF、Word、HTML 轉結構化資料。',t:'免費,開源',c:'rag'},
+{n:'LlamaParse',u:'https://www.llamaindex.ai/llamaparse',d:'複雜 PDF 與表格解析。',t:'免費',c:'rag'},
+{n:'Jina AI',u:'https://jina.ai',d:'Embedding、Rerank 與 Reader API。',t:'免費',c:'rag'},
+{n:'Cohere',u:'https://cohere.com',d:'企業級 Embedding 與 Rerank。',t:'免費',c:'rag'},
+{n:'Voyage AI',u:'https://www.voyageai.com',d:'高品質檢索用向量模型。',t:'免費',c:'rag'},
+{n:'Docling',u:'https://github.com/docling-project/docling',d:'IBM 開源文件解析工具。',t:'免費,開源',c:'rag'},
+{n:'Marker',u:'https://github.com/datalab-to/marker',d:'PDF 轉 Markdown 高速工具。',t:'免費,開源',c:'rag'},
+
+/* image */
+{n:'Midjourney',u:'https://www.midjourney.com',d:'美感最強的文生圖服務之一。',t:'付費',c:'image'},
+{n:'Stability AI',u:'https://stability.ai',d:'Stable Diffusion 官方與商用 API。',t:'免費,開源',c:'image'},
+{n:'Adobe Firefly',u:'https://firefly.adobe.com',d:'商用授權友善，整合 Photoshop。',t:'免費',c:'image'},
+{n:'Leonardo AI',u:'https://leonardo.ai',d:'遊戲與商業素材生成。',t:'免費',c:'image'},
+{n:'Ideogram',u:'https://ideogram.ai',d:'文字排版能力強，適合海報。',t:'免費',c:'image'},
+{n:'FLUX',u:'https://blackforestlabs.ai',d:'高擬真與可控性佳的開源模型。',t:'免費,開源',c:'image'},
+{n:'ComfyUI',u:'https://www.comfy.org',d:'節點式擴散工作流，可精細控制。',t:'免費,開源',c:'image'},
+{n:'A1111 WebUI',u:'https://github.com/AUTOMATIC1111/stable-diffusion-webui',d:'經典 Stable Diffusion 介面。',t:'免費,開源',c:'image'},
+{n:'Fooocus',u:'https://github.com/lllyasviel/Fooocus',d:'極簡出圖，專注品質。',t:'免費,開源',c:'image'},
+{n:'Civitai',u:'https://civitai.com',d:'模型、LoRA 與提示詞社群。',t:'免費',c:'image'},
+{n:'Playground',u:'https://playground.com',d:'免費額度大方的線上出圖。',t:'免費',c:'image'},
+{n:'Recraft',u:'https://www.recraft.ai',d:'向量圖與品牌風格一致出圖。',t:'免費',c:'image'},
+{n:'Krea',u:'https://www.krea.ai',d:'即時生成與風格訓練。',t:'免費',c:'image'},
+{n:'Freepik',u:'https://www.freepik.com',d:'素材庫＋AI 生成與編輯。',t:'免費',c:'image'},
+{n:'Canva',u:'https://www.canva.com',d:'設計模板＋Magic Studio。',t:'免費,中文',c:'image'},
+{n:'Photoroom',u:'https://www.photoroom.com',d:'商品去背與場景合成。',t:'免費',c:'image'},
+{n:'Remove.bg',u:'https://www.remove.bg',d:'一鍵去背，API 好用。',t:'免費',c:'image'},
+{n:'Clipdrop',u:'https://clipdrop.co',d:'去背、修補、放大工具箱。',t:'免費',c:'image'},
+{n:'Upscayl',u:'https://upscayl.org',d:'本機開源圖片放大。',t:'免費,開源',c:'image'},
+{n:'Real-ESRGAN',u:'https://github.com/xinntao/Real-ESRGAN',d:'通用影像超解析模型。',t:'免費,開源',c:'image'},
+
+/* video */
+{n:'Runway',u:'https://runwayml.com',d:'Gen 系列影片生成與 AI 剪輯。',t:'免費',c:'video'},
+{n:'Pika',u:'https://pika.art',d:'短片生成與特效。',t:'免費',c:'video'},
+{n:'Luma Dream Machine',u:'https://lumalabs.ai/dream-machine',d:'自然運鏡與物理感。',t:'免費',c:'video'},
+{n:'Kling 可靈',u:'https://klingai.com',d:'快手影片模型，動作與一致性佳。',t:'免費,中文',c:'video'},
+{n:'Hailuo 海螺',u:'https://hailuoai.video',d:'MiniMax 影片生成。',t:'免費,中文',c:'video'},
+{n:'Sora',u:'https://sora.com',d:'OpenAI 影片生成與故事板。',t:'付費',c:'video'},
+{n:'Veo',u:'https://deepmind.google/models/veo',d:'Google 高品質影片模型。',t:'付費',c:'video'},
+{n:'HeyGen',u:'https://www.heygen.com',d:'數字人與多語配音。',t:'免費',c:'video'},
+{n:'Synthesia',u:'https://www.synthesia.io',d:'企業訓練影片與虛擬主播。',t:'付費',c:'video'},
+{n:'D-ID',u:'https://www.d-id.com',d:'照片說話，API 友善。',t:'免費',c:'video'},
+{n:'Descript',u:'https://www.descript.com',d:'像改文件一樣剪影片。',t:'免費',c:'video'},
+{n:'CapCut',u:'https://www.capcut.com',d:'剪輯與自動字幕，模板多。',t:'免費,中文',c:'video'},
+{n:'即夢',u:'https://jimeng.jianying.com',d:'字節跳動圖像與影片生成。',t:'免費,中文',c:'video'},
+{n:'Vidu',u:'https://www.vidu.studio',d:'生數科技影片模型。',t:'免費,中文',c:'video'},
+{n:'PixVerse',u:'https://app.pixverse.ai',d:'特效模板與快速生成。',t:'免費',c:'video'},
+{n:'Hedra',u:'https://www.hedra.com',d:'角色臉部與語音驅動影片。',t:'免費',c:'video'},
+{n:'Wan 萬相',u:'https://wan.video',d:'阿里通義影片生成。',t:'免費,中文',c:'video'},
+{n:'Topaz Video',u:'https://www.topazlabs.com',d:'影片升頻與修復。',t:'付費',c:'video'},
+{n:'DaVinci Resolve',u:'https://www.blackmagicdesign.com/products/davinciresolve',d:'專業剪輯調色，免費版功能完整。',t:'免費',c:'video'},
+{n:'Shotstack',u:'https://shotstack.io',d:'用 API 自動生成影片。',t:'免費',c:'video'},
+
+/* audio */
+{n:'ElevenLabs',u:'https://elevenlabs.io',d:'最自然的 TTS 與聲音克隆。',t:'免費',c:'audio'},
+{n:'Suno',u:'https://suno.com',d:'文字生成完整歌曲。',t:'免費',c:'audio'},
+{n:'Udio',u:'https://www.udio.com',d:'高品質音樂生成與延展。',t:'免費',c:'audio'},
+{n:'Whisper',u:'https://github.com/openai/whisper',d:'開源語音轉文字，多語準確。',t:'免費,開源',c:'audio'},
+{n:'AssemblyAI',u:'https://www.assemblyai.com',d:'轉錄、摘要、說話者分離 API。',t:'免費',c:'audio'},
+{n:'Deepgram',u:'https://deepgram.com',d:'低延遲語音辨識與 TTS。',t:'免費',c:'audio'},
+{n:'PlayHT',u:'https://play.ht',d:'多語 TTS 與聲音市集。',t:'免費',c:'audio'},
+{n:'Fish Audio',u:'https://fish.audio',d:'開源 TTS 與聲音克隆。',t:'免費,開源',c:'audio'},
+{n:'Murf',u:'https://murf.ai',d:'商用旁白配音。',t:'免費',c:'audio'},
+{n:'Resemble AI',u:'https://www.resemble.ai',d:'即時語音克隆與檢測。',t:'免費',c:'audio'},
+{n:'Azure AI Speech',u:'https://azure.microsoft.com/en-us/products/ai-services/ai-speech',d:'企業級 TTS／STT。',t:'免費',c:'audio'},
+{n:'Google Cloud TTS',u:'https://cloud.google.com/text-to-speech',d:'多語系高擬真語音。',t:'免費',c:'audio'},
+{n:'MiniMax Audio',u:'https://www.minimax.io/audio',d:'中文語音與音樂生成。',t:'免費,中文',c:'audio'},
+{n:'Stable Audio',u:'https://stableaudio.com',d:'音效與短音樂生成。',t:'免費',c:'audio'},
+{n:'AIVA',u:'https://www.aiva.ai',d:'配樂作曲，風格可控。',t:'免費',c:'audio'},
+{n:'Boomy',u:'https://boomy.com',d:'一鍵生成音樂並發布。',t:'免費',c:'audio'},
+{n:'LANDR',u:'https://www.landr.com',d:'AI 母帶處理。',t:'付費',c:'audio'},
+{n:'iZotope',u:'https://www.izotope.com',d:'降噪與修復專業工具。',t:'付費',c:'audio'},
+{n:'Adobe Podcast',u:'https://podcast.adobe.com',d:'錄音降噪與增強。',t:'免費',c:'audio'},
+{n:'Krisp',u:'https://krisp.ai',d:'通話即時降噪。',t:'免費',c:'audio'},
+
+/* code */
+{n:'GitHub Copilot',u:'https://github.com/features/copilot',d:'IDE 內補全、聊天、PR 摘要。',t:'免費',c:'code'},
+{n:'Cursor',u:'https://cursor.com',d:'AI 優先編輯器，整庫理解。',t:'免費',c:'code'},
+{n:'Windsurf',u:'https://windsurf.com',d:'代理式 IDE，自動多檔修改。',t:'免費',c:'code'},
+{n:'Claude Code',u:'https://claude.com/product/claude-code',d:'終端裡的編碼代理。',t:'付費',c:'code'},
+{n:'Codex',u:'https://openai.com/codex',d:'OpenAI 雲端編碼代理。',t:'付費',c:'code'},
+{n:'Gemini CLI',u:'https://github.com/google-gemini/gemini-cli',d:'開源命令列 AI 助手。',t:'免費,開源',c:'code'},
+{n:'Aider',u:'https://aider.chat',d:'終端配對編程，git 整合。',t:'免費,開源',c:'code'},
+{n:'Continue',u:'https://www.continue.dev',d:'開源 IDE 助手，可接本地模型。',t:'免費,開源',c:'code'},
+{n:'Tabnine',u:'https://www.tabnine.com',d:'可自架、隱私優先的補全。',t:'免費',c:'code'},
+{n:'Replit',u:'https://replit.com',d:'雲端 IDE＋Agent 直接部署。',t:'免費',c:'code'},
+{n:'v0',u:'https://v0.dev',d:'用文字生成前端介面。',t:'免費',c:'code'},
+{n:'Bolt',u:'https://bolt.new',d:'一句話生成可跑的完整應用。',t:'免費',c:'code'},
+{n:'Lovable',u:'https://lovable.dev',d:'全端 App 生成與部署。',t:'免費',c:'code'},
+{n:'Devin',u:'https://devin.ai',d:'自主完成工程任務的代理。',t:'付費',c:'code'},
+{n:'Amp',u:'https://ampcode.com',d:'Sourcegraph 的代理式編碼工具。',t:'付費',c:'code'},
+{n:'Qodo',u:'https://www.qodo.ai',d:'測試生成與程式審查。',t:'免費',c:'code'},
+{n:'CodeRabbit',u:'https://www.coderabbit.ai',d:'PR 自動審查。',t:'免費',c:'code'},
+{n:'Snyk',u:'https://snyk.io',d:'依賴與程式碼安全掃描。',t:'免費',c:'code'},
+{n:'Semgrep',u:'https://semgrep.dev',d:'輕量靜態分析與規則掃描。',t:'免費,開源',c:'code'},
+{n:'JetBrains AI',u:'https://www.jetbrains.com/ai',d:'IDE 原生 AI 助理。',t:'免費',c:'code'},
+
+/* research */
+{n:'arXiv',u:'https://arxiv.org',d:'預印本論文最大集散地。',t:'免費',c:'research'},
+{n:'Semantic Scholar',u:'https://www.semanticscholar.org',d:'AI 驅動的論文搜尋與引用。',t:'免費',c:'research'},
+{n:'Google Scholar',u:'https://scholar.google.com',d:'跨出版社學術搜尋。',t:'免費',c:'research'},
+{n:'Connected Papers',u:'https://www.connectedpapers.com',d:'用圖譜看論文關聯。',t:'免費',c:'research'},
+{n:'Elicit',u:'https://elicit.com',d:'文獻回顧自動化，抽取結論。',t:'免費',c:'research'},
+{n:'Consensus',u:'https://consensus.app',d:'用問題檢索研究共識。',t:'免費',c:'research'},
+{n:'SciSpace',u:'https://typeset.io',d:'讀論文、解公式、翻譯。',t:'免費',c:'research'},
+{n:'ResearchRabbit',u:'https://www.researchrabbitapp.com',d:'文獻追蹤與推薦。',t:'免費',c:'research'},
+{n:'Papers with Code',u:'https://paperswithcode.com',d:'論文附實作與排行榜。',t:'免費',c:'research'},
+{n:'OpenReview',u:'https://openreview.net',d:'開放同儕審查與會議投稿。',t:'免費',c:'research'},
+{n:'ACL Anthology',u:'https://aclanthology.org',d:'NLP 領域論文全文庫。',t:'免費',c:'research'},
+{n:'NeurIPS',u:'https://neurips.cc',d:'機器學習頂會。',t:'免費',c:'research'},
+{n:'ICML',u:'https://icml.cc',d:'機器學習國際會議。',t:'免費',c:'research'},
+{n:'ICLR',u:'https://iclr.cc',d:'表徵學習會議，開放審稿。',t:'免費',c:'research'},
+{n:'alphaXiv',u:'https://www.alphaxiv.org',d:'arXiv 論文的討論與解讀層。',t:'免費',c:'research'},
+{n:'HF Papers',u:'https://huggingface.co/papers',d:'每日熱門論文與討論。',t:'免費',c:'research'},
+{n:'Litmaps',u:'https://www.litmaps.com',d:'引用地圖與新文追蹤。',t:'免費',c:'research'},
+{n:'Zotero',u:'https://www.zotero.org',d:'文獻管理與引用，開源。',t:'免費,開源',c:'research'},
+{n:'Overleaf',u:'https://www.overleaf.com',d:'線上 LaTeX 協作。',t:'免費',c:'research'},
+{n:'Scholarcy',u:'https://www.scholarcy.com',d:'論文摘要卡與重點抽取。',t:'免費',c:'research'},
+
+/* learn */
+{n:'DeepLearning.AI',u:'https://www.deeplearning.ai',d:'吳恩達系列課程與短課。',t:'免費',c:'learn'},
+{n:'fast.ai',u:'https://www.fast.ai',d:'由實作入手的深度學習課。',t:'免費',c:'learn'},
+{n:'Hugging Face Learn',u:'https://huggingface.co/learn',d:'LLM、Agents、Diffusion 官方課。',t:'免費,開源',c:'learn'},
+{n:'Coursera',u:'https://www.coursera.org',d:'大學與企業課程，可旁聽。',t:'免費',c:'learn'},
+{n:'Kaggle Learn',u:'https://www.kaggle.com/learn',d:'短時數實作課，附資料集。',t:'免費',c:'learn'},
+{n:'Microsoft Learn',u:'https://learn.microsoft.com',d:'Azure AI 與 ML 認證路徑。',t:'免費,中文',c:'learn'},
+{n:'OpenAI Academy',u:'https://academy.openai.com',d:'官方應用與提示詞課程。',t:'免費',c:'learn'},
+{n:'Anthropic Courses',u:'https://github.com/anthropics/courses',d:'Claude 官方教學筆記。',t:'免費,開源',c:'learn'},
+{n:'Google AI Studio',u:'https://aistudio.google.com',d:'邊做邊學 Gemini 與提示設計。',t:'免費',c:'learn'},
+{n:'Elements of AI',u:'https://www.elementsofai.com',d:'非技術背景的 AI 入門。',t:'免費',c:'learn'},
+{n:'MLOps Zoomcamp',u:'https://github.com/DataTalksClub/mlops-zoomcamp',d:'免費 MLOps 實戰課。',t:'免費,開源',c:'learn'},
+{n:'LLM Course',u:'https://github.com/mlabonne/llm-course',d:'從零到微調的 LLM 路線圖。',t:'免費,開源',c:'learn'},
+{n:'Prompt Engineering Guide',u:'https://www.promptingguide.ai',d:'提示詞技術總覽，有中文版。',t:'免費,開源,中文',c:'learn'},
+{n:'Learn Prompting',u:'https://learnprompting.org',d:'系統化提示工程教材。',t:'免費',c:'learn'},
+{n:'3Blue1Brown',u:'https://www.3blue1brown.com',d:'用動畫理解神經網路與數學。',t:'免費',c:'learn'},
+{n:'StatQuest',u:'https://statquest.org',d:'統計與機器學習概念拆解。',t:'免費',c:'learn'},
+{n:'freeCodeCamp',u:'https://www.freecodecamp.org',d:'免費程式與資料科學課程。',t:'免費',c:'learn'},
+{n:'edX',u:'https://www.edx.org',d:'名校課程，可免費旁聽。',t:'免費',c:'learn'},
+{n:'Udacity',u:'https://www.udacity.com',d:'奈米學位與實作專案。',t:'付費',c:'learn'},
+{n:'DataCamp',u:'https://www.datacamp.com',d:'互動式資料分析學習。',t:'付費',c:'learn'},
+
+/* eval */
+{n:'LMArena',u:'https://lmarena.ai',d:'人類盲測對戰排名，選型參考首選。',t:'免費',c:'eval'},
+{n:'Artificial Analysis',u:'https://artificialanalysis.ai',d:'速度、價格、品質的綜合比較。',t:'免費',c:'eval'},
+{n:'Open LLM Leaderboard',u:'https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard',d:'開源模型標準評測排行。',t:'免費,開源',c:'eval'},
+{n:'HELM',u:'https://crfm.stanford.edu/helm',d:'史丹佛 holistic 多面向評測。',t:'免費',c:'eval'},
+{n:'SWE-bench',u:'https://www.swebench.com',d:'真實 GitHub 議題的修復能力。',t:'免費,開源',c:'eval'},
+{n:'EQ-Bench',u:'https://eqbench.com',d:'情緒智商與創意寫作評測。',t:'免費',c:'eval'},
+{n:'LLM-Stats',u:'https://llm-stats.com',d:'多家模型數據彙整比較。',t:'免費',c:'eval'},
+{n:'Vellum Leaderboard',u:'https://www.vellum.ai/llm-leaderboard',d:'任務型能力對照表。',t:'免費',c:'eval'},
+{n:'LiveBench',u:'https://livebench.ai',d:'避免資料污染的滾動更新榜。',t:'免費',c:'eval'},
+{n:'Aider Leaderboard',u:'https://aider.chat/docs/leaderboards',d:'程式碼編輯實測排名。',t:'免費',c:'eval'},
+{n:'BigCode',u:'https://www.bigcode-project.org',d:'程式碼模型與基準。',t:'免費,開源',c:'eval'},
+{n:'MTEB Leaderboard',u:'https://huggingface.co/spaces/mteb/leaderboard',d:'Embedding 模型檢索效能排行。',t:'免費',c:'eval'},
+{n:'OpenAI Evals',u:'https://github.com/openai/evals',d:'評測框架與題庫。',t:'免費,開源',c:'eval'},
+{n:'Inspect AI',u:'https://inspect.aisi.org.uk',d:'英國 AISI 開源評測框架。',t:'免費,開源',c:'eval'},
+{n:'Promptfoo',u:'https://www.promptfoo.dev',d:'提示與模型的自動化回歸測試。',t:'免費,開源',c:'eval'},
+{n:'LangSmith',u:'https://www.langsmith.com',d:'追蹤、評測與除錯 LLM 應用。',t:'免費',c:'eval'},
+{n:'Braintrust',u:'https://www.braintrust.dev',d:'實驗管理與線上評分。',t:'免費',c:'eval'},
+{n:'Helicone',u:'https://www.helicone.ai',d:'API 觀測與成本追蹤。',t:'免費,開源',c:'eval'},
+{n:'Langfuse',u:'https://langfuse.com',d:'開源 LLM 觀測與評測。',t:'免費,開源',c:'eval'},
+{n:'DeepEval',u:'https://github.com/confident-ai/deepeval',d:'單元測試式的 LLM 評測。',t:'免費,開源',c:'eval'},
+
+/* infra */
+{n:'Google Colab',u:'https://colab.research.google.com',d:'免費 GPU Notebook，入門首選。',t:'免費',c:'infra'},
+{n:'Kaggle Notebooks',u:'https://www.kaggle.com/code',d:'每週免費 GPU／TPU 額度。',t:'免費',c:'infra'},
+{n:'Lambda',u:'https://lambda.ai',d:'GPU 雲與推論服務。',t:'付費',c:'infra'},
+{n:'Vast.ai',u:'https://vast.ai',d:'競價租 GPU，價格最低。',t:'付費',c:'infra'},
+{n:'Paperspace',u:'https://www.paperspace.com',d:'雲端工作站與 GPU 機器。',t:'免費',c:'infra'},
+{n:'Lightning AI',u:'https://lightning.ai',d:'Notebook＋訓練＋部署一體。',t:'免費',c:'infra'},
+{n:'SageMaker',u:'https://aws.amazon.com/sagemaker',d:'AWS 全流程 ML 平台。',t:'付費',c:'infra'},
+{n:'Azure ML',u:'https://azure.microsoft.com/en-us/products/machine-learning',d:'微軟 ML 工作區與管線。',t:'付費',c:'infra'},
+{n:'Databricks',u:'https://www.databricks.com',d:'湖倉＋ML 協作平台。',t:'付費',c:'infra'},
+{n:'Snowflake',u:'https://www.snowflake.com',d:'資料雲，內建 Cortex AI。',t:'付費',c:'infra'},
+{n:'MLflow',u:'https://mlflow.org',d:'實驗追蹤與模型註冊，開源標準。',t:'免費,開源',c:'infra'},
+{n:'Weights & Biases',u:'https://wandb.ai',d:'實驗追蹤與視覺化。',t:'免費',c:'infra'},
+{n:'Neptune',u:'https://neptune.ai',d:'大規模實驗管理。',t:'免費',c:'infra'},
+{n:'DVC',u:'https://dvc.org',d:'資料與模型版本控制。',t:'免費,開源',c:'infra'},
+{n:'Kubeflow',u:'https://www.kubeflow.org',d:'Kubernetes 上的 ML 工作流。',t:'免費,開源',c:'infra'},
+{n:'BentoML',u:'https://www.bentoml.com',d:'模型打包與服務化。',t:'免費,開源',c:'infra'},
+{n:'KServe',u:'https://kserve.github.io/website',d:'K8s 上的模型服務標準。',t:'免費,開源',c:'infra'},
+{n:'Unsloth',u:'https://unsloth.ai',d:'2 倍速微調，記憶體省一半。',t:'免費,開源',c:'infra'},
+{n:'Axolotl',u:'https://github.com/axolotl-ai-cloud/axolotl',d:'一站式微調設定框架。',t:'免費,開源',c:'infra'},
+{n:'AutoTrain',u:'https://huggingface.co/autotrain',d:'免寫程式微調與部署。',t:'免費',c:'infra'},
+
+/* prod */
+{n:'NotebookLM',u:'https://notebooklm.google.com',d:'上傳資料變 podcast、摘要與問答。',t:'免費,中文',c:'prod'},
+{n:'Notion AI',u:'https://www.notion.com',d:'筆記與知識庫內的 AI 寫作。',t:'免費,中文',c:'prod'},
+{n:'Gamma',u:'https://gamma.app',d:'一句話生成簡報與網頁。',t:'免費',c:'prod'},
+{n:'Napkin',u:'https://www.napkin.ai',d:'把文字變成視覺圖解。',t:'免費',c:'prod'},
+{n:'Tome',u:'https://tome.app',d:'敘事型簡報生成。',t:'免費',c:'prod'},
+{n:'Beautiful.ai',u:'https://www.beautiful.ai',d:'自動排版簡報。',t:'付費',c:'prod'},
+{n:'Otter',u:'https://otter.ai',d:'會議錄音轉文字與摘要。',t:'免費',c:'prod'},
+{n:'Fireflies',u:'https://fireflies.ai',d:'會議紀錄與行動項追蹤。',t:'免費',c:'prod'},
+{n:'tl;dv',u:'https://tldv.io',d:'會議錄影與 AI 筆記。',t:'免費',c:'prod'},
+{n:'Excalidraw',u:'https://excalidraw.com',d:'手繪風白板，快速畫架構。',t:'免費,開源',c:'prod'},
+{n:'Mermaid',u:'https://mermaid.js.org',d:'用文字畫流程圖與時序圖。',t:'免費,開源',c:'prod'},
+{n:'Obsidian',u:'https://obsidian.md',d:'本地 Markdown 知識庫，外掛豐富。',t:'免費',c:'prod'},
+{n:'Mem',u:'https://mem.ai',d:'自動整理的個人知識助理。',t:'付費',c:'prod'},
+{n:'Heptabase',u:'https://heptabase.com',d:'視覺化卡片筆記。',t:'付費,中文',c:'prod'},
+{n:'Miro',u:'https://miro.com',d:'協作白板與 AI 輔助。',t:'免費',c:'prod'},
+{n:'Figma',u:'https://www.figma.com',d:'介面設計與 AI 原型。',t:'免費,中文',c:'prod'},
+{n:'Framer',u:'https://www.framer.com',d:'設計即網站，AI 生成頁面。',t:'免費',c:'prod'},
+{n:'Webflow',u:'https://webflow.com',d:'視覺化建站與 CMS。',t:'免費',c:'prod'},
+{n:'IFTTT',u:'https://ifttt.com',d:'跨服務簡易自動化。',t:'免費',c:'prod'},
+{n:'Raycast',u:'https://www.raycast.com',d:'啟動器＋AI 指令，效率核心。',t:'免費',c:'prod'}
+];
+
+var state={q:'',cat:'all',f:{}};
+var sec=document.getElementById('sections');
+
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function host(u){return u.replace(/^https?:\/\//,'').replace(/\/.*$/,'');}
+
+function tagsHTML(t){
+  return t.split(',').map(function(x){
+    var cls = x==='免費'?'free' : x==='開源'?'open' : (x==='中文'?'zh' : 'paid');
+    return '<span class="tg '+cls+'">'+x+'</span>';
+  }).join('');
+}
+
+function render(){
+  var q=state.q.toLowerCase();
+  sec.innerHTML='';
+  var total=0, shown=0;
+  CATS.forEach(function(cat,ci){
+    if(!q && state.cat!=='all' && state.cat!==cat.id) return;
+    var list=R.filter(function(x){
+      if(x.c!==cat.id) return false;
+      if(state.f.free && x.t.indexOf('免費')<0) return false;
+      if(state.f.open && x.t.indexOf('開源')<0) return false;
+      if(state.f.zh && x.t.indexOf('中文')<0) return false;
+      if(q){
+        var ws=q.split(/\s+/).filter(Boolean);
+        var hay=(x.n+' '+x.u+' '+x.d+' '+x.t+' '+(cat.n||'')+' '+(cat.d||'')).toLowerCase();
+        if(!ws.every(function(w){return hay.indexOf(w)>=0;})) return false;
+      }
+      return true;
+    });
+    if(!list.length) return;
+    total+=list.length; shown+=list.length;
+    var s=document.createElement('section'); s.className='sec';
+    s.innerHTML='<div class="sechd"><h2>'+String(ci+1).padStart(2,'0')+' '+cat.n+'</h2><span>'+cat.d+'</span><b>'+list.length+' 個</b></div>';
+    var g=document.createElement('div'); g.className='grid';
+    list.forEach(function(x){
+      var c=document.createElement('article'); c.className='card';
+      c.innerHTML='<h3><span class="ddc" title="DDC 杜威十進分類">'+cat.ddc+'</span><a href="'+esc(x.u)+'" target="_blank" rel="noopener">'+esc(x.n)+'</a><span class="dm">'+esc(host(x.u))+'</span></h3>'+
+        '<p>'+esc(x.d)+'</p>'+
+        '<div class="tags">'+tagsHTML(x.t)+'</div>'+
+        '<div class="acts"><a href="'+esc(x.u)+'" target="_blank" rel="noopener">開啟 →</a>'+
+        '<a href="https://www.google.com/search?q='+encodeURIComponent(x.n+' 官方')+'" target="_blank" rel="noopener">搜尋</a>'+
+        '<button data-copy="'+esc(x.u)+'">複製網址</button></div>';
+      g.appendChild(c);
+    });
+    s.appendChild(g);
+    sec.appendChild(s);
+  });
+  if(!total) sec.innerHTML='<div class="empty">沒有符合的資源，換個關鍵字或取消篩選。</div>';
+  document.getElementById('shown').textContent=shown+' / 320';
+  document.getElementById('count').textContent=total;
+}
+
+(function initCats(){
+  var bar=document.getElementById('catbar');
+  CATS.forEach(function(c){
+    var b=document.createElement('button');
+    b.className='chip'; b.dataset.cat=c.id; b.textContent=c.n.replace('與','·');
+    bar.appendChild(b);
+  });
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('.chip'); if(!b) return;
+    Array.prototype.forEach.call(bar.querySelectorAll('.chip'),function(x){x.classList.remove('on');});
+    b.classList.add('on'); state.cat=b.dataset.cat; render();
+  });
+})();
+
+document.querySelectorAll('.chip[data-filter]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var k=b.dataset.filter;
+    state.f[k]=!state.f[k];
+    b.classList.toggle('on', state.f[k]);
+    render();
+  });
+});
+
+document.getElementById('q').addEventListener('input',function(e){
+  var v=e.target.value.trim(); state.q=v;
+  if(v){ state.cat='all';
+    Array.prototype.forEach.call(document.querySelectorAll('.chip[data-cat]'),function(x){x.classList.toggle('on',x.dataset.cat==='all');});
+  }
+  render();
+});
+
+sec.addEventListener('click',function(e){
+  var b=e.target.closest('[data-copy]'); if(!b) return;
+  var u=b.dataset.copy;
+  var done=function(){
+    b.textContent='已複製'; var t=document.getElementById('toast'); t.classList.add('on');
+    setTimeout(function(){t.classList.remove('on');},1300);
+    setTimeout(function(){b.textContent='複製網址';},1500);
+  };
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(u).then(done,function(){fb();done();}); }
+  else { fb(); done(); }
+  function fb(){var ta=document.createElement('textarea');ta.value=u;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(err){}ta.remove();}
+});
+
+document.getElementById('s3').textContent=R.filter(function(x){return x.t.indexOf('免費')>=0;}).length;
+document.getElementById('s4').textContent=R.filter(function(x){return x.t.indexOf('開源')>=0;}).length;
+
+render();
+</script>
+@
+<script>window.PA_CHROME={page:'res',href:{ind:'./ind-atlas.html',all:'./all-atlas.html',mgmt:'./mgmt-atlas.html',prod:'./product-atlas.html',main:'./ai-prompt-atlas.html',prompts:'./ai-prompts.html',story:'./story-atlas.html',res:'./ai-resources.html'}};</script>
+<script src="./chrome.js" defer></script>
+</body>
+</html>

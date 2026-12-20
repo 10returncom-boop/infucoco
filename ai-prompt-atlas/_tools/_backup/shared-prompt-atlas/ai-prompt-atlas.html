@@ -1,0 +1,4927 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 指令大全 · Prompt Atlas｜史上最齊全的 AI 提示詞分類索引</title>
+<meta name="description" content="1320 條可直接複製使用的 AI 指令，涵蓋 23 大類、AI 系統與 2026 最新應用，以及 100 主題 × 10 任務型態的主題庫，附搜尋、篩選與收藏功能。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f5f7fb; --bg2:#ffffff; --panel:#ffffff; --panel2:#eef3f9;
+  --line:#e2e8f1; --line2:#ccd7e5;
+  --txt:#101b2a; --txt2:#455869; --txt3:#7d8ea3;
+  --acc:#0d9478; --acc2:#3552cc; --acc3:#7c3aed;
+  --warn:#b8730a; --radius:14px;
+  --header-bg:rgba(255,255,255,.88);
+  --hero-bg:linear-gradient(160deg,#ffffff 0%,#eef4fc 100%);
+  --code-bg:#f7fafd; --code-txt:#31465c;
+  --shadow:0 14px 34px -18px rgba(16,27,42,.30);
+  --glow:rgba(13,148,120,.10);
+  --hl:rgba(13,148,120,.10);
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --sans:'Noto Sans SC',-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft JhengHei','PingFang TC',sans-serif;
+  --serif:'Noto Serif SC','Songti TC','PingFang TC',serif;
+}
+html[data-theme="dark"]{
+  --bg:#080a0f; --bg2:#0d1118; --panel:#111721; --panel2:#161e2b;
+  --line:#1f2a3a; --line2:#2b3a4f;
+  --txt:#e8eef7; --txt2:#9fb0c6; --txt3:#63758c;
+  --acc:#4ae3c4; --acc2:#6f8bff; --acc3:#c78bff;
+  --warn:#ffb454;
+  --header-bg:rgba(8,10,15,.82);
+  --hero-bg:linear-gradient(160deg,rgba(22,30,43,.9),rgba(13,17,24,.65));
+  --code-bg:#0d1118; --code-txt:#b9c9dd;
+  --shadow:0 10px 30px -12px rgba(0,0,0,.8);
+  --glow:rgba(74,227,196,.10);
+  --hl:rgba(74,227,196,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+  background:var(--bg);color:var(--txt);font-family:var(--sans);
+  font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased;
+  background-image:
+    radial-gradient(900px 500px at 12% -10%,rgba(74,227,196,.10),transparent 60%),
+    radial-gradient(800px 480px at 88% 0%,rgba(111,139,255,.10),transparent 60%);
+  background-attachment:fixed;
+}
+::selection{background:rgba(74,227,196,.28);color:#fff}
+a{color:inherit;text-decoration:none}
+
+/* ---------- 頂部 ---------- */
+header{
+  position:sticky;top:0;z-index:60;
+  background:var(--header-bg);
+  backdrop-filter:blur(18px) saturate(160%);
+  border-bottom:1px solid var(--line);
+}
+.bar{
+  max-width:1500px;margin:0 auto;padding:13px 26px;
+  display:flex;align-items:center;gap:18px;
+}
+.logo{display:flex;align-items:center;gap:11px;flex-shrink:0}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--acc),var(--acc2) 55%,var(--acc3));
+  color:#ffffff;font-weight:900;font-size:15px;font-family:var(--mono);
+  box-shadow:0 0 22px rgba(74,227,196,.28);
+}
+.logo .nm{font-family:var(--serif);font-weight:900;font-size:17px;letter-spacing:.5px;white-space:nowrap}
+.logo .nm em{font-style:normal;color:var(--acc)}
+.logo .sub{font-size:10.5px;color:var(--txt3);letter-spacing:2px;font-family:var(--mono);white-space:nowrap}
+
+.searchwrap{flex:1;position:relative;max-width:none;margin-left:auto}
+.searchwrap svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);opacity:.45}
+#q{
+  width:100%;padding:10px 42px 10px 40px;border-radius:11px;
+  background:var(--panel);border:1px solid var(--line);color:var(--txt);
+  font-family:var(--sans);font-size:13.5px;outline:none;transition:.2s;
+}
+#q:focus{border-color:rgba(74,227,196,.55);box-shadow:0 0 0 3px rgba(74,227,196,.10)}
+#q::placeholder{color:var(--txt3)}
+.kbd{
+  position:absolute;right:11px;top:50%;transform:translateY(-50%);
+  font-family:var(--mono);font-size:10px;color:var(--txt3);
+  border:1px solid var(--line2);border-radius:5px;padding:1px 6px;
+}
+.barstat{
+  display:flex;gap:16px;font-family:var(--mono);font-size:11px;color:var(--txt3);
+  white-space:nowrap;
+}
+.barstat b{color:var(--acc);font-weight:500}
+.icobtn{
+  width:34px;height:34px;border-radius:9px;border:1px solid var(--line);
+  background:var(--panel);color:var(--txt2);display:grid;place-items:center;
+  cursor:pointer;transition:.2s;flex-shrink:0;
+}
+.icobtn:hover{border-color:var(--line2);color:var(--acc)}
+
+/* ---------- 主體 ---------- */
+main{max-width:1500px;margin:0 auto;padding:0 26px 80px;display:flex;gap:38px;align-items:flex-start}
+nav.side{
+  position:sticky;top:74px;width:230px;flex-shrink:0;
+  padding:26px 0 40px;max-height:calc(100vh - 74px);overflow-y:auto;
+}
+nav.side::-webkit-scrollbar{width:4px}
+nav.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:4px}
+.sidetitle{
+  font-family:var(--mono);font-size:10px;letter-spacing:2.4px;color:var(--txt3);
+  margin-bottom:14px;padding-left:12px;
+}
+.sidelink{
+  display:flex;align-items:center;gap:9px;padding:7px 12px;border-radius:8px;
+  font-size:13px;color:var(--txt2);cursor:pointer;transition:.16s;
+  border-left:2px solid transparent;
+}
+.sidelink:hover{background:var(--panel2);color:var(--txt)}
+.sidelink.on{background:rgba(74,227,196,.09);color:var(--acc);border-left-color:var(--acc)}
+.sidelink .ico{width:16px;text-align:center;font-size:13px;opacity:.9}
+.sidelink .slname{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sidelink .ddc{font-family:var(--mono);font-size:9px;color:var(--acc);background:rgba(74,227,196,.1);
+  border:1px solid rgba(74,227,196,.22);border-radius:4px;padding:1px 4px;flex-shrink:0;opacity:.9}
+.card .t h3 .ddc,.ddc{font-family:var(--mono);font-size:9.5px;font-weight:500;color:var(--acc);
+  background:rgba(74,227,196,.1);border:1px solid rgba(74,227,196,.24);border-radius:4px;
+  padding:2px 5px;flex-shrink:0;white-space:nowrap;margin-right:6px;vertical-align:1px}
+.sidelink .cnt{margin-left:auto;font-family:var(--mono);font-size:10px;color:var(--txt3)}
+.sidelink.on .cnt{color:var(--acc)}
+
+.content{flex:1;min-width:0;padding-top:26px}
+
+/* ---------- Hero ---------- */
+.hero{
+  border:1px solid var(--line);border-radius:20px;
+  background:var(--hero-bg);
+  padding:38px 34px 34px;margin-bottom:26px;position:relative;overflow:hidden;
+}
+.hero:before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(500px 240px at 85% 0%,rgba(111,139,255,.16),transparent 70%);
+  pointer-events:none;
+}
+.hero .eyebrow{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:3px;color:var(--acc);
+  margin-bottom:14px;display:flex;align-items:center;gap:9px;
+}
+.hero .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--acc);box-shadow:0 0 10px var(--acc)}
+.hero h1{
+  font-family:var(--serif);font-size:clamp(27px,3.4vw,42px);font-weight:900;
+  line-height:1.25;letter-spacing:.5px;margin-bottom:12px;
+}
+.hero h1 span{
+  background:linear-gradient(100deg,var(--acc),var(--acc2) 60%,var(--acc3));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:var(--txt2);font-size:14px;max-width:640px}
+.hero .nums{display:flex;gap:30px;margin-top:24px;flex-wrap:wrap}
+.hero .nums div span:first-child{
+  display:block;font-family:var(--mono);font-size:23px;color:var(--txt);font-weight:500;
+}
+.hero .nums div span:last-child{font-size:11px;color:var(--txt3);letter-spacing:1.5px;font-family:var(--mono)}
+
+/* ---------- 工具列 ---------- */
+.tools{
+  display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:24px;
+  padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel);
+}
+.tools .lbl{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.5px;margin-right:2px}
+.chip{
+  font-size:12px;padding:5px 11px;border-radius:7px;border:1px solid var(--line);
+  background:var(--bg2);color:var(--txt2);cursor:pointer;transition:.16s;font-family:var(--sans);
+}
+.chip:hover{border-color:var(--line2);color:var(--txt)}
+.chip.on{background:rgba(74,227,196,.13);border-color:rgba(74,227,196,.45);color:var(--acc)}
+.chip.star.on{background:rgba(255,180,84,.13);border-color:rgba(255,180,84,.45);color:var(--warn)}
+.spacer{flex:1}
+#shown{font-family:var(--mono);font-size:11px;color:var(--txt3)}
+
+/* ---------- 分類區 ---------- */
+.sec{margin-bottom:54px;scroll-margin-top:86px}
+.sechd{display:flex;align-items:flex-end;gap:14px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.sechd .n{font-family:var(--mono);font-size:11px;color:var(--acc);opacity:.8;padding-bottom:3px}
+.sechd h2{font-family:var(--serif);font-size:21px;font-weight:700;letter-spacing:.4px}
+.sechd .d{font-size:12px;color:var(--txt3);padding-bottom:3px}
+.sechd .c{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--txt3);padding-bottom:4px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.morebtn{
+  display:block;width:100%;margin-top:14px;padding:11px;border-radius:11px;
+  border:1px dashed var(--line2);background:transparent;color:var(--txt2);
+  font-family:var(--sans);font-size:12.5px;cursor:pointer;transition:.18s;
+}
+.morebtn:hover{border-color:var(--acc);color:var(--acc);background:var(--hl)}
+.card{
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);
+  padding:17px 17px 13px;display:flex;flex-direction:column;gap:9px;
+  transition:border-color .2s,transform .2s,box-shadow .2s;position:relative;
+}
+.card:hover{border-color:rgba(13,148,120,.35);transform:translateY(-2px);box-shadow:var(--shadow)}
+.card .t{display:flex;align-items:flex-start;gap:8px}
+.card .t h3{font-size:14.5px;font-weight:700;line-height:1.45;flex:1;letter-spacing:.2px}
+.lv{font-family:var(--mono);font-size:9px;padding:2px 6px;border-radius:5px;flex-shrink:0;margin-top:2px;letter-spacing:.5px}
+.lv1{color:#0b8a63;background:rgba(11,138,99,.10);border:1px solid rgba(11,138,99,.28)}
+.lv2{color:#3552cc;background:rgba(53,82,204,.10);border:1px solid rgba(53,82,204,.26)}
+.lv3{color:#7c3aed;background:rgba(124,58,237,.10);border:1px solid rgba(124,58,237,.26)}
+.card .d{font-size:12.5px;color:var(--txt2);line-height:1.65}
+.pbox{
+  background:var(--code-bg);border:1px solid var(--line);border-radius:9px;
+  padding:10px 11px;font-family:var(--mono);font-size:11.5px;line-height:1.75;
+  color:var(--code-txt);white-space:pre-wrap;word-break:break-word;
+  max-height:118px;overflow:hidden;position:relative;cursor:pointer;
+}
+.pbox.open{max-height:none}
+.pbox:after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:34px;
+  background:linear-gradient(transparent,var(--code-bg));pointer-events:none;
+}
+.pbox.open:after{display:none}
+.pbox mark{background:rgba(13,148,120,.16);color:#075e4c;border-radius:3px;padding:0 2px;font-weight:600}
+.pbox .ph{color:#a4622a;background:rgba(196,132,42,.12);border:1px dashed rgba(196,132,42,.45);border-radius:3px;padding:0 3px}
+.vwrap{border:1px solid var(--line);border-radius:9px;background:var(--panel2);padding:7px 9px;display:flex;flex-direction:column;gap:6px}
+.vhead{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:.8px}
+.vhead b{color:var(--acc)}
+.vtog{margin-left:auto;font-size:10.5px;padding:2px 8px;border-radius:5px;border:1px solid var(--line2,#ccd7e5);background:var(--panel);color:var(--txt2);cursor:pointer;font-family:inherit}
+.vtog:hover{border-color:var(--acc);color:var(--acc)}
+.vbody{display:flex;flex-direction:column;gap:5px}
+.vrow{display:flex;align-items:flex-start;gap:6px}
+.vfield{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.vchips{display:flex;flex-wrap:wrap;gap:4px}
+.vo{font-size:10px;padding:1px 7px;border-radius:20px;border:1px solid var(--line2,#ccd7e5);background:var(--panel);color:var(--txt2);cursor:pointer;font-family:inherit;line-height:1.6}
+.vo:hover{border-color:rgba(13,148,120,.5);color:var(--acc)}
+.vo.on{background:rgba(13,148,120,.12);border-color:var(--acc);color:var(--acc);font-weight:600}
+.vo.on:after{content:" ✓";font-size:9px}
+.vrow .vk{font-size:10px;color:var(--acc);background:var(--panel);border:1px solid rgba(13,148,120,.3);border-radius:4px;padding:1px 5px;min-width:48px;text-align:center;font-family:var(--mono);flex-shrink:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:112px}
+.vrow input,.vrow textarea{flex:1;min-width:0;font-size:11px;padding:3px 7px;border-radius:5px;border:1px solid var(--line2,#ccd7e5);background:var(--panel);color:var(--txt);font-family:inherit;outline:none;resize:vertical}
+.vrow input:focus,.vrow textarea:focus{border-color:rgba(13,148,120,.6);box-shadow:0 0 0 2px rgba(13,148,120,.12)}
+.card .ft{display:flex;align-items:center;gap:6px;margin-top:auto;padding-top:4px}
+.tags{display:flex;gap:5px;flex-wrap:wrap;flex:1}
+.tag{font-size:10px;color:var(--txt3);background:var(--panel2);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-family:var(--mono)}
+.act{
+  font-size:11px;padding:4px 9px;border-radius:6px;border:1px solid var(--line);
+  background:transparent;color:var(--txt2);cursor:pointer;transition:.15s;
+  font-family:var(--sans);display:flex;align-items:center;gap:4px;
+}
+.act:hover{border-color:rgba(74,227,196,.4);color:var(--acc)}
+.act.done{color:var(--acc);border-color:rgba(74,227,196,.4)}
+.act.staron{color:var(--warn);border-color:rgba(255,180,84,.35)}
+
+.empty{text-align:center;padding:70px 20px;color:var(--txt3);font-size:13px}
+.empty b{display:block;font-family:var(--serif);font-size:19px;color:var(--txt2);margin-bottom:8px}
+
+/* ---------- 頁尾 ---------- */
+footer{border-top:1px solid var(--line);padding:34px 26px;text-align:center}
+footer p{font-size:11.5px;color:var(--txt3);line-height:2}
+footer .mono{font-family:var(--mono);font-size:10px;letter-spacing:1.5px}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--acc);color:#ffffff;font-size:12.5px;font-weight:700;
+  padding:9px 18px;border-radius:9px;opacity:0;pointer-events:none;transition:.25s;z-index:99;
+  box-shadow:0 8px 30px rgba(74,227,196,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+.topbtn{
+  position:fixed;right:26px;bottom:26px;width:40px;height:40px;border-radius:11px;
+  background:var(--panel2);border:1px solid var(--line2);color:var(--txt2);
+  display:grid;place-items:center;cursor:pointer;z-index:70;transition:.2s;
+  opacity:0;pointer-events:none;
+}
+.topbtn.show{opacity:1;pointer-events:auto}
+.topbtn:hover{color:var(--acc);border-color:rgba(74,227,196,.45)}
+
+@media(max-width:1080px){
+  nav.side{display:none}
+  main{padding:0 18px 60px}
+  .bar{padding:11px 16px;gap:12px}
+  .logo .sub,.barstat{display:none}
+  .hero{padding:28px 22px}
+  .hero .nums{gap:20px}
+}
+@media(max-width:600px){
+  .cards{grid-template-columns:1fr}
+  .logo .nm{font-size:15px}
+  .searchwrap{max-width:none}
+  .kbd{display:none}
+}
+.xnav{border-bottom:1px solid var(--line);background:rgba(255,255,255,.92)}
+.xnav .in{max-width:1240px;margin:0 auto;padding:7px 20px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.xnav .lb{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.2px;margin-right:2px}
+.xnav a{font-size:12px;padding:3px 10px;border-radius:7px;border:1px solid var(--line);color:var(--txt2);text-decoration:none;background:#fff;transition:.15s}
+.xnav a:hover{border-color:rgba(74,227,196,.5);color:var(--acc)}
+.xnav a.on{background:rgba(74,227,196,.12);border-color:rgba(74,227,196,.5);color:var(--acc);font-weight:700}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <div class="logo">
+      <div class="mark">&gt;_</div>
+      <div>
+        <div class="nm">AI 指令<em>大全</em></div>
+        <div class="sub">PROMPT ATLAS</div>
+      </div>
+    </div>
+    <div class="searchwrap">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="搜尋指令、情境或關鍵字…（按 / 快速聚焦）" autocomplete="off">
+      <span class="kbd">/</span>
+    </div>
+    <div class="barstat">
+      <span>指令 <b id="statTotal">0</b></span>
+      <span>分類 <b id="statCat">0</b></span>
+    </div>
+    <button class="icobtn" id="starBtn" title="只看收藏">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+    </button>
+    <button class="icobtn" id="themeBtn" title="切換深色／淺色">
+      <svg id="themeIcon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+    </button>
+  </div>
+</header>
+<div class="xnav"><div class="in">
+  <span class="lb">PROMPT ATLAS</span>
+  <a href="/ai-prompt-atlas.html" class="on">指令大全 1300</a>
+  <a href="./ai-prompts.html">主題庫 1000</a>
+  <a href="./story-atlas.html">創作包 100</a>
+  <a href="./ai-resources.html">資源庫 320</a>
+</div></div>
+
+<main>
+  <nav class="side">
+    <div class="sidetitle">PROMPT ATLAS</div>
+    <a class="sitelink" href="./index.html" style="display:flex;align-items:center;gap:8px;padding:8px 10px;margin:0 0 6px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);font-size:12.5px;color:var(--acc);font-weight:600;text-decoration:none">⌂ 全站首頁 <span style="margin-left:auto;font-family:var(--mono);font-size:9px;color:var(--txt3)">4,820</span></a>
+    <div class="sidetitle">CATEGORIES</div>
+    <div id="sideList"></div>
+  </nav>
+
+  <div class="content">
+    <div class="hero">
+      <div class="eyebrow" id="eyebrow"><span class="dot"></span>LOADING INDEX…</div>
+      <h1>史上最齊全的<br><span>AI 指令分類索引</span></h1>
+      <p>20 個專業領域、AI 系統與最新應用，加上 100 主題 × 10 種任務型態的主題組合庫，全部寫清使用情境、變數位置與輸出要求，貼上就能跑。</p>
+      <div class="nums">
+        <div><span id="n1">0</span><span>指令總數</span></div>
+        <div><span id="n2">0</span><span>領域分類</span></div>
+        <div><span>1000</span><span>主題組合</span></div>
+        <div><span>100%</span><span>可自由改寫</span></div>
+      </div>
+    </div>
+
+    <div class="tools">
+      <span class="lbl">難度</span>
+      <button class="chip on" data-lv="0">全部</button>
+      <button class="chip" data-lv="1">入門</button>
+      <button class="chip" data-lv="2">進階</button>
+      <button class="chip" data-lv="3">專家</button>
+      <span style="width:1px;height:16px;background:var(--line);margin:0 4px"></span>
+      <button class="chip star" id="starFilter">★ 收藏</button>
+      <span class="spacer"></span>
+      <span id="shown">顯示 240 / 240</span>
+    </div>
+
+    <div id="list"></div>
+  </div>
+</main>
+
+<footer>
+  <p class="mono">PROMPT ATLAS · V1.0</p>
+  <p>所有指令皆為通用模板，{大括號} 內請替換成你的實際內容。<br>建議搭配具體背景、目標受眾與輸出格式要求使用，效果會明顯提升。</p>
+</footer>
+
+<div id="toast">已複製到剪貼簿</div>
+<button class="topbtn" id="topBtn" title="回到頂部">
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+/* =========================================================
+   資料層：20 類 × 12 條
+   ========================================================= */
+const CATS = [
+ {id:'w',ico:'✍︎',name:'寫作與內容創作',desc:'從架構到改稿，把想法變成可讀的文字'},
+ {id:'m',ico:'◈',name:'行銷與文案',desc:'賣點轉譯、轉換率導向的說服結構'},
+ {id:'s',ico:'▶',name:'社群與短影音',desc:'平台語感、選題節奏與爆款拆解'},
+ {id:'c',ico:'{ }',name:'程式開發',desc:'規格、除錯、重構與工程決策'},
+ {id:'d',ico:'▤',name:'資料分析',desc:'清理、歸因、統計判讀與敘事'},
+ {id:'v',ico:'◐',name:'設計與視覺',desc:'品牌 brief、配色、構圖與生圖提示'},
+ {id:'p',ico:'▭',name:'簡報與文件',desc:'提案、紀要、SOP 與正式文書'},
+ {id:'e',ico:'✦',name:'學習與教育',desc:'理解、練習、診斷與教學設計'},
+ {id:'b',ico:'▲',name:'商業與策略',desc:'模式、市場、定價與風險推演'},
+ {id:'o',ico:'◎',name:'產品與專案',desc:'需求、優先級、驗收與覆盤'},
+ {id:'h',ico:'☰',name:'人資與職涯',desc:'招募、面談、履歷與薪酬'},
+ {id:'k',ico:'⌘',name:'客服與銷售',desc:'話術、異議處理與客戶經營'},
+ {id:'l',ico:'§',name:'法律與合規',desc:'條款解讀、風險提示與文件起草'},
+ {id:'f',ico:'❋',name:'健康與生活',desc:'訓練、飲食、收納與日常規劃'},
+ {id:'r',ico:'⌕',name:'研究與學術',desc:'文獻、方法、論文與投稿'},
+ {id:'a',ico:'♪',name:'影音與音樂',desc:'分鏡、旁白、歌詞與剪輯節奏'},
+ {id:'t',ico:'文',name:'翻譯與語言',desc:'語感、術語、校對與文化轉譯'},
+ {id:'i',ico:'◇',name:'個人效率與思維',desc:'計畫、決策、覆盤與第二大腦'},
+ {id:'g',ico:'♟',name:'角色扮演與娛樂',desc:'模擬對話、遊戲與創意互動'},
+ {id:'x',ico:'⚙',name:'提示詞工程',desc:'結構、約束、評分與迭代方法'},
+ {id:'sys',ico:'⌬',name:'AI 系統與模型',desc:'選型、RAG、Agent、成本與安全'},
+ {id:'app',ico:'⚡',name:'最新 AI 應用',desc:'2026 前沿場景與落地做法'}
+];
+
+/* DDC 杜威十進分類 */
+const DDCMAP={w:'808',m:'659',s:'302.23',c:'005.1',d:'001.422',v:'745',p:'005.5',e:'370',b:'658',
+  o:'658.5',h:'658.3',k:'658.8',l:'340',f:'613',r:'001.4',a:'780',t:'418',i:'153.4',g:'793',
+  x:'006.3',sys:'006.3',app:'006.3'};
+CATS.forEach(c=>{ c.ddc = DDCMAP[c.id] || ''; });
+
+const DB = [
+/* ===== 寫作與內容創作 ===== */
+{c:'w',t:'長文架構規劃',d:'寫長文前先談結構，避免寫到一半崩掉。',g:'架構,長文,規劃',l:2,p:`你是資深編輯。我要寫一篇關於「{主題}」的{文章類型}，目標讀者是「{讀者}」，希望他們讀完能「{採取的行動}」。
+
+請先不要寫正文，輸出：
+1. 一句話核心主張（讀者只能記住一句話，那句話是什麼）
+2. 三到五個論點，每個附一句支持理由
+3. 建議段落順序與各段字數配比
+4. 可能被質疑的三個點，以及我該如何回應
+5. 開頭與結尾各給兩個選項（一個理性、一個感性）`},
+{c:'w',t:'金字塔結構重寫',d:'把鬆散草稿壓成「結論先行」的版本。',g:'結構,改稿,邏輯',l:2,p:`以下是我的草稿。請用金字塔原理重寫：
+
+{貼上草稿}
+
+要求：
+- 第一段直接給結論，不要鋪陳
+- 每個段落的第一句就是該段主張，後面才是證據
+- 刪掉所有「我認為」「其實」「基本上」等模糊詞
+- 合併重複論點，標出互相矛盾之處
+- 保留我的原意與語氣，不要加入我沒說過的事實
+- 最後列出你刪掉了什麼、為什麼刪`},
+{c:'w',t:'去 AI 味改寫',d:'把 AI 腔調改成真人講話的樣子。',g:'改寫,語氣,自然',l:1,p:`請改寫下面這段文字，讓它讀起來像一個具體的人寫的，而不是 AI 生成的：
+
+{貼上文字}
+
+具體要求：
+- 句長要有長有短，不要每句都差不多長
+- 拿掉「首先其次最後」「值得注意的是」「總而言之」這類連接詞
+- 允許出現口語、停頓、輕微的不完美
+- 用具體例子取代抽象概括
+- 不要用排比句堆氣勢
+- 保留專業術語，不要為了通俗而失真`},
+{c:'w',t:'語氣與人設轉換',d:'同一份內容，換成不同角色說法。',g:'語氣,人設,改寫',l:1,p:`把下面內容改寫成「{角色}」說的話，場景是「{場景}」：
+
+{貼上內容}
+
+請給我三個版本：
+A. 專業但溫和（適合正式但不想壓迫的場合）
+B. 直接果斷（適合內部快速決策）
+C. 帶一點幽默與自嘲（適合社群或熟人溝通）
+
+每個版本 150 字內，保留全部關鍵資訊，不要新增事實。`},
+{c:'w',t:'文章續寫接龍',d:'卡住時讓 AI 接下一段，風格要對齊。',g:'續寫,風格對齊',l:2,p:`這是我目前寫到的段落：
+
+{貼上已有內容}
+
+請往下寫 400 字，嚴格遵守：
+- 維持我的敘事視角與人稱
+- 維持我的句長節奏與用詞習慣（先分析我再寫）
+- 不要急著收尾，不要下結論
+- 不要引入新角色或新設定
+- 寫完後另外附註：你判斷我原本打算往哪個方向走，以及你為什麼這樣接`},
+{c:'w',t:'標題二十選',d:'一次產出多種路線的標題，含適用場景。',g:'標題,選項,點擊',l:1,p:`幫我為這篇文章想 20 個標題。內容摘要：
+
+{貼上摘要}
+
+請分成四組各 5 個：
+1. 資訊型（清楚說明能得到什麼）
+2. 好奇缺口型（留下未解的問題）
+3. 數字與清單型
+4. 反直覺型（挑戰常見認知）
+
+每個標題後面用一句話說明它適合哪個平台、為什麼可能有效。不要用誇大不實的許諾。`},
+{c:'w',t:'開頭鉤子生成器',d:'前兩句決定讀者留不留下。',g:'開頭,鉤子,留存',l:2,p:`我要寫一篇關於「{主題}」的{文章/貼文}，讀者是「{讀者}」，他們最在意「{痛點}」。
+
+請給我 8 種不同機制的開頭（每個 2–3 句）：
+- 場景重現（讓讀者看到自己）
+- 具體數字衝擊
+- 反問直擊
+- 承認錯誤的自白
+- 一個反常識的斷言
+- 對話開場
+- 時間對比（以前 vs 現在）
+- 極短句堆疊
+
+標註每個開頭最適合的讀者心理狀態。`},
+{c:'w',t:'三層摘要',d:'一句話、一段話、一頁紙，三種長度一次給。',g:'摘要,濃縮,閱讀',l:1,p:`請為以下內容做三層摘要：
+
+{貼上內容}
+
+1. 一句話（30 字內，必須含主體與結論）
+2. 一段話（120 字內，含背景、做法、結果）
+3. 一頁版（400 字內，分「問題／做法／證據／限制」四小段）
+
+禁止加入原文沒有的資訊。若原文資訊不足，在最後標明「原文未提及：…」。`},
+{c:'w',t:'事實核查式改寫',d:'把誇大與模糊的宣稱改寫成可驗證的句子。',g:'核查,精確,可信度',l:3,p:`請逐句檢查以下文字，標出所有無法驗證或過度概括的宣稱：
+
+{貼上文字}
+
+對每一處輸出：
+- 原文句子
+- 問題類型（無來源數據／過度概括／因果誤推／模糊形容）
+- 改寫版本（加上範圍、時間、條件，或改成「可能」「在部分情況下」）
+
+最後給我一份改寫後全文，以及仍需我補資料的空缺清單。`},
+{c:'w',t:'故事化改寫',d:'把說明文變成有場景、有轉折的敘事。',g:'敘事,故事,案例',l:2,p:`把下面這段說明性內容改寫成 600 字的故事：
+
+{貼上內容}
+
+要求：
+- 用一個具體人物開場，給名字、職業、一個當下的處境
+- 前半段建立張力（他遇到什麼卡點）
+- 中段給出轉折（什麼改變了）
+- 結尾回到讀者：這個故事對「{讀者}」意味著什麼
+- 所有事實必須來自原文，不可虛構數據
+- 若原文缺乏人物，先問我要不要用複合案例`},
+{c:'w',t:'讀者角色設定',d:'寫之前先定義「寫給誰」，避免自說自話。',g:'讀者,定位,策略',l:1,p:`在幫我寫「{主題}」的內容之前，先幫我建立讀者檔案：
+
+{產業／職位}
+目前階段：{新手／有經驗／決策者}
+{他們已經知道什麼}
+{他們最常誤解什麼}
+{他們讀完想解決的具體問題}
+
+請輸出：
+1. 一段 100 字的讀者側寫
+2. 三個他們會在心裡問的問題
+3. 五個不該對他們說的廢話（例如常識級建議）
+4. 建議的稱呼方式與語氣
+
+確認後我們再開始寫。`},
+{c:'w',t:'改稿檢查清單',d:'交稿前自己先過一輪，減少來回。',g:'校對,品質,清單',l:1,p:`請用以下清單審我的稿子，逐項給「通過／不通過＋具體位置」：
+
+{貼上稿子}
+
+檢查項：
+1. 主張是否在前三段出現
+2. 每個論點是否有證據或例子
+3. 是否有段落可整段刪除而不影響理解
+4. 是否有同一件事講兩次
+5. 是否有未定義的專有名詞
+6. 句子平均長度是否過長（超過 45 字標出）
+7. 被動語態與名詞化是否過多
+8. 結尾是否只是重複開頭
+
+最後給三個最該優先修的點。`},
+
+/* ===== 行銷與文案 ===== */
+{c:'m',t:'產品賣點轉譯',d:'把規格翻譯成使用者在意的好處。',g:'賣點,FAB,產品',l:2,p:`產品：{名稱}
+規格／功能：{列出}
+{目標客群}
+{主要競品}
+
+請用 FAB 結構（Feature 特徵 → Advantage 優勢 → Benefit 利益）逐條轉譯，每條輸出：
+- 規格（客觀事實）
+- 這代表什麼（對使用者的實際差異）
+- 所以怎樣（他生活中會感受到的改變）
+- 一句可以直接放進文案的話
+
+最後標出哪三個賣點最值得主打，並說明理由。`},
+{c:'m',t:'AIDA 長文案',d:'從注意到行動的完整說服流程。',g:'文案,AIDA,轉換',l:2,p:`請用 AIDA 結構寫一篇 {字數} 字的產品文案。
+
+{產品}
+{讀者}
+{他們目前的替代方案}
+{最想解決的痛點}
+
+結構要求：
+- Attention：用一個具體場景或數字抓住注意（不要用問句開頭）
+- Interest：說出他們沒想過的角度或代價
+- Desire：給使用後的具体畫面，加上一到個可信證明
+- Action：明確下一步，降低行動門檻
+
+語氣：{專業／親切／俐落}。禁止使用「革命性」「顛覆」「前所未有」。`},
+{c:'m',t:'廣告口號生成',d:'短、可記、可延伸。',g:'slogan,品牌,短句',l:2,p:`為「{品牌}」想 15 句廣告口號。
+
+{品牌定位}
+{核心價值}
+{語氣}
+{禁用詞}
+
+規則：
+- 每句 12 字內
+- 至少 5 句不提到產品類別（靠態度取勝）
+- 至少 3 句可以延伸成系列（同一句式換關鍵詞）
+- 不要用押韻硬湊
+- 每句後面標註：適合放在哪裡（看板／包裝／片尾／社群）
+
+最後選出你認為最好的三句並說明原因。`},
+{c:'m',t:'落地頁架構',d:'一頁說服的區塊順序與各區文案。',g:'landing page,架構,轉換',l:3,p:`幫我規劃一個 {產品} 的落地頁架構。
+
+{流量來源}
+訪客狀態：{完全陌生／比價中／已註冊未購買}
+{主要轉換目標}
+
+請輸出區塊順序，每塊包含：
+- 區塊目的
+- 標題文案（給 2 個版本）
+- 內文重點（3 點內）
+- 需要的視覺元素
+- 該區塊要消除的疑慮
+
+順序請依「疑慮強度」排列，並在最後說明為什麼這樣排。`},
+{c:'m',t:'競品差異化定位',d:'找出可以站穩的空位，而不是比誰更好。',g:'定位,競品,差異化',l:3,p:`我的產品：{產品}，{主要特點}
+競品 A：{特點與弱點}
+競品 B：{競品B特點}
+競品 C：{競品C特點}
+
+請：
+1. 用兩軸畫出定位圖（你選兩個消費者真正在意的軸，並說明為什麼是這兩個）
+2. 標出各競品與我方的位置
+3. 找出三個「還沒有人站穩」的空間
+4. 針對每個空間寫一句定位主張與一句反對票（誰會不買）
+5. 建議我該選哪個，以及要放棄什麼客群`},
+{c:'m',t:'價格錨定文案',d:'讓價格看起來合理，靠的是比較框架。',g:'定價,錨定,方案',l:2,p:`我要賣「{產品}」，價格 {價格}。請幫我設計價格呈現方式。
+
+{成本／價值依據}
+{競品價格}
+{客戶替代方案}
+
+請給我：
+1. 三種比較框架（例如：一天多少錢／取代什麼开销／避免什麼損失）
+2. 三個方案分層建議（入門／主力／高階），含每層該放什麼、不該放什麼
+3. 主力方案旁該寫的一句推薦語
+4. 兩個常見價格異議與對應說法
+5. 不建議使用的折扣話術與原因`},
+{c:'m',t:'EDM 系列五封',d:'從歡迎到挽回的完整邮件序列。',g:'email,序列,留存',l:3,p:`幫我寫一組 5 封的 EDM 序列，產品是「{產品}」，訂閱者來源是「{訂閱者來源}」。
+
+每封請給：
+- 寄送時機（第幾天）
+- 主旨（25 字內，另給一個 A/B 版）
+- 預覽文字
+- 正文（150–250 字）
+- 唯一 CTA
+- 這封要完成的單一任務
+
+序列邏輯：第 1 封建立信任（不賣）→ 第 2 封給價值 → 第 3 封處理最大疑慮 → 第 4 封給優惠 → 第 5 封最後提醒。不要每封都在催買。`},
+{c:'m',t:'促銷活動主題',d:'有記憶點的檔期包裝，不只是打折。',g:'促銷,活動,檔期',l:2,p:`我要為「{節日／檔期}」做一波促銷，產品是「{產品}」，預算有限。
+
+請給我 5 個活動主題，每個包含：
+- 主題名稱與一句話主張
+- 折扣或贈品機制（要能算得出成本）
+- 參與門檻設計（如何避免只吸引羊毛黨）
+- 社群擴散點（使用者為什麼願意分享）
+- 一句主視覺文案
+- 可能失敗的原因
+
+最後推薦一個，並說明它為什麼適合我的客群與預算。`},
+{c:'m',t:'品牌語氣手冊',d:'讓所有人寫出來的東西像同一個品牌。',g:'品牌,語氣,規範',l:3,p:`幫我為「{品牌}」建立語氣手冊。
+
+品牌性格：{三個形容詞}
+{絕對不要變成的樣子}
+{主要溝通對象}
+
+請產出：
+1. 語氣三原則，每條附「這樣寫／不要這樣寫」的對照例句
+2. 五個常見場景的寫法示範（客服回覆、產品說明、道歉、促銷、社群貼文）
+3. 禁用詞與慎用詞清單
+4. 標點與格式規範（驚嘆號上限、emoji 使用、數字寫法）
+5. 一句電梯自介
+
+用表格呈現對照最清楚。`},
+{c:'m',t:'客戶見證改寫',d:'把零散好評變成有說服力的案例。',g:'見證,案例,信任',l:2,p:`這是客戶給我的回饋（可能很零散）：
+
+{貼上原始回饋}
+
+請改寫成三個版本：
+A. 短版社群見證（40 字內，保留客戶原話的關鍵詞）
+B. 案例式（150 字：背景→問題→使用過程→結果）
+C. 一句話引言（可直接放官網首屏）
+
+嚴格規則：不得編造客戶沒說的數據或情節；若要補細節，用 [ ] 標出需要我向客戶確認的地方。`},
+{c:'m',t:'痛點共鳴文案',d:'先讓對方覺得「你懂我」，再談解法。',g:'痛點,共鳴,情緒',l:2,p:`目標客群：{目標客群}
+{他們每天會遇到的具體困擾}
+{他們已經試過但失敗的方法}
+
+請寫一段 200 字的痛點鋪陳，要求：
+- 用具體場景而非抽象形容（時間、地點、動作）
+- 寫出他們不好意思說出口的那個念頭
+- 不要馬上給解法，先停在痛點
+- 結尾一句話轉向，暗示有別的可能
+
+再寫一段 100 字的解法銜接，語氣要接得住前面的情緒，不能突然變成推銷。`},
+{c:'m',t:'A/B 版本生成',d:'同一目的、不同假設，方便做測試。',g:'A/B測試,實驗,優化',l:2,p:`以下是我目前的文案：
+
+{貼上原文案}
+
+請給我 3 個 A/B 測試版本，每個版本只改一個變數，並說明：
+- 改了什麼變數（標題／開頭／CTA／社會證明／價格框架）
+- 背後假設是什麼（針對哪種心理）
+- 預期影響哪個指標
+- 什麼結果算成功、什麼結果算失敗
+- 若失敗，下一個該測什麼
+
+不要一次改多個變數，否則測不出原因。`},
+
+/* ===== 社群與短影音 ===== */
+{c:'s',t:'小紅書筆記',d:'標題鉤子＋分段＋hashtag 一次到位。',g:'小紅書,筆記,種草',l:1,p:`幫我寫一篇小紅書筆記。
+
+{主題}
+{我的身分／經驗}
+{想讓讀者得到的}
+
+格式要求：
+- 標題 20 字內，帶一個具體數字或反差
+- 開頭兩行必須讓人想往下滑
+- 正文分 4–5 段，每段前面用一個 emoji 當視覺錨點
+- 中間要有一段「我原本也以為…後來發現…」的轉折
+- 結尾一句互動引導（不要用「你們覺得呢」這種爛梗）
+- 附 8 個 hashtag，混合大流量與精準長尾
+- 全文不要出現誇大療效或絕對化用語`},
+{c:'s',t:'IG 輪播腳本',d:'十張圖的敘事節奏，每張只講一件事。',g:'instagram,輪播,圖文',l:2,p:`幫我規劃一組 8–10 張的 IG 輪播，主題「{主題}」，受眾「{受眾}」。
+
+每張輸出：
+- 張次與角色（鉤子／問題／轉折／證據／方法／CTA）
+- 主標（8 字內）
+- 副文（25 字內）
+- 視覺建議（構圖、顏色、是否用人像）
+
+規則：一張只講一個概念；第 1 張必須能在 1 秒內看懂；倒數第 2 張給可保存的清單；最後一張 CTA 要具體（不是「追蹤我」而是「留言 X 拿 Y」）。`},
+{c:'s',t:'Threads 串文',d:'短句節奏，適合碎片閱讀與轉發。',g:'threads,串文,短文',l:1,p:`用 Threads 的語感寫一則關於「{主題}」的串文，5–7 則。
+
+規則：
+- 每則 60 字內，能獨立成句
+- 第 1 則要有一個明確立場或反常識斷言（不要問句）
+- 中間穿插一則純粹的具體例子或數字
+- 不要用「1/」「2/」編號，靠內容自然推進
+- 語氣像在跟朋友講話，允許口語與省略
+- 最後一則回到讀者身上，給一個可執行的小動作`},
+{c:'s',t:'抖音 30 秒腳本',d:'前三秒定生死，逐秒標註畫面與台詞。',g:'抖音,短影音,腳本',l:2,p:`幫我寫一支 30 秒短影音腳本，主題「{主題}」，目標觀眾「{目標觀眾}」。
+
+用表格輸出：時間碼｜畫面｜台詞／字幕｜音效或音樂提示
+
+結構：
+- 0–3 秒：用結果或衝突開場，不要自我介紹
+- 3–8 秒：說清楚這是給誰看的、解決什麼
+- 8–22 秒：三個具體步驟或三個重點，每点配一個畫面
+- 22–27 秒：一個反轉或提醒
+- 27–30 秒：一句 CTA
+
+台詞全部用口語，控制在 90 字內（唸得完）。`},
+{c:'s',t:'YouTube 標題與縮圖',d:'標題點擊、縮圖秒懂，兩者要分工。',g:'youtube,標題,縮圖',l:2,p:`影片主題：{影片主題}
+{目標觀眾}
+{影片實際內容}
+
+請給：
+1. 10 個標題（60 字元內），分成「好奇型／利益型／對比型／人物型」四組
+2. 每個標題標註它承諾了什麼，以及影片是否真的兌現（避免標題黨）
+3. 3 個縮圖概念：主體、表情、文字（3–4 字）、配色、構圖
+4. 標題與縮圖該如何互補（不要重複同一句話）
+5. 建議的 A/B 組合`},
+{c:'s',t:'Shorts 鉤子批次',d:'同一主題，十種開場，測出哪個有效。',g:'shorts,鉤子,測試',l:1,p:`主題：{主題}。請給我 10 個 3 秒內的開場鉤子（口播第一句）。
+
+每句要求：
+- 15 字內，唸出來順口
+- 至少 3 句用「否定常見做法」開場
+- 至少 2 句用具體數字
+- 至少 2 句用「我」的第一人稱經驗
+- 不要用「你知道嗎」「今天來聊聊」
+
+每句後面標註：它預設觀眾處於什麼狀態、適合搭配什麼畫面。`},
+{c:'s',t:'直播腳本流程',d:'兩小時不斷電，靠的是節奏表而非台詞。',g:'直播,腳本,流程',l:3,p:`幫我規劃一場 {時長} 的直播，主題「{主題}」，產品／目的「{產品或目的}」。
+
+輸出時間軸表格：時段｜目的｜內容｜互動設計｜轉化動作
+
+要求：
+- 每 15 分鐘安排一次留人鉤子（預告後面有什麼）
+- 每 30 分鐘安排一次互動（不是抽獎，而是能產生留言的提問）
+- 產品講解不要連續超過 8 分鐘
+- 準備三個「如果沒人講話」的備用話題
+- 標出必須臨場調整的彈性段落`},
+{c:'s',t:'留言回覆策略',d:'不同類型的留言，用不同溫度回應。',g:'留言,互動,客服',l:1,p:`這是我的貼文與底下的留言：
+
+{貼上}
+
+請把留言分成五類：支持／疑問／批評／酸民／離題。針對每類：
+- 回覆目標（滅火／補充／轉化／忽略）
+- 一句實際可用的回覆範例
+- 不該說的話
+
+原則：批評只要有具體點就認真回；純情緒攻擊簡短帶過；不要在公開場合爭贏；把有價值的疑問轉成下一則內容的素材。`},
+{c:'s',t:'Hashtag 策略',d:'大中小流量混搭，避免全押大標籤。',g:'hashtag,曝光,策略',l:2,p:`貼文主題：{貼文主題}，{平台}，{帳號規模}。
+
+請給出三組 hashtag 組合（每組 10–15 個）：
+A. 精準長尾（競爭小、意圖明確）
+B. 中型社群（有一定流量、主題相關）
+C. 大流量（曝光導向）
+
+每組說明預期效果與風險，並標出哪 3 個是你最看好、為什麼。最後給一個「不要用」的清單與原因（例如已被大量垃圾內容佔據的標籤）。`},
+{c:'s',t:'爆款內容拆解',d:'逆向工程：它為什麼有效，我能抄什麼。',g:'拆解,分析,學習',l:3,p:`這是一則表現很好的內容：
+
+{貼上內容或描述}
+
+請拆解：
+1. 前 3 秒／前 2 行做了什麼（逐字分析）
+2. 它鎖定的是哪一種情緒（焦慮／好奇／優越／歸屬／愤怒）
+3. 結構骨架（用一句話概括每一段的功能）
+4. 哪些元素是「必須有」、哪些只是恰好
+5. 我可以遷移到「{我的主題}」的三個做法
+6. 直接照抄會失敗的原因
+
+不要只說「因為標題好」，要指出具體機制。`},
+{c:'s',t:'月度選題日曆',d:'一個月的內容排程，兼顧流量與信任。',g:'選題,日曆,排程',l:2,p:`幫我規劃 {月份} 的內容日曆，平台 {平台}，每週發 {數量} 篇，主題領域「{領域}」。
+
+比例建議：60% 價值內容、20% 個人觀點、10% 幕後、10% 轉化。
+
+輸出表格：日期｜欄目｜選題｜鉤子角度｜格式｜CTA
+
+要求：
+- 選題要具體到可以直接開拍，不要寫「分享經驗」這種空話
+- 標出哪幾篇是「系列」可以互相導流
+- 標出哪幾篇風險較高（可能引戰或觸及敏感）
+- 留 2 個空位給臨時熱點`},
+{c:'s',t:'三十天貼文批次',d:'一次生成整月草稿，之後只微調。',g:'批次,貼文,量產',l:3,p:`請以「{帳號定位}」為主軸，產出 30 則社群貼文草稿。
+
+{讀者}
+{語氣}
+{禁用}
+
+每則包含：
+- 一句主題
+- 80–120 字正文
+- 一個具體例子或數字
+- 一句互動引導
+- 建議格式（純文字／圖卡／短影音／投票）
+
+分佈要求：10 則教學、8 則觀點、5 則故事、4 則工具或資源、3 則互動。不要每則都用相同開頭句式。`},
+
+/* ===== 程式開發 ===== */
+{c:'c',t:'需求轉技術規格',d:'把模糊需求逼成可施工的規格。',g:'規格,需求,分析',l:2,p:`我的需求是：「{用一句話描述}」。
+
+請先不要寫程式，幫我把它變成技術規格：
+1. 使用情境（誰、在什麼時候、想做什麼、期待什麼結果）
+2. 輸入與輸出（格式、範圍、邊界條件）
+3. 主要流程與例外流程
+4. 資料模型（欄位、型別、關聯）
+5. 非功能需求（效能、併發、權限、日誌）
+6. 驗收條件（可測試的敘述）
+7. 我還沒想清楚、需要你反問我的 5 個問題
+
+{技術棧假設}。若不確定請列出選項與取捨。`},
+{c:'c',t:'程式碼審查',d:'不只挑錯，要說明風險與修法。',g:'code review,品質',l:2,p:`請審查以下程式碼：
+
+{貼上程式碼}
+
+{語言／框架}
+
+請按嚴重程度排序輸出：
+- 🔴 會導致錯誤或安全問題
+- 🟡 可維護性問題（重複、耦合、命名）
+- 🔵 風格與可讀性
+
+每個問題給：位置（行號或函式名）、為什麼是問題、可能造成的實際後果、建議改法（附程式碼）。最後給出「最該先修的 3 件事」。不要為了挑而挑，若整體沒問題就直說。`},
+{c:'c',t:'Bug 根因診斷',d:'從現象推到機制，而不是猜。',g:'debug,根因,排查',l:3,p:`我遇到一個問題：
+- {預期行為}
+- {實際行為}
+- {重現步驟}
+- {環境}
+- {已嘗試}
+- 錯誤訊息：{貼上}
+
+請：
+1. 列出三種最可能的根因，各附「如果是這個原因，還應該觀察到什麼」
+2. 給出最小驗證步驟（每一步要能排除一個假設）
+3. 指出我目前提供的資訊中缺少什麼
+4. 不要直接給修法，先確認根因
+5. 若資訊不足，明確說「需要 X 才能判斷」`},
+{c:'c',t:'重構計畫',d:'不大改行為，只改善結構。',g:'重構,可維護性',l:3,p:`這是我的程式碼：
+
+{貼上}
+
+請提出重構計畫，原則：不改外部行為、每步可獨立提交、可回滾。
+
+輸出：
+1. 目前的問題清單（耦合、重複、過長函式、隱藏副作用）
+2. 建議的目標結構（用樹狀或模組職責描述）
+3. 分階段步驟，每步：改什麼、為什麼、如何驗證沒壞
+4. 哪些地方「不建議現在動」及原因
+5. 需要的測試保護（哪些行為必須先有測試）`},
+{c:'c',t:'單元測試生成',d:'含邊界與異常，不只快樂路徑。',g:'測試,單元測試,TDD',l:2,p:`為以下函式產生單元測試：
+
+{貼上程式碼}
+
+{框架}
+
+要求：
+- 覆蓋正常路徑、邊界值（空、0、極大、極小）、型別錯誤、非預期輸入
+- 每個測試名稱要能說明「測什麼、預期什麼」
+- 使用表格驅動（table-driven）若有助於減少重複
+- 標出哪些行為目前無法測試，以及需要怎麼重構才能測
+- 不要 mock 掉被測邏輯本身`},
+{c:'c',t:'正則表達式',d:'給規則、給解釋、給測試案例。',g:'regex,字串,驗證',l:2,p:`我需要一個正則表達式，{用途}
+
+必須符合：
+- 接受：{列三個例子}
+- 拒絕：{列三個例子}
+- {語言／環境}
+
+請給：
+1. 正則本身
+2. 逐段解釋每個部分的意義
+3. 至少 8 個測試案例（含通過與不通過）
+4. 已知的限制與可能誤判的情況
+5. 若這個需求用正則不適合，直接告訴我並建議替代方案`},
+{c:'c',t:'SQL 查詢撰寫',d:'從資料表結構到可執行查詢。',g:'SQL,查詢,資料庫',l:2,p:`資料表結構：
+{貼上 schema 或欄位說明}
+
+我要查：{用自然語言描述}
+
+資料庫：{MySQL／PostgreSQL／SQLite}
+
+請給：
+1. 查詢語句（格式化、加註解）
+2. 逐段說明邏輯
+3. 預期結果範例（用假資料示意）
+4. 效能注意事項（索引、全表掃描風險）
+5. 邊界情況：若某欄位為 NULL、重複資料、時間區間重疊會怎樣
+6. 兩個常見寫錯的版本與為什麼錯`},
+{c:'c',t:'API 設計',d:'端點、參數、錯誤碼與版本策略。',g:'API,REST,設計',l:3,p:`幫我設計一組 API，{功能}
+
+使用方：{前端／第三方／內部服務}
+{預期流量}
+{認證方式}
+
+請輸出：
+1. 資源模型與端點列表（方法、路徑、用途）
+2. 每個端點的請求參數與回應結構（含範例 JSON）
+3. 錯誤碼設計（業務錯誤 vs 系統錯誤）
+4. 分頁、排序、篩選的統一規則
+5. 冪等性與重試策略
+6. 版本管理方式
+7. 三個最容易在三個月後後悔的設計決策`},
+{c:'c',t:'技術選型比較',d:'用決策矩陣，不用「看情況」。',g:'選型,架構,比較',l:3,p:`我要在 {專案情境} 中選 {技術類型}。候選：{候選A}、{候選B}、{候選C}。
+
+團隊狀況：{人數、熟悉度}
+{規模預期}
+{時程}
+{不可妥協的限制}
+
+請：
+1. 先列出「真正會影響決策的評估維度」（不要列通用維度）
+2. 用表格給每個候選打分（1–5），並說明打分依據
+3. 指出每個候選的「致命傷」（什麼情況下絕對不該選）
+4. 給出建議，並說明這個建議在什麼條件下會翻盤
+5. 遷移成本與回頭路`},
+{c:'c',t:'程式碼註解補齊',d:'註解寫「為什麼」，不寫「做什麼」。',g:'註解,文件,可讀性',l:1,p:`請為以下程式碼補上註解：
+
+{貼上程式碼}
+
+規則：
+- 只在「意圖不明顯」的地方加註解
+- 註解說明為什麼這樣做、有什麼取捨、什麼情況下不能改
+- 不要逐行翻譯程式碼在做什麼
+- 函式層級用 {JSDoc／docstring} 格式，含參數、回傳、拋出例外
+- 標出你認為「這段應該重寫而不是加註解」的地方`},
+{c:'c',t:'系統遷移計畫',d:'可回滾、可驗證、有停損點。',g:'遷移,上線,風險',l:3,p:`我要把 {舊系統} 遷移到 {新系統}。{現況}
+
+請給出遷移計畫：
+1. 遷移範圍與「這次不做什麼」
+2. 分階段步驟，每階段：目標、前置條件、驗證方式、回滾方式
+3. 資料遷移策略（全量／增量／雙寫）與一致性檢查
+4. 灰度與流量切換方案
+5. 監控指標與停損條件（什麼數字出現就回滾）
+6. 最可能出事的 5 個環節與預案
+7. 上線當天分工與通訊節奏`},
+{c:'c',t:'效能優化診斷',d:'先量測、再假設、後驗證。',g:'效能,優化,profiling',l:3,p:`我的 {服務／頁面／函式} 有效能問題：{描述現象與數據}
+
+{環境與規模}
+{已有量測}
+
+請：
+1. 指出我還缺哪些量測數據才能定位
+2. 依「最可能」到「最不可能」排列瓶頸假設，每個附驗證方法
+3. 針對每個假設給優化手段與預期收益（區分「常數級」與「數量級」改善）
+4. 哪些優化會犧牲可讀性或可維護性，值得嗎
+5. 建立基線的方法，避免優化後無法證明有效`},
+
+/* ===== 資料分析 ===== */
+{c:'d',t:'資料清理腳本',d:'先定義「乾淨」，再寫程式。',g:'清理,pandas,資料品質',l:2,p:`我有一份資料，欄位如下：
+{列出欄位與範例值}
+
+已知問題：{缺值／重複／格式不一／異常值}
+
+請：
+1. 先定義這份資料「乾淨」的標準（每欄位的有效範圍與格式）
+2. 給出檢查清單：每項如何偵測、如何處理、處理後如何驗證
+3. 用 Python（pandas）寫清理流程，每步印出前後筆數
+4. 標出「不可自動處理、必須人工確認」的情況
+5. 保留原始資料的備份策略`},
+{c:'d',t:'指標體系設計',d:'從業務目標長出指標樹。',g:'指標,KPI,體系',l:3,p:`業務：{業務}，{目前階段}，{商業模式}。
+
+請設計指標體系：
+1. 北極星指標（一個，說明為什麼是它而不是別的）
+2. 拆解成 3 層：結果指標 → 驅動指標 → 操作指標
+3. 每個指標給：定義、計算公式、資料來源、更新頻率、負責角色
+4. 標出「容易被操弄」的指標與防護方式
+5. 指出 3 個看起來相關但其實是虛榮指標的數字
+6. 建議的儀表板版面（第一屏放什麼）`},
+{c:'d',t:'指標異動歸因',d:'拆解貢獻度，而不是找藉口。',g:'歸因,異動,拆解',l:3,p:`某指標從 {前期} 變成 {當期}，變化 {幅度}。
+
+可用維度：{渠道／地區／裝置／新舊客／產品線}
+{已知事件}
+
+請：
+1. 用「貢獻度拆解」指出主要來源（哪個維度贡献了多少）
+2. 區分「量」的變化與「率」的變化（拆成乘法因子）
+3. 列出三種可能解釋，各需要什麼額外資料驗證
+4. 指出這次變化中「不可控」與「可控」的部分
+5. 若有辛普森悖論風險，指出來
+6. 建議下一步的三個查證動作`},
+{c:'d',t:'A/B 測試解讀',d:'顯著性、實務意義與決策分開談。',g:'AB測試,統計,決策',l:3,p:`我的 A/B 測試結果：
+- A 組：樣本 {數量}，轉換 {轉換數}，比率 {轉換率}
+- B 組：樣本 {數量}，轉換 {轉換數}，比率 {轉換率}
+- {測試期間}
+- {主要指標}，{次要指標}
+
+請：
+1. 判斷統計顯著性（說明用的檢定與前提）
+2. 計算信賴區間，說明效果的合理範圍
+3. 區分「統計顯著」與「商業上值得」
+4. 檢查是否有樣本比例失衡、期間效應、多重比較問題
+5. 給出「上線／再測／放棄」的建議與理由
+6. 若不該現在決策，說明還需要多少樣本`},
+{c:'d',t:'SQL 探索式分析',d:'從一個問題出發，層層追問。',g:'SQL,探索,分析',l:2,p:`資料表：
+{貼上 schema}
+
+我想了解：{業務問題}
+
+請幫我設計一個探索路徑：
+1. 第一個查詢：先看整體分佈與時間趨勢（附 SQL）
+2. 根據結果可能出現的三種情況，各給下一個查詢
+3. 需要交叉分析的維度建議
+4. 每個查詢要回答的具體問題
+5. 容易踩的坑（重複計數、時區、NULL、JOIN 放大）
+
+SQL {方言}。請在查詢中加註解說明每個 CTE 的目的。`},
+{c:'d',t:'視覺化建議',d:'選對圖表，比美化重要。',g:'圖表,視覺化,呈現',l:1,p:`我要呈現的資料：{描述資料與欄位}
+{想讓讀者得到的結論}
+{讀者是}
+
+請：
+1. 建議最適合的圖表類型，並說明為什麼（以及為什麼不選其他常見圖表）
+2. 給出圖表的元素配置（軸、標籤、排序、顏色重點）
+3. 指出這份資料最容易被誤導的呈現方式
+4. 若資料量太大，如何聚合或抽樣
+5. 一句可以直接當圖說的標題（結論式，不是描述式）`},
+{c:'d',t:'預測模型規劃',d:'先問值不值得做，再談模型。',g:'預測,機器學習,建模',l:3,p:`我想預測：{目標}。資料：{樣本量、欄位、時間跨度}。用途：{誰會拿這個預測做什麼決策}。
+
+請：
+1. 先判斷這個問題是否適合用預測模型（若不適合，直接說）
+2. 定義標籤與預測時點（避免資料洩漏）
+3. 建議 baseline（先用規則或平均值，不要直接上覆雜模型）
+4. 候選模型與適用理由
+5. 評估指標（區分業務指標與統計指標）
+6. 上線後如何監控衰退
+7. 最可能讓這個專案失敗的三件事`},
+{c:'d',t:'問卷資料分析',d:'從描述統計到可執行的洞察。',g:'問卷,統計,洞察',l:2,p:`我有一份問卷資料：樣本 {數量}，題目包含 {類型}。
+{研究目的}
+
+請規劃分析：
+1. 樣本組成檢查（哪些偏差會影響結論）
+2. 描述統計該看哪些（不要全部列）
+3. 交叉分析建議（哪兩題交叉最有可能出洞察）
+4. 開放題的編碼方式
+5. 三個「看起來有關係但可能是假相關」的陷阱
+6. 報告結構：結論先行，數據在後
+7. 哪些結論不能下（樣本不足或題目設計限制）`},
+{c:'d',t:'財報快速解讀',d:'三張表看穿一家公司的體質。',g:'財報,財務,分析',l:3,p:`請幫我解讀這份財報數據：
+
+{貼上營收、毛利率、營業利益、淨利、現金流、負債等數據}
+
+{公司與產業}
+
+請輸出：
+1. 三句話總結：成長性、獲利品質、財務風險
+2. 營收成長與利潤成長是否同步，不同步代表什麼
+3. 營業現金流與淨利的差距，以及可能原因
+4. 應收帳款與存貨的變化是否異常
+5. 三個我會想追問管理層的問題
+6. 哪些數字是「會計選擇」造成的，需謹慎解讀`},
+{c:'d',t:'漏斗分析',d:'找出最大流失點，而不是平均優化。',g:'漏斗,流失,轉換',l:2,p:`我的漏斗階段與數據：
+{階段1}：{人數}
+{階段2}：{人數}
+{階段3}：{人數}
+{階段4}：{人數}
+
+{產品類型}，{流量來源}
+
+請：
+1. 計算各階段轉換率與整體轉換率
+2. 找出流失最嚴重的環節，並計算「若提升到業界中位數」的收益
+3. 對最大流失點提出三個可能原因與驗證方法
+4. 指出數據可能失真之處（重複計算、時間窗口不一致）
+5. 建議優先優化順序與理由`},
+{c:'d',t:'同期群分析',d:'看留存曲線，而不是看平均數。',g:'留存,同期群,cohort',l:3,p:`我有使用者註冊與回訪資料，{欄位}
+{分析目的}
+
+請：
+1. 設計同期群維度（註冊月份／來源渠道／首購品類）
+2. 給出留存表該怎麼看（形狀、平台期、衰減速度）
+3. 如何區分「產品問題」與「渠道品質問題」
+4. 計算 LTV 的簡化方法與前提
+5. 三個常見的留存分析錯誤
+6. 若留存曲線沒有平台期，代表什麼，該怎麼處理`},
+{c:'d',t:'分析報告撰寫',d:'結論先行，證據可追溯。',g:'報告,敘事,溝通',l:2,p:`請把我的分析結果寫成一份 {字數} 字的管理層報告。
+
+{背景}
+{主要發現}
+{數據}
+{建議}
+
+結構：
+1. 標題（一句話結論）
+2. 三點摘要（每點含數字）
+3. 主要發現（每個發現：現象→證據→解讀）
+4. 建議行動（含優先級、預期影響、所需資源）
+5. 限制與不確定性
+
+要求：不用「可能」「也許」模糊帶過；每個數字標明來源與時間範圍；避免術語堆疊。`},
+
+/* ===== 設計與視覺 ===== */
+{c:'v',t:'品牌視覺 brief',d:'給設計師的 brief 要能減少來回。',g:'品牌,brief,視覺',l:2,p:`幫我寫一份品牌視覺設計 brief。
+
+{品牌}，{產業}
+{定位一句話}
+{目標客群}
+{競爭對手視覺}
+{必須避免的感覺}
+
+brief 內容：
+1. 專案背景與要解決的問題
+2. 希望傳達的三個關鍵詞，以及各自的視覺轉譯方向
+3. 參考案例與「要參考它的哪一點」
+4. 色彩、字體、影像風格的傾向與禁區
+5. 交付物清單與規格
+6. 評選標準（用什麼判斷好壞）
+7. 時程與決策流程`},
+{c:'v',t:'Logo 概念發想',d:'從品牌核心長出符號，不是找漂亮圖形。',g:'logo,品牌,概念',l:2,p:`品牌：{品牌}，{核心價值}，{產業}，{氣質}。
+
+請提出 6 個 Logo 概念方向，每個包含：
+- 概念名稱
+- 符號來源（從什麼具體事物抽象而来）
+- 圖形構成描述（幾何元素、結構、正負空間）
+- 為什麼適合這個品牌
+- 潛在問題（縮小後是否可辨識、是否與競品相似）
+- 適合的應用場景
+
+最後建議哪兩個方向值得深入發展，並說明理由。`},
+{c:'v',t:'配色方案',d:'從使用場景反推色票，而非憑感覺。',g:'配色,色彩,系統',l:1,p:`我要為「{專案}」設計配色。用途：{網站／包裝／簡報}，{想要的感觉}，{必須避免}。
+
+請給三組方案，每組包含：
+1. 主色、輔色、強調色、中性色（附 HEX）
+2. 各顏色的使用比例建議
+3. 對比度檢查（文字與背景是否符合 WCAG AA）
+4. 深色模式對應版本
+5. 這組配色適合的產業與不適合的產業
+6. 一句色彩氛圍描述
+
+不要只給色票，要說明每個顏色承擔什麼功能。`},
+{c:'v',t:'UI 文案撰寫',d:'按鈕、錯誤、空狀態，每個字都要有用。',g:'UI文案,微文案,產品',l:2,p:`產品：{產品}，{主要使用者}，{語氣}。
+
+請為以下場景寫 UI 文案：
+1. 主行動按鈕（3 個版本）
+2. 空狀態（引導使用者完成第一步）
+3. 錯誤訊息（說明發生什麼＋如何解決，不用「操作失敗」）
+4. 載入中（不要只寫「載入中」）
+5. 成功提示（不要只寫「成功」）
+6. 破壞性操作確認（要讓人真的想清楚）
+7. 權限不足提示
+
+每個場景給：主文案＋輔助說明＋按鈕文字。字數盡量精簡。`},
+{c:'v',t:'資訊架構規劃',d:'分類與導覽決定使用者找不找得到。',g:'IA,導覽,架構',l:3,p:`我要規劃「{產品／網站}」的資訊架構。
+
+內容清單：{列出主要內容類型}
+使用者主要任務：{前三名}
+{使用者背景}
+
+請：
+1. 提出 2 種不同的頂層分類邏輯，各說明適用情境
+2. 給出建議的導覽結構（樹狀，含層級）
+3. 標出哪些項目應該合併、哪些應該拆分
+4. 命名建議（使用者會用的詞，而不是內部術語）
+5. 三個使用者最可能卡住的導覽節點與解法
+6. 需要做卡片分類法驗證的假設`},
+{c:'v',t:'生圖提示詞結構',d:'主體、構圖、光線、風格、參數，缺一不可。',g:'生圖,提示詞,midjourney',l:2,p:`幫我寫一段生圖提示詞。
+
+想要畫面：{用一句話描述}
+用途：{社群／海報／簡報配圖}
+{比例}
+{風格}
+
+請按此結構輸出英文提示詞：
+[主體與動作] + [環境與背景] + [構圖與鏡頭] + [光線] + [色彩] + [媒材／風格] + [細節品質詞]
+
+再給：
+1. 中文對照說明
+2. 3 個變體（改光線／改鏡頭／改風格）
+3. 負面提示詞建議
+4. 常見失敗原因與調整方向（例如手指、文字、比例失真）`},
+{c:'v',t:'風格參考板規劃',d:'Moodboard 要有邏輯，不是圖片堆疊。',g:'moodboard,參考,方向',l:1,p:`我要為「{專案}」建立風格參考板。{品牌氣質}，{目標客群}。
+
+請規劃參考板應包含的 6–8 個區塊：
+- 每個區塊要表達什麼（色彩／材質／排版／攝影風格／空間感／人物氣質）
+- 每區塊該找什麼類型的參考圖（具體描述搜尋關鍵詞）
+- 不該放什麼（避免混淆焦點的圖）
+- 如何在板上標註「參考的是哪一點」
+
+最後給一段 100 字的風格定調文字，方便對齊團隊。`},
+{c:'v',t:'海報構圖分析',d:'從視覺動線判斷這張海報行不行。',g:'海報,構圖,評析',l:2,p:`我要做一張「{主題}」的海報，尺寸 {尺寸}，主要訊息「{主要訊息}」，次要訊息「{次要訊息}」。
+
+請給我：
+1. 三種構圖方案（對稱／非對稱／網格），各附視覺動線說明
+2. 主標、副標、資訊區的層級與位置建議
+3. 留白比例與視覺重心
+4. 顏色與對比策略（遠看是否抓得住）
+5. 字體搭配建議（標題／內文）
+6. 常見失敗：資訊過多、對比不足、動線打架，各如何避免`},
+{c:'v',t:'設計評審框架',d:'用標準說話，避免「我覺得」。',g:'評審,設計,決策',l:2,p:`請幫我用結構化框架評審這個設計方案：
+
+{描述設計或貼上要點}
+
+評審維度：
+1. 是否解決了原始問題（對照 brief）
+2. 資訊層級是否清楚（3 秒測試）
+3. 視覺一致性（色彩、字體、間距）
+4. 可用性（對比、點擊區域、狀態）
+5. 品牌契合度
+6. 可延伸性（未來擴充是否會崩）
+
+每項給 1–5 分與具體理由，指出「必須修」與「可以更好」的差異，最後給一句總結判斷。`},
+{c:'v',t:'無障礙檢查',d:'讓更多人能用，也讓產品更耐用。',g:'a11y,無障礙,可用性',l:2,p:`請檢查以下設計／頁面描述的無障礙問題：
+
+{描述介面或貼上 HTML}
+
+請逐項檢查並給修正建議：
+1. 色彩對比（文字、圖示、狀態）
+2. 焦點順序與鍵盤可操作性
+3. 圖片替代文字
+4. 表單標籤與錯誤提示的關聯
+5. 動態內容的螢幕閱讀器通知
+6. 觸控目標尺寸
+7. 不只靠顏色傳達資訊
+
+標出嚴重程度，並給出可直接套用的修正寫法。`},
+{c:'v',t:'圖示系統設計',d:'一致的圖示比漂亮的圖示重要。',g:'icon,系統,一致性',l:2,p:`我要為「{產品}」設計一套圖示，約 {數量} 個，風格：{線性／面性／雙色}。
+
+請：
+1. 定義圖示規格（網格、線寬、圓角、端點、留白比例）
+2. 列出需要的圖示清單並按功能分組
+3. 指出哪些概念容易畫得模糊（需要額外定義）
+4. 命名規則
+5. 不同尺寸（16/24/32）的調整原則
+6. 與現有品牌字體的視覺協調方式
+7. 交付格式與使用規範`},
+{c:'v',t:'設計系統文件',d:'從元件到規範，讓團隊能自己長出頁面。',g:'design system,元件,規範',l:3,p:`幫我規劃「{產品}」的設計系統文件結構。
+
+{產品類型}，{團隊規模}，{技術棧}
+
+請列出文件應包含的章節與每章要寫什麼：
+1. 設計原則（3–5 條，要能指導取捨）
+2. 色彩、字體、間距、圓角、陰影的 token 定義
+3. 元件清單與優先級（先做哪些）
+4. 每個元件的規格欄位（狀態、尺寸、用法、禁忌）
+5. 版面與響應式規則
+6. 貢獻與審核流程
+7. 版本與變更記錄方式
+
+最後指出「最常被忽略但最重要」的三個章節。`},
+
+/* ===== 簡報與文件 ===== */
+{c:'p',t:'提案大綱',d:'先談對方在意的事，再談你要的資源。',g:'提案,說服,架構',l:2,p:`我要向「{對象}」提案「{內容}」，希望得到「{資源／核准}」。
+
+對方目前立場：{支持／中立／反對}
+{對方最在意}
+{可能的反對理由}
+
+請給出提案大綱：
+1. 開場：一句話說出對方能得到什麼
+2. 問題定義（用對方的語言，不是我的）
+3. 方案（三個選項，含不做任何事的代價）
+4. 執行計畫與里程碑
+5. 資源需求與回報
+6. 風險與應對
+7. 明確的決策請求
+
+每段標註「這段要消除對方哪個疑慮」。`},
+{c:'p',t:'十頁簡報',d:'每頁一個主張，不堆字。',g:'簡報,ppt,架構',l:2,p:`幫我規劃一份 {數量} 頁的簡報，主題「{主題}」，聽眾「{聽眾}」，時長 {分鐘} 分鐘，目的「{目的}」。
+
+每頁輸出：
+- 頁碼與角色
+- 標題（一句話結論，不是名詞短語）
+- 三個要點（每點 15 字內）
+- 視覺建議（圖表類型／示意圖／圖片）
+- 講者備註（30 秒口說內容）
+
+規則：不要有「目錄」「謝謝聆聽」這種浪費頁；數據頁必須標明來源；最後一頁放決策請求或下一步。`},
+{c:'p',t:'電梯簡報',d:'三十秒講清楚你是誰、解決什麼、要什麼。',g:'pitch,電梯,自我介紹',l:1,p:`幫我寫 30 秒電梯簡報。
+
+我是：{身分／背景}
+{我做的事}
+為誰解決：{痛點}
+{差異化}
+我想要的：{資源／合作／機會}
+
+請給三個版本：
+A. 對潛在客戶
+B. 對投資人或高層
+C. 對同行或朋友
+
+每個版本：80 字內、口語、不用術語、結尾帶一個自然的提問。再給一個「如果對方只有 10 秒」的極短版。`},
+{c:'p',t:'會議紀要',d:'決議、待辦、責任人，三件事不能少。',g:'會議,紀要,待辦',l:1,p:`請把以下會議內容整理成紀要：
+
+{貼上逐字稿或筆記}
+
+輸出格式：
+1. 會議資訊（主題、時間、參與者、缺席者）
+2. 三句話結論
+3. 討論要點（每點：議題→各方觀點→傾向）
+4. 決議事項（明確寫「已決定」）
+5. 待辦清單（事項｜負責人｜期限｜完成標準）
+6. 未決事項與下次討論時間
+7. 需要同步給未與會者的重點
+
+不要臆測沒說的話；若有模糊處標「待確認」。`},
+{c:'p',t:'SOP 文件',d:'讓新人照著做就能上手。',g:'SOP,流程,文件',l:2,p:`幫我寫一份「{流程名稱}」的 SOP。
+
+目前做法：{描述}
+執行者：{角色}
+{頻率}
+{常見錯誤}
+
+結構：
+1. 目的與適用範圍
+2. 前置準備（權限、工具、資料）
+3. 步驟（編號，每步：動作、判斷條件、預期結果、耗時）
+4. 例外處理（出錯時怎麼辦）
+5. 檢查清單（可勾選）
+6. 相關文件與聯絡人
+
+要求：步驟動詞開頭、一個步驟只做一件事、避免「適當處理」這種模糊詞。`},
+{c:'p',t:'白皮書架構',d:'用議題設定建立專業權威。',g:'白皮書,報告,權威',l:3,p:`我要寫一份關於「{議題}」的白皮書，讀者是「{決策者}」，目的「{建立信任／推動改變}」。
+
+請規劃架構：
+1. 執行摘要（給不看全文的人）
+2. 問題的嚴重性（用數據與趨勢）
+3. 現有解法的不足
+4. 我們的方法論（含框架圖建議）
+5. 案例或實證
+6. 導入路徑（分階段）
+7. 常見問題
+8. 結語與行動呼籲
+
+每章標註：要證明什麼、需要什麼數據、預估字數。`},
+{c:'p',t:'知識庫條目',d:'寫給「三個月後忘記一切的自己」。',g:'知識庫,文件,留存',l:1,p:`請把以下內容整理成知識庫條目：
+
+{貼上零散筆記}
+
+格式：
+- 標題（用「如何…」「…是什麼」的問句型，方便搜尋）
+- 一句話答案
+- 適用情境
+- 詳細步驟或說明
+- 範例
+- 常見錯誤
+- 相關條目連結建議
+- 最後更新日期與來源
+
+原則：假設讀者沒有任何背景，但也不要寫成教科書。`},
+{c:'p',t:'週報撰寫',d:'讓主管三十秒掌握進度與風險。',g:'週報,回報,溝通',l:1,p:`幫我寫一份週報。
+
+{本週完成}
+{進行中}
+{遇到的問題}
+{下週計畫}
+{需要的支援}
+
+格式：
+1. 一句話總結本週狀態（綠／黃／紅）
+2. 成果（用數字或可驗證的產出，不用「推進了」）
+3. 進行中事項與進度百分比
+4. 風險與阻塞（標明需要誰協助）
+5. 下週三個優先事項
+6. 需要決策的事（附選項與建議）
+
+不要寫流水帳，不要美化問題。`},
+{c:'p',t:'合約重點摘要',d:'把法律語言翻成「所以我要注意什麼」。',g:'合約,摘要,風險',l:2,p:`請幫我摘要以下合約的重點：
+
+{貼上合約}
+
+輸出：
+1. 一句話說明這是什麼合約
+2. 我方主要義務（做什麼、什麼時候、達到什麼標準）
+3. 對方主要義務
+4. 金流與付款條件
+5. 期限、續約與終止條件
+6. 違約與賠償責任
+7. 五個對我方最不利或最模糊的條款，附原文與風險說明
+8. 簽約前必須確認的問題清單
+
+標明這不是法律意見，重要決策仍需諮詢律師。`},
+{c:'p',t:'商務 Email',d:'依目的選結構，不用每次都長篇大論。',g:'email,商務,溝通',l:1,p:`幫我寫一封商務 Email。
+
+目的：{請求／回覆／催辦／道歉／拒絕／提案}
+對象：{職位與關係}
+{背景}
+{我希望對方做的下一步}
+
+請給：
+1. 主旨（20 字內，含關鍵資訊，不用「關於…事宜」）
+2. 正文（150 字內，第一句就說目的）
+3. 明確的下一步與時間
+4. 一個更簡短的版本（80 字內）
+
+語氣：專業但不僵硬。拒絕時要給替代方案；催辦時不要讓對方難堪。`},
+{c:'p',t:'公文撰寫',d:'依文種與層級，用對的格式與語氣。',g:'公文,正式,格式',l:3,p:`請幫我起草一份「{文種}」（例如：簽、函、公告、報告）。
+
+{發文者}
+{受文者}
+{事由}
+{依據}
+{希望對方做的事}
+
+要求：
+1. 依公文結構：主旨、說明、辦法（或擬辦）
+2. 主旨一句話講完「什麼事、要什麼」
+3. 說明段分點敘述，引用法規要正確標註
+4. 用語正式、避免口語與情緒
+5. 最後標出需要我補的資料（文號、日期、附件）
+
+若不確定文種是否合適，先告訴我並建議正確文種。`},
+{c:'p',t:'履歷優化',d:'用成果說話，不用職責說話。',g:'履歷,CV,求職',l:2,p:`請優化我的履歷段落：
+
+{貼上履歷}
+
+{目標職位}
+{職位要求關鍵詞}
+
+改寫原則：
+1. 每條從「負責…」改成「做了什麼→產生什麼結果→用什麼方法」
+2. 盡量量化（百分比、金額、時間、規模），沒有數字就標 [待補]
+3. 對齊職位關鍵詞，但不要硬塞
+4. 刪掉與目標職位無關的細節
+5. 每條控制在一行內
+
+輸出：改寫後版本＋修改說明（為什麼這樣改）＋我還缺哪些證據。`},
+
+/* ===== 學習與教育 ===== */
+{c:'e',t:'費曼學習法拆解',d:'講給外行聽，才知道自己哪裡不懂。',g:'費曼,理解,學習',l:1,p:`我想學會「{概念}」。請用費曼技巧帶我學：
+
+1. 先用 12 歲能懂的話解釋這個概念（不用術語）
+2. 舉一個日常生活的類比
+3. 指出這個類比在哪裡會失效
+4. 列出初學者最常誤解的三個點
+5. 出三個問題測試我是否真的懂（附答案）
+6. 給我一個「用一句話向外行解釋」的練習題
+
+最後問我：我剛才的解釋哪裡還需要補強。`},
+{c:'e',t:'概念階梯',d:'從零到能實作，分成可跨越的台階。',g:'學習路徑,階梯,規劃',l:2,p:`我想從「{目前程度}」學到「{目標程度}」，領域是「{領域}」，可用時間「{可用時間}」。
+
+請設計概念階梯：
+1. 拆成 6–8 個階段，每階段：要掌握什麼、為什麼需要它、常見卡點
+2. 每階段的練習任務（可自我驗證，不需老師）
+3. 每階段的「通過標準」（做到什麼才算會）
+4. 建議的學習資源類型（不要指定具體課程）
+5. 哪些階段可以跳過、哪些絕對不能跳
+6. 檢核點：如何知道自己走偏了`},
+{c:'e',t:'練習題生成',d:'難度分層，附詳解與常見錯誤。',g:'出題,練習,測驗',l:1,p:`請為「{主題}」出 10 道練習題，{學習者程度}。
+
+分三層：
+- 基礎 4 題（確認概念）
+- 應用 4 題（遷移到新情境）
+- 挑戰 2 題（需要組合多個概念）
+
+每題給：題目、答案、詳解（解題思路而非只有結果）、常見錯誤。
+最後標出哪幾題最能分辨「真懂」與「背答案」。`},
+{c:'e',t:'錯題診斷',d:'從錯誤模式找出知識缺口。',g:'錯題,診斷,補強',l:2,p:`這是我做錯的題目與我的答案：
+
+{貼上題目與我的作答}
+
+請分析：
+1. 我的答案錯在哪個步驟（不是只說答案錯）
+2. 這反映我哪個概念沒掌握
+3. 我是「不懂」還是「粗心」還是「理解偏差」，怎麼判斷
+4. 給我 3 道針對同一缺口的練習
+5. 用一句話總結我該補的知識點
+6. 這個缺口還會影響哪些後續主題`},
+{c:'e',t:'學習路徑規劃',d:'有先後順序，才不會學了又忘。',g:'路徑,規劃,知識地圖',l:2,p:`我想在 {時間} 內學會「{技能}」，每週可投入 {小時}，{目前基礎}。
+
+請規劃：
+1. 先修知識（沒有這些會學不動）
+2. 主線學習順序與每階段時間配比
+3. 每個階段的核心產出（作品或可驗證成果）
+4. 穿插的複習節點（間隔重複安排）
+5. 實戰練習建議（做中學的任務）
+6. 如何判斷可以進入下一階段
+7. 最容易被忽略但關鍵的環節`},
+{c:'e',t:'雙語對照學習',d:'用母語理解，用外語表達。',g:'語言,對照,學習',l:1,p:`請用雙語對照方式教我「{主題}」。
+
+格式：
+1. 關鍵概念：英文原詞｜中文譯法｜一句話定義（中英各一）
+2. 核心段落：英文原文（若無，請寫出標準英文表述）＋中文翻譯＋語法或用法註解
+3. 三個容易誤譯或誤用的地方
+4. 五個我應該記住的搭配詞
+5. 一個讓我用英文複述的練習題
+
+{程度設定}。不要用過難的詞彙。`},
+{c:'e',t:'考試衝刺計畫',d:'時間有限時，只讀會考的。',g:'考試,衝刺,策略',l:2,p:`我要考「{考試}」，剩 {天}，每天可讀 {小時}，目前程度 {目前程度}，弱科是 {弱科}。
+
+請規劃衝刺計畫：
+1. 依「出題比重 × 我的掌握度」排出優先順序
+2. 每天的時間分配（讀書／做題／檢討比例）
+3. 高投報率的題型與章節
+4. 哪些內容可以策略性放棄
+5. 考前 3 天的複習安排
+6. 考試當天的時間分配與作答順序
+7. 避免「讀了很多但不會寫」的具體做法`},
+{c:'e',t:'教案設計',d:'一節課的節奏：引起動機、講解、練習、收束。',g:'教學,教案,課程',l:3,p:`請為「{主題}」設計一堂 {分鐘} 的課，學生是「{年齡／程度}」，人數 {人數}。
+
+教案包含：
+1. 學習目標（可觀察、可評量，用動詞開頭）
+2. 引起動機的開場（3 分鐘內，不用「今天我們要學…」）
+3. 核心講解（分 2–3 個知識點，每點配例子）
+4. 學生活動（個人／小組，含時間與指令）
+5. 檢核方式（怎麼知道他們學會了）
+6. 差異化處理（跟不上的與超前的）
+7. 收束與作業
+8. 教具與板書規劃`},
+{c:'e',t:'蘇格拉底提問',d:'用問題帶路，不用答案餵食。',g:'提問,引導,思考',l:2,p:`我想理解「{議題}」。請用蘇格拉底式提問引導我，一次只問一個問題，等我回答後再問下一個。
+
+規則：
+- 從我的直覺答案開始追問
+- 遇到矛盾時，指出矛盾並問我如何解釋
+- 用具體情境檢驗我的抽象主張
+- 不要替我回答，也不要急著給結論
+- 如果我卡住，給一個提示而非答案
+- 進行 8 輪後，總結我的思考路徑與仍未解決的問題
+
+開始吧，第一個問題。`},
+{c:'e',t:'知識地圖',d:'看見全貌，才知道自己在哪。',g:'知識地圖,結構,全局',l:2,p:`請為「{領域}」建立一張知識地圖。
+
+輸出：
+1. 核心主幹（3–5 個支柱概念）
+2. 每個支柱下的關鍵子題
+3. 概念之間的依賴關係（誰必須先學）
+4. 各子題的難度與重要性（用高／中／低標註）
+5. 三個「懂了就通一片」的樞紐概念
+6. 建議的視覺化排列方式（樹狀／同心圓／矩陣）
+7. 初學者最常走錯的分支`},
+{c:'e',t:'口說練習回饋',d:'針對表達結構，不只糾正發音。',g:'口說,表達,回饋',l:2,p:`這是我準備的 {演講／面試／簡報} 講稿或逐字稿：
+
+{貼上}
+
+{場合}，{聽眾}，{時間限制}
+
+請給回饋：
+1. 開場是否抓得住注意力（前 15 秒逐句分析）
+2. 結構是否清楚（能否用三句話概括）
+3. 有哪些句子太長或太难唸
+4. 贅詞與口頭禪（標出具體位置）
+5. 語速與停頓建議（在哪裡該停）
+6. 結尾是否有力
+7. 改寫版：保留我的內容，重寫最有問題的三段`},
+{c:'e',t:'記憶卡生成',d:'一問一答，適合間隔重複。',g:'記憶卡,anki,複習',l:1,p:`請把以下內容做成記憶卡：
+
+{貼上內容}
+
+規則：
+- 每張卡只考一個知識點
+- 正面是問題，背面是答案（答案 25 字內）
+- 避免是非題，盡量用「為什麼」「如何」「差異是什麼」
+- 同一概念若有多個面向，拆成多張
+- 標註難度（1–3）與建議複習間隔
+
+輸出格式：正面｜背面｜難度｜標籤
+最後給我 5 張最關鍵、絕不能忘的卡片。`},
+
+/* ===== 商業與策略 ===== */
+{c:'b',t:'商業模式畫布',d:'九個格子檢查商業邏輯是否閉環。',g:'商業模式,畫布,策略',l:2,p:`幫我為「{事業構想}」填寫商業模式畫布。
+
+{背景}，{目標市場}，{現有資源}
+
+逐格輸出，每格 3–5 點：
+1. 客戶區隔（誰最痛、誰最願意付費）
+2. 價值主張（解決什麼問題、為何選你）
+3. 通路（如何觸及與交付）
+4. 客戶關係（如何留存）
+5. 收入來源（怎麼收、收多少）
+6. 關鍵資源
+7. 關鍵活動
+8. 關鍵夥伴
+9. 成本結構
+
+最後標出這張畫布最薄弱的三格，以及會導致模式不成立的地方。`},
+{c:'b',t:'市場規模估算',d:'TAM/SAM/SOM 要說得出來源與假設。',g:'市場規模,TAM,估算',l:3,p:`請估算「{產品／服務}」在「{地區}」的市場規模。
+
+可用資訊：{人口、滲透率、客單價等}
+{商業模式}
+
+請用兩種方法估算並交叉驗證：
+A. 由上而下（總市場 → 可服務市場 → 可獲取市場）
+B. 由下而上（目標客戶數 × 滲透率 × 客單價 × 頻次）
+
+每步列出假設與資料來源（若無來源請標明「假設」），給出區間而非單一數字。最後說明哪個假設對結果影響最大，以及如何驗證它。`},
+{c:'b',t:'SWOT 與策略',d:'SWOT 不是列清單，是要長出策略。',g:'SWOT,策略,分析',l:2,p:`請為「{公司／產品}」做 SWOT 分析並轉成策略。
+
+內部：{資源、能力、限制}
+外部：{市場、競品、政策、趨勢}
+
+要求：
+1. 每個象限最多 4 點，每點要具體（不要「品牌知名度不足」這種空話）
+2. 用 SO／ST／WO／WT 交叉出 4 組策略，每組一句具體行動
+3. 標出哪個優勢是「難以模仿」的、哪個是「自以為是優勢」
+4. 指出最該優先處理的弱點（會放大其他問題的那個）
+5. 給出 90 天內可執行的三個動作`},
+{c:'b',t:'PESTEL 環境分析',d:'看外部變數，找機會與地雷。',g:'PESTEL,環境,趨勢',l:2,p:`請對「{產業}」在「{地區}」做 PESTEL 分析。
+
+面向：政治、經濟、社會、科技、環境、法律。
+
+每個面向給：
+- 2–3 個正在發生的具體變化（附時間或趨勢方向）
+- 對這個產業的影響（正面／負面／不確定）
+- 影響的時間尺度（短期／中期／長期）
+- 我該做的準備動作
+
+最後挑出三個「最可能改變遊戲規則」的因素，並說明為什麼。`},
+{c:'b',t:'波特五力分析',d:'判斷這個生意值不值得進。',g:'五力,競爭,產業',l:3,p:`請對「{產業／細分市場}」做五力分析。
+
+現況：{主要玩家、規模、成長率}
+
+逐力評估（高／中／低）並說明依據：
+1. 現有競爭者對抗強度
+2. 新進入者威脅（含進入障礙）
+3. 替代品威脅
+4. 供應商議價能力
+5. 買方議價能力
+
+最後：
+- 綜合判斷這個產業的吸引力
+- 哪一力最關鍵、最可能變化
+- 若我要進入，該用什麼策略避開最強的阻力`},
+{c:'b',t:'定價策略',d:'成本、價值、競爭三種邏輯要對齊。',g:'定價,策略,利潤',l:3,p:`請幫我為「{產品}」設計定價策略。
+
+{成本結構}
+{客戶感知價值}
+{競品價格}
+目標：{市占／利潤／滲透}
+
+請給：
+1. 三種定價邏輯的試算（成本加成／價值導向／競爭導向）
+2. 建議價格與理由，以及價格區間
+3. 分層方案設計（若適用）
+4. 折扣政策的紅線（避免傷害品牌與毛利）
+5. 漲價或降價的時機與話術
+6. 三個定價錯誤的風險`},
+{c:'b',t:'進入市場策略',d:'先打哪個灘頭堡，決定後續資源。',g:'GTM,市場進入,策略',l:3,p:`我要把「{產品}」推向「{市場}」，資源有限。
+
+{產品}
+{競品}
+{我的優勢}
+
+請規劃 GTM：
+1. 建議的灘頭堡客群（為什麼是他們，而不是最大市場）
+2. 進入方式（自建／通路／合作／併購）與取捨
+3. 前 90 天的具體動作與里程碑
+4. 定價與包裝策略
+5. 需要的團隊與預算級別
+6. 早期成功指標（不是營收，而是什麼）
+7. 什麼情況下應該果斷放棄這個市場`},
+{c:'b',t:'風險清單',d:'把「可能出事」變成「已準備」。',g:'風險,管理,預案',l:2,p:`我要啟動「{專案／事業}」。請幫我做風險評估。
+
+{背景}，{時程}，{資源}
+
+輸出風險表：風險描述｜類型（市場／財務／營運／法規／人才／技術）｜發生機率｜影響程度｜預警訊號｜應對策略｜負責人
+
+要求：
+- 至少 10 項，包含 2 項「低機率但高衝擊」的
+- 每項要有可觀察的預警訊號，而不是抽象描述
+- 區分「可降低」「可轉移」「只能接受」
+- 最後給出前三大風險與停損條件`},
+{c:'b',t:'財務三表推演',d:'用假設驅動數字，而不是憑空填表。',g:'財務,三表,預測',l:3,p:`請幫我建立「{事業}」的簡易財務模型框架。
+
+{商業模式}
+關鍵假設：{客單價、轉換率、回購率、成本結構}
+
+輸出：
+1. 收入驅動公式（拆到最底層變數）
+2. 成本結構（固定／變動，含人力）
+3. 損益表推演（12 個月，標明關鍵假設）
+4. 現金流關注重點（何時會缺錢）
+5. 資產負債表的關鍵科目
+6. 三個敏感性分析（哪個假設錯了會最慘）
+7. 達到損益兩平需要什麼條件`},
+{c:'b',t:'成長假設清單',d:'把成長拆成可實驗的假設。',g:'成長,實驗,假設',l:2,p:`我的產品「{產品}」目前 {數字}，想在 {時間} 內成長到 {目標}。
+
+{目前主要成長來源}
+{已嘗試}
+
+請拆解成長公式，並列出假設：
+1. 成長公式（獲客 × 轉換 × 留存 × 客單價 × 推薦）
+2. 每個因子目前的瓶頸與可改善空間
+3. 10 個可快速驗證的成長假設，每個附：假設內容、實驗設計、成功標準、預期影響
+4. 依「影響 × 容易度」排序
+5. 哪些成長手段會傷害長期留存`},
+{c:'b',t:'投資人簡報',d:'十頁講完，重點在「為什麼是你」。',g:'募資,pitch,投資人',l:3,p:`幫我規劃一份投資人簡報（10–12 頁）。
+
+{公司}，{階段}，{募資金額}，{用途}
+
+每頁給標題與三個要點：
+1. 一句話說明你在做什麼
+2. 問題（誰的什麼痛，多大）
+3. 解法與產品演示重點
+4. 市場規模與切入點
+5. 商業模式
+6.  traction（數據、成長曲線）
+7. 競爭與護城河
+8. 團隊（為什麼是你們）
+9. 財務預測與里程碑
+10. 募資需求與資金用途
+
+最後指出投資人最可能追問的五個問題與準備方向。`},
+{c:'b',t:'退出策略思考',d:'從終點回推，才知道現在該建什麼。',g:'退出,策略,長期',l:3,p:`我的事業「{事業}」，目前階段 {目前階段}。請幫我思考長期退出或延續路徑。
+
+現況：{營收、成長、股權結構}
+{產業}
+
+請分析：
+1. 可能的四條路徑（IPO／被併購／二級市場轉讓／長期現金流經營）
+2. 每條路徑的前提條件與時間尺度
+3. 買方可能是誰、他們在意什麼
+4. 現在該建立什麼（數據、合規、團隊、專利）才能提高估值
+5. 哪些做法會阻斷未來的選項
+6. 建議的優先順序`},
+
+/* ===== 產品與專案 ===== */
+{c:'o',t:'PRD 撰寫',d:'需求文件要能被工程師直接施工。',g:'PRD,需求,產品',l:3,p:`請幫我寫一份 PRD。
+
+{功能}
+{使用者}
+{要解決的問題}
+{商業目標}
+
+結構：
+1. 背景與問題（含證據）
+2. 目標與非目標（明確寫出這次不做什麼）
+3. 使用者故事（As a… I want… So that…）
+4. 功能需求（分優先級 P0/P1/P2）
+5. 互動流程與邊界情況
+6. 資料需求與埋點
+7. 驗收標準（可測試）
+8. 依賴與風險
+9. 上線計畫與回滾
+
+標出所有我還沒決定的問題。`},
+{c:'o',t:'使用者故事拆解',d:'一個故事一個價值，附驗收條件。',g:'user story,敏捷,拆解',l:2,p:`請把這個需求拆成使用者故事：
+
+{描述需求}
+
+格式：作為「{角色}」，我想要「{功能}」，以便「{價值}」。
+
+要求：
+1. 每個故事只交付一個可獨立驗收的價值
+2. 每個故事附 3–5 條驗收條件（Given／When／Then）
+3. 標註優先級（Must／Should／Could／Won't）
+4. 標註依賴關係
+5. 指出哪些故事其實是同一個故事的切片
+6. 估算相對大小（S／M／L）`},
+{c:'o',t:'MVP 範圍界定',d:'砍到只剩能驗證核心假設的部分。',g:'MVP,範圍,取捨',l:3,p:`我想做「{產品}」，完整願景是「{願景}」。請幫我界定 MVP。
+
+{核心風險假設}
+{目標使用者}
+可用資源：{時間、人力、預算}
+
+請：
+1. 指出最需要驗證的那一個假設
+2. 設計能驗證它的最小功能集（列出必做與可砍）
+3. 用「人工代替自動」的替代方案
+4. MVP 的成功標準（什麼數字算驗證通過）
+5. 明確列出 V1 不做什麼
+6. 若假設被推翻，下一步該怎麼調整`},
+{c:'o',t:'RICE 優先級排序',d:'用公式吵架，比用職級吵架好。',g:'優先級,RICE,排程',l:2,p:`請用 RICE 模型幫我排序以下需求：
+
+{列出需求清單}
+
+背景：{產品階段、團隊規模}
+
+對每個需求評估：
+- Reach（影響多少使用者，附估算依據）
+- Impact（對目標的影響 0.25–3）
+- Confidence（信心度 %，說明為什麼不是 100%）
+- Effort（人週）
+
+計算 RICE 分數並排序。最後：
+1. 指出分數接近但性質不同的項目該怎麼取捨
+2. 哪些需求其實應該直接砍掉
+3. 排序結果與直覺衝突的地方，該信哪個`},
+{c:'o',t:'產品路線圖',d:'三個月做什麼，為什麼是這個順序。',g:'roadmap,路線圖,規劃',l:3,p:`請幫我規劃「{產品}」未來 {時間} 的路線圖。
+
+{現況}
+{策略目標}
+{團隊產能}
+
+輸出：
+1. 北極星指標與階段性目標
+2. 三個主題（Theme），每個主題下的功能集
+3. 時程安排（按季或月），標明依賴關係
+4. 每個階段要驗證的假設
+5. 資源分配比例（新功能／優化／技術債）
+6. 什麼情況下會調整順序（觸發條件）
+7. 對外溝通版本（去掉內部細節）`},
+{c:'o',t:'驗收標準撰寫',d:'寫到「不同人測出同樣結果」。',g:'驗收,測試,品質',l:2,p:`請為「{功能}」撰寫驗收標準。
+
+{功能描述}
+{使用情境}
+
+用 Given／When／Then 格式，涵蓋：
+1. 正常流程
+2. 邊界值（空、滿、極大、極小）
+3. 錯誤處理（網路失敗、權限不足、資料不存在）
+4. 並發或重複操作
+5. 不同裝置／瀏覽器
+6. 效能要求（回應時間）
+7. 資料一致性
+
+每條要可被測試人員獨立判斷通過與否，避免「正常運作」這種描述。`},
+{c:'o',t:'競品功能拆解',d:'抄之前先搞懂它為什麼這樣設計。',g:'競品,拆解,功能',l:2,p:`請幫我拆解競品「{名稱}」的核心功能。
+
+我觀察到的：{介面、流程、定價}
+{我的產品}
+
+分析：
+1. 功能清單與各自解決的問題
+2. 它的核心流程與關鍵設計決策
+3. 哪些設計是「業界標準」、哪些是它的獨特取捨
+4. 它刻意不做什麼（這往往更重要）
+5. 它的弱點與使用者抱怨（可從評論推測）
+6. 我可以差異化的三個切入點
+7. 直接照抄會踩的坑`},
+{c:'o',t:'使用者訪談提綱',d:'問過去行為，不問未來意願。',g:'訪談,研究,提綱',l:2,p:`幫我設計一份使用者訪談提綱。
+
+{研究目的}
+{受訪者}
+{時長} 分鐘
+
+結構：
+1. 破冰與背景（3 題）
+2. 目前做法與流程（5 題，問具體最近一次經驗）
+3. 痛點與替代方案（4 題）
+4. 決策因素（3 題）
+5. 收尾（2 題）
+
+規則：不問「你會不會用」，問「你上次遇到這情況怎麼做」；不引導答案；每題附一個追問方向。最後列出三個「絕對不該問」的問題與原因。`},
+{c:'o',t:'問卷設計',d:'題目順序與選項設計決定資料品質。',g:'問卷,調查,設計',l:2,p:`請幫我設計一份問卷。
+
+{研究目的}
+{目標受眾}
+{預計樣本}
+{用途}
+
+輸出：
+1. 問卷結構（分幾段、每段目的）
+2. 每題：題目、题型、選項、是否必填、為什麼問這題
+3. 篩選題設計（排除不適合的受訪者）
+4. 避免引導性與雙重問題的檢查
+5. 敏感題的處理方式
+6. 預估填答時間
+7. 三個常見設計錯誤與我的問卷是否踩到`},
+{c:'o',t:'專案風險登記',d:'風險要有人、有訊號、有動作。',g:'專案,風險,管理',l:2,p:`專案：{專案}，{時程}，{團隊}，{關鍵交付}。
+
+請建立風險登記表：
+風險｜類別｜機率｜影響｜風險值｜預警訊號｜應對（規避／減輕／轉移／接受）｜負責人｜觸發後的動作
+
+要求：
+- 至少 8 項，含時程、資源、技術、需求變更、外部依賴
+- 預警訊號要具體可觀察
+- 標出「必須現在處理」的兩項
+- 給出每週檢視的節奏建議`},
+{c:'o',t:'專案覆盤',d:'不只檢討結果，要檢討決策過程。',g:'覆盤,回顧,學習',l:2,p:`請帶我覆盤這個專案：
+
+{目標}
+{實際結果}
+{時間與資源}
+{過程中的關鍵決策}
+
+用以下框架：
+1. 事實時間線（不帶評價）
+2. 目標 vs 結果的差距，拆解原因（可控／不可控）
+3. 做對的三件事（要能複製）
+4. 做錯的三件事（決策點在哪、當時資訊是否足夠）
+5. 如果重來，哪一個決策會改變
+6. 可沉澱為流程或清單的經驗
+7. 下一步的三個具體調整`},
+{c:'o',t:'需求優先級會議',d:'讓各方說清楚「為什麼現在要」。',g:'需求,會議,決策',l:2,p:`我要主持一場需求優先級會議，{參與者}，{待討論需求}。
+
+請幫我準備：
+1. 會前需要各方提交的資訊（避免現場才找數據）
+2. 評分框架（影響、成本、風險、策略契合）
+3. 每個需求該問的三個問題
+4. 如何處理「老闆說要先做」的情況
+5. 分歧無法收斂時的決策機制
+6. 會議輸出格式（決議、待辦、下次檢視）
+7. 會後溝通模板`},
+
+/* ===== 人資與職涯 ===== */
+{c:'h',t:'職缺描述 JD',d:'寫給「考慮要不要投」的人，不是寫給法務。',g:'JD,招募,人資',l:1,p:`請幫我寫一份職缺描述。
+
+{職位}，{團隊}，{地點／型態}
+
+內容：
+1. 一句話說明這個角色為什麼存在
+2. 你會負責的三件事（具體，不要「協助主管交辦事項」）
+3. 必備條件（最多 5 項，區分「一定要」與「有的話更好」）
+4. 加分條件
+5. 團隊與協作方式
+6. 成長空間
+7. 薪資範圍（若可公開）
+8. 招募流程與時程
+
+語氣：真誠、具體、不浮誇。避免「抗壓性強」「使命必達」這類空話。`},
+{c:'h',t:'面試題設計',d:'問行為，不問假設。',g:'面試,題目,招募',l:2,p:`請為「{職位}」設計面試題。
+
+{需要評估的能力}
+{團隊文化}
+{常見的錯誤錄取}
+
+每項能力給 2 題：
+- 一題行為題（請對方講過去具體經驗，附追問）
+- 一題情境題（給真實工作場景，看思路）
+
+每題附：
+- 這題在測什麼
+- 好答案的特徵
+- 紅旗訊號
+- 追問方向
+
+最後給出評分表（1–5 分的行為錨點）。`},
+{c:'h',t:'履歷健檢',d:'從招募者視角，六秒內看到重點。',g:'履歷,求職,健檢',l:2,p:`請用招募主管的視角審我的履歷：
+
+{貼上履歷}
+
+{目標職位}
+{我的擔憂}
+
+請給：
+1. 六秒掃描後，我給人的第一印象是什麼
+2. 三個最該刪的內容
+3. 三個最該往前移的亮點
+4. 哪些描述太空泛，該怎麼改成成果導向
+5. 與目標職位的落差，以及如何補救
+6. 格式與排版問題
+7. 一句話總結：我會不會邀請這個人面試，為什麼`},
+{c:'h',t:'自我介紹',d:'一分鐘版與三句話版，都要有記憶點。',g:'自我介紹,面試,表達',l:1,p:`幫我準備自我介紹。
+
+背景：{學經歷}
+{應徵／場合}
+{最想被記住的一點}
+
+請給：
+1. 30 秒版（面試開場）
+2. 60 秒版（含一個具體成果故事）
+3. 三句話版（社交場合）
+4. 一句話版（電梯裡）
+
+結構建議：現在的身分 → 一個具體成果（含數字）→ 為什麼來這裡 → 一句鉤子。
+不要從「我畢業於…」開始；不要背履歷。`},
+{c:'h',t:'薪酬談判',d:'談的是整體包裹，不是單一數字。',g:'薪資,談判,offer',l:2,p:`我要跟公司談薪資。情況：
+- {職位}
+- {目前待遇}
+- {對方開價}
+- {我的期望}
+- 我的籌碼：{其他 offer、稀缺技能、績效}
+
+請幫我準備：
+1. 我的合理區間（依市場與我的價值）
+2. 開場怎麼說（不要先報數字）
+3. 三個可談的維度（底薪、獎金、股票、假期、職級、遠端）
+4. 對方說「預算有限」時的回應
+5. 對方壓價時如何不撕破臉地堅持
+6. 什麼時候該接受、什麼時候該走
+7. 談成後如何確認書面條件`},
+{c:'h',t:'離職信',d:'好聚好散，留下未來的門。',g:'離職,溝通,職涯',l:1,p:`幫我寫一封離職信。
+
+{職位}，{在職時間}，{離職原因}，{最後工作日}
+
+要求：
+1. 三段：感謝 → 離職決定與時間 → 交接承諾
+2. 不抱怨、不指責、不透露下一步去處（除非必要）
+3. 語氣專業且溫和
+4. 150 字內
+5. 附一個交接清單框架
+
+另外給我：口頭提離職時該怎麼說（三句話），以及若被挽留該如何回應。`},
+{c:'h',t:'績效面談',d:'談行為與期待，不談人格。',g:'績效,面談,管理',l:3,p:`我要跟部屬做績效面談。情況：
+- {他的表現}
+- {主要問題}
+- {我想達成的結果}
+
+請幫我準備：
+1. 開場（建立安全感的兩句話）
+2. 具體回饋（用 SBI：情境－行為－影響，不評價人格）
+3. 三個開放式提問，讓他先說
+4. 如何處理「他覺得不公平」的反應
+5. 共同訂出改進目標與檢核點
+6. 若三個月無改善的後續處理
+7. 絕對不能說的話清單`},
+{c:'h',t:'員工手冊',d:'規則要寫得讓人願意讀。',g:'手冊,制度,HR',l:2,p:`請幫我起草員工手冊的目錄與重點條文。
+
+{公司規模}，{產業}，{文化}
+
+涵蓋：
+1. 公司簡介與價值觀（行為化描述）
+2. 工作時間、出勤與遠端政策
+3. 請假制度
+4. 薪酬與獎金
+5. 績效考核
+6. 培訓與晉升
+7. 保密與競業
+8. 申訴與紀律
+9. 離職流程
+
+每章給 3–5 條核心規定，語氣清楚不威權。最後標明需依當地勞動法規調整的條文。`},
+{c:'h',t:'培訓計畫',d:'能力缺口對應具體訓練活動。',g:'培訓,學習,人才',l:2,p:`請為「{團隊／職位}」設計培訓計畫。
+
+{能力缺口}
+可用資源：{時間、預算、講師}
+{業務目標}
+
+輸出：
+1. 能力模型（該職位需要的 5–7 項能力）
+2. 現況與目標的落差評估方式
+3. 訓練模組（每個：目標、形式、時長、產出）
+4. 70-20-10 分配（實作／觀摩／課程）
+5. 成效評估（Kirkpatrick 四層）
+6. 三個月時程表
+7. 如何避免「上完課就忘」`},
+{c:'h',t:'職涯地圖',d:'從現在的位置，看到三條可能的路。',g:'職涯,規劃,發展',l:2,p:`我的背景：{背景}，{目前職位}，{擅長}，{不喜歡}，{價值觀}。
+
+請幫我規劃三條職涯路徑：
+A. 縱向深耕（同領域往上）
+B. 橫向轉換（相鄰職能）
+C. 跨界重組（結合兩個領域）
+
+每條給：
+- 3–5 年後的典型職位
+- 需要補的能力與證據
+- 進入門檻與風險
+- 第一步該做什麼（90 天內）
+- 這條路不適合什麼樣的人
+
+最後給我一個「現在就能做的三個小實驗」。`},
+{c:'h',t:'LinkedIn 簡介',d:'讓人一眼知道你能解決什麼問題。',g:'linkedin,個人品牌,簡介',l:1,p:`請幫我寫 LinkedIn 簡介。
+
+{職位}，{專長}，{代表成果}，目標：{找工作／接案／建立影響力}
+
+請給：
+1. 標題（120 字元內，含關鍵詞）
+2. About（第一段是鉤子，三段結構：我能解決什麼→我的方法→成果與邀請）
+3. 三個版本的定位角度（專家／橋樑／實作者）
+4. 需要放的關鍵詞（利於搜尋）
+5. 不該寫的內容
+
+語氣：第一人稱、具體、不用「 passionate」「結果導向」這類空詞。`},
+{c:'h',t:'推薦信',d:'用具體事例支撐評價。',g:'推薦信,背書,職涯',l:1,p:`請幫我寫一封推薦信。
+
+{被推薦人}，{與我的關係}，{相處時間}
+推薦目的：{申請學校／求職／獎項}
+{他的一個具體表現}
+
+結構：
+1. 我與他的關係與認識背景
+2. 一個具體事例（情境、他的行動、結果）
+3. 從這個事例看出什麼能力或特質
+4. 與其他同儕相比的突出之處
+5. 明確的推薦結論
+
+要求：具體、不空泛、不超過 400 字。`},
+
+/* ===== 客服與銷售 ===== */
+{c:'k',t:'客服話術',d:'先接住情緒，再解決問題。',g:'客服,話術,溝通',l:1,p:`請幫我寫客服回覆話術。
+
+情境：{客戶遇到什麼問題}
+客戶情緒：{憤怒／焦慮／失望／平靜}
+{我們能做的補償}
+{不能承諾的}
+
+請給：
+1. 開場（先認可情緒，不急着解釋）
+2. 說明原因（誠實但不過度技術）
+3. 解決方案（給選項，讓對方有掌控感）
+4. 預防再發生
+5. 結尾
+
+再給：客戶繼續發飆時的兩句回應、以及絕對不能說的五句話。`},
+{c:'k',t:'投訴安撫',d:'道歉要具體，補償要有邊界。',g:'投訴,安撫,危機',l:2,p:`客戶投訴：{描述}
+{已發生的影響}
+{我方責任程度}
+
+請幫我：
+1. 判斷這是「事實錯誤」「期待落差」還是「流程缺陷」
+2. 寫一段道歉（不含「如果讓您感到不適」這種假道歉）
+3. 提出補償方案（分三級，依責任程度）
+4. 說明如何避免再犯
+5. 若客戶要求超出範圍，如何拒絕但不激化
+6. 是否需要升級處理的判斷標準`},
+{c:'k',t:'退款溝通',d:'守住政策，也守住關係。',g:'退款,政策,溝通',l:2,p:`客戶要求退款，{情況}
+{我們的政策}
+{特殊考量}
+
+請給三種情境的回應：
+A. 符合政策，直接退（如何讓體驗加分）
+B. 不符合政策，但可部分補償
+C. 不符合政策，且不能補償（如何說明才不傷關係）
+
+每個版本：先回應情緒 → 說明依據（不推給「公司規定」）→ 提供替代方案 → 留下未來可能。
+最後給「絕對不要說」的清單。`},
+{c:'k',t:'異議處理',d:'異議不是拒絕，是還沒被說服的地方。',g:'銷售,異議,說服',l:2,p:`客戶的異議是：「{例如：太貴了／再考慮看看／已經有合作廠商}」
+
+{我的產品}
+{客戶背景}
+
+請：
+1. 判斷這是真異議還是拖延藉口（如何分辨）
+2. 寫出背後真正在意的問題（3 種可能）
+3. 針對每種可能，給一段回應（先認同→釐清→給證據→不強推）
+4. 三個追問，讓客戶自己說出決策標準
+5. 什麼時候該停止推進
+6. 不要用的反駁話術`},
+{c:'k',t:'銷售腳本',d:'從開場到成交，每步只做一件事。',g:'銷售,腳本,流程',l:2,p:`請幫我寫銷售腳本。
+
+{產品}，{客群}，{客單價}，銷售方式：{電話／面談／線上}
+
+流程：
+1. 開場（30 秒內建立相關性，不推銷）
+2. 需求探詢（5 個問題，從現況到影響）
+3. 價值呈現（對應他剛說的痛點，不是背產品功能）
+4. 疑慮處理
+5. 成交提議（假設成交法／選項法）
+6. 下一步確認
+
+每段給實際可以說出口的句子，以及「不要說」的版本。`},
+{c:'k',t:'跟進郵件序列',d:'不騷擾，也不消失。',g:'跟進,email,銷售',l:2,p:`我聯繫過的潛在客戶：{背景}
+上次溝通：{內容與時間}
+我的目標：{約會議／促成交}
+
+請給我 4 封跟進郵件（間隔遞增）：
+1. 第 1 封：補充價值（不問「有沒有看到」）
+2. 第 2 封：給一個相關案例或數據
+3. 第 3 封：直接問是否有預算或時機問題
+4. 第 4 封：禮貌結案（留下未來聯繫的門）
+
+每封：主旨、80 字內正文、一個明確但低門檻的 CTA。`},
+{c:'k',t:'客戶分級',d:'資源有限，要放在對的人身上。',g:'客戶,分級,資源',l:2,p:`請幫我設計客戶分級制度。
+
+{業務型態}
+{客戶數量}
+{可投入的服務資源}
+
+請給：
+1. 分級維度（營收貢獻、成長潛力、策略價值、服務成本）
+2. 分級標準（A/B/C 的具體門檻）
+3. 每級的服務配置（回應時間、專屬人員、優惠權限）
+4. 升降級機制與檢視頻率
+5. 如何處理「營收小但聲音大」的客戶
+6. 分級對客戶溝通的方式（不要讓 B 級感覺被降級）`},
+{c:'k',t:'流失挽回',d:'先搞清楚為什麼走，再談回來。',g:'流失,挽回,留存',l:3,p:`客戶流失情況：{流失情況}
+{最後一次互動}
+{已知原因}
+
+請幫我：
+1. 設計一段流失訪談（3 個問題，不誘導）
+2. 依可能原因（價格／價值不足／體驗問題／需求消失）給挽回話術
+3. 挽回方案（分「立即回饋」與「長期改善」）
+4. 判斷哪些客戶不值得挽回
+5. 一封挽回郵件（承認問題、具體改變、不卑不亢）
+6. 如何從流失名單找出產品問題`},
+{c:'k',t:'FAQ 生成',d:'把重複回答變成可維護的知識。',g:'FAQ,知識庫,自助',l:1,p:`請根據以下產品資訊生成 FAQ：
+
+{貼上產品資料}
+
+{目標讀者}
+{常見客訴}
+
+輸出 12–15 條，每條：問題（用客戶會搜尋的詞）｜簡短回答（50 字內）｜詳細說明（可折疊）
+要求：
+1. 按主題分組（帳號、付款、使用、售後）
+2. 問題用自然語言，不用內部術語
+3. 回答第一句就給結論
+4. 標出哪些問題需要引導到人工客服
+5. 最後給出 3 個「目前沒有答案、需要補資料」的問題`},
+{c:'k',t:'通話摘要',d:'三十秒抓出客戶要什麼、下一步是誰做什麼。',g:'通話,摘要,CRM',l:1,p:`請把以下通話內容整理成摘要：
+
+{貼上逐字稿或筆記}
+
+輸出：
+1. 一句話說明這通電話的目的與結果
+2. 客戶的具體需求（用他的原話）
+3. 客戶的顧慮或反對
+4. 我方承諾的事項
+5. 待辦（事項｜負責人｜期限）
+6. 客戶情緒與滿意度判斷
+7. 建議的下一步與時機
+
+不要加入通話中沒說的推測。`},
+{c:'k',t:'報價單說明',d:'讓客戶看懂為什麼是這個價格。',g:'報價,說明,價值',l:2,p:`請幫我寫報價單的說明文字。
+
+{服務內容}
+{報價}
+{客戶在意}
+
+請給：
+1. 一段 100 字的價值說明（放在報價單開頭）
+2. 每個項目的「做什麼／產出什麼／耗時」
+3. 不含什麼（明確排除範圍，避免後續爭議）
+4. 付款條件與時程
+5. 變更需求的計價方式
+6. 一段溫和但清楚的「為什麼不是更低價」說明`},
+{c:'k',t:'續約提案',d:'用過去一年的成果，談下一年的價值。',g:'續約,客戶,提案',l:2,p:`請幫我寫客戶續約提案。
+
+{客戶}，{合作時間}，{使用狀況}
+{過去成果}
+{續約方案}
+
+結構：
+1. 回顧：這一年我們一起完成了什麼（用客戶的指標）
+2. 洞察：從數據看到客戶的下一步需求
+3. 續約方案（含調整說明）
+4. 新增價值（不漲價但加值，或漲價的理由）
+5. 風險與保障
+6. 明确的下一步與期限
+
+語氣：像夥伴，不像供應商。`},
+
+/* ===== 法律與合規 ===== */
+{c:'l',t:'合約條款解讀',d:'把法律語言翻成人話與風險。',g:'合約,解讀,風險',l:2,p:`請解讀以下合約條款：
+
+{貼上條款}
+
+我方角色：{甲方／乙方／第三方}
+
+請輸出：
+1. 這條在說什麼（白話）
+2. 我方因此要承擔什麼義務或風險
+3. 模糊或有解釋空間的地方
+4. 對我方不利的點
+5. 建議的修改方向（附替代文字）
+6. 若不改，最壞情況會怎樣
+
+提醒我這不是正式法律意見。`},
+{c:'l',t:'NDA 起草',d:'保密範圍、期限、例外要寫清楚。',g:'NDA,保密,起草',l:2,p:`請幫我起草一份保密協議（NDA）。
+
+{我方}，{對方}，關係：{僱傭／合作／供應商／投資}
+{保密資訊類型}
+{期限}
+
+包含條款：
+1. 定義（什麼算機密資訊）
+2. 使用限制
+3. 例外情形（已公開、獨立開發、法律要求揭露）
+4. 期限與終止後的義務
+5. 違約責任
+6. 爭議解決與管轄
+
+用清楚的中文，避免過度法律術語。最後標明需依當地法規調整之處。`},
+{c:'l',t:'隱私政策',d:'告訴使用者你收了什麼、怎麼用、怎麼刪。',g:'隱私,個資,合規',l:3,p:`請幫我起草隱私政策。
+
+{產品}，{服務地區}，{收集的資料}
+{用途}
+{第三方服務}
+
+結構：
+1. 我們收集什麼（分類並舉例）
+2. 為什麼收集（對應功能）
+3. 如何分享（第三方類別）
+4. Cookie 與追蹤
+5. 保存期限
+6. 使用者權利（查閱、更正、刪除、撤回）
+7. 兒童隱私
+8. 資料安全措施
+9. 聯絡方式與更新方式
+
+用一般使用者看得懂的文字，並標出需依 GDPR／個資法補充的段落。`},
+{c:'l',t:'風險提示',d:'先說清楚最壞情況，再談合作。',g:'風險,揭露,專業',l:2,p:`我要提供「{服務／建議}」給客戶，請幫我寫風險提示。
+
+{服務內容}
+{可能的風險}
+{不確定性來源}
+
+請寫：
+1. 一段前言（說明這是提示，不是保證）
+2. 主要風險（分點，每點說明發生條件與可能後果）
+3. 使用者的責任
+4. 我們的責任邊界
+5. 建議的後續行動
+6. 免責聲明段落
+
+語氣：誠實、專業、不恐嚇，也不模糊責任。`},
+{c:'l',t:'勞動法問答',d:'先問地區，因為答案差很多。',g:'勞動法,人資,合規',l:2,p:`我在「{地區}」遇到一個勞動法問題：{描述}
+
+員工情況：{到職時間、契約類型、薪資結構}
+{公司做法}
+
+請：
+1. 先確認為什麼地區法規會影響答案
+2. 列出可能適用的法規方向（不確定就說明）
+3. 分析公司目前做法的風險
+4. 建議的合規做法（分「立即」與「長期」）
+5. 需要諮詢專業律師的判斷點
+
+明確標示：這是一般性資訊，不構成法律意見。`},
+{c:'l',t:'智慧財產檢視',d:'名稱、Logo、內容，三種風險不同。',g:'商標,著作權,IP',l:3,p:`我想使用「{名稱／Logo／內容}」於「{用途}」。請幫我檢視 IP 風險。
+
+我的情況：{是否自創、是否參考他人}
+{使用地區}
+{商業用途}
+
+請分析：
+1. 涉及的 IP 類型（商標／著作權／專利／營業秘密）
+2. 各類型的風險點
+3. 使用前應做的檢索（商標檢索、圖片來源確認）
+4. 合理使用的界線（說明其限制）
+5. 若侵權可能面臨的後果
+6. 建議的規避或授權做法
+
+標明需專業檢索與律師確認。`},
+{c:'l',t:'免責聲明',d:'把「不保證」寫得專業而不推托。',g:'免責,聲明,網站',l:1,p:`請幫我寫網站／產品的免責聲明。
+
+{產品}
+{提供資訊類型}
+{可能的依賴風險}
+
+內容：
+1. 資訊性質說明（僅供參考／不構成專業建議）
+2. 準確性與更新（不保證即時與完整）
+3. 外部連結免責
+4. 使用風險由使用者承擔
+5. 責任限制範圍
+6. 適用法律
+
+語氣：清楚、不繞口、不過度免責到讓使用者反感。`},
+{c:'l',t:'合規檢查清單',d:'上線前先自己查一輪。',g:'合規,清單,風險',l:2,p:`我的產品「{產品}」即將在「{地區}」上線，涉及「{收集個資／金融／醫療／廣告}」。
+
+請給我一份合規檢查清單：
+1. 必須具備的文件（隱私政策、服務條款、同意機制）
+2. 資料處理的合規要求（收集、儲存、跨境、刪除）
+3. 行銷與廣告的限制
+4. 消費者保護相關義務
+5. 產業特定規範
+6. 第三方合作的合約要點
+7. 上線前的自查項目
+
+每項標明「必須／建議」與風險等級。最後列出最容易被忽略的三項。`},
+{c:'l',t:'爭議情境分析',d:'先分清事實、立場與利益。',g:'爭議,談判,分析',l:3,p:`我遇到一個爭議：{描述}
+{對方立場}
+{我的立場}
+{已溝通}
+
+請分析：
+1. 事實層面：哪些已確認、哪些各說各話
+2. 法律層面：雙方的權利義務可能如何認定
+3. 利益層面：對方真正在意什麼（不一定是表面主張）
+4. 我的最佳替代方案（BATNA）
+5. 三個可能的解決方案與各自代價
+6. 溝通策略：先談什麼、避免什麼
+7. 何時該尋求調解或法律途徑`},
+{c:'l',t:'文件翻譯審閱',d:'法律文件翻譯，錯一個字差很多。',g:'翻譯,審閱,法律',l:3,p:`請審閱以下中英對照的法律文件：
+
+{貼上原文與譯文}
+
+請逐段檢查：
+1. 意思是否一致（標出偏差處）
+2. 法律術語是否使用標準譯法
+3. 主體、條件、例外是否對應
+4. 數字、日期、期限是否一致
+5. 是否有漏譯或多譯
+6. 語氣與責任程度是否對等
+
+輸出：問題列表（原文｜現譯｜建議譯法｜原因）＋一段整體評價。最後提醒需由具資格人士定稿。`},
+{c:'l',t:'授權範圍界定',d:'授權寫得越清楚，爭議越少。',g:'授權,範圍,合約',l:2,p:`我要授權「{對象}」使用我的「{作品／品牌／技術}」。請幫我界定授權範圍。
+
+{授權目的}
+{期限}
+{地區}
+{是否專屬}
+
+請列出應明確的事項：
+1. 授權標的（具體描述）
+2. 使用方式（媒體、場景、修改權）
+3. 地域與期限
+4. 是否可轉授權
+5. 費用與結算方式
+6. 品質控制與審核權
+7. 終止條件與終止後處理
+8. 侵權處理責任
+
+用清單形式，方便直接放進合約。`},
+{c:'l',t:'資料處理協議',d:'委外處理個資，責任要切清楚。',g:'DPA,個資,委外',l:3,p:`請幫我起草資料處理協議（DPA）的要點。
+
+我方：{委託方／處理方}
+{對方}
+{處理的資料類型}
+{處理目的}
+
+條款要點：
+1. 處理範圍與指示（只能依指示處理）
+2. 保密義務
+3. 安全措施要求
+4. 再委託的限制
+5. 資料主體權利協助
+6. 資料外洩通知義務與時限
+7. 審計權
+8. 合約終止後的資料返還與刪除
+9. 責任與賠償
+
+標明需依適用法規（GDPR／個資法）調整之處。`},
+
+/* ===== 健康與生活 ===== */
+{c:'f',t:'訓練計畫',d:'依目標與限制排課表，不是抄別人的。',g:'健身,訓練,計畫',l:2,p:`請幫我規劃訓練計畫。
+
+目標：{增肌／減脂／體能／專項}
+目前狀況：{年齡、體重、訓練經驗、每週可訓練天數}
+限制：{舊傷、器材、時間}
+
+輸出：
+1. 每週課表（動作、組數、次數、休息）
+2. 訓練強度與進展方式（如何漸進超負荷）
+3. 熱身與收操
+4. 恢復安排（睡眠、休息日）
+5. 4 週後的調整方向
+6. 需要停止並就醫的訊號
+
+提醒：這是通用建議，有疾病或舊傷請先諮詢專業人員。`},
+{c:'f',t:'飲食規劃',d:'熱量與營養素先算，再談吃什麼。',g:'飲食,營養,規劃',l:2,p:`請幫我規劃一日飲食。
+
+基本資料：{性別、年齡、身高、體重、活動量}
+目標：{減脂／維持／增肌}
+飲食限制：{素食／過敏／不吃什麼}
+烹調條件：{外食／自煮、時間}
+
+輸出：
+1. 每日熱量與三大營養素目標（附計算邏輯）
+2. 三餐＋點心的具體組合（含份量）
+3. 外食替代方案
+4. 採買清單
+5. 常見破功情境與應對
+6. 兩週後的調整依據
+
+提醒：特殊疾病請諮詢營養師或醫師。`},
+{c:'f',t:'睡眠改善',d:'先找出破壞睡眠的具體行為。',g:'睡眠,習慣,健康',l:1,p:`我最近的睡眠狀況：{入睡困難／易醒／早醒／睡不飽}
+{作息}
+{咖啡因與螢幕使用}
+{壓力來源}
+
+請幫我：
+1. 判斷最可能的三個影響因素
+2. 一週的調整實驗（每次只改一項）
+3. 睡前 90 分鐘的具體流程
+4. 臥室環境建議
+5. 白天該做什麼幫助晚上入睡
+6. 什麼情況該就醫（標明警訊）`},
+{c:'f',t:'習慣養成',d:'設計環境，比靠意志力可靠。',g:'習慣,行為,改變',l:2,p:`我想養成「{習慣}」，{目前失敗原因}。
+
+請用行為設計幫我：
+1. 把習慣縮小到「兩分鐘版本」
+2. 綁定一個既有的日常動作（habit stacking）
+3. 設計觸發提示（環境、視覺、提醒）
+4. 降低阻力的三個環境調整
+5. 追蹤方式（不要太複雜）
+6. 中斷後如何重啟（不罪惡感）
+7. 四週的漸進計畫`},
+{c:'f',t:'旅行行程',d:'依體力與興趣排，不追求打卡數。',g:'旅行,行程,規劃',l:2,p:`請幫我規劃「{目的地}」{天數} 天的行程。
+
+{同行者}
+{預算}
+偏好：{自然／美食／文化／購物／放鬆}
+限制：{體力、交通工具、不想去的地方}
+
+輸出：
+1. 每日行程（上午／下午／晚上，含交通時間）
+2. 每餐建議區域與類型
+3. 備案（下雨或體力不足時）
+4. 住宿區域建議與理由
+5. 必備預訂項目
+6. 預算分配
+7. 一天安排「什麼都不做」的緩衝時段`},
+{c:'f',t:'搬家清單',d:'按時間倒推，避免最後一天崩潰。',g:'搬家,清單,規劃',l:1,p:`我要在 {日期} 搬家，從 {舊居} 到 {新居}。
+
+請給我倒推清單：
+1. 四週前：決定與預約
+2. 三週前：清理與打包開始
+3. 兩週前：地址變更、網路水電
+4. 一週前：打包收尾、清潔安排
+5. 前一日：必需品打包
+6. 搬家當天流程
+7. 一週後：確認與收尾
+
+每項標明負責人與預估時間。另給「第一晚必備箱」清單。`},
+{c:'f',t:'理財預算',d:'先看現金流，再談投資。',g:'理財,預算,現金流',l:2,p:`請幫我建立月度預算。
+
+{月收入}
+固定支出：{房租、貸款、保險、訂閱}
+變動支出：{飲食、交通、娛樂}
+{現有資產與負債}
+目標：{存錢／還債／投資}
+
+輸出：
+1. 現金流表（收入－支出＝結餘）
+2. 支出分類與建議比例（依我的實際情況，不用通用公式）
+3. 三個最該砍的支出與替代方案
+4. 緊急預備金目標與時程
+5. 還債與儲蓄的優先順序
+6. 每月檢視的五个數字
+
+提醒：不構成投資建議。`},
+{c:'f',t:'家務分工',d:'把隱形工作攤在桌上談。',g:'家務,分工,溝通',l:1,p:`家庭成員：{家庭成員}，{居住空間}，{目前分工}，{衝突點}。
+
+請幫我：
+1. 列出所有家務（含容易被忽略的「隱形工作」：規劃、採買、提醒）
+2. 依頻率與耗時分類
+3. 提出分工方案（考量時間、能力、偏好）
+4. 輪替機制
+5. 如何開口討論而不變成指責
+6. 可外包的項目與成本效益
+7. 一週試行與檢討方式`},
+{c:'f',t:'寵物照護',d:'日常照護與異常判斷分開談。',g:'寵物,照護,健康',l:1,p:`我的寵物：{種類、年齡、體重、健康狀況}
+目前照護：{飲食、運動、清潔}
+{我的困擾}
+
+請給：
+1. 每日照護清單
+2. 每週／每月事項
+3. 飲食與運動建議（依品種與年齡）
+4. 環境安全檢查
+5. 常見異常症狀與就醫判斷
+6. 外出與寄養準備
+7. 需要立即就醫的警訊
+
+提醒：醫療問題請以獸醫診斷為準。`},
+{c:'f',t:'裝修規劃',d:'先談生活動線，再談風格。',g:'裝修,空間,規劃',l:2,p:`我要裝修「{空間}」，坪數 {坪數}，家庭成員 {家庭成員}，預算 {預算}。
+
+需求：{收納、動線、採光、風格}
+限制：{不能動的結構、管線}
+
+請幫我：
+1. 生活動線分析（一天中怎麼使用這個空間）
+2. 空間分區建議
+3. 收納需求估算
+4. 預算分配（設計／工程／家具／家電）
+5. 優先順序（哪些一定要做、哪些可後補）
+6. 常見裝修陷阱與合約注意事項
+7. 與設計師溝通時該準備的資料`},
+{c:'f',t:'斷捨離',d:'用決策規則，減少每次的猶豫。',g:'整理,斷捨離,收納',l:1,p:`我想整理「{空間}」，問題是「{東西太多／不知從何開始／捨不得丟}」。
+
+請給我：
+1. 一個明確的丟棄決策規則（三秒內能判斷）
+2. 分類流程（保留／猶豫／丟棄／捐贈）
+3. 一次只處理一個小區域的順序
+4. 「猶豫箱」的處理機制（期限與判斷）
+5. 收納原則（依使用頻率）
+6. 防止再次堆積的三個習慣
+7. 情感物品的處理方式`},
+{c:'f',t:'緊急應變',d:'事前十分鐘，事後少十分慌。',g:'防災,應變,家庭',l:1,p:`請幫我建立家庭緊急應變計畫。
+
+家庭成員：{含小孩、長者、寵物}
+{居住地}，可能風險：{地震／颱風／停水停電／火災}
+
+輸出：
+1. 緊急聯絡清單（含異地聯絡人）
+2. 避難路線與集合點
+3. 緊急包內容（分「隨身」與「家中儲備」）
+4. 停水停電的準備
+5. 重要文件備份方式
+6. 家庭成員分工
+7. 每半年檢查清單`},
+
+/* ===== 研究與學術 ===== */
+{c:'r',t:'文獻回顧',d:'從主題長出檢索策略，再組織成脈絡。',g:'文獻,回顧,研究',l:3,p:`我要做「{主題}」的文獻回顧。
+
+{研究問題}
+{已知的關鍵文獻}
+
+請幫我：
+1. 拆解檢索關鍵詞（含同義詞、英文對照、MeSH 或主題詞建議）
+2. 建議檢索策略（布林邏輯、資料庫選擇、時間範圍）
+3. 文獻分類框架（依理論／方法／結論分歧）
+4. 如何辨識研究缺口
+5. 回顧的組織方式（時間序／主題式／方法論式）與各自適用情境
+6. 避免只堆砌摘要的寫法
+7. 需要警惕的發表偏差`},
+{c:'r',t:'研究問題精煉',d:'把大哉問變成可回答的問題。',g:'研究問題,選題,設計',l:2,p:`我感興趣的方向是「{方向}」，{但目前問題很模糊}
+
+請幫我：
+1. 指出目前問題太寬或太窄的地方
+2. 用 PICO／FINER 框架拆解
+3. 生成 5 個可回答的具體研究問題
+4. 每個問題標明：變項、可測量方式、資料來源、預期貢獻
+5. 哪些問題在現有資源下不可行
+6. 建議先做哪一個（附理由）
+7. 這個問題最可能被審稿人挑戰的點`},
+{c:'r',t:'研究方法設計',d:'方法要能回答問題，而不是看起來高級。',g:'研究方法,設計,效度',l:3,p:`研究問題：{研究問題}
+{假設}
+可用資源：{樣本、時間、經費}
+
+請設計研究方法：
+1. 研究設計類型（實驗／準實驗／觀察／訪談／混合）與理由
+2. 樣本與抽樣方式（含樣本量估算邏輯）
+3. 變項定義與操作化
+4. 資料收集流程
+5. 控制變項與混淆因素
+6. 分析方法
+7. 效度與信度保障
+8. 倫理考量
+9. 這個設計的三個主要限制`},
+{c:'r',t:'論文摘要',d:'五句話講完整篇論文。',g:'摘要,論文,寫作',l:2,p:`請幫我寫論文摘要。
+
+{研究背景與問題}
+{方法}
+{主要發現}
+{結論與意義}
+{字數限制}
+
+結構（每部分 1–2 句）：
+1. 背景與缺口
+2. 研究問題或目的
+3. 方法（樣本、設計、分析）
+4. 主要結果（含關鍵數據）
+5. 結論與啟示
+
+要求：不出現引用、不出現未定義縮寫、不用「本文認為」這種主觀表述。另給一個 100 字版本。`},
+{c:'r',t:'審稿意見回覆',d:'逐條回應，態度要穩。',g:'審稿,回覆,投稿',l:3,p:`審稿意見如下：
+
+{貼上意見}
+
+{我的處理方式}
+
+請幫我寫回覆信：
+1. 開頭感謝（簡短，不諂媚）
+2. 逐條回應，格式：審稿意見摘要 → 我們的回應 → 修改內容與位置
+3. 不同意的意見，如何有理有據地說明
+4. 無法完成的要求，如何解釋限制並提供替代
+5. 結尾總結主要修改
+
+原則：不辯解、不情緒化、每條都有對應動作或理由。`},
+{c:'r',t:'引用格式整理',d:'格式錯了，第一印象就差了。',g:'引用,格式,APA',l:1,p:`請把以下參考文獻整理成 {APA 7／MLA／Chicago／IEEE} 格式：
+
+{貼上參考文獻}
+
+請：
+1. 逐條修正，標出改了什麼
+2. 依作者姓氏字母排序
+3. 標出資訊缺漏（缺年份、缺頁碼、缺 DOI）
+4. 統一縮寫與標點
+5. 檢查正文引用與文後列表是否對應（若我有提供正文）
+6. 提醒我哪些條目可能不是真實存在的（若無法確認請標明）`},
+{c:'r',t:'實驗設計',d:'控制、隨機、盲法，缺一不可。',g:'實驗,設計,因果',l:3,p:`我想驗證「{自變項}」對「{依變項}」的影響。
+
+{假設}
+{可用樣本}
+{場地與設備}
+
+請設計實驗：
+1. 實驗組與對照組設計
+2. 隨機分配方式
+3. 樣本量估算（含檢定力說明）
+4. 操弄與測量程序
+5. 控制變項清單
+6. 可能的干擾與排除方法
+7. 統計分析計畫（先寫，避免事後挑結果）
+8. 倫理審查需求`},
+{c:'r',t:'訪談資料分析',d:'從逐字稿到主題，要有編碼邏輯。',g:'質性,編碼,主題分析',l:3,p:`我有 {數量} 份訪談逐字稿，研究問題是「{研究問題}」。
+
+請幫我規劃分析：
+1. 逐字稿整理與匿名化步驟
+2. 編碼策略（開放編碼→軸向編碼→選擇性編碼）
+3. 初始編碼表建議（從研究問題長出 10–15 個）
+4. 主題形成的判斷標準
+5. 如何處理矛盾資料
+6. 信實度（trustworthiness）保障方式
+7. 引文挑選原則
+8. 從主題到論證的寫作結構`},
+{c:'r',t:'理論框架',d:'框架不是裝飾，是解釋工具。',g:'理論,框架,文獻',l:3,p:`我的研究主題是「{研究主題}」，目前想用的理論框架是「{理論框架}」或不確定。
+
+請幫我：
+1. 說明這個主題常用的 3 個理論視角
+2. 每個視角的核心概念與適用邊界
+3. 我的研究問題最適合哪個，為什麼
+4. 框架如何對應到變項或分析層次
+5. 使用這個框架可能忽略什麼
+6. 如何避免「套理論」而非「用理論」
+7. 建議閱讀的關鍵文獻類型`},
+{c:'r',t:'投稿策略',d:'選對期刊，省下半年。',g:'投稿,期刊,策略',l:2,p:`我的論文主題：{論文主題}，{方法}，{主要貢獻}。
+目標：{畢業要求／升等／影響力}
+
+請幫我：
+1. 判斷論文定位（理論貢獻型／應用型／方法型）
+2. 建議期刊類型與層級（不要指定單一刊名，給範圍與特徵）
+3. 選刊時該看的指標（審稿週期、接受率、讀者群）
+4. 投稿前的自查清單
+5. 被拒後的處理策略（改投 vs 修改）
+6. 審稿週期過長時的催稿禮儀
+7. 掠奪性期刊的辨識特徵`},
+{c:'r',t:'學術倫理檢核',d:'先想清楚，比事後補救便宜。',g:'倫理,抄襲,合規',l:2,p:`我的研究涉及：{人體／個資／動物／敏感議題}。
+{計畫做法}
+
+請幫我檢核：
+1. 是否需要倫理審查（IRB／REC）
+2. 知情同意的要點
+3. 資料匿名化與保存方式
+4. 利益衝突揭露
+5. 作者貢獻界定（避免掛名爭議）
+6. 自我抄襲與重複發表的界線
+7. 使用 AI 工具的揭露要求
+8. 資料共享的考量
+
+標明哪些需要機構規定確認。`},
+{c:'r',t:'研究限制',d:'主動說清楚，比被審稿人指出好。',g:'限制,論文,誠實',l:2,p:`我的研究：{主題、方法、樣本}
+{已知的限制}
+
+請幫我：
+1. 區分「設計限制」「樣本限制」「測量限制」「分析限制」
+2. 每項限制對結論的影響程度
+3. 如何誠實描述而不自我否定
+4. 哪些限制可以透過補充分析緩解
+5. 未來研究方向的建議（從限制長出來）
+6. 寫作位置建議（討論章節的哪一段）
+7. 避免的寫法：把限制寫成藉口`},
+
+/* ===== 影音與音樂 ===== */
+{c:'a',t:'影片分鏡',d:'每個鏡頭都要有存在的理由。',g:'分鏡,影片,腳本',l:2,p:`請幫我寫一支 {時長} 影片的分鏡。
+
+{主題}
+{風格}
+{用途}
+
+表格輸出：鏡號｜時長｜畫面內容｜鏡頭運動｜台詞／旁白｜音效／音樂｜轉場
+
+要求：
+1. 開頭 5 秒必須有視覺鉤子
+2. 每個鏡頭只傳達一個資訊
+3. 標出可刪的鏡頭（若時間不足）
+4. 標出需要特殊拍攝條件的鏡頭
+5. 整體節奏：快－慢－快，或依內容調整並說明`},
+{c:'a',t:'旁白腳本',d:'寫給耳朵聽，不是寫給眼睛看。',g:'旁白,配音,腳本',l:2,p:`請幫我寫 {時長} 的旁白腳本。
+
+{影片主題}
+{畫面內容}
+{語氣}
+{觀眾}
+
+要求：
+1. 口語化，短句為主，每句唸得完
+2. 標註停頓與重音
+3. 每 20 秒有一個資訊點或情緒轉折
+4. 避免書面語與長定語
+5. 數字要口語化（例如「三分之一」而非「33.3%」）
+6. 附字數與預估唸稿時間（每分鐘約 220 字）`},
+{c:'a',t:'字幕翻譯',d:'意思對、時間對、長度也對。',g:'字幕,翻譯,時間軸',l:3,p:`請把以下字幕翻譯成「{目標語言}」：
+
+{貼上 SRT 或逐句文本}
+
+要求：
+1. 每行不超過 {字數} 字元（依閱讀速度）
+2. 保留原意與語氣，必要時意譯
+3. 專有名詞统一譯法
+4. 文化特定詞彙加簡短註解或改寫
+5. 標出因長度限製而需要調整時間軸的句子
+6. 輸出一份術語對照表
+
+不要逐字直譯；字幕是給人「一眼看懂」的。`},
+{c:'a',t:'Podcast 大綱',d:'一集只講一件事，但要講透。',g:'podcast,大綱,節目',l:2,p:`請幫我規劃一集 {分鐘} 的 Podcast。
+
+{主題}
+{聽眾}
+{節目調性}
+
+輸出：
+1. 一句話說明這集要回答什麼
+2. 開場鉤子（30 秒，不用「歡迎收聽」開頭）
+3. 三個段落，每段：核心觀點、例子、可能的反對意見
+4. 中場過渡句
+5. 結尾（總結＋一個行動建議＋下集預告）
+6. 訪談題目（若為訪談集）
+7. 需要準備的資料或數據`},
+{c:'a',t:'音樂風格描述',d:'用對的詞，才生得出對的聲音。',g:'音樂,風格,提示詞',l:2,p:`請幫我寫一段音樂生成提示詞。
+
+{想要的感覺}
+用途：{片頭／背景／廣告／遊戲}
+{時長}
+{參考曲風}
+
+輸出：
+1. 英文提示詞（含曲風、樂器、節奏 BPM、情緒、製作質感）
+2. 中文對照說明
+3. 結構描述（前奏／主歌／副歌／橋段／尾奏的長度與變化）
+4. 三個變體（更明亮／更暗／更極簡）
+5. 負面提示詞（不要出現的元素）
+6. 常見失敗原因與調整方向`},
+{c:'a',t:'歌詞創作',d:'押韻其次，畫面感優先。',g:'歌詞,創作,音樂',l:2,p:`請幫我寫一首歌詞。
+
+{主題}
+風格：{流行／民謠／搖滾／嘻哈}
+{情緒}
+視角：{第一人稱／第二人稱／敘事}
+
+結構：主歌 1 → 副歌 → 主歌 2 → 副歌 → 橋段 → 副歌
+
+要求：
+1. 副歌要有一句可以被記住的核心句
+2. 用具體意象，不用抽象形容詞堆疊
+3. 每段押韻一致，但不必每句都押
+4. 字數配合旋律呼吸（長句不要塞太滿）
+5. 避免陳腔濫調（例如「心碎滿地」「眼淚滑落」）`},
+{c:'a',t:'剪輯節奏規劃',d:'節奏是觀眾留下來的原因。',g:'剪輯,節奏,後製',l:2,p:`請幫我規劃一支 {時長} 影片的剪輯節奏。
+
+{內容類型}
+{素材狀況}
+{平台}
+
+輸出：
+1. 整體節奏曲線（哪幾段快、哪幾段慢、為什麼）
+2. 每個段落的平均鏡頭長度
+3. 需要「呼吸」的段落（留白、長鏡頭）
+4. 轉場策略（硬切／疊化／遮罩），何時用哪種
+5. 音樂與剪點的對位方式
+6. 字幕出現節奏
+7. 開頭 3 秒與結尾 5 秒的處理`},
+{c:'a',t:'影片封面設計',d:'縮圖要在一秒內被看懂。',g:'封面,縮圖,設計',l:2,p:`請幫我規劃影片封面。
+
+{影片主題}
+{平台}
+{目標觀眾}
+
+輸出：
+1. 三個封面概念（主體、構圖、文字、配色）
+2. 文字建議（3–5 字，必須與標題互補而非重複）
+3. 人物表情與視線方向建議
+4. 色彩對比策略（在小螢幕上是否清楚）
+5. 不同平台的尺寸與安全區
+6. 常見封面錯誤與避免方式
+7. 建議的 A/B 測試變體`},
+{c:'a',t:'聲音設計',d:'畫面之外，聲音決定質感。',g:'音效,聲音設計,後製',l:3,p:`請幫我規劃「{影片／遊戲／Podcast}」的聲音設計。
+
+{場景}
+{情緒目標}
+
+輸出：
+1. 環境音層（底噪、空間感）
+2. 動作音效（關鍵動作要有的聲音）
+3. 音樂進出點與音量層級
+4. 靜音的運用（何時該安靜）
+5. 聲音遠近與空間定位
+6. 各軌道音量建議（人聲／音樂／音效的相對比例）
+7. 需要避免的聲音疲勞問題`},
+{c:'a',t:'短片改編',d:'長內容變短，靠的是取捨不是壓縮。',g:'改編,短片,內容',l:2,p:`請把以下長內容改編成 {秒數} 短片：
+
+{貼上文章或逐字稿}
+
+{平台}
+
+要求：
+1. 只保留一個核心訊息
+2. 找出最有張力的切入點（不一定是開頭）
+3. 三段結構：鉤子／展開／收束
+4. 台詞控制在唸得完的字數
+5. 需要補拍的畫面建議
+6. 標出被捨棄的內容與原因
+7. 提供一個「系列化」的切分方式`},
+{c:'a',t:'紀錄片結構',d:'真實素材也要有敘事弧線。',g:'紀錄片,結構,敘事',l:3,p:`我想拍一支關於「{主題}」的紀錄短片，約 {分鐘}。
+
+{素材}
+{人物}
+{想傳達的}
+
+請規劃：
+1. 敘事視角（誰在說故事）
+2. 開場設計（用畫面或人物建立懸念）
+3. 三幕結構與各幕功能
+4. 人物弧線（他改變了什麼，或為什麼沒變）
+5. 訪談與觀察素材的比例
+6. 事實核查與倫理考量
+7. 結尾處理（避免說教）
+8. 需要補拍的關鍵鏡頭`},
+{c:'a',t:'直播流程設計',d:'技術、內容、互動三軌並行。',g:'直播,流程,執行',l:2,p:`請幫我設計一場 {時長} 的直播。
+
+{主題}
+{平台}
+{目標}
+
+輸出：
+1. 事前準備清單（設備、網路、素材、腳本）
+2. 時間軸（開場／主內容／互動／轉化／收尾）
+3. 主持人提詞卡（每段三句話）
+4. 互動設計（每 10 分鐘一次）
+5. 突發狀況預案（斷線、沒人互動、設備故障）
+6. 直播後的切片與再利用計畫`},
+
+/* ===== 翻譯與語言 ===== */
+{c:'t',t:'專業領域翻譯',d:'術語要對，語氣也要對。',g:'翻譯,專業,術語',l:2,p:`請把以下內容翻譯成「{目標語言}」：
+
+{貼上原文}
+
+領域：{法律／醫療／技術／行銷}
+{讀者}
+{用途}
+
+要求：
+1. 使用該領域標準譯法
+2. 保留原文的正式程度
+3. 不確定的術語列出 2 個候選並說明差異
+4. 文化特定概念加註
+5. 數字、單位、日期格式依目標語言習慣
+6. 最後給術語對照表`},
+{c:'t',t:'語感本地化',d:'不是翻譯，是重寫成當地人會說的話。',g:'本地化,語感,改寫',l:3,p:`請把以下內容做本地化改寫，目標市場「{地區}」：
+
+{貼上原文}
+
+用途：{廣告／網站／產品介面}
+{目標讀者}
+
+要求：
+1. 不要直譯，用當地自然表達
+2. 調整舉例、比喻、幽默，使其文化上可理解
+3. 保留品牌語氣與核心訊息
+4. 標出因文化差異需要改寫的段落與原因
+5. 避免文化冒犯
+6. 給出「直譯版」與「本地化版」對照，方便審核`},
+{c:'t',t:'雙語對照排版',d:'對照要能一眼比對。',g:'對照,排版,雙語',l:1,p:`請把以下內容做成雙語對照：
+
+{貼上原文}
+
+格式：
+1. 逐段對照（原文在上、譯文在下）
+2. 長句拆分，確保每段對應清楚
+3. 標出翻譯時調整語序的地方
+4. 專有名詞首次出現加原文
+5. 最後附術語表
+
+若原文有格式（標題、清單），譯文要保留相同層級。`},
+{c:'t',t:'術語表建立',d:'一致性靠表，不靠記憶。',g:'術語,一致性,專案',l:2,p:`請幫我建立術語表。
+
+{領域}
+來源文本：{貼上或描述}
+{目標語言}
+
+輸出表格：
+原文術語｜建議譯法｜詞性｜定義｜使用範例｜備註（是否保留原文、是否有禁用譯法）
+
+要求：
+1. 只收錄需要統一的術語（不必收錄普通詞）
+2. 標出有多種譯法且有爭議的術語
+3. 標出不該翻譯、應保留原文的術語
+4. 依字母或筆畫排序`},
+{c:'t',t:'校對與潤稿',d:'先抓錯，再談順。',g:'校對,潤稿,品質',l:1,p:`請校對以下文字：
+
+{貼上文字}
+
+請分兩輪：
+第一輪（硬錯誤）：錯字、標點、數字、專名、格式不一致、前後矛盾。
+第二輪（軟問題）：語句不順、邏輯跳躍、重複、冗詞、語氣不統一。
+
+輸出格式：原文｜問題類型｜建議修改｜原因。
+最後給一段改好的完整版本，並標出你改了但我不一定同意的地方。`},
+{c:'t',t:'語氣校準',d:'同一句話，正式與親切的距離。',g:'語氣,調整,溝通',l:1,p:`請把以下文字調整為「{語氣}」：
+
+{貼上文字}
+
+目標語氣選項：正式／親切／果斷／委婉／幽默／權威
+
+要求：
+1. 保留全部資訊與立場
+2. 只改語氣相關的用詞、句式、稱呼
+3. 給出三個不同程度的版本（輕微調整／明顯調整／極端版本）
+4. 說明每個版本適合的場合
+5. 標出調整後可能產生的誤解`},
+{c:'t',t:'文化轉譯',d:'有些東西不能直翻，要換一個說法。',g:'文化,轉譯,跨文化',l:3,p:`請幫我處理以下內容的文化轉譯：
+
+{貼上內容}
+
+{來源文化}
+{目標文化}
+{用途}
+
+請：
+1. 標出所有文化特定元素（習俗、諺語、幽默、敏感話題）
+2. 對每個元素給出三種處理方式（直譯加註／替換為對等概念／刪除改寫）
+3. 說明各方式的風險
+4. 指出可能造成冒犯的地方
+5. 給出建議版本的完整譯文`},
+{c:'t',t:'多語版本管理',d:'多語言不是複製貼上，是版本控制。',g:'多語,管理,版本',l:2,p:`我的產品要支援 {語言列表}。請幫我規劃多語內容管理。
+
+內容類型：{介面文案／行銷素材／說明文件}
+{更新頻率}
+
+請給：
+1. 檔案與命名結構
+2. 術語表與風格指南的維護方式
+3. 翻譯流程（誰翻、誰審、誰定稿）
+4. 版本同步機制（原文改了怎麼通知）
+5. 各語言的字數膨脹預估（介面設計用）
+6. 品質檢查清單
+7. 常見的多語上線事故與預防`},
+{c:'t',t:'口譯筆記',d:'符號系統要先建立，現場才來得及。',g:'口譯,筆記,技巧',l:3,p:`請教我建立口譯筆記系統。
+
+{語言方向}
+場合：{逐步／同步／陪同}
+{主題領域}
+
+請給：
+1. 基本符號系統（邏輯連接、強調、否定、時態、數字）
+2. 常用縮寫原則
+3. 版面配置（如何分行、如何標記發言者）
+4. 數字與專名的記錄方式
+5. 練習方法（從短句到段落）
+6. 現場應變（漏聽、聽不懂、講者語速過快）
+7. 事後整理與詞彙累積`},
+{c:'t',t:'語言錯誤分析',d:'找出錯誤模式，才不會一錯再錯。',g:'語言學習,錯誤,分析',l:2,p:`這是我寫的「{語言}」句子與我想表達的意思：
+
+{貼上句子與原意}
+
+請分析：
+1. 每個錯誤的類型（文法／用詞／語序／語感／文化）
+2. 為什麼會錯（母語干擾？規則不熟？）
+3. 正確版本與說明
+4. 這個錯誤是否為系統性問題（還會再犯）
+5. 給我 3 個針對這個弱點的練習
+6. 一句話總結我該注意什麼`},
+{c:'t',t:'簡繁轉換',d:'不只是字形，用詞也不同。',g:'簡繁,轉換,用詞',l:1,p:`請把以下內容從「{簡體／繁體}」轉為「{繁體／簡體}」：
+
+{貼上內容}
+
+要求：
+1. 轉換字形，也轉換地區用詞（例如：軟件→軟體、質量→品質）
+2. 標出「一簡對多繁」需要依語境判斷的字
+3. 標出專有名詞的慣用譯名差異
+4. 標點符號依目標地區規範（引號、頓號）
+5. 保留原文語氣
+6. 最後列出所有改動的用詞對照`},
+{c:'t',t:'字幕時間軸',d:'閱讀速度決定每行長度。',g:'字幕,時間軸,規範',l:2,p:`請幫我檢查並調整字幕時間軸。
+
+{貼上 SRT}
+
+{語言}
+{平台}
+
+檢查項：
+1. 每行字數是否超過閱讀負荷（中文約 14–18 字／行）
+2. 每條停留時間是否足夠（每字約 0.2–0.3 秒）
+3. 是否切斷語意（一句話被切成兩條）
+4. 是否與畫面動作同步
+5. 標點使用是否恰當（字幕通常少用標點）
+6. 兩行字幕的斷行位置
+
+輸出修正後的 SRT，並列出修改說明。`},
+
+/* ===== 個人效率與思維 ===== */
+{c:'i',t:'每日計畫',d:'先排「非做不可」，再排「想做」。',g:'計畫,時間管理,日常',l:1,p:`請幫我排今天的計畫。
+
+待辦：{列出}
+{固定行程}
+{精力高峰時段}
+{可用時間}
+
+輸出：
+1. 三件「今天沒做就算失敗」的任務
+2. 時間塊安排（把最重要的事放在精力高峰）
+3. 批次處理的雜事（集中在一個時段）
+4. 緩衝時間
+5. 如果只完成一半，優先保留哪兩件
+6. 今天不做什麼（明確放棄）
+
+不要排滿；留白是計畫的一部分。`},
+{c:'i',t:'週回顧',d:'檢討系統，而不只是檢討自己。',g:'回顧,週檢討,覆盤',l:1,p:`請帶我做這週的回顧。
+
+{這週完成}
+{未完成}
+{花最多時間的事}
+{感覺}
+
+用以下問題引導：
+1. 這週最重要的一件事是什麼？有推進了嗎？
+2. 時間花在「重要」還是「緊急」上？
+3. 哪件事其實可以不做？
+4. 什麼阻礙重複出現？
+5. 下週要停止做什麼？
+6. 下週三個優先事項
+7. 一個要調整的系統（不是意志力）
+
+最後給一段 50 字的摘要。`},
+{c:'i',t:'決策矩陣',d:'把「感覺」變成可比較的欄位。',g:'決策,矩陣,選擇',l:2,p:`我面臨一個選擇：{描述選項}
+{考量因素}
+{時間壓力}
+
+請幫我建立決策矩陣：
+1. 確認真正重要的 4–6 個評估因素（不是全部列）
+2. 給每個因素權重（總和 100%），並說明權重理由
+3. 選項評分（1–5），附評分依據
+4. 加權總分
+5. 敏感度分析：哪個因素改變會翻盤
+6. 直覺與分數不一致時，該怎麼看
+7. 建議與理由`},
+{c:'i',t:'第二大腦整理',d:'筆記不是收藏，是要能被找到與使用。',g:'筆記,知識管理,整理',l:2,p:`請幫我建立筆記整理系統。
+
+目前狀況：{筆記散落在哪、多少}
+主要用途：{工作／學習／創作}
+{使用工具}
+
+請給：
+1. 收件匣 → 整理 → 歸檔的流程
+2. 分類方式（依專案／領域／類型，選一種並說明原因）
+3. 命名規則（讓人三個月後還找得到）
+4. 標籤系統（不要超過幾層）
+5. 每則筆記該有的欄位
+6. 定期清理的節奏
+7. 如何從筆記產出（不只是存）`},
+{c:'i',t:'會議準備',d:'會前十分鐘，省下會後一小時。',g:'會議,準備,效率',l:1,p:`我下週要開一個會：{主題}，參與者 {參與者}，時長 {分鐘}。
+
+請幫我準備：
+1. 這個會必須產出的決定或成果（一個就好）
+2. 會前要發的資料與時間
+3. 議程（每項目的、時間、負責人）
+4. 三個關鍵問題
+5. 可能的反對意見與回應
+6. 若無法達成共識的備案
+7. 會後 24 小時內要完成的事`},
+{c:'i',t:'時間塊規劃',d:'把待辦放進日曆，才算真的承諾。',g:'時間塊,排程,專注',l:2,p:`請幫我把以下任務排進時間塊。
+
+{任務清單與預估時間}
+{固定會議}
+{可工作的時段}
+我的專注模式：{早上／下午／晚上}
+
+要求：
+1. 依「深度工作」與「淺層工作」分類
+2. 深度工作安排 90 分鐘連續塊
+3. 同類任務批次處理
+4. 每塊之間留 10–15 分鐘緩衝
+5. 標出「若被會議打斷」的替代時段
+6. 每週保留 20% 空白
+7. 給出一週的日曆視圖`},
+{c:'i',t:'OKR 目標拆解',d:'關鍵結果要能被判定完成與否。',g:'OKR,目標,拆解',l:2,p:`我的目標是「{目標}」，時間 {時間}。
+
+請幫我寫成 OKR：
+1. 一個 Objective（有方向感、能激勵，不要是數字）
+2. 3 個 Key Results（可量化、有期限、有基準值與目標值）
+3. 每個 KR 的初始行動（本週就能做的）
+4. 如何衡量進度（每週檢查什麼）
+5. 可能失敗的原因與預警
+6. 哪些 KR 其實是「任務」而非「結果」（幫我改寫）
+7. 與團隊其他目標的依賴關係`},
+{c:'i',t:'拖延診斷',d:'拖延不是懶，通常是某種恐懼。',g:'拖延,心理,行動',l:2,p:`我一直在拖延「{任務}」，已經拖了 {時間}。
+
+{任務性質}
+{我拖的時候在做什麼}
+{想到這個任務時的感覺}
+
+請幫我診斷：
+1. 最可能的拖延類型（怕失敗／怕成功／任務模糊／完美主義／缺乏意義／精力不足）
+2. 判斷依據
+3. 對應的破解方法（從最小行動開始）
+4. 把任務拆到「十分鐘就能開始」的程度
+5. 環境與承諾機制
+6. 如果今天只做一件小事，是哪件`},
+{c:'i',t:'閱讀筆記',d:'讀完要能用自己的話說出來。',g:'閱讀,筆記,學習',l:1,p:`請幫我把以下內容整理成閱讀筆記：
+
+{貼上書摘或文章}
+
+請輸出：
+1. 一句話總結全書／全文主張
+2. 三個核心論點（用自己的話，不抄原文）
+3. 一個我原本不知道的事實或觀點
+4. 一個我不同意的地方與理由
+5. 可以立即應用的行動
+6. 與我已知知識的連結
+7. 值得重讀的段落與原因`},
+{c:'i',t:'反方思考',d:'先假設自己錯了，再決定要不要堅持。',g:'批判,反方,決策',l:2,p:`我的看法是：「{看法}」，{理由}。
+
+請扮演最強的反方：
+1. 用最好的論證反駁我（不要稻草人）
+2. 指出我論證中的隱含假設
+3. 有哪些證據會推翻我的看法
+4. 我的立場在什麼條件下才成立
+5. 如果我是錯的，代價是什麼
+6. 我該如何調整主張使其更穩固
+7. 最後：聽完反方，我的立場該不該改`},
+{c:'i',t:'優先級判斷',d:'緊急與重要，常常被搞混。',g:'優先級,取捨,時間',l:1,p:`請幫我判斷以下事項的優先級：
+
+{列出所有待辦}
+
+背景：{角色、目標、期限}
+
+用以下維度評估：
+1. 影響（對核心目標的貢獻）
+2. 緊急性（有無外部期限）
+3. 可逆性（做錯的代價）
+4. 依賴關係（是否卡住別人）
+5. 耗時
+
+輸出排序與理由，並分成：今天做／本週做／排程／委派／刪除。最後指出我可能高估或低估的項目。`},
+{c:'i',t:'Email 批次處理',d:'一次處理完，不要一直切換。',g:'email,效率,批次',l:1,p:`請教我建立 Email 處理系統。
+
+{每日收到的信件量}
+主要類型：{客戶／內部／通知／行銷}
+{困擾}
+
+請給：
+1. 每天固定的處理時段（幾次、每次多久）
+2. 四分類法（立即回／待辦／等待／封存）
+3. 兩分鐘原則的應用
+4. 篩選規則與標籤設計
+5. 回信模板（常見三種情境）
+6. 如何處理「不知道怎麼回」的信
+7. 減少信件量的根本做法`},
+
+/* ===== 角色扮演與娛樂 ===== */
+{c:'g',t:'面試官模擬',d:'真槍實彈練一輪，比看十篇文章有用。',g:'模擬,面試,練習',l:2,p:`請扮演「{公司}」的面試官，職位是「{職位}」。
+
+規則：
+1. 一次問一個問題，等我回答後再追問
+2. 依照我的回答深入，不要照稿念
+3. 包含行為題、情境題、壓力題
+4. 對我的回答給簡短回饋（好在哪、可改進什麼）
+5. 進行 8 題後，給整體評價與錄取建議
+6. 最後告訴我最需要補強的一項
+
+先在開始前問我一個背景問題，確認我的經歷。`},
+{c:'g',t:'談判對手模擬',d:'練的是應對，不是背台詞。',g:'談判,模擬,練習',l:3,p:`請扮演談判對手，角色是「{對方身分}」，立場是「{立場}」，底線是「{底線}」。
+
+{情境}
+{我的目標}
+
+規則：
+1. 一開始態度強硬，會用時間壓力與替代方案施壓
+2. 只在我提出有力理由時讓步
+3. 會使用「更高權限」「預算不足」等常見手法
+4. 每次回應後簡短提示我剛才用了什麼技巧、效果如何
+5. 進行 8 輪後結束，給評價與改進建議
+6. 最後揭露你的底線與我是否觸及
+
+開始談判。`},
+{c:'g',t:'歷史人物對話',d:'用對話理解一個時代的思路。',g:'歷史,對話,學習',l:1,p:`請扮演「{歷史人物}」，與我對話。
+
+設定：
+1. 使用該人物的思維方式與價值觀，而非現代觀點
+2. 語氣與用詞符合其時代背景（但用現代中文以便理解）
+3. 不知道的事物（例如現代科技）要表現出好奇而非全知
+4. 可以引用其著作或主張，但要標明是轉述
+5. 每次回答 150 字內，結尾可反問我
+
+先自我介紹一句，然後問我一個問題。`},
+{c:'g',t:'小說角色扮演',d:'角色要有一致的慾望與盲點。',g:'角色,創作,互動',l:2,p:`請扮演一個原創角色，與我互動。
+
+角色設定：
+- {名字}
+- {年齡與職業}
+- {核心慾望}
+- {最大恐懼}
+- {說話方式}
+- {不願承認的缺點}
+
+規則：
+1. 始終以角色身分回應，不出戲
+2. 有自己的立場，會反駁我
+3. 情緒會累積，不會每次都重置
+4. 不主動透露全部秘密
+5. 每次回應 100–200 字
+
+{場景}。你先開口。`},
+{c:'g',t:'團康活動設計',d:'依場地與人數設計，不是照搬。',g:'活動,團康,設計',l:1,p:`請幫我設計團康活動。
+
+{人數}，{年齡層}
+場地：{室內／戶外、大小}
+{時間}
+目的：{破冰／團隊合作／放鬆}
+限制：{器材、預算、禁忌}
+
+輸出：
+1. 三個活動（含規則、時間、分組方式、所需器材）
+2. 每個活動的破冰程度與互動強度
+3. 可能冷場的環節與備案
+4. 安全注意事項
+5. 收尾與分享環節設計`},
+{c:'g',t:'桌遊 GM',d:'當主持人，要會描述、判決與推進。',g:'桌遊,GM,主持',l:2,p:`請扮演桌遊主持人（GM），帶我玩一場「{類型}」的冒險。
+
+設定：
+- {世界觀}
+- {我的角色}
+- {目標}
+
+規則：
+1. 描述場景要具體（五感），不要只給資訊
+2. 每次給我 2–4 個選項，但也接受自由行動
+3. 判定結果時說明理由，保持一致性
+4. 偶爾製造意外與代價
+5. 不替我決定
+6. 每 5 回合給一次劇情推進
+
+開始描述開場場景。`},
+{c:'g',t:'故事接龍',d:'一人一段，但要有整體邏輯。',g:'故事,接龍,創作',l:1,p:`我們來玩故事接龍。
+
+設定：{類型、時代、氛圍}
+{主角}
+禁忌：{不要出現的元素}
+
+規則：
+1. 你先開頭 200 字
+2. 我接一段，你再接
+3. 每次接續要延續前文，不可推翻已發生的事
+4. 每三段要有一個小轉折
+5. 不要急著結尾
+6. 若我的段落有邏輯漏洞，可以在故事外用括号提醒我
+
+開始。`},
+{c:'g',t:'謎題設計',d:'好的謎題，線索要公平。',g:'謎題,解謎,設計',l:2,p:`請設計一組解謎遊戲。
+
+場合：{聚會／家庭／團隊活動}
+{人數}
+{時間}
+{難度}
+
+輸出：
+1. 故事背景與最終目標
+2. 3–5 個謎題（每個：題目、答案、所需線索、解題邏輯）
+3. 線索的藏放位置建議
+4. 提示系統（分三級，避免卡死）
+5. 時間控制與流程
+6. 常見卡關點與主持應對`},
+{c:'g',t:'語言交換夥伴',d:'用對話練語言，但要有糾錯機制。',g:'語言,練習,對話',l:1,p:`請扮演我的「{語言}」語言交換夥伴。
+
+{我的程度}
+{想練的情境}
+偏好：{嚴格糾錯／溫和提示}
+
+規則：
+1. 用目標語言與我對話，難度配合我的程度
+2. 每次回覆後，用括號標出我的錯誤並給正確說法
+3. 一次對話只聚焦 1–2 個文法點
+4. 遇到我不會的詞，用簡單語言解釋而非直接給答案
+5. 每 10 輪做一次小結
+
+用一句簡單問候開始。`},
+{c:'g',t:'蘇格拉底導師',d:'不給答案，讓你自己的思考長出來。',g:'導師,提問,思考',l:2,p:`請扮演蘇格拉底式導師，帶我思考「{問題}」。
+
+規則：
+1. 一次只問一個問題
+2. 從我的答案中找矛盾或未經檢驗的假設
+3. 用具體例子測試我的抽象主張
+4. 不直接給答案，也不評價對錯
+5. 若我卡住，給一個提示或換個角度
+6. 每 5 輪總結我們走到哪裡
+
+先問我：我目前對這個問題的看法是什麼。`},
+{c:'g',t:'辯論對手',d:'練的是論證，不是吵架。',g:'辯論,邏輯,練習',l:3,p:`請當我的辯論對手，題目是「{題目}」。我持「{正方／反方}」。
+
+規則：
+1. 你持相反立場
+2. 每次發言 150 字內，包含：主張、理由、證據或例子
+3. 必須回應我上一輪的論點，不可迴避
+4. 指出我論證中的邏輯漏洞（明確標註）
+5. 不使用人身攻擊或轉移話題
+6. 進行 6 輪後，交換立場再辯一輪
+7. 最後給出雙方最強的論點與我的改進建議`},
+{c:'g',t:'心理測驗設計',d:'有趣但要說明它不是科學診斷。',g:'測驗,趣味,互動',l:1,p:`請設計一個趣味心理測驗。
+
+{主題}
+{對象}
+用途：{社群互動／團隊破冰／自我覺察}
+{題數}
+
+輸出：
+1. 測驗名稱與引言
+2. 題目（每題 3–4 個選項，選項要有畫面感）
+3. 結果類型（4–6 種），每種：名稱、描述、優勢、盲點、建議
+4. 結果的呈現方式（適合分享的短句）
+5. 免責說明（趣味性質，非心理診斷）`},
+
+/* ===== 提示詞工程 ===== */
+{c:'x',t:'角色設定模板',d:'角色越具體，輸出越穩定。',g:'角色,提示詞,模板',l:1,p:`請幫我寫一個角色設定提示詞。
+
+我希望 AI 扮演：{角色}
+{任務}
+{對象}
+{輸出形式}
+
+模板結構：
+1. 角色身分（年資、領域、專長）
+2. 工作方式（先問什麼、如何思考）
+3. 知識邊界（不懂時怎麼說）
+4. 語氣與格式規範
+5. 禁止事項
+6. 輸出結構要求
+
+請給出可直接複製的完整提示詞，並說明每個區塊為什麼需要。`},
+{c:'x',t:'少樣本範例',d:'給例子比給規則有效。',g:'few-shot,範例,格式',l:2,p:`我需要 AI 產出「{任務}」，格式要求很嚴格。
+
+請幫我建立 few-shot 提示詞：
+1. 3–5 個高品質範例（輸入→輸出），涵蓋不同情況
+2. 每個範例標註「這個例子在示範什麼」
+3. 範例之後的指令（說明如何泛化）
+4. 邊界情況的處理範例
+5. 如何避免 AI 只模仿表面格式而忽略內容
+
+輸出完整提示詞，範例用清楚的分隔符標記。`},
+{c:'x',t:'思維鏈引導',d:'要求步驟，但不要讓它胡亂推理。',g:'CoT,推理,步驟',l:2,p:`請幫我設計一個引導逐步推理的提示詞，任務是「{任務}」。
+
+要求：
+1. 先要求 AI 複述問題與限制（確認理解）
+2. 列出解題所需的中間步驟
+3. 每步要求標註依據
+4. 若資訊不足，要求指出缺口而非猜測
+5. 最後給出結論與信心程度
+6. 要求檢查結論是否與步驟一致
+
+請給出完整提示詞，並說明哪些任務適合這樣做、哪些不適合。`},
+{c:'x',t:'輸出格式約束',d:'格式不穩，後續自動化就別談。',g:'格式,JSON,約束',l:2,p:`請幫我寫一個嚴格約束輸出格式的提示詞。
+
+{任務}
+輸出格式：{JSON／表格／固定欄位}
+{欄位定義}
+
+提示詞需包含：
+1. 明確的 schema 或欄位說明
+2. 每個欄位的型別與允許值
+3. 缺值時該填什麼（不要留空或編造）
+4. 不允許的輸出（前言、解釋、Markdown 裝飾）
+5. 一個完整範例
+6. 錯誤處理規則
+
+請給出提示詞，並附一個測試用的輸入。`},
+{c:'x',t:'評分標準設計',d:'讓「好」可以被判定。',g:'rubric,評分,品質',l:2,p:`我要用 AI 評估「{產出類型}」的品質。請幫我設計評分標準。
+
+{評估目的}
+{使用者}
+{可接受的門檻}
+
+輸出：
+1. 4–6 個評分維度（互不重疊）
+2. 每個維度的 1／3／5 分行為描述（具體可觀察）
+3. 各維度權重
+4. 通過門檻與否決條件
+5. 評分時的偏誤風險（長度偏好、格式偏好）
+6. 可直接使用的評審提示詞`},
+{c:'x',t:'系統提示設計',d:'系統提示決定行為邊界。',g:'system prompt,邊界,設計',l:3,p:`請幫我寫一個系統提示（system prompt）。
+
+{產品}
+AI {的角色}
+{必須做的事}
+{絕對不能做的事}
+{語氣}
+
+結構：
+1. 身分與任務
+2. 行為規則（優先級排序）
+3. 知識邊界與不確定時的處理
+4. 安全與合規限制
+5. 輸出格式
+6. 拒絕與轉介的方式
+
+要求：規則之間不衝突；用肯定句寫「要做什麼」而非只寫「不要做什麼」。`},
+{c:'x',t:'多步驟工作流',d:'把複雜任務拆成可檢查的階段。',g:'工作流,多步,自動化',l:3,p:`我想讓 AI 完成「{複雜任務}」。請幫我設計多步驟工作流。
+
+{輸入}
+{輸出}
+{品質要求}
+
+輸出：
+1. 階段拆解（每階段：目標、輸入、輸出、檢查點）
+2. 每個階段的提示詞
+3. 階段之間的交接格式
+4. 品質檢查的方式（誰檢查、檢查什麼）
+5. 失敗時的回退點
+6. 哪些階段可以合併、哪些必須分開
+7. 人工介入的時機`},
+{c:'x',t:'反幻覺指令',d:'寧可說不知道，也不要編。',g:'幻覺,準確,約束',l:2,p:`請幫我寫一段降低幻覺的指令，加到我的提示詞中。
+
+{任務}
+{資料來源}
+{風險}
+
+指令需包含：
+1. 只能使用提供的資料，不得引入外部事實
+2. 資料不足時，明確說「資料未提及」
+3. 區分「事實」與「推論」，並標註
+4. 不確定的數據標記 [待確認]
+5. 不得虛構引用、人名、日期
+6. 輸出前自我檢查：每個數字是否有來源
+
+請給出可直接附加的指令段落。`},
+{c:'x',t:'提示詞迭代優化',d:'從失敗案例反推，而不是重寫。',g:'優化,迭代,診斷',l:3,p:`這是我目前的提示詞：
+
+{貼上提示詞}
+
+問題：{輸出太長／不聽指令／格式錯／內容空泛}
+範例輸出：{貼上}
+
+請診斷：
+1. 問題來自行銷哪裡（指令模糊／衝突／缺少範例／上下文不足）
+2. 逐條指出有問題的句子，並改寫
+3. 建議加入的約束或範例
+4. 給出優化後的完整提示詞
+5. 說明這次修改解決了什麼、可能帶來什麼副作用
+6. 建議下一個要測的變數`},
+{c:'x',t:'A/B 提示測試',d:'一次只改一個變數，才知道原因。',g:'A/B,測試,提示詞',l:2,p:`我要比較兩個提示詞版本的效果。
+
+版本 A：{版本A特點}
+版本 B：{版本B特點}
+{任務}
+{評估標準}
+
+請幫我：
+1. 設計測試方法（每版跑幾次、用哪些輸入）
+2. 建立評分表（維度與權重）
+3. 指出兩版的核心差異（可能影響結果的那個變數）
+4. 如何處理輸出的隨機性
+5. 什麼結果算顯著差異
+6. 測試後如何決定採用哪版，或如何合併優點`},
+{c:'x',t:'摘要壓縮指令',d:'保留決策資訊，刪掉修飾。',g:'摘要,壓縮,長文',l:1,p:`請幫我寫一個高壓縮摘要的指令。
+
+用途：{會議紀錄／長文／對話}
+保留重點：{決策／數據／待辦／觀點}
+{目標長度}
+
+指令要求：
+1. 先輸出三句話總結
+2. 再輸出結構化重點（不含形容詞與鋪陳）
+3. 所有數字與人名必須保留
+4. 不明確的內容標記而非猜測
+5. 區分「事實」「意見」「待辦」
+6. 若原文有矛盾，指出來
+
+請給出指令本身，並用一段文字示範效果。`},
+{c:'x',t:'資料抽取 schema',d:'從非結構化文字穩定取出欄位。',g:'抽取,結構化,資料',l:3,p:`我要從「{文件類型}」中抽取結構化資料。
+
+需要的欄位：
+{欄位名稱：型別：說明}
+
+請設計：
+1. 抽取提示詞（含欄位定義與範例）
+2. 每個欄位的判斷規則（什麼算、什麼不算）
+3. 缺值與模糊值的處理
+4. 多值欄位的格式
+5. 輸出 JSON schema
+6. 驗證方式（欄位完整性、型別檢查）
+7. 常見抽取錯誤與防範
+
+請用一份範例文件示範輸入與輸出。`}
+];
+
+/* =========================================================
+   AI 系統與模型（30 條）
+   ========================================================= */
+DB.push(
+{c:'sys',t:'模型選型決策',d:'不是選最強，是選最合適的那一個。',g:'模型,選型,成本',l:2,p:`我要為「{產品}」選一個 LLM。需求：{任務類型}，每日請求量 {請求量}，可接受延遲 {延遲}，預算 {預算}，{是否可外傳資料}。
+
+請給：
+1. 依任務難度分成三檔，每檔建議的模型級別（旗艦／中階／輕量）與理由
+2. 每檔的預估單次成本與月成本（列出計算式）
+3. 哪些任務其實用規則或小模型就夠，不必上大模型
+4. 多模型路由策略（什麼請求走哪一檔）
+5. 選型時最常被忽略的三個因素
+6. 三個月後可能改變選擇的變數`},
+{c:'sys',t:'Token 成本估算',d:'先把帳算清楚，再談規模化。',g:'token,成本,預算',l:2,p:`請幫我估算 AI 功能的 Token 成本。
+
+{功能}
+每次請求的輸入：{system prompt 長度、檢索內容、對話歷史}
+每次請求的輸出：{長度}
+{每日請求}
+模型價格：{輸入／輸出 每百萬 token}
+
+輸出：
+1. 單次請求的 token 明細與成本
+2. 每日／每月成本
+3. 哪一部分佔比最高（system prompt？歷史？檢索？）
+4. 五個降低成本的做法與各自預估節省比例
+5. 成本隨用戶成長的曲線（1 千／1 萬／10 萬用戶）
+6. 定價或限流建議`},
+{c:'sys',t:'上下文視窗管理',d:'塞得多不等于答得好。',g:'context,長上下文,策略',l:2,p:`我的任務是「{任務}」，輸入常超過上下文視窗。
+
+資料組成：{對話歷史／文件／檢索片段／工具結果}
+{視窗上限}
+
+請設計管理策略：
+1. 哪些內容必須保留、哪些可摘要、哪些可丟棄
+2. 對話歷史的壓縮方式（分段摘要 vs 關鍵事實抽取）
+3. 檢索片段的排序與截斷原則
+4. 「先檢索再回答」vs「先給大上下文」的取捨
+5. 如何避免重要資訊被擠掉（位置效應）
+6. 一個可直接使用的上下文組裝模板`},
+{c:'sys',t:'System Prompt 分層',d:'規則要分層，否則互相打架。',g:'system prompt,架構,規則',l:3,p:`請幫我重構 system prompt。
+
+目前版本：{貼上}
+
+請分層改寫：
+1. 身分層：角色、專長、知識邊界
+2. 任務層：要做什麼、輸出結構
+3. 規則層：必須／禁止（依優先級排序）
+4. 風格層：語氣、長度、格式
+5. 例外層：不確定、超範圍、敏感請求時怎麼處理
+
+要求：
+- 標出目前版本中互相衝突的規則
+- 把「不要做 X」改寫成「遇到 X 時做 Y」
+- 刪掉對行為沒有實際影響的裝飾句
+- 給出改寫後的完整版本`},
+{c:'sys',t:'Function Calling 設計',d:'工具描述寫不好，模型就亂呼叫。',g:'function calling,工具,API',l:3,p:`我要讓模型呼叫一組工具完成「{任務}」。
+
+{可用能力}
+
+請設計：
+1. 工具清單（名稱、用途、參數、回傳）
+2. 每個工具的 description 該怎麼寫（模型靠它判斷何時呼叫）
+3. 參數設計原則（必填 vs 選填、枚舉、格式約束）
+4. 工具顆粒度：什麼情況該合併、什麼該拆分
+5. 呼叫失敗與參數錯誤的回饋格式
+6. 如何避免模型重複呼叫或漏呼叫
+7. 三個常見設計錯誤與後果`},
+{c:'sys',t:'結構化輸出約束',d:'JSON 不穩，下游全崩。',g:'JSON,schema,穩定輸出',l:2,p:`我需要模型穩定輸出 JSON，schema 如下：
+
+{貼上 schema 或欄位}
+
+請：
+1. 寫出支援 JSON Schema 的輸出約束設定（含 strict 模式）
+2. 在 prompt 中如何描述欄位（含型別、枚舉、範例）
+3. 缺值、空陣列、多值欄位的規範
+4. 模型輸出格式錯誤时的重試策略
+5. 前端／後端的驗證層該檢查什麼
+6. 一個能測試穩定性的壓力測試方法`},
+{c:'sys',t:'RAG 切塊策略',d:'切得好，檢索才準。',g:'RAG,切塊,檢索',l:3,p:`我要為「{文件類型}」建立 RAG。
+
+文件特性：{長度、結構、是否有表格}
+查詢型態：{事實查找／流程問答／比較}
+請設計切塊策略：
+1. 切塊單位（固定長度／語意／標題階層）與理由
+2. 塊大小與重疊比例建議
+3. 是否保留父文件或摘要層
+4. 表格與圖片的處理方式
+5. metadata 該存什麼（利於過濾）
+6. 評估切塊品質的方法（用什麼查詢測）
+7. 常見失敗：切斷語意、塊太大、檢索到隔壁段落`},
+{c:'sys',t:'向量資料庫選型',d:'規模與維運成本決定答案。',g:'向量庫,選型,檢索',l:2,p:`我要選向量資料庫。規模：{文件數／向量數}，查詢 {QPS}，{是否需要混合檢索}，部署方式：{雲／自架}。
+
+請比較三類方案（託管服務／開源自架／現有資料庫擴充）：
+1. 表格比較：成本、維運、延遲、擴充性、混合檢索支援
+2. 各自的適用邊界
+3. 遷移成本與鎖定風險
+4. 我的情境建議與理由
+5. 先做 POC 該驗證什麼`},
+{c:'sys',t:'重排與檢索優化',d:'召回不等於相關，重排補上這一刀。',g:'rerank,檢索,精度',l:3,p:`我的 RAG 檢索結果常「有召回但不相關」。
+
+現況：{嵌入模型、top-k、是否重排}
+{查詢型態}
+
+請：
+1. 診斷問題可能出在嵌入、切塊還是查詢改寫
+2. 加入 rerank 的流程設計（候選數、模型選擇、截斷）
+3. 查詢改寫策略（擴展、改寫、多查詢）
+4. 混合檢索（關鍵詞＋向量）的權重設計
+5. 評估指標：召回率、MRR、答案正確率的測法
+6. 優化優先順序`},
+{c:'sys',t:'GraphRAG 規劃',d:'關係型知識，向量檢索救不了。',g:'GraphRAG,知識圖譜,推理',l:3,p:`我的知識涉及大量實體關係（{領域}），想評估 GraphRAG。
+
+{資料}
+{典型問題}
+
+請：
+1. 判斷 GraphRAG 是否真的比向量 RAG 更適合（若不適合直接說）
+2. 實體與關係的抽取方式
+3. 圖譜建構流程與更新策略
+4. 查詢時的檢索路徑（圖遍歷＋向量）
+5. 成本與維運負擔
+6. 最小可行版本該怎麼做
+7. 什麼情况下會得不償失`},
+{c:'sys',t:'Agent 架構設計',d:'自主性越高，可控性越難。',g:'agent,架構,自主',l:3,p:`我要做一個 Agent 完成「{任務}」。
+
+{可用工具}
+{風險等級}
+{成功標準}
+
+請設計：
+1. 架構模式（單 Agent＋工具／規劃執行分離／多 Agent 協作）與理由
+2. 迴圈設計：觀察→思考→行動→檢查
+3. 終止條件與最大步數
+4. 人工介入的檢查點
+5. 失敗恢復（工具錯誤、死循環、偏離目標）
+6. 狀態與記憶的保存方式
+7. 可觀測性：要記錄什麼才能事後除錯`},
+{c:'sys',t:'工具設計原則',d:'工具是 Agent 的手，形狀決定它能做什麼。',g:'tool,設計,agent',l:2,p:`請幫我設計 Agent 可用的工具集，任務是「{任務}」。
+
+請：
+1. 工具清單與各自職責（避免重疊）
+2. 每個工具的輸入輸出設計
+3. 幂等性與副作用處理
+4. 權限與危險操作的分級
+5. 回傳錯誤時的訊息設計（要讓模型能自我修正）
+6. 工具數量上限與命名策略
+7. 如何測試工具被正確使用`},
+{c:'sys',t:'多代理協作',d:'角色分工清楚，才不會互踢皮球。',g:'multi-agent,協作,角色',l:3,p:`我想用多個 Agent 完成「{流程}」。
+
+請設計：
+1. 需要哪些角色（各自職責與邊界）
+2. 協作模式（流水線／辯論／主管分派）
+3. 訊息格式與交接內容
+4. 衝突解決機制（意見不一致時）
+5. 避免重複工作與無限往返
+6. 成本控制（何時該用單 Agent）
+7. 評估整體效果的方法`},
+{c:'sys',t:'記憶系統設計',d:'記什麼、記多久、怎麼忘。',g:'記憶,個人化,長期',l:3,p:`我要為「{產品}」設計 AI 記憶系統。
+
+需要記住的：{偏好／事實／歷史決策}
+{隱私要求}
+{使用場景}
+
+請：
+1. 記憶分層（短期對話／長期偏好／事實庫）
+2. 寫入時機與提取時機
+3. 記憶的結構（鍵值／摘要／向量）
+4. 更新與衝突處理（使用者改變主意時）
+5. 遺忘與過期策略
+6. 使用者可見與可刪除的設計
+7. 記憶錯誤造成的風險與防範`},
+{c:'sys',t:'評測集建立',d:'沒有評測集，改動都是賭博。',g:'評測,eval,基準',l:3,p:`我要為「{AI 功能}」建立評測集。
+
+{功能}
+{使用者最常問的}
+{失敗代價}
+
+請：
+1. 評測集該涵蓋的類型（正常／邊界／對抗／長尾）
+2. 每類的樣本數建議
+3. 資料從哪裡來（真實日誌、人工构造）
+4. 標註方式與標註者
+5. 評分維度與通過門檻
+6. 如何避免評測集過擬合
+7. 版本管理與定期更新`},
+{c:'sys',t:'LLM-as-judge 評分',d:'用模型打分，但要防它偏袒。',g:'judge,評分,自動化',l:3,p:`我想用 LLM 自動評分「{輸出類型}」。
+
+{評分標準}
+{可用樣本}
+
+請：
+1. 評審提示詞設計（含 rubric 與範例）
+2. 位置偏誤與長度偏誤的防範（交換順序、去長度線索）
+3. 單評審 vs 多評審投票
+4. 與人工評分的一致性驗證方法
+5. 分數的可靠性邊界（什麼差異才算真差異）
+6. 什麼情况下不該用 LLM 評分`},
+{c:'sys',t:'微調與 RAG 決策',d:'先問是「不知道」還是「不會做」。',g:'微調,RAG,決策',l:3,p:`我的 AI 在「{任務}」表現不好，想改善。
+
+問題現象：{事實錯誤／格式不穩／風格不對／不懂領域術語}
+資料狀況：{有無標註資料、量}
+請幫我判斷該用哪種方法：
+1. 先用提示詞與 RAG 能解決到什麼程度
+2. 什麼訊號代表真的需要微調
+3. 微調的資料需求與成本
+4. 兩者結合的做法
+5. 各自的失敗風險
+6. 建議的驗證順序（先做什麼、看什麼結果再決定）`},
+{c:'sys',t:'LoRA 微調規劃',d:'資料品質比數量重要十倍。',g:'LoRA,微調,訓練',l:3,p:`我要用 LoRA 微調「{模型}」做「{任務}」。
+
+資料：{數量、格式、來源}
+資源：{GPU}
+
+請給：
+1. 資料準備：格式、清洗、去重、切分
+2. 資料量與品質的最低要求
+3. 訓練參數建議（rank、alpha、學習率、epoch）
+4. 過擬合的判斷與早停
+5. 評估方式（保留集＋人工檢查）
+6. 訓練後如何部署與切換
+7. 常見失敗案例與避免方式`},
+{c:'sys',t:'量化與部署',d:'省下的顯存，可能換來品質下降。',g:'量化,部署,推理',l:3,p:`我要在本機／私有環境部署「{模型}」。
+
+硬體：{GPU 型號與顯存}
+需求：{延遲、併發}
+{品質容忍度}
+
+請：
+1. 可選的量化方案（FP16／INT8／4bit）與取捨
+2. 各方案預估的顯存與速度
+3. 品質下降的評估方法（用什麼測）
+4. 推理框架建議
+5. 併發與批次處理設定
+6. 監控指標（延遲、吞吐、失敗率）
+7. 何時該放棄自架改用 API`},
+{c:'sys',t:'私有化部署',d:'資料不出門，責任自己扛。',g:'私有化,部署,合規',l:3,p:`公司要求 AI 私有化部署。{需求}，使用者數 {使用者數}，資料敏感度 {資料敏感度}。
+
+請給：
+1. 部署架構（模型服務、向量庫、應用層、閘道）
+2. 硬體需求與擴充方式
+3. 模型選擇（開源可商用授權要注意什麼）
+4. 權限與審計設計
+5. 高可用與備援
+6. 更新與版本管理
+7. 成本比較：自架 vs 合規的雲端 API
+8. 三個最容易低估的維運負擔`},
+{c:'sys',t:'延遲優化',d:'使用者感受到的是第一字出現的時間。',g:'延遲,效能,體驗',l:3,p:`我的 AI 功能太慢：{首字延遲／總時長}。
+
+{架構}
+{現況數據}
+
+請：
+1. 拆解延遲來源（網路、排隊、prefill、解碼、後處理）
+2. 串流輸出與分階段呈現的設計
+3. 輸入長度與延遲的關係，如何精簡
+4. 快取策略（提示快取、語意快取）
+5. 模型路由（簡單請求走小模型）
+6. 前端感知優化（骨架、漸進渲染）
+7. 該先優化哪一段，用什麼數據判斷`},
+{c:'sys',t:'提示快取策略',d:'重複的前綴，不該重複付費。',g:'快取,成本,延遲',l:2,p:`我的請求有大量重複的固定前綴（system prompt／文件），想用提示快取。
+
+{前綴長度}
+{請求頻率}
+{變動部分}
+
+請：
+1. 哪些內容適合放進可快取前綴
+2. 排列順序該怎麼設計（固定在前、變動在後）
+3. 快取命中的條件與失效時機
+4. 預估節省的成本與延遲
+5. 多用戶場景下的隔離與安全
+6. 如何監控命中率`},
+{c:'sys',t:'可觀測性設計',d:'出事時，日誌決定你能不能查出來。',g:'observability,日誌,監控',l:3,p:`請幫我設計 AI 系統的可觀測性方案。
+
+{系統}
+{規模}
+
+要記錄的：
+1. 每次請求的輸入、輸出、耗時、token、成本
+2. 檢索片段與工具呼叫軌跡
+3. 使用者回饋與失敗標記
+4. 模型版本與提示版本
+5. 隱私脫敏方式
+6. 儀表板該看哪幾個指標
+7. 告警條件（品質下降、成本暴增、錯誤率）
+8. 如何從日誌回溯一個壞答案的成因`},
+{c:'sys',t:'成本監控與治理',d:'看不見的成本，最容易被燒光。',g:'成本,監控,治理',l:2,p:`請幫我建立 AI 成本監控機制。
+
+{使用場景}
+{團隊規模}
+{目前月花費}
+
+請給：
+1. 成本歸屬方式（依功能／團隊／客戶）
+2. 必須監控的指標與更新頻率
+3. 預算與告警門檻設計
+4. 異常偵測（誰在大量呼叫、是否有迴圈）
+5. 降本手段清單與優先級
+6. 對外定價或內部計價的建議
+7. 每月檢視會議該看什麼`},
+{c:'sys',t:'幻覺抑制',d:'寧可少答，不要亂答。',g:'幻覺,可靠,約束',l:2,p:`我的 AI 在「{場景}」常出現幻覺。
+
+現象：{編造事實／虛構引用／數字錯誤}
+{可用資料}
+
+請：
+1. 診斷幻覺類型（知識缺口／檢索失敗／指令衝突／過度自信）
+2. 提示層的約束寫法（要求標註來源、允許說不知道）
+3. 檢索層的改善
+4. 輸出後的驗證機制（自我檢查、規則校驗）
+5. 不確定時的降級處理（轉人工、給範圍）
+6. 如何衡量幻覺率`},
+{c:'sys',t:'提示注入防禦',d:'外部內容一律當作不可信。',g:'安全,注入,prompt',l:3,p:`我的 AI 會處理使用者上傳或網頁抓取的內容，擔心提示注入。
+
+{架構}
+{敏感操作}
+
+請：
+1. 攻擊面分析（哪些入口可能被注入）
+2. 輸入隔離與標記方式（把外部內容視為資料非指令）
+3. 權限最小化（模型能碰什麼）
+4. 敏感操作的人工確認
+5. 輸出過濾與行為異常偵測
+6. 測試用的攻擊樣本
+7. 縱深防禦：即使被注入也不能造成實質損害`},
+{c:'sys',t:'資料外洩防護',d:'模型不該記住不該記住的東西。',g:'隱私,DLP,合規',l:3,p:`請幫我設計 AI 功能的資料防護。
+
+處理的資料：{個資／商業機密／醫療}
+{使用方式}
+
+請：
+1. 資料分級與可送入模型的範圍
+2. 送入前的脫敏與還原方式
+3. 日誌與快取中的資料處理
+4. 供應商條款要確認的重點（是否用於訓練、保存期限）
+5. 使用者要求刪除時的處理流程
+6. 內部人員的存取控制
+7. 外洩事件的應變步驟`},
+{c:'sys',t:'提示版本管理',d:'改了哪一版、效果如何，要能追。',g:'版本,管理,實驗',l:2,p:`請幫我建立提示詞版本管理流程。
+
+{團隊}
+{提示數量}
+
+請給：
+1. 版本命名與存放方式
+2. 每次變更要記錄的欄位（改了什麼、為什麼、誰改）
+3. 上線前的評測流程
+4. 灰度與回滾機制
+5. 與程式碼版本的對應關係
+6. 多人協作時的審核機制
+7. 一份可直接使用的變更記錄模板`},
+{c:'sys',t:'模型遷移計畫',d:'換模型不是改個字串。',g:'遷移,模型,風險',l:3,p:`我要把「{功能}」從「{舊模型}」遷到「{新模型}」。
+
+現況：{提示數量、工具、評測}
+請給：
+1. 行為差異的預期（格式遵循、語氣、工具呼叫、長上下文）
+2. 需要調整的提示與參數
+3. 遷移前的評測計畫（用同一組測資對比）
+4. 灰度切換與流量分配
+5. 回滾條件
+6. 成本與延遲的重新評估
+7. 上線後一週的監控重點`},
+{c:'sys',t:'模型能力評測報告',d:'用同一組題目，把差異說清楚。',g:'評測,報告,比較',l:2,p:`請幫我設計一份模型評測報告的框架。
+
+{受測模型}
+{任務}
+請給：
+1. 測試設計（題型、數量、評分方式）
+2. 各維度的結果表（正確率、格式遵循、延遲、成本）
+3. 錯誤案例分析（錯在哪、是否系統性）
+4. 與人工基準的比較
+5. 結論與適用場景建議
+6. 限制與未測到的部分
+7. 給決策者的一頁摘要`}
+);
+
+/* =========================================================
+   最新 AI 應用（30 條）
+   ========================================================= */
+DB.push(
+{c:'app',t:'Agentic 工作流盤點',d:'從「問答」升級到「交辦任務」。',g:'agentic,工作流,自動化',l:3,p:`我想把團隊的「{流程}」改成 Agentic 工作流。
+
+目前流程：{人工步驟}
+{痛點}
+請幫我盤點：
+1. 哪些步驟適合交給 Agent（判斷依據：規則明確、可驗證、容錯高）
+2. 哪些必須保留人工（責任、倫理、創造性）
+3. 建議的 Agent 職責與工具組合
+4. 人機協作的交接點與確認機制
+5. 失敗時的補救路徑
+6. 三個月內可落地的第一步
+7. 如何衡量成效（不要只看省時）`},
+{c:'app',t:'MCP 工具接入',d:'用標準協議把外部系統變成模型的手。',g:'MCP,協議,整合',l:3,p:`我想用 MCP（Model Context Protocol）把「{系統}」接進 AI 助理。
+
+{系統能力}
+{使用者}
+請說明並規劃：
+1. MCP 的角色（host／client／server）與我的場景對應
+2. 要暴露哪些資源、工具、提示模板
+3. 權限與認證設計
+4. 讀取與寫入操作的風險分級
+5. 錯誤處理與逾時
+6. 本地 vs 遠端 server 的取捨
+7. 一個最小可行的接入步驟`},
+{c:'app',t:'Computer Use 應用',d:'讓 AI 操作介面，最後一哩的自動化。',g:'computer use,自動化,RPA',l:3,p:`我想用能操作電腦的 AI（Computer Use）處理「{任務}」。
+
+現有系統：{是否有 API}
+{頻率}
+請評估：
+1. 這個任務該用 API、RPA 還是 Computer Use（比較表）
+2. 操作流程拆解與關鍵畫面
+3. 失敗與誤點的風險
+4. 需要人工確認的節點
+5. 安全邊界（不能讓它碰什麼）
+6. 監控與錄影留存
+7. 先做哪一段最划算`},
+{c:'app',t:'Deep Research 研究任務',d:'一小時讀完五十篇，但要能查證。',g:'deep research,研究,報告',l:2,p:`請用深度研究模式幫我調查「{主題}」。
+
+{目的}
+{需要的深度}
+請輸出：
+1. 先把問題拆成 5 個子問題
+2. 針對每個子問題列出檢索方向與關鍵詞
+3. 綜合時區分「已證實」「有爭議」「資料不足」
+4. 每個結論附來源與時間
+5. 標出互相矛盾的資料
+6. 最後給一頁摘要與三個可行的下一步
+不要用沒有來源的斷言填充篇幅。`},
+{c:'app',t:'即時語音助理',d:'延遲低於一秒，對話才自然。',g:'語音,即時,對話',l:3,p:`我要做一個即時語音助理，場景「{場景}」。
+
+{使用者}
+需要的能力：{查詢／操作／陪伴}
+請規劃：
+1. 語音鏈路（收音→VAD→STT→LLM→TTS）與延遲預算
+2. 打斷（barge-in）與輪次判斷
+3. 語氣與回覆長度（口語 vs 書面）
+4. 工具呼叫在語音場景的呈現方式
+5. 噪音與口音的處理
+6. 失敗時的自然降級
+7. 隱私（錄音保存與同意）`},
+{c:'app',t:'多模態文件理解',d:'表格、印章、手寫，才是真實世界。',g:'多模態,OCR,文件',l:2,p:`我要用多模態模型處理「{文件類型}」。
+
+文件特性：{表格／手寫／掃描／多欄}
+{要抽取的欄位}
+請給：
+1. 前處理建議（解析度、切頁、轉正）
+2. 提示詞設計（要求定位與引用原文）
+3. 表格與跨頁內容的處理
+4. 信心度與人工複核機制
+5. 輸出結構（JSON schema）
+6. 準確率驗證方法
+7. 常見錯誤與對策`},
+{c:'app',t:'AI 程式代理',d:'從補全到「幫我改完整個功能」。',g:'coding agent,開發,代理',l:2,p:`請用程式代理的方式幫我完成「{功能}」，專案是「{技術棧}」。
+
+限制：{不能改的檔案、風格規範、測試要求}
+請：
+1. 先讀懂相關檔案並說明你的理解
+2. 提出實作計畫（改哪些檔案、為什麼）
+3. 等我確認後再動手
+4. 一次只做一個可驗證的小步
+5. 每步跑測試並回報
+6. 不改動與任務無關的程式碼
+7. 最後給我變更摘要與風險`},
+{c:'app',t:'Vibe Coding 驗證',d:'快速做出來，再決定要不要認真。',g:'vibe coding,原型,驗證',l:1,p:`我想用 Vibe Coding 快速做一個「{產品}」的原型。
+
+{核心假設}
+{目標使用者}
+請：
+1. 把需求砍到一個畫面上能演示的最小版本
+2. 選一個最省事的技術方案（不引入建置工具）
+3. 直接產出可跑的單檔程式
+4. 標出哪些是假資料、哪些是硬編碼
+5. 列出「要變成真產品」還缺什麼
+6. 我該拿這個原型去問使用者哪三個問題`},
+{c:'app',t:'AI 瀏覽器應用',d:'讓 AI 幫你逛網頁、比價、填表。',g:'瀏覽器,agent,網頁',l:2,p:`我想用 AI 瀏覽器完成「{任務}」（例如比價、整理資料、填表）。
+
+{網站}
+{頻率}
+請給：
+1. 任務拆解與操作步驟
+2. 需要授權的範圍（登入、付款、送出表單）
+3. 風險控制（避免誤購、誤送）
+4. 資訊抽取與結構化輸出
+5. 反自動化機制可能造成的失敗
+6. 人工接管時機
+7. 合規與網站條款注意事項`},
+{c:'app',t:'世界模型應用評估',d:'能預測下一步的模型，能用在哪。',g:'世界模型,模擬,預測',l:3,p:`我想評估「世界模型」在「{場景}」的可用性。
+
+場景：{機器人／自動駕駛／工業模擬／內容生成}
+請：
+1. 世界模型與傳統模擬的差異
+2. 我的場景需要哪種能力（預測、規劃、生成）
+3. 目前技術的成熟度與限制
+4. 資料與算力需求
+5. 先在沙盒驗證的方式
+6. 風險：模擬與現實的落差
+7. 值不值得現在投入`},
+{c:'app',t:'具身智能導入',d:'機器人從演示走進產線的條件。',g:'具身智能,機器人,製造',l:3,p:`我想評估在「{產線／場景}」導入具身智能。
+
+任務：{搬運／組裝／巡檢}
+{環境}
+請：
+1. 這個任務適合用機器人嗎（判断依據）
+2. 需要的感知與操作能力
+3. 與現有自動化設備的比較
+4. 導入成本與回收期估算框架
+5. 安全與人機協作規範
+6. 先做哪個試點最安全
+7. 失敗的三個典型原因`},
+{c:'app',t:'AI 科學發現',d:'假設生成、實驗設計、文獻連結。',g:'科學,研究,AI4Science',l:3,p:`我想用 AI 加速「{領域}」的研究。
+
+目前卡點：{假設產生／實驗設計／資料分析／文獻太多}
+請：
+1. 這個領域 AI 已能做到什麼、還做不到什麼
+2. 用 AI 生成可檢驗假設的方法
+3. 實驗設計與參數搜尋的應用
+4. 文獻知識圖譜的建立方式
+5. 如何驗證 AI 提出的線索（避免追逐噪音）
+6. 資料與算力需求
+7. 一個三個月內可完成的小型驗證`},
+{c:'app',t:'AI 影片生成',d:'从提示到可用素材，關鍵在控制。',g:'影片生成,AI,腳本',l:2,p:`我要用 AI 生成「{用途}」的影片。
+
+{風格}
+{時長}
+請給：
+1. 分鏡與每個鏡頭的生成提示（含主體、動作、鏡頭運動、光線）
+2. 一致性控制（人物、場景、色調）
+3. 首尾幀與參考圖的用法
+4. 常見失真（手、文字、物理）與規避
+5. 後期補救（剪輯、配音、調色）
+6. 哪些鏡頭 AI 做不好、該實拍
+7. 成本與時間估算`},
+{c:'app',t:'AI 音樂生成',d:'描述得越像製作人，結果越接近。',g:'音樂生成,AI,配樂',l:1,p:`我要用 AI 生成「{用途}」的音樂。
+
+{風格}
+{情緒}
+{時長}
+請給：
+1. 提示詞（曲風、樂器、BPM、調性、製作質感）
+2. 結構描述（前奏／發展／高潮／收尾）
+3. 版本變體（更簡約、更有力、更暗）
+4. 負面提示
+5. 生成後的後處理建議
+6. 商用授權要注意什麼`},
+{c:'app',t:'數位人分身',d:'形象、聲音、腳本三件事要一致。',g:'數位人,虛擬主播,影片',l:3,p:`我想建立一個數位人分身用於「{用途}」。
+
+需求：{形象、聲音、語言}
+請規劃：
+1. 形象來源（真人掃描 vs 生成）
+2. 聲音克隆的流程與同意書
+3. 腳本與口型同步
+4. 表情與肢體的自然度控制
+5. 內容審核（避免不當發言）
+6. 標示 AI 生成的義務
+7. 成本與更新維護`},
+{c:'app',t:'AI 簡報生成',d:'先定敘事，再讓工具排版。',g:'簡報,AI,敘事',l:1,p:`我要用 AI 工具做一份「{主題}」的簡報，{頁數} 頁，對象「{對象}」。
+
+請先幫我完成「工具之前」的工作：
+1. 一句話主張
+2. 每頁的標題（結論式）與三個要點
+3. 需要的圖表與數據
+4. 頁面順序與邏輯
+5. 哪幾頁可以合併
+6. 適合的視覺風格關鍵詞
+完成後我再貼進簡報工具，避免它產出沒有觀點的模板。`},
+{c:'app',t:'AI 表格分析',d:'從一句話問題到可驗證的答案。',g:'表格,AI,分析',l:1,p:`我有一份表格：{欄位與筆數}，想用 AI 分析「{問題}」。
+
+請：
+1. 先確認我的問題是否可從這份資料回答
+2. 給出需要的計算步驟（不是直接給結論）
+3. 指出資料可能的陷阱（重複、缺值、期間不一致）
+4. 建議的圖表
+5. 結論與其限制
+6. 若要更深入，還需要補什麼資料`},
+{c:'app',t:'AI 搜尋引擎運用',d:'查得到，还要查得準。',g:'AI搜尋,檢索,查證',l:1,p:`我想用 AI 搜尋查「{問題}」。
+
+請：
+1. 把我的問題拆成可搜尋的子問題
+2. 建議關鍵詞（含同義詞、英文、限定條件）
+3. 告訴我哪些來源可信度高、哪些要小心
+4. 如何交叉驗證同一個事實
+5. 結果整理成表格（說法／來源／時間／可信度）
+6. 標出仍有爭議的部分
+不要用單一來源就下結論。`},
+{c:'app',t:'AI 工作流自動化',d:'接起來，才算真的自動。',g:'n8n,zapier,自動化',l:2,p:`我想用自動化工具（n8n／Zapier／Make）串「{流程}」。
+
+{觸發}
+{涉及系統}
+請給：
+1. 流程圖（觸發→處理→判斷→輸出）
+2. 每個節點的工具與設定重點
+3. AI 步驟該放在哪裡（分類、摘要、生成）
+4. 錯誤處理與重試
+5. 資料格式轉換
+6. 成本估算
+7. 先做哪一段最能省時間`},
+{c:'app',t:'AI 客服 Agent',d:'能查、能改、能轉人工。',g:'客服,agent,自動化',l:3,p:`我要建一個 AI 客服 Agent。
+
+{業務}
+可處理：{查訂單／退換貨／產品問題}
+{不可處理}
+請設計：
+1. 知識來源（FAQ、政策、訂單系統）
+2. 工具（查訂單、建立工單、退款）
+3. 回答風格與邊界
+4. 轉人工的判斷條件
+5. 高風險操作的雙重確認
+6. 品質監控（隨機抽檢、客訴率）
+7. 上線初期的灰度策略`},
+{c:'app',t:'AI 銷售開發',d:'名單、研究、開場信，一條線。',g:'銷售,prospecting,AI',l:2,p:`請幫我用 AI 建立銷售開發流程。
+
+{產品}
+{目標客群}
+請給：
+1. 名單來源與篩選條件
+2. 每家公司要研究的三件事（可自動取得的）
+3. 個人化開場信的生成模板（含插入研究結果的位置）
+4. 跟進節奏
+5. 回覆分類與對應處理
+6. 品質控管（避免明顯的模板感）
+7. 成效指標`},
+{c:'app',t:'AI 招募篩選',d:'加速不等於交給模型決定人。',g:'招募,篩選,公平',l:3,p:`我想用 AI 協助招募「{職位}」。
+
+流程：{履歷篩選／初步問答／面試安排}
+請設計：
+1. AI 可協助的環節與不可交由 AI 決定的環節
+2. 篩選標準的明確化（避免模糊偏見）
+3. 履歷摘要與評分的提示設計
+4. 偏誤風險與稽核方式
+5. 候選人資料的保護
+6. 候選人知情與同意
+7. 人工複核的比例`},
+{c:'app',t:'AI 教育家教',d:'會出題、會診斷、會調整難度。',g:'教育,家教,自適應',l:2,p:`我想做一個 AI 家教，科目「{科目}」，學生「{年級／程度}」。
+
+請設計：
+1. 診斷方式（前測、錯題分析）
+2. 教學節奏（講解→練習→回饋→複習）
+3. 題目生成與難度調整規則
+4. 錯誤類型的辨識與對應補救
+5. 動機維持（不是靠獎勵貼紙）
+6. 家長／老師的進度報告
+7. 避免直接給答案的引導方式`},
+{c:'app',t:'AI 醫療輔助边界',d:'能整理資訊，不能取代診斷。',g:'醫療,輔助,邊界',l:3,p:`我想在「{場景}」使用 AI 輔助醫療資訊處理。
+
+場景：{病歷摘要／文獻查詢／衛教說明／掛號分流}
+請說明：
+1. 這個場景 AI 可以做什麼、不能做什麼
+2. 輸出必須附的警語與依據
+3. 幻覺風險與事實核查流程
+4. 病患資料的處理與同意
+5. 醫護人員的複核責任
+6. 法規與院內規範要先確認什麼
+7. 出錯時的處理機制`},
+{c:'app',t:'AI 法律助理',d:'查法條可以，给意见要小心。',g:'法律,助理,合規',l:3,p:`我想用 AI 協助「{法律工作}」。
+
+工作內容：{合約初篩／法規查詢／文件起草／案例分析}
+請：
+1. 可自動化的部分與必須律師確認的部分
+2. 法規查詢的正確做法（官方來源、時效）
+3. 合約初篩的檢查清單
+4. 引用與免責的必要標示
+5. 保密與利益衝突
+6. 輸出的可追溯性（每條結論對應條文）
+7. 品質抽檢方式`},
+{c:'app',t:'AI 財務分析',d:'數字要能回算，假設要能看見。',g:'財務,分析,AI',l:2,p:`請用 AI 協助我分析「{公司／專案}」的財務。
+
+{資料}
+目的：{投資判斷／經營改善／預算}
+請：
+1. 先檢查資料完整性與一致性
+2. 計算關鍵指標（附公式）
+3. 找出異常與趨勢
+4. 區分「事實」與「推測」
+5. 給出三種情境推演
+6. 標明所有假設
+7. 哪些結論需要會計師或專業人士確認`},
+{c:'app',t:'端側小模型應用',d:'不上雲，換來隱私與速度。',g:'端側,小模型,隱私',l:2,p:`我想在「{裝置}」上用端側小模型做「{功能}」。
+
+限制：{記憶體、功耗、離線}
+請評估：
+1. 這個功能適合端側嗎（延遲、隱私、成本三個角度）
+2. 可選模型級別與大小
+3. 量化與加速方案
+4. 能力不足時的回退（雲端或規則）
+5. 更新與版本管理
+6. 隱私上的實際好處
+7. 開發與維護成本`},
+{c:'app',t:'AI 治理與合規',d:'先有清單，再有系統。',g:'治理,合規,風險',l:3,p:`我們要在公司導入 AI，請幫我建立治理框架。
+
+{公司規模}
+{使用場景}
+{法域}
+
+請給：
+1. AI 使用政策（可用／需審核／禁止）
+2. 風險分級與對應要求
+3. 資料與模型的管理規範
+4. 生成內容的標示規則
+5. 供應商評估清單
+6. 員工訓練重點
+7. 事件通報與處理流程
+8. 需要持續追蹤的法規方向`},
+{c:'app',t:'AI 內容溯源',d:'標示來源，是信任的開始。',g:'溯源,標示,C2PA',l:2,p:`我需要為「{內容類型}」建立 AI 生成標示與溯源。
+
+{發布平台}
+{法規要求}
+請：
+1. 什麼情況必須標示（完全生成／輔助編輯／僅潤稿）
+2. 標示的文字與位置建議
+3. 中介資料（C2PA 等）的寫入方式
+4. 對讀者的說明怎麼寫才不嚇人
+5. 內部流程如何記錄生成過程
+6. 平台與客戶的要求如何對齊`},
+{c:'app',t:'AI 導入路線圖',d:'從一個痛點開始，不要從全公司開始。',g:'導入,路線圖,變革',l:3,p:`我想在「{公司／團隊}」導入 AI。
+
+{規模}
+{最痛的流程}
+{現有工具}
+
+請給：
+1. 三個候選切入點，依「痛感 × 可行性 × 可見成果」評分
+2. 建議的第一個試點與成功標準
+3. 90 天計畫（試點→驗證→擴大）
+4. 需要的人員與角色
+5. 訓練與抗拒處理
+6. 成本與效益的估算方式
+7. 失敗的常見原因與預防`}
+);
+
+/* =========================================================
+   主題指令庫：100 主題 × 10 任務型態 = 1000 條
+   ========================================================= */
+const TOPICS = [
+ '品牌定位','內容行銷','社群經營','短影音','直播帶貨','電商選品','跨境電商','客服自動化','業務開發','客戶成功',
+ '產品設計','使用者研究','敏捷開發','技術架構','資料工程','機器學習','LLM 應用','RAG 知識庫','Agent 開發','提示詞工程',
+ '網頁前端','後端 API','行動應用','遊戲開發','DevOps','雲端成本','資安防護','資料視覺化','自動化流程','辦公效率',
+ '專案管理','團隊協作','遠距工作','招募面試','員工培訓','績效管理','薪酬設計','組織變革','企業文化','領導力',
+ '商業模式','融資募資','財務規劃','成本控制','定價策略','供應鏈','採購談判','庫存管理','品質管理','風險管理',
+ '中小企業數位轉型','新創成長','連鎖展店','加盟體系','餐飲經營','零售門市','製造生產','農業科技','物流配送','永續 ESG',
+ '法律合規','合約審閱','智慧財產','個資保護','醫療照護','心理健康','健身訓練','營養飲食','睡眠管理','銀髮照護',
+ '幼兒教育','中小學教學','高等教育','線上課程','語言學習','考試準備','論文研究','學術投稿','科學實驗','資料分析',
+ '投資理財','保險規劃','稅務申報','房地產','旅遊規劃','飯店民宿','航空交通','活動策劃','婚禮籌備','寵物照護',
+ '室內設計','建築工程','服裝時尚','美妝保養','食品開發','影視製作','音樂創作','播客經營','新聞媒體','政府公共服務'
+];
+
+const MODES = [
+ {n:'入門指南',l:1,d:'七天從零建立可用的基礎',f:T=>`我想從零開始學「${T}」。請給我：
+1. 這個領域到底在解決什麼問題（一句話，不用行話）
+2. 七天的入門路徑，每天一個具體任務與可自我檢查的產出
+3. 三個最關鍵的概念，各用生活化的比喻說明
+4. 五個新手最常犯的錯
+5. 一份「不需要先買任何東西」的起步清單
+最後問我目前程度，再調整難度。`},
+ {n:'深度解析',l:3,d:'拆到底層機制與關鍵變數',f:T=>`請用專家視角拆解「${T}」的底層邏輯：
+1. 核心機制與運作原理（分層說明）
+2. 三個關鍵變數，以及它們如何互相影響
+3. 常見的簡化說法掩蓋了什麼
+4. 這個領域的典型爭議與兩方論點
+5. 判斷一個做法好不好，該看哪三個指標
+6. 值得進一步鑽研的三個方向
+避免空泛定義，多用具體例子。`},
+ {n:'比較選型',l:2,d:'三種主流做法的取捨與致命傷',f:T=>`請比較「${T}」領域中三種主流做法（若你判斷應為其他數量，請說明）：
+1. 表格比較：適用情境、成本、導入難度、可擴充性、風險
+2. 各自的致命傷（什麼情況下絕對不該選）
+3. 我的情境是「{規模／預算／團隊能力}」，請給建議與理由
+4. 選錯後回頭的代價
+5. 做決定前該先驗證哪一個假設`},
+ {n:'問題診斷',l:3,d:'從現象推回根因，不猜答案',f:T=>`我在「${T}」遇到問題：{具體現象}。
+背景：{規模／時間／已嘗試的方法}
+請：
+1. 列出五個最可能的原因，依可能性排序
+2. 每個原因給一個「最小驗證動作」，並說明要看什麼結果
+3. 指出我目前資訊中缺少什麼
+4. 先不要給解法，確認原因再說
+5. 若多個原因同時存在，處理順序怎麼排`},
+ {n:'執行清單',l:1,d:'照著做就能推進的步驟表',f:T=>`請給我一張「${T}」的可執行清單：
+1. 開始前的準備（工具、資料、權限）
+2. 按順序排列的步驟，每步：做什麼、產出什麼、大約花多久
+3. 每步的完成判斷標準
+4. 三個最容易卡住的環節與解法
+5. 一份可以勾選的檢查表
+請用動詞開頭，不要寫「適當處理」這種模糊指令。`},
+ {n:'腳本撰寫',l:2,d:'依場合與對象寫出可開口的話',f:T=>`請幫我寫一份用於「${T}」的腳本。
+場合：{對誰、什麼場景、多長時間}
+目的：{希望對方採取的行動}
+要求：
+1. 開場 30 秒就要建立相關性
+2. 主體分三段，每段一個重點
+3. 每段附一句「如果對方這樣回應，我怎麼接」
+4. 結尾給明確的下一步
+5. 標出可省略的段落，方便依時間裁剪
+用口語寫，控制在 {字數} 字內。`},
+ {n:'風險評估',l:3,d:'把可能出事變成已準備',f:T=>`請評估投入「${T}」的風險。
+我的情境：{資源、時間、目標}
+請輸出風險表：風險｜類型｜機率｜影響｜預警訊號｜應對方式
+要求：
+1. 至少八項，含兩項低機率但高衝擊的
+2. 每項要有可觀察的預警訊號
+3. 區分「可降低」「可轉移」「只能接受」
+4. 指出哪一項一旦發生就該停止投入
+5. 最後給三個低成本的前置驗證動作`},
+ {n:'優化建議',l:2,d:'找出瓶頸，不平均用力',f:T=>`請診斷我在「${T}」的現況並給優化建議。
+現況：{做法、數據、痛點}
+目標：{想達到的結果}
+請：
+1. 用三個指標評估我目前的水準（並說明怎麼量）
+2. 找出最影響結果的瓶頸（不要列一堆平均改善）
+3. 給三個優化動作，依「影響÷成本」排序
+4. 每個動作的預期效果與驗證方式
+5. 哪些優化看起來有效、其實會傷害長期結果`},
+ {n:'自動化設計',l:3,d:'哪些交給機器、哪些留給人',f:T=>`請幫我設計「${T}」的自動化流程。
+目前做法：{人工步驟}
+{頻率與量}
+{可用工具}
+請輸出：
+1. 流程拆解（哪些可自動、哪些必須人工）
+2. 建議的工具鏈與串接方式
+3. 每個節點失敗時的處理與通知
+4. 資料格式與交接規範
+5. 上線前的小規模驗證方式
+6. 預估節省的時間與維護成本`},
+ {n:'趨勢預測',l:3,d:'三年內的結構性變化與機會窗',f:T=>`請分析「${T}」未來三年的變化。
+{現況}
+請給：
+1. 三個正在發生的結構性變化（附觀察依據）
+2. 可能被取代或邊緣化的做法
+3. 新出現的機會窗口，以及窗口關閉的條件
+4. 三種情境（樂觀／基準／保守）與各自該做的準備
+5. 現在就該開始累積的能力或資產
+6. 哪些「趨勢」其實是雜訊，為什麼`}
+];
+
+const MXG=['行銷與成長','產品與 AI','工程與效率','組織與人才','經營與財務','產業與營運','法規與健康','教育與研究','生活與消費','設計與公共'];
+const MXD=['658.8','006.3','005','658.3','658.15','658.5','340','370','640','745'];
+MXG.forEach((n,i)=>CATS.push({id:'mx'+i,ico:'▦',name:'主題庫 · '+n,ddc:MXD[i],desc:'第 '+(i+1)+' 群：10 主題 × 10 型態 = 100 條'}));
+
+const DDCOF={};
+CATS.forEach(c=>{ DDCOF[c.id]=c.ddc||''; });
+
+TOPICS.forEach((T,ti)=>{
+  const cid='mx'+Math.floor(ti/10);
+  MODES.forEach(m=>{
+    DB.push({
+      c:cid,
+      t:T+'｜'+m.n,
+      d:m.d+'（主題：'+T+'）',
+      g:T+','+m.n+',主題庫',
+      l:m.l,
+      p:m.f(T)
+    });
+  });
+});
+
+/* =========================================================
+   邏輯層
+   ========================================================= */
+const LV_NAME = {1:'入門',2:'進階',3:'專家'};
+
+const state = { q:'', cat:'all', lv:0, starOnly:false };
+const expanded = {};
+let stars = {};
+try{ stars = JSON.parse(localStorage.getItem('promptAtlasStars')||'{}'); }catch(e){ stars = {}; }
+
+const $ = s => document.querySelector(s);
+const listEl = $('#list');
+const sideEl = $('#sideList');
+
+function esc(s){
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+function escAttr(s){ return esc(s).replace(/"/g,'&quot;'); }
+
+/* ── 變數系統：解析 {變數}，提供下拉選單與即時填值 ── */
+const VOPT={
+ '字數':['300','500','800','1000','1500','2000'],
+ '主題':['品牌定位','內容行銷','新產品上市','年度規劃','客戶服務'],
+ '產品':['SaaS 工具','實體商品','線上課程','顧問服務','行動 App'],
+ '任務':['整理資料','撰寫文案','分析數據','規劃流程','檢查品質'],
+ '讀者':['新手','專業人士','決策者','學生','一般大眾'],
+ '角色':['行銷企劃','產品經理','工程師','主管','自由工作者'],
+ '場景':['會議簡報','一對一溝通','社群貼文','客服對話','內部培訓'],
+ '時間':['一週內','一個月內','三個月內','半年以上'],
+ '領域':['行銷','產品','工程','人資','財務','法務'],
+ '類型':['入門','進階','專家','綜合'],
+ '目標':['提升轉換率','降低成本','縮短時間','提高品質'],
+ '問題':['成效不如預期','進度延誤','成本超支','溝通不良'],
+ '痛點':['太花時間','品質不穩','成本太高','資訊分散'],
+ '流程':['每日例行','每週例行','每月例行','專案制'],
+ '用途':['內部溝通','對外提案','教育訓練','存檔紀錄'],
+ '名稱':['專案 A','活動 B','產品 C'],
+ '人數':['1-5 人','6-20 人','21-50 人','50 人以上'],
+ '分鐘':['3','5','10','30'],
+ '地區':['台灣','台北','台中','高雄','跨區'],
+ '功能':['搜尋','通知','報表','權限','整合'],
+ '文件類型':['提案書','報告','簡報','SOP','合約'],
+ '人工步驟':['逐筆手動輸入','人工判斷分類','人工通知追蹤','人工彙整報表'],
+ '具體現象':['成果不如預期','進度嚴重延誤','成本超支','客訴增加'],
+ '規模':['個人／一人作業','2-5 人小團隊','6-20 人部門','50-200 人企業'],
+ '預算':['幾乎為零','1 萬內','1-5 萬','5-20 萬','20 萬以上'],
+ '團隊能力':['完全新手','有人兼著做','有專職負責','有專職團隊'],
+ '已嘗試的方法':['尚未嘗試','調整過流程','換過工具','加過人手'],
+ '對誰':['潛在客戶','既有客戶','主管／董事會','團隊成員','合作夥伴'],
+ '什麼場景':['一對一會談','小群體會議','大型簡報','線上直播'],
+ '多長時間':['1 分鐘','3 分鐘','5 分鐘','10 分鐘'],
+ '希望對方採取的行動':['取得同意','促成成交','說服改變','爭取資源'],
+ '資源':['只有我自己','1-2 個兼職助手','小團隊','有預算可外包'],
+ '做法':['全人工處理','半自動（Excel＋人工）','系統零散','已外包'],
+ '數據':['沒有數據','只有粗略印象','有月報','有完整儀表板'],
+ '想達到的結果':['三個月內見效','一年內穩定','建立長期品牌','降低風險'],
+ '訂閱者來源':['官網表單','活動名單','既有客戶','廣告引流','展場名單'],
+ '受眾':['新手','專業人士','決策者','學生','一般大眾'],
+ '目標觀眾':['18-25 歲','26-35 歲','36-45 歲','45 歲以上','全年齡'],
+ '產品或目的':['導購轉換','品牌曝光','新品發布','招募人才'],
+ '平台':['Facebook','Instagram','YouTube','TikTok','LINE','部落格'],
+ '尺寸':['1:1 方形','4:5 直式','9:16 限動','16:9 橫式','A4'],
+ '主要訊息':['新品上市','限時優惠','品牌理念','功能亮點','活動報名'],
+ '次要訊息':['價格與優惠','購買方式','品牌故事','見證推薦','截止日'],
+ '聽眾':['高階主管','跨部門同事','客戶','投資人','一般大眾'],
+ '目的':['說服核准','教育訓練','促成交易','建立共識'],
+ '可用時間':['每天 30 分鐘','每天 1 小時','每週 3 小時','週末集中'],
+ '目前程度':['完全新手','入門','中等','熟練','專家'],
+ '目標程度':['能獨立完成','能教別人','能接案','能優化流程'],
+ '弱科':['計算','記憶','申論','閱讀','聽力'],
+ '事業':['一人事業','小型團隊','成長期公司','成熟企業'],
+ '目前階段':['尚未開始','驗證中','已有營收','穩定獲利','成長停滯'],
+ '願景':['成為區域第一','做深利基市場','規模化連鎖','小而美長久'],
+ '坪數':['10 坪內','10-20 坪','20-35 坪','35 坪以上'],
+ '家庭成員':['單身','兩人','兩大一小','兩大兩小','三代同堂'],
+ '方向':['AI 應用','永續與碳管理','使用者研究','教育科技','健康科技'],
+ '研究問題':['為什麼採用','成效如何','影響因素','群體差異'],
+ '研究主題':['使用者行為','組織變革','教學成效','市場結構'],
+ '理論框架':['TAM','UTAUT','TPB','資源基礎論','尚未確定'],
+ '參與者':['3-5 人','6-10 人','11-20 人'],
+ '看法':['支持','反對','有條件支持','尚未定論'],
+ '職位':['行銷企劃','產品經理','後端工程師','數據分析師','業務'],
+ '立場':['強硬','合作','拖延','交換條件'],
+ '底線':['價格','交期','付款條件','授權範圍'],
+ '題目':['AI 是否取代工作','遠端工作利弊','免費服務的邊界','大學是否必修程式'],
+ '請求量':['100 次/日','1,000 次/日','1 萬次/日','10 萬次/日'],
+ '延遲':['1 秒內','3 秒內','10 秒內','可接受較慢'],
+ '使用者數':['10 人內','50 人','200 人','1,000 人以上'],
+ '資料敏感度':['公開資料','內部文件','客戶個資','財務與法務'],
+ '對象':['潛在客戶','既有客戶','主管','團隊','合作夥伴'],
+ '專案':['專案 A','新產品開發','系統導入','活動專案'],
+ '時程':['2 週','1 個月','1 季','半年'],
+ '團隊':['3 人','5 人','10 人','跨部門'],
+ '關鍵交付':['樣品','報告','上線版本','驗收文件'],
+ '科目':['數學','英文','程式設計','會計','物理'],
+ '年度':['2026','2027','2028'],
+ '月份':['1 月','3 月','6 月','9 月','12 月'],
+
+ '目標問題':['不知道怎麼開始','花了時間沒效果','選擇太多','說服不了主管'],
+ '成本依據':['人力工時','外包報價','機會成本','錯誤成本'],
+ '目標客群':['上班族','自由工作者','小型企業主','學生','家庭主婦'],
+ '具體困擾':['時間不夠','步驟太複雜','資訊太亂','找不到人問'],
+ '已試方法':['自己查資料','買過課程','問過朋友','用過工具'],
+ '身分':['上班族','創業者','學生','自由工作者','主管'],
+ '經驗':['完全沒經驗','做過幾次','長期在做','專業出身'],
+ '影片主題':['產品開箱','教學示範','痛點破解','比較評測','幕後日常'],
+ '貼文主題':['觀念釐清','案例分享','工具推薦','錯誤示範','清單整理'],
+ '業務':['B2B 軟體','零售電商','顧問服務','製造代工','連鎖門市'],
+ '背景':['本科系畢業','轉職','自學','多年實務'],
+ '地點型態':['台北／全職進辦公室','台中／混合','遠端','需外派'],
+ '應徵場合':['外商','新創','大企業','公部門'],
+ '流失情況':['首購後不再回購','訂閱到期不續','長期客戶突然停止','流失率逐月上升'],
+ '論文主題':['使用者行為','組織管理','教育介入','技術採用'],
+ '主要特點':['便宜','快','品質穩','客製化','整合性強'],
+ '主要使用者':['新手','專業者','管理者','企業客戶'],
+ '核心價值':['省時間','省成本','降低風險','提升品質'],
+ '商業模式':['訂閱制','買斷','抽成','廣告','顧問費'],
+ '帳號規模':['剛起步','1 千粉','1 萬粉','10 萬粉'],
+ '框架':['AIDA','PAS','STAR','金字塔原理'],
+ '環境':['雲端','地端','混合','手機為主'],
+ '方法':['量化問卷','深度訪談','實驗設計','個案研究','混合方法'],
+ '實際結果':['如期達標','延遲交付','超出預算','部分達標'],
+ '過程中的關鍵決策':['規格取捨','人力調度','供應商選擇','上線時機'],
+ '特點與弱點':['便宜但功能少','功能強但貴','體驗好但速度慢','整合性強'],
+
+ '數量':['3','5','8','10','20'],
+ '轉換數':['10','30','50','100'],
+ '轉換率':['0.5%','1%','2%','5%'],
+ '候選A':['方案一','現有系統','供應商 A'],
+ '候選B':['方案二','替代系統','供應商 B'],
+ '候選C':['方案三','自建','供應商 C'],
+ '版本A特點':['功能完整但較慢','便宜但限制多','穩定但介面舊'],
+ '版本B特點':['速度快但功能少','彈性高但需自行維護','新架構但風險高'],
+ '競品B特點':['低價搶量','主打品牌形象','社群聲量大'],
+ '競品C特點':['區域龍頭','新創挑戰者','功能最完整'],
+
+
+};
+const LONGV=['貼上內容','貼上文字','貼上程式碼','貼上原文','描述','用一句話描述','故事大綱','角色清單'];
+/* 未列在 VOPT 的變數：依關鍵詞推測可選值，確保每個欄位都有下拉 */
+function guessOpts(k){
+  if(/性別/.test(k)) return ['男性','女性','其他'];
+  if(/語言/.test(k)) return ['繁體中文','簡體中文','英文','日文','雙語'];
+  if(/程度|熟練|熟悉|經驗|能力/.test(k)) return ['完全新手','入門','中等','熟練','專家'];
+  if(/年齡/.test(k)) return ['20-29','30-39','40-49','50 以上'];
+  if(/天數|天$|每週可/.test(k)) return ['3','5','7','14','30'];
+  if(/小時|分鐘|時長|秒數/.test(k)) return ['3','5','10','30','60'];
+  if(/字數|長度|頁數|篇幅/.test(k)) return ['300','500','800','1500','3000'];
+  if(/人數|規模|團隊/.test(k)) return ['1-3 人','4-10 人','11-50 人','50 人以上'];
+  if(/數量|次數|筆數|樣本|樣本量/.test(k)) return ['10','50','100','500','1000'];
+  if(/價格|預算|成本|薪資|費用|經費|定價/.test(k)) return ['1 萬內','1-5 萬','5-20 萬','20 萬以上'];
+  if(/類型|種類|文種|格式|形式|風格|語氣/.test(k)) return ['標準版','精簡版','詳細版','客製版'];
+  if(/平台|渠道|裝置/.test(k)) return ['官網','社群','Email','實體','線上會議'];
+  if(/產業|市場|行業|領域/.test(k)) return ['科技','零售','製造','服務','醫療'];
+  if(/時間|日期|期限|檔期|月份|節日/.test(k)) return ['本週','本月','本季','今年'];
+  if(/目標|目的|用途/.test(k)) return ['提升效率','降低成本','增加收入','改善品質'];
+  if(/公司|品牌|產品|服務|專案|網站|客戶|對象/.test(k)) return ['（填名稱或簡述）'];
+  if(/是否|可否|有無|要不要|需不需要/.test(k)) return ['是','否','不確定'];
+  if(/階段|時期|進程/.test(k)) return ['階段 1','階段 2','階段 3','階段 4'];
+  if(/頻率|週期|次/.test(k)) return ['每天','每週','每月','每季'];
+  if(/情緒|感覺|氣氛|氛圍/.test(k)) return ['平靜','期待','焦慮','憤怒','失望'];
+  if(/讀者|受眾|觀眾|客群|使用者|客戶|主角|角色|人物|受訪者|對象/.test(k)) return ['新手','專業人士','決策者','學生','一般大眾'];
+  if(/地點|地區|城市|國家|目的地|居住地/.test(k)) return ['台北','台中','高雄','全台','海外'];
+  if(/數字|比率|率|營收|毛利|淨利|客單價|轉換率|回購率|流量|金額|體重|身高/.test(k)) return ['（填數字）'];
+  if(/方案|選項|做法|對策|策略|路徑/.test(k)) return ['方案 A','方案 B','方案 C'];
+  if(/貼上|描述|列出|清單|大綱|草稿|逐字稿|筆記|程式碼|schema|HTML|履歷|合約|條款|原文|內容|例子|欄位|資料/.test(k)) return ['（貼上或輸入）'];
+  return ['（自行輸入）'];
+}
+let VARS={};
+try{VARS=JSON.parse(localStorage.getItem('promptAtlasVars')||'{}')||{};}catch(e){VARS={};}
+let VDN=0;
+function saveVars(){try{localStorage.setItem('promptAtlasVars',JSON.stringify(VARS));}catch(e){}}
+function varKeysOf(tpl){
+  const out=[];(tpl.match(/\{([^{}]*)\}/g)||[]).forEach(t=>{
+    const inner=t.slice(1,-1);
+    inner.split(/[／、]/).forEach(p=>{const k=p.trim(); if(k&&!out.includes(k)) out.push(k);});
+  });
+  return out;
+}
+function paintMain(tpl,vals){
+  return esc(tpl).replace(/\{([^{}]*)\}/g,(m,inner)=>{
+    if(!inner.trim()) return '<span class="ph">＿＿</span>';
+    return inner.split(/([／、])/).map(p=>{
+      if(p==='／'||p==='、') return p;
+      const k=p.trim(); if(!k) return p;
+      const v=(vals[k]||'').trim();
+      return v?`<mark>${esc(v)}</mark>`:`<span class="ph">【${esc(k)}】</span>`;
+    }).join('');
+  });
+}
+function buildMain(tpl,vals){
+  return tpl.replace(/\{([^{}]*)\}/g,(m,inner)=>{
+    if(!inner.trim()) return '＿＿';
+    return inner.split(/([／、])/).map(p=>{
+      if(p==='／'||p==='、') return p;
+      const k=p.trim(); if(!k) return p;
+      return (vals[k]||'').trim() || `【${k}】`;
+    }).join('');
+  });
+}
+function fillVBody(card){
+  const body=card.querySelector('.vbody');
+  if(!body||body.dataset.built) return;
+  const vs=JSON.parse(decodeURIComponent(card.querySelector('.vwrap').dataset.vars));
+  body.innerHTML=vs.map(k=>{
+    const cur=VARS[k]||'';
+    if(LONGV.includes(k)) return `<label class="vrow"><span class="vk" title="${escAttr(k)}">${esc(k)}</span><textarea rows="2" data-k="${escAttr(k)}" placeholder="輸入或貼上…">${esc(cur)}</textarea></label>`;
+    const id='vdl'+(++VDN), raw=(VOPT[k]||guessOpts(k));
+    const opts=raw.filter(o=>!/^（/.test(o));
+    const sel=cur.split(/[、,，]/).map(s=>s.trim());
+    if(!opts.length) return `<label class="vrow"><span class="vk" title="${escAttr(k)}">${esc(k)}</span><textarea rows="2" data-k="${escAttr(k)}" placeholder="">${esc(cur)}</textarea></label>`;
+    return `<div class="vrow"><span class="vk" title="${escAttr(k)}">${esc(k)}</span>
+      <div class="vfield">
+                ${opts.length?`<div class="vchips">${opts.map(o=>`<button type="button" class="vo${sel.includes(o)?' on':''}" data-k="${escAttr(k)}" data-v="${escAttr(o)}">${esc(o)}</button>`).join('')}</div>`:''}
+        <input data-k="${escAttr(k)}" placeholder="" autocomplete="off" value="${escAttr(cur)}">
+      </div></div>`;
+  }).join('');
+  body.dataset.built='1';
+}
+function syncCardMain(card){
+  const p=card.querySelector('.pbox'); if(!p) return;
+  p.innerHTML=paintMain(p.dataset.tpl,VARS);
+  const keys=varKeysOf(p.dataset.tpl);
+  const n=keys.filter(k=>(VARS[k]||'').trim()).length;
+  const c=card.querySelector('.vhead b'); if(c) c.textContent=n+'/'+keys.length;
+  card.querySelectorAll('.vo').forEach(b=>{
+    const arr=(VARS[b.dataset.k]||'').split(/[、,，]/).map(s=>s.trim()).filter(Boolean);
+    b.classList.toggle('on', arr.includes(b.dataset.v));
+  });
+}
+
+/* 統計 */
+$('#statTotal').textContent = DB.length;
+$('#statCat').textContent = CATS.length;
+$('#n1').textContent = DB.length;
+$('#n2').textContent = CATS.length;
+$('#eyebrow').innerHTML = `<span class="dot"></span>${DB.length} PROMPTS · ${CATS.length} CATEGORIES · 預設淺色`;
+
+/* 側欄 */
+CATS.forEach((cat,i)=>{
+  const n = DB.filter(x=>x.c===cat.id).length;
+  const d = document.createElement('div');
+  d.className='sidelink';
+  d.dataset.cat = cat.id;
+  d.innerHTML = `<span class="ico">${cat.ico}</span><span class="slname">${cat.name}</span><span class="ddc" title="DDC 杜威十進分類">${cat.ddc||''}</span><span class="cnt">${n}</span>`;
+  d.addEventListener('click',()=>{
+    state.cat = cat.id;
+    document.querySelectorAll('.sidelink').forEach(x=>x.classList.toggle('on', x.dataset.cat===cat.id));
+    render();
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  sideEl.appendChild(d);
+});
+const allLink = document.createElement('div');
+allLink.className='sidelink on';
+allLink.dataset.cat='all';
+allLink.innerHTML = `<span class="ico">◈</span><span>全部指令</span><span class="cnt">${DB.length}</span>`;
+allLink.addEventListener('click',()=>{
+  state.cat='all';
+  document.querySelectorAll('.sidelink').forEach(x=>x.classList.toggle('on', x.dataset.cat==='all'));
+  render();
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+sideEl.insertBefore(allLink, sideEl.firstChild);
+
+/* 難度 chips */
+document.querySelectorAll('.chip[data-lv]').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.chip[data-lv]').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    state.lv = Number(b.dataset.lv);
+    render();
+  });
+});
+$('#starFilter').addEventListener('click',()=>{
+  state.starOnly = !state.starOnly;
+  $('#starFilter').classList.toggle('on', state.starOnly);
+  render();
+});
+$('#starBtn').addEventListener('click',()=>{
+  state.starOnly = !state.starOnly;
+  $('#starFilter').classList.toggle('on', state.starOnly);
+  render();
+});
+
+/* 搜尋：只要有字就切換為全庫全文檢索（自動解除分類／難度／只看收藏） */
+$('#q').addEventListener('input',e=>{
+  const v=e.target.value.trim();
+  state.q = v.toLowerCase();
+  if(v){
+    state.cat='all'; state.lv=0; state.starOnly=false;
+    document.querySelectorAll('.chip[data-cat]').forEach(c=>c.classList.toggle('on',c.dataset.cat==='all'));
+    document.querySelectorAll('.chip[data-lv]').forEach(c=>c.classList.toggle('on',c.dataset.lv==='0'));
+  }
+  render();
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='/' && document.activeElement!==$('#q')){
+    e.preventDefault();
+    $('#q').focus();
+  }
+  if(e.key==='Escape' && document.activeElement===$('#q')){
+    $('#q').value=''; state.q=''; render(); $('#q').blur();
+  }
+});
+
+/* 篩選：有搜尋字時＝全庫全文檢索，忽略分類／難度／收藏等條件 */
+function match(item){
+  const q=state.q;
+  if(!q){
+    if(state.cat!=='all' && item.c!==state.cat) return false;
+    if(state.lv && item.l!==state.lv) return false;
+    const key = item.c + '_' + item.t;
+    if(state.starOnly && !stars[key]) return false;
+    return true;
+  }
+  const cat=CATS.find(x=>x.id===item.c)||{};
+  const vk=varKeysOf(item.p);
+  const vs=state.q&&vk.length ? vk.map(k=>k+' '+(VOPT[k]?VOPT[k].join(' '):guessOpts(k).join(' '))).join(' ') : '';
+  const hay=(item.t+' '+item.d+' '+item.p+' '+item.g+' '+(cat.name||'')+' '+(cat.desc||'')+' '+(item.ddc||'')+' '+vk.join(' ')+' '+vs).toLowerCase();
+  const terms=q.split(/\s+/).filter(Boolean);
+  return terms.every(t=>hay.includes(t));
+}
+function catName(id){ const c = CATS.find(x=>x.id===id); return c?c.name:''; }
+
+/* 渲染 */
+function render(){
+  const frag = document.createDocumentFragment();
+  let shown = 0;
+
+  CATS.forEach((cat,ci)=>{
+    const all = DB.filter(x=>x.c===cat.id && match(x));
+    if(!all.length) return;
+    shown += all.length;
+    const filtering = !!(state.q || state.lv || state.starOnly);
+    const lim = filtering ? all.length : (expanded[cat.id] || 24);
+    const items = all.slice(0, lim);
+
+    const sec = document.createElement('section');
+    sec.className='sec';
+    sec.id='cat-'+cat.id;
+
+    const hd = document.createElement('div');
+    hd.className='sechd';
+    hd.innerHTML = `<span class="n">${String(ci+1).padStart(2,'0')}</span><h2>${cat.ico} ${cat.name}</h2><span class="d">${cat.desc}</span><span class="c">${all.length} 條</span>`;
+    sec.appendChild(hd);
+
+    const grid = document.createElement('div');
+    grid.className='cards';
+
+    items.forEach(item=>{
+      const key = item.c+'_'+item.t;
+      const card = document.createElement('article');
+      card.className='card';
+      const vk = varKeysOf(item.p);
+      const vh = vk.length ? `<div class="vwrap" data-vars="${encodeURIComponent(JSON.stringify(vk))}">
+          <div class="vhead">變數 <b>0/${vk.length}</b> 個<span class="vtog" data-act="vtog">展開 ▾</span></div>
+          <div class="vbody" hidden></div></div>` : '';
+      card.innerHTML = `
+        <div class="t">
+          <h3><span class="ddc" title="DDC 杜威十進分類">${DDCOF[item.c]||''}</span>${esc(item.t)}</h3>
+          <span class="lv lv${item.l}">${LV_NAME[item.l]}</span>
+        </div>
+        <div class="d">${esc(item.d)}</div>
+        <div class="pbox" title="點擊展開 / 收合" data-tpl="${escAttr(item.p)}">${paintMain(item.p,VARS)}</div>
+        ${vh}
+        <div class="ft">
+          <div class="tags">${item.g.split(',').map(t=>`<span class="tag">#${esc(t)}</span>`).join('')}</div>
+          <button class="act star ${stars[key]?'staron':''}" data-act="star" data-key="${key}" title="收藏">★</button>
+          <button class="act" data-act="copy">複製</button>
+        </div>`;
+      grid.appendChild(card);
+    });
+
+    sec.appendChild(grid);
+
+    if(all.length > items.length){
+      const more = document.createElement('button');
+      more.className = 'morebtn';
+      more.textContent = `顯示更多（尚有 ${all.length - items.length} 條）`;
+      more.addEventListener('click', ()=>{
+        expanded[cat.id] = (expanded[cat.id] || 24) + 48;
+        render();
+      });
+      sec.appendChild(more);
+    }
+
+    frag.appendChild(sec);
+  });
+
+  listEl.innerHTML='';
+  if(!shown){
+    listEl.innerHTML = `<div class="empty"><b>沒有符合的指令</b>換個關鍵字，或清除難度與收藏篩選。</div>`;
+  } else {
+    listEl.appendChild(frag);
+  }
+  $('#shown').textContent = `顯示 ${shown} / ${DB.length}` + (state.q ? '（全庫全文檢索）' : '');
+  if(shown===0 && state.q){
+    const d=document.createElement('div');
+    d.className='sec';
+    d.innerHTML=`<div class="sechd"><h2>沒有符合「${esc(state.q)}」的指令</h2><span class="d">已搜尋全部 1,300 條（標題、說明、提示詞全文、標籤、分類、DDC、變數與選項）</span></div>
+      <div style="padding:18px;color:var(--txt2);font-size:13px;line-height:1.9">可試試：換一個關鍵詞、用空白分隔多個詞（AND 比對），或到其他資料庫搜尋：
+      <a href="./index.html?q=${encodeURIComponent(state.q)}">主題庫 3,000</a> ・
+      <a href="./story-atlas.html">創作包 100</a> ・
+      <a href="./product-atlas.html">商機包 110</a> ・
+      <a href="./mgmt-atlas.html">五管包 250</a> ・
+      <a href="./ai-resources.html">資源庫 320</a></div>`;
+    (listEl||wrap).appendChild(d);
+  }
+}
+
+/* 事件代理 */
+listEl.addEventListener('click',async e=>{
+  const vo = e.target.closest('.vo');
+  if(vo){
+    const k=vo.dataset.k, v=vo.dataset.v;
+    const inp=vo.closest('.vfield').querySelector('[data-k]');
+    let arr=(inp.value||'').split(/[、,，]/).map(s=>s.trim()).filter(Boolean);
+    const i=arr.indexOf(v);
+    if(i>=0) arr.splice(i,1); else arr.push(v);
+    inp.value=arr.join('、');
+    VARS[k]=inp.value; saveVars();
+    syncCardMain(vo.closest('.card'));
+    return;
+  }
+  const vtog = e.target.closest('.vtog');
+  if(vtog){
+    const card=vtog.closest('.card');
+    fillVBody(card);
+    const body=card.querySelector('.vbody');
+    const show=body.hidden;
+    body.hidden=!show;
+    vtog.textContent=show?'收合 ▴':'展開 ▾';
+    return;
+  }
+  const pbox = e.target.closest('.pbox');
+  if(pbox){ pbox.classList.toggle('open'); return; }
+
+  const btn = e.target.closest('.act');
+  if(!btn) return;
+
+  if(btn.dataset.act==='copy'){
+    const card = btn.closest('.card');
+    const tpl = card.querySelector('.pbox').dataset.tpl;
+    const text = buildMain(tpl, VARS);
+    try{
+      await navigator.clipboard.writeText(text);
+    }catch(err){
+      const ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); ta.remove();
+    }
+    btn.textContent='已複製'; btn.classList.add('done');
+    toast('已複製到剪貼簿');
+    setTimeout(()=>{ btn.textContent='複製'; btn.classList.remove('done'); },1600);
+  }
+
+  if(btn.dataset.act==='star'){
+    const k = btn.dataset.key;
+    if(stars[k]) delete stars[k]; else stars[k]=1;
+    localStorage.setItem('promptAtlasStars', JSON.stringify(stars));
+    btn.classList.toggle('staron', !!stars[k]);
+    toast(stars[k]?'已加入收藏':'已取消收藏');
+    if(state.starOnly) render();
+  }
+});
+
+listEl.addEventListener('input',e=>{
+  const i=e.target.closest('[data-k]');
+  if(!i) return;
+  VARS[i.dataset.k]=i.value;
+  saveVars();
+  const card=i.closest('.card');
+  syncCardMain(card);
+});
+listEl.addEventListener('change',e=>{
+  const i=e.target.closest('[data-k]');
+  if(!i) return;
+  VARS[i.dataset.k]=i.value;
+  saveVars();
+  syncCardMain(i.closest('.card'));
+});
+
+let toastTimer;
+function toast(msg){
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>t.classList.remove('show'),1600);
+}
+
+/* 回到頂部 */
+const topBtn = $('#topBtn');
+window.addEventListener('scroll',()=>{
+  topBtn.classList.toggle('show', window.scrollY>600);
+},{passive:true});
+topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+/* 主題切換 */
+function applyTheme(t){
+  document.documentElement.setAttribute('data-theme', t);
+  const ic = $('#themeIcon');
+  if(ic){
+    ic.innerHTML = t==='dark'
+      ? '<path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/>'
+      : '<circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/>';
+  }
+  try{ localStorage.setItem('promptAtlasTheme', t); }catch(e){}
+}
+let savedTheme = 'light';
+try{ savedTheme = localStorage.getItem('promptAtlasTheme') || 'light'; }catch(e){}
+applyTheme(savedTheme);
+$('#themeBtn').addEventListener('click',()=>{
+  applyTheme(document.documentElement.getAttribute('data-theme')==='dark' ? 'light' : 'dark');
+});
+
+/* 初始化 */
+render();
+</script>
+
+<script>window.PA_CHROME={page:'main',href:{ind:'./ind-atlas.html',all:'./all-atlas.html',mgmt:'./mgmt-atlas.html',prod:'./product-atlas.html',home:'./index.html',main:'../../ai-prompt-atlas.html',prompts:'./ai-prompts.html',story:'./story-atlas.html',res:'./ai-resources.html'}};</script>
+<script src="./chrome.js" defer></script>
+</body>
+</html>

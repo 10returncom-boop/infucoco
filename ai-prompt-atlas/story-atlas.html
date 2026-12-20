@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/atlas-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/atlas-16.png">
+<link rel="alternate icon" href="/assets/icons/atlas.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/atlas-180.png">
+<meta name="theme-color" content="#2D1B69">
+<title>故事指令庫 100 條｜infucoco AI 指令庫</title>
+<meta name="description" content="寫故事用的 100 條指令：選角色、選場景、選情緒，貼進 AI 就能生出短篇與分鏡。">
+<meta name="author" content="infucoco">
+<link rel="canonical" href="https://infucoco.com/ai-prompt-atlas/story-atlas">
+<link rel="alternate" hreflang="zh-TW" href="https://infucoco.com/ai-prompt-atlas/story-atlas">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="infucoco 文創數字的異想世界">
+<meta property="og:title" content="故事指令庫 100 條｜infucoco AI 指令庫">
+<meta property="og:description" content="寫故事用的 100 條指令：選角色、選場景、選情緒，貼進 AI 就能生出短篇與分鏡。">
+<meta property="og:url" content="https://infucoco.com/ai-prompt-atlas/story-atlas">
+<meta property="og:image" content="https://infucoco.com/assets/og/bronze-atlas.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="故事指令庫 100 條｜infucoco AI 指令庫">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="故事指令庫 100 條｜infucoco AI 指令庫">
+<meta name="twitter:description" content="寫故事用的 100 條指令：選角色、選場景、選情緒，貼進 AI 就能生出短篇與分鏡。">
+<meta name="twitter:image" content="https://infucoco.com/assets/og/bronze-atlas.jpg">
+
+<meta name="author" content="infucoco">
+
+<meta name="author" content="infucoco">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@600;700;900&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f7f5f9;--panel:#fff;--panel2:#f1edf7;--line:#e6e0ee;--line2:#d3c9e2;
+  --txt:#191325;--txt2:#504463;--txt3:#8779a0;
+  --acc:#7c3aed;--acc2:#c026d3;--code:#faf7fe;--code-t:#3f3157;
+  --fill:#efe4ff;--fill-t:#5b1fb8;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --sans:'Noto Sans SC',-apple-system,'Microsoft JhengHei','PingFang TC',sans-serif;
+  --serif:'Noto Serif SC','Songti TC',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:var(--sans);line-height:1.7;
+  background-image:radial-gradient(820px 440px at 8% -8%,rgba(124,58,237,.10),transparent 60%),radial-gradient(700px 400px at 92% 0%,rgba(192,38,211,.08),transparent 60%);
+  background-attachment:fixed;}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px}
+.mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#fff;font-family:var(--mono);font-size:12px;
+  background:linear-gradient(135deg,#7c3aed,#c026d3)}
+.nm{font-family:var(--serif);font-weight:900;font-size:16px}
+.nm em{font-style:normal;color:var(--acc)}
+.sub{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.5px}
+#q{flex:1;min-width:190px;padding:9px 13px;border-radius:9px;border:1px solid var(--line);background:var(--panel);color:var(--txt);font-family:var(--sans);font-size:13px;outline:none}
+#q:focus{border-color:rgba(124,58,237,.5);box-shadow:0 0 0 3px rgba(124,58,237,.1)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+.hero{background:linear-gradient(160deg,#fff,#f4effc);border:1px solid var(--line);border-radius:16px;padding:26px 24px;margin-bottom:16px}
+.hero h1{font-family:var(--serif);font-size:clamp(22px,3vw,32px);font-weight:900;line-height:1.32;margin-bottom:8px}
+.hero h1 span{background:linear-gradient(100deg,#7c3aed,#c026d3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:13px;color:var(--txt2);max-width:700px}
+.hero .hint{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.hero .hint span{font-size:11.5px;color:var(--acc);background:rgba(124,58,237,.08);border:1px solid rgba(124,58,237,.2);border-radius:6px;padding:3px 8px}
+.filters{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-bottom:18px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:var(--panel);position:sticky;top:58px;z-index:40}
+.chip{font-size:12px;padding:4px 10px;border-radius:7px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);transition:.15s;white-space:nowrap}
+.chip:hover{border-color:var(--line2);color:var(--txt)}
+.chip.on{background:rgba(124,58,237,.11);border-color:rgba(124,58,237,.45);color:var(--acc)}
+.lbl{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.4px}
+.spacer{flex:1}
+.count{font-family:var(--mono);font-size:11px;color:var(--txt3)}
+.sec{margin-bottom:34px}
+.ddc{font-family:var(--mono);font-size:9.5px;font-weight:500;color:var(--acc);background:rgba(124,58,237,.09);
+  border:1px solid rgba(124,58,237,.24);border-radius:4px;padding:2px 5px;flex-shrink:0;white-space:nowrap;margin-top:1px}
+.sechd{display:flex;align-items:baseline;gap:10px;padding-bottom:9px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.sechd h2{font-family:var(--serif);font-size:18px;font-weight:700}
+.sechd span{font-size:11.5px;color:var(--txt3)}
+.sechd b{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--txt3);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(370px,1fr));gap:13px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:9px;transition:border-color .18s,box-shadow .18s}
+.card:hover{border-color:rgba(124,58,237,.3);box-shadow:0 14px 32px -22px rgba(25,19,37,.32)}
+.card h3{font-size:14px;font-weight:700;display:flex;align-items:flex-start;gap:7px}
+.card h3 b{font-weight:700;flex:1}
+.lv{font-family:var(--mono);font-size:9px;padding:2px 5px;border-radius:5px;margin-top:2px;flex-shrink:0}
+.lv1{color:#0b8a63;background:rgba(11,138,99,.1);border:1px solid rgba(11,138,99,.28)}
+.lv2{color:#7c3aed;background:rgba(124,58,237,.1);border:1px solid rgba(124,58,237,.26)}
+.lv3{color:#b3186b;background:rgba(179,24,107,.09);border:1px solid rgba(179,24,107,.24)}
+.d{font-size:12.5px;color:var(--txt2);line-height:1.6}
+.vars{border:1px dashed var(--line2);border-radius:9px;padding:9px 10px;background:#fcfaff;display:flex;flex-direction:column;gap:7px}
+.vhd{font-family:var(--mono);font-size:9.5px;color:var(--txt3);letter-spacing:1.2px;display:flex;align-items:center;gap:6px}
+.vhd b{color:var(--acc);font-weight:500}
+.vrow{display:flex;align-items:flex-start;gap:7px}
+.vrow label{flex:none;min-width:74px;max-width:92px;font-size:11px;color:var(--txt2);font-family:var(--mono);background:var(--panel2);border:1px solid var(--line);border-radius:5px;padding:3px 5px;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:help}
+.vrow input,.vrow textarea{flex:1;min-width:0;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;font-family:var(--sans);font-size:11.5px;color:var(--txt);outline:none}
+.vrow input:focus,.vrow textarea:focus{border-color:rgba(124,58,237,.5);box-shadow:0 0 0 3px rgba(124,58,237,.09)}
+.vrow textarea{resize:vertical;min-height:42px;line-height:1.55}
+.vfield{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.vchips{display:flex;flex-wrap:wrap;gap:4px}
+.vo{font-size:10px;padding:1px 7px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);line-height:1.6;flex:none}
+.vo:hover{border-color:rgba(124,58,237,.5);color:var(--acc)}
+.vo.on{background:rgba(124,58,237,.12);border-color:var(--acc);color:var(--acc);font-weight:600}
+.vo.on:after{content:" ✓";font-size:9px}
+.p{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:10px;font-family:var(--mono);font-size:11.5px;line-height:1.75;color:var(--code-t);white-space:pre-wrap;word-break:break-word;max-height:170px;overflow:auto}
+.p mark{background:var(--fill);color:var(--fill-t);border-radius:3px;padding:0 2px;font-weight:500}
+.p .ph{background:#fff3d6;color:#8a5a00;border-radius:3px;padding:0 2px;border:1px dashed #e0b463}
+.ft{display:flex;gap:6px;align-items:center;margin-top:auto}
+.ft .tag{font-size:10px;color:var(--txt3);background:var(--panel2);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-family:var(--mono)}
+.btn{margin-left:auto;font-size:11px;padding:5px 12px;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);white-space:nowrap}
+.btn:hover{border-color:rgba(124,58,237,.45);color:var(--acc)}
+.btn.main{background:linear-gradient(135deg,#7c3aed,#c026d3);color:#fff;border:none;font-weight:700}
+.btn.main:hover{color:#fff;filter:brightness(1.06)}
+.btn.done{background:#f3ecff;color:var(--acc);border:1px solid rgba(124,58,237,.45)}
+.empty{padding:60px 20px;text-align:center;color:var(--txt3);font-size:13px}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);background:#191325;color:#fff;font-size:12.5px;font-weight:700;padding:8px 16px;border-radius:8px;opacity:0;pointer-events:none;transition:.22s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+footer{text-align:center;padding:24px;font-size:11px;color:var(--txt3);font-family:var(--mono)}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.bar{padding:10px 14px}.wrap{padding:16px 14px 60px}.filters{top:54px;overflow-x:auto}.vrow label{min-width:62px}}
+.xnav{border-bottom:1px solid var(--line);background:#fff}
+.xnav .in{max-width:1240px;margin:0 auto;padding:7px 20px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.xnav .lb{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.2px;margin-right:2px}
+.xnav a{font-size:12px;padding:3px 10px;border-radius:7px;border:1px solid var(--line);color:var(--txt2);text-decoration:none;background:#fff}
+.xnav a:hover{border-color:rgba(124,58,237,.5);color:var(--acc)}
+.xnav a.on{background:rgba(124,58,237,.1);border-color:rgba(124,58,237,.4);color:var(--acc);font-weight:700}
+</style>
+
+<style id="premium-ui">
+/* ===== 墨・紙・銅 設計層 v5.1（全元件皆有底色）===== */
+:root{
+  --bg:#efece4;--paper:#fbf9f3;--paper2:#f4f0e7;--paper3:#eeeade;
+  --panel:#fbf9f3;--panel2:#f2eee5;--line:#e2ddd1;--line2:#cdc7b9;
+  --txt:#16171a;--txt2:#23252a;--txt3:#33353b;
+  --acc:#1f2b3d;--acc2:#a0784a;
+  --shadow:0 1px 2px rgba(22,23,26,.05),0 10px 28px rgba(22,23,26,.05);
+  --sans:'Noto Sans SC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;
+  --serif:'Noto Serif SC','Songti TC',serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg)!important;
+  background-image:linear-gradient(180deg,#f2efe7 0%,#ebe7de 100%)!important;background-attachment:fixed!important;
+  color:var(--txt);font-family:var(--sans);line-height:1.72;letter-spacing:.005em;
+  -webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+::selection{background:#dde2ea;color:#16171a}
+a{color:var(--acc)}
+/* ---------- 頂欄 ---------- */
+header{background:rgba(251,249,243,.92)!important;backdrop-filter:blur(18px) saturate(140%);
+  border-bottom:1px solid var(--line)!important;box-shadow:none!important}
+.mark{background:var(--txt)!important;background-image:none!important;border-radius:9px!important;
+  font-weight:600;letter-spacing:.06em;box-shadow:none!important}
+.nm{font-family:var(--serif);font-weight:700!important;letter-spacing:.01em;color:var(--txt)}
+.nm em{color:var(--acc2)!important;font-style:normal;font-weight:700}
+.sub{font-family:var(--mono);font-size:9.5px!important;letter-spacing:.16em;color:var(--txt3)!important;text-transform:uppercase}
+.stat{color:var(--txt3)!important;font-size:10.5px!important;letter-spacing:.04em}
+.stat b{color:var(--txt)!important;font-weight:600}
+/* ---------- 版面 ---------- */
+.wrap{padding:22px 20px 64px}
+.hero{background:var(--paper)!important;background-image:none!important;border:1px solid var(--line)!important;
+  border-radius:18px!important;padding:26px 28px!important;box-shadow:var(--shadow)}
+.hero h1{font-family:var(--serif);font-size:clamp(22px,2.5vw,30px)!important;font-weight:700!important;
+  line-height:1.34;letter-spacing:-.01em;margin-bottom:10px}
+.hero h1 span{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--acc2)!important;font-weight:700}
+.hero p{font-size:13px!important;line-height:1.85;color:var(--txt2)!important;max-width:900px}
+h1,h2,h3,h4,h5,.nm,.hero h1,.det h4,.bx h3,.modal h3,.sechd{font-weight:700!important;letter-spacing:-.005em}
+/* ---------- 分頁：分段控制器 ---------- */
+.tabs{background:#e7e3d8!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  padding:5px!important;gap:3px!important;box-shadow:inset 0 1px 2px rgba(22,23,26,.04)!important;backdrop-filter:blur(12px)}
+.tab{background:#f7f3ea!important;border:1px solid transparent!important;color:var(--txt2)!important;
+  border-radius:10px!important;padding:6px 12px!important;font-weight:500!important;letter-spacing:.01em;
+  transition:background .16s,color .16s,box-shadow .16s!important}
+.tab:hover{background:#fdfbf5!important;color:var(--txt)!important}
+.tab.on{background:#fffdf8!important;border-color:var(--line)!important;color:var(--txt)!important;font-weight:600!important;
+  box-shadow:0 1px 2px rgba(22,23,26,.07),0 2px 6px rgba(22,23,26,.04)!important}
+.tab.on i{color:var(--acc2)!important}
+.tab i{font-size:9.5px!important;color:var(--txt3)!important;letter-spacing:.03em}
+.tab .caret{opacity:.55!important;font-size:0!important;width:5px;height:5px;margin-left:7px;display:inline-block;
+  border-right:1.4px solid #3a3c42;border-bottom:1.4px solid #3a3c42;transform:rotate(45deg) translateY(-2px)}
+.tab:hover .caret{border-color:var(--txt)!important}
+/* ---------- 子分頁 chips ---------- */
+.subtabs{background:#f2eee4!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 10px!important;margin:2px 0 10px!important}
+.fchip{background:#fdfbf6!important;border:1px solid var(--line)!important;color:var(--txt2)!important;
+  border-radius:999px!important;font-weight:500!important;font-size:12px!important;padding:5px 13px!important;
+  transition:background .14s,color .14s,border-color .14s!important}
+.fchip:hover{background:#fff!important;border-color:var(--line2)!important;color:var(--txt)!important}
+.fchip.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important;font-weight:600!important}
+.fchip.on b{color:rgba(255,255,255,.62)!important}
+.fchip b{color:var(--txt3)!important;font-weight:500!important;font-size:10.5px!important;margin-left:5px}
+/* ---------- 工具列／篩選／變數 ---------- */
+.tools{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 12px!important;margin:0 0 8px!important;color:var(--txt3)!important;font-size:11.5px!important;
+  gap:10px!important;box-shadow:0 1px 2px rgba(22,23,26,.03)}
+.tools button,.tools a{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important;padding:5px 11px!important}
+.tools button:hover,.tools a:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.tools button.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.filters{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 12px!important;margin:0 0 8px!important;color:var(--txt3)!important;font-size:11.5px!important;gap:8px!important}
+.filters select,.fsel,.vset input,.vset select{background:#fdfbf6!important;border:1px solid var(--line)!important;
+  border-radius:8px!important;color:var(--txt)!important;font-weight:500!important;font-size:11.5px!important}
+.filters button{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important;padding:5px 10px!important}
+.filters button:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.filters button.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.filters button.on i{color:rgba(255,255,255,.62)!important}
+.vset{margin:0 0 10px!important;flex-wrap:wrap!important;background:var(--paper)!important;
+  border:1px solid var(--line)!important;border-radius:12px!important;color:var(--txt2)!important;padding:9px 14px!important}
+.vset b{color:var(--txt)!important;font-size:10.5px!important;letter-spacing:.12em;text-transform:uppercase;font-weight:600!important}
+.vset label{color:var(--txt3)!important;font-size:11px!important}
+.vset .hint{color:var(--txt3)!important;font-size:10.5px!important}
+/* ---------- 列表 ---------- */
+.list{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:var(--shadow);overflow:hidden}
+.ghead{background:#f3efe6!important;border-bottom:1px solid var(--line2)!important;color:var(--txt3)!important;
+  font-size:9.5px!important;letter-spacing:.14em!important;text-transform:uppercase;padding:10px 16px!important;font-weight:600!important}
+.grp{background:#f6f2e9!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important;
+  color:var(--txt)!important;font-weight:600!important;font-size:12px!important;letter-spacing:.02em;padding:8px 16px!important}
+.grp b{color:var(--txt3)!important;font-weight:500!important;letter-spacing:.06em}
+.row{background:#fdfbf6!important;border-bottom:1px solid #eae5d9!important;border-left:0!important;
+  padding:9px 16px!important;font-size:13px!important;border-radius:0!important;transition:background .14s!important}
+.row:hover{background:#f7f3ea!important}
+.row.open{background:#fffdf8!important;box-shadow:inset 2px 0 0 var(--acc)!important}
+.row.cur{background:#f7f3ea!important;outline:1px solid var(--line2)!important;outline-offset:-1px!important}
+.row .no{color:#33353b!important;font-size:10px!important;letter-spacing:.04em}
+.row .tt{font-weight:600!important;color:var(--txt)!important;letter-spacing:.005em}
+.row .tt em{font-weight:400!important;color:var(--txt3)!important;font-size:12px!important}
+.row .ct{color:var(--txt3)!important;font-size:11.5px!important}
+.row .dd{color:var(--txt2)!important;font-size:10px!important;letter-spacing:.06em}
+.row .pn{color:#33353b!important;font-size:10px!important}
+.row .lv{color:var(--txt3)!important;font-size:10px!important;letter-spacing:.06em;border:1px solid var(--line)!important;
+  border-radius:5px;padding:0 5px;justify-self:center;background:#f4f0e6}
+.row .no .st{color:#c2beb2!important}
+.row .no .st.on{color:var(--acc2)!important}
+.row .tt .tgx{background:#efe9dc!important;color:#2b2d33!important;border:0!important;border-radius:5px!important;
+  font-weight:500!important;font-size:9px!important;padding:1px 5px!important;letter-spacing:.03em}
+.row .tt .tgx:hover{background:var(--txt)!important;color:#fff!important}
+.row .tt .lb{background:#f4ede2!important;color:#6b4a24!important;opacity:1!important;font-size:9px!important;
+  border-radius:4px!important;letter-spacing:.04em;padding:1px 5px!important}
+/* ---------- 展開詳情 ---------- */
+.det{background:#f6f2e9!important;border-bottom:1px solid #eae5d9!important;padding:14px 18px 20px 72px!important}
+.det .meta{color:var(--txt3)!important;font-size:10.5px!important;letter-spacing:.06em}
+.det .dh{color:var(--acc2)!important;font-size:10px!important;letter-spacing:.16em!important;text-transform:uppercase;font-weight:600}
+.det .dh span{color:var(--txt3)!important;letter-spacing:.02em;text-transform:none}
+.det .box,.det .pre{background:#fdfbf5!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  color:#33353b!important;font-size:12px!important;line-height:1.95!important;padding:16px 18px!important}
+.det .box.raw{background:#f3efe6!important}
+.det .smp{background:#f8f5ed!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  color:#3a3c42!important;font-size:12px!important;line-height:1.95!important;padding:16px 18px!important}
+.det .pc{background:#fdfbf5!important;border:1px solid var(--line)!important;border-radius:9px!important;
+  color:var(--txt2)!important;font-size:11px!important;padding:5px 10px!important}
+.det .pc b{color:var(--txt)!important;font-weight:600!important;letter-spacing:.04em}
+.det .pc i{color:var(--txt3)!important;font-size:10.5px!important}
+.det .acts button,.det .acts a{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important}
+.det .acts button:hover,.det .acts a:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.score>b{color:var(--txt)!important;font-size:15px!important;font-weight:600!important}
+.score i{color:var(--txt3)!important}
+.score .bad{color:#a4443c!important}
+/* ---------- 按鈕 ---------- */
+button{background:#f5f1e8!important;border:1px solid var(--line)!important;color:var(--txt)!important;
+  border-radius:9px!important;font-weight:500!important;letter-spacing:.01em;transition:background .14s,border-color .14s!important}
+button:hover{background:#fdfbf6!important;border-color:var(--line2)!important}
+button.pri,.cbar button.pri,.modal .ma button.pri{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important;font-weight:600!important}
+button.pri:hover{background:#000!important}
+button.on,.pv button.on,.chk.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.pv button{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:999px!important;
+  color:var(--txt3)!important;font-weight:500!important;font-size:11.5px!important}
+.pv button.on{background:var(--txt)!important;color:#fff!important;font-weight:600!important}
+.chk{background:#fdfbf6!important;border:1px solid var(--line2)!important;border-radius:4px!important}
+.chk.on{background:var(--acc)!important;border-color:var(--acc)!important}
+/* ---------- 輸入框 ---------- */
+input,select,textarea,.vin,.vfield{background:#fdfbf6!important;border:1px solid var(--line2)!important;
+  border-radius:9px!important;color:var(--txt)!important;font-size:13px!important}
+input::placeholder,textarea::placeholder{color:#3a3c42!important}
+input:focus,select:focus,textarea:focus,.vin:focus{background:#fff!important;border-color:var(--acc)!important;
+  box-shadow:0 0 0 3px rgba(31,43,61,.08)!important;outline:none!important}
+#q{border-radius:10px!important;font-size:13px!important;padding:10px 14px!important;background:#f6f2e9!important}
+#q:focus{background:#fffdf8!important}
+/* ---------- 標籤／徽章 ---------- */
+.tag,.tgx,.badge{background:#efe9dc!important;color:#2b2d33!important;border:0!important;border-radius:5px!important;
+  font-weight:500!important;letter-spacing:.03em}
+.ddc{background:#f4f0e6!important;color:var(--txt3)!important;border:1px solid var(--line)!important;
+  border-radius:5px!important;font-weight:500!important;letter-spacing:.08em;font-size:9.5px!important}
+.lv{background:#f4f0e6!important;color:var(--txt2)!important;border:1px solid var(--line)!important;border-radius:5px!important;font-weight:500!important}
+/* ---------- 卡片 ---------- */
+.card,.pe,.rc,[class*="card"],[class*="item"],[class*="tile"],[class*="cl-"],.vcl,.litem,.trow{
+  background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 1px 2px rgba(22,23,26,.04)!important;transition:box-shadow .18s,border-color .18s!important}
+.card:hover,.pe:hover,.rc:hover,[class*="card"]:hover{box-shadow:0 8px 24px rgba(22,23,26,.08)!important;border-color:var(--line2)!important}
+.card h3,.pe b,[class*="card"] h3{font-weight:600!important;letter-spacing:-.005em}
+.card{padding:18px!important}
+/* ---------- 下拉 ---------- */
+.tabdd{background:#fdfbf6!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  box-shadow:0 16px 40px rgba(22,23,26,.14)!important;padding:7px!important}
+.tabdd button{background:transparent!important;color:var(--txt2)!important;font-weight:500!important;border-radius:8px!important}
+.tabdd button:hover{background:#f3efe6!important;color:var(--txt)!important}
+.tabdd button b{color:var(--txt3)!important;font-weight:500!important}
+/* ---------- 區塊標題 ---------- */
+.sechd{display:flex!important;align-items:baseline!important;gap:12px!important;margin:28px 0 12px!important;
+  padding:8px 14px!important;background:#f3efe6!important;border:1px solid var(--line)!important;border-radius:10px!important;background-image:none!important}
+.sechd h2{font-size:15px!important;font-weight:600!important;letter-spacing:.01em!important;color:var(--txt)!important}
+.sechd span{font-size:11.5px!important;color:var(--txt3)!important;letter-spacing:.02em}
+.sechd b{margin-left:auto!important;font-family:var(--mono)!important;font-size:10.5px!important;color:var(--txt3)!important;font-weight:500!important;letter-spacing:.08em}
+/* ---------- 其他 ---------- */
+.grid{align-items:start!important}
+.cbar{background:rgba(251,249,243,.96)!important;border-top:1px solid var(--line)!important;
+  box-shadow:0 -6px 24px rgba(22,23,26,.08)!important;backdrop-filter:blur(16px)}
+.cbar b{color:var(--txt)!important}
+.modal{background:rgba(22,23,26,.38)!important;backdrop-filter:blur(3px)}
+.modal .bx{background:var(--paper)!important;border-radius:18px!important;box-shadow:0 32px 80px rgba(22,23,26,.22)!important}
+.modal .ob{background:#f4f0e7!important;border:1px solid var(--line)!important;border-radius:12px!important;color:#33353b!important}
+.modal .sub2{color:var(--txt3)!important}
+.empty{color:var(--txt2)!important}
+.more button{background:#f5f1e8!important;border:1px solid var(--line2)!important;color:var(--txt)!important;font-weight:500!important}
+footer.paft,.pah-ft,footer{background:#f4f0e7!important;border-top:1px solid var(--line)!important;
+  color:var(--txt3)!important;letter-spacing:.12em!important}
+#toast{background:var(--txt)!important;border-radius:10px!important;font-size:12.5px!important;letter-spacing:.02em}
+/* ---------- 站台導覽 ---------- */
+.pah-nav{background:#f7f3ea!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.pah-in a:not(.on),.pah-in .pah-btn:not(.on){background:#fdfbf6!important;border:1px solid var(--line)!important;
+  color:var(--txt2)!important;border-radius:8px!important;font-weight:500!important;padding:5px 10px!important}
+.pah-in a:not(.on):hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fff!important}
+.pah-in a.on,.pah-in .pah-btn.on{background:var(--txt)!important;border:1px solid var(--txt)!important;color:#fff!important;font-weight:600!important}
+.pah-mega,.pnav{background:#fbf9f3!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 18px 44px rgba(22,23,26,.14)!important}
+.mega-t,.pnav a:not(.on){background:transparent!important;border:0!important;color:var(--txt2)!important}
+.mega-t:hover,.pnav a:not(.on):hover{background:#f3efe6!important;color:var(--txt)!important}
+/* ---------- 側欄 ---------- */
+.side,.sidebar,aside{background:transparent!important}
+.side{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;padding:12px!important}
+.side .chip,.tb{background:transparent!important;border:0!important;border-radius:7px!important;color:var(--txt2)!important;
+  font-weight:500!important;font-size:11.5px!important;padding:5px 9px!important;line-height:1.6!important}
+.side .chip:hover,.tb:hover{background:#f3efe6!important;color:var(--txt)!important}
+.side .chip.on,.tb.on,.chip.on,.vchip.on{background:var(--txt)!important;border:0!important;color:#fff!important;font-weight:600!important}
+.chip,.vchip{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;font-weight:500!important}
+@media(max-width:760px){
+  .hero{padding:18px 16px!important;border-radius:14px!important}
+  .row{padding:10px 12px!important;font-size:12.5px!important}
+  .det{padding:12px 12px 18px 12px!important}
+  .det .box,.det .smp{padding:12px 12px!important;font-size:11.5px!important}
+  .sechd{margin:20px 0 10px!important}
+}
+
+/* ===== v5.2 非黑文字全部深色粗體 ===== */
+.row .ct,.row .dd,.row .pn,.row .no,.row .lv,.row .tt em,.row .no .st.on,
+.det .meta,.det .dh span,.det .pc i,.det .pc,.score i,.grp b,.sechd span,.sechd b,
+.tab i,.tab .caret,.fchip b,.tabdd button b,.vset label,.vset .hint,.vset b,
+.tools,.tools>span:last-child,.filters,.tools span,.stat,.sub,.hero p,
+.tag,.tgx,.ddc,.badge,.lv,.empty,.empty a,.pah-lb,.pah-bot,.pah-fc p,.pah-mg h4,
+.modal .sub2,.more button,.pv button,.pv button.on,.filters button i,.det .acts a,
+.card p,.card span,.card li,.pe p,.pe span,.rc p,.rc span{color:#23252a!important;font-weight:700!important}
+.row .tt em,.det .pc i,.fchip b,.tab i,.sechd b,.pah-bot,.sub,.stat{font-weight:600!important}
+.ddc,.lv,.badge,.tgx,.tag{font-weight:700!important;color:#2b2d33!important}
+
+/* ===== v5.3 元件色系區隔：卡片藍／按鈕藍灰／分頁綠／標籤橘／晶片黃 ===== */
+.card,.pe,.rc,[class*="card"],[class*="item"],[class*="tile"],[class*="cl-"],.vcl,.litem,.trow{
+  background:#f1f7fd!important;border:1px solid #d5e2f0!important}
+.card:hover,.pe:hover,.rc:hover,[class*="card"]:hover{background:#f8fbff!important;border-color:#c2d3e6!important}
+button,.tools button,.tools a,.filters button,.det .acts button,.det .acts a,.more button,#fClear,.pv button{
+  background:#e9eff8!important;border:1px solid #d2deee!important;color:#1b2a3d!important}
+button:hover,.tools button:hover,.tools a:hover,.filters button:hover,.det .acts button:hover,.det .acts a:hover,.pv button:hover{
+  background:#f4f8fd!important;border-color:#bccde2!important}
+button.pri,.cbar button.pri,.modal .ma button.pri,button.on,.pv button.on,.chk.on{
+  background:#1f2b3d!important;border-color:#1f2b3d!important;color:#fff!important}
+.tabs{background:#e2ece5!important;border:1px solid #cddfd4!important}
+.tab{background:#eef6f0!important;border:1px solid #d8e9de!important;color:#2b3a33!important}
+.tab:hover{background:#f7fcf9!important;border-color:#c3dccd!important;color:#1f3a2c!important}
+.tab.on{background:#1f3a2c!important;border-color:#1f3a2c!important;color:#fff!important;box-shadow:0 2px 8px rgba(31,58,44,.18)!important}
+.tab.on i,.tab.on .caret{color:rgba(255,255,255,.8)!important;border-color:#fff!important}
+.tab i{color:#3d5a4b!important}
+.tag,.tgx,.badge{background:#fbe6d2!important;color:#6b4423!important;border:1px solid #f0cfb0!important}
+.ddc{background:#fbe6d2!important;color:#6b4423!important;border:1px solid #f0cfb0!important}
+.lv{background:#fdf1e3!important;color:#6b4423!important;border:1px solid #f2d8c1!important}
+.row .tt .lb{background:#f7e0c9!important;color:#5f3a1a!important}
+.fchip{background:#fdf3d8!important;border:1px solid #ecdbae!important;color:#463f28!important}
+.fchip:hover{background:#fffdf3!important;border-color:#e3d09a!important;color:#332f22!important}
+.fchip.on{background:#1f2b3d!important;border-color:#1f2b3d!important;color:#fff!important}
+.fchip b{color:#77694a!important}
+.fchip.on b{color:rgba(255,255,255,.7)!important}
+.subtabs{background:#f2f0e2!important;border-color:#e6e1cd!important}
+.det .pc{background:#f3f7fc!important;border:1px solid #dce5f1!important}
+.det .box,.det .smp{background:#f8fafc!important;border:1px solid #e2e9f2!important}
+.chip,.vchip{background:#e9eff8!important;border:1px solid #d2deee!important}
+.side .chip.on,.tb.on,.chip.on,.vchip.on{background:#1f2b3d!important;color:#fff!important;border:1px solid #1f2b3d!important}
+</style>
+  
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="logo">
+      <div class="mark">Aa</div>
+      <div>
+        <div class="nm">小說・電影<em>創作指令包</em></div>
+        <div class="sub">STORY ATLAS · 100 KITS</div>
+      </div>
+    </div>
+    <input id="q" type="search" placeholder="搜尋指令、技法或關鍵詞…">
+    <span class="count" id="count">100</span>
+  </div>
+</header>
+<div class="xnav"><div class="in">
+  <span class="lb">PROMPT ATLAS</span>
+  <a href="./ai-prompt-atlas.html">指令大全 1300</a>
+  <a href="./ai-prompts.html">主題庫 1000</a>
+  <a href="./story-atlas.html" class="on">創作包 100</a>
+  <a href="./ai-resources.html">資源庫 320</a>
+</div></div>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>選參數，複製，<span>貼進 AI</span></h1>
+    <p>100 組小說與電影創作指令。每個變數都有下拉選單可挑，也能自己打字；選完即時生成完整指令，一鍵複製貼進任何 AI 對話。</p>
+    <div class="hint"><span>① 下拉選變數</span><span>② 預覽即時填好</span><span>③ 複製完整指令</span></div>
+  </div>
+
+  <div class="filters">
+    <span class="lbl">類別</span>
+    <button class="chip on" data-cat="all">全部</button>
+    <button class="chip" data-cat="story">概念</button>
+    <button class="chip" data-cat="char">人物</button>
+    <button class="chip" data-cat="world">世界觀</button>
+    <button class="chip" data-cat="struct">結構</button>
+    <button class="chip" data-cat="scene">場景</button>
+    <button class="chip" data-cat="dialog">對白</button>
+    <button class="chip" data-cat="genre">類型</button>
+    <button class="chip" data-cat="adapt">改編</button>
+    <button class="chip" data-cat="prod">提案</button>
+    <button class="chip" data-cat="fix">診斷</button>
+    <span class="spacer"></span>
+    <span class="count" id="shown">100 / 100</span>
+  </div>
+
+  <div id="list"></div>
+</div>
+
+<footer>STORY ATLAS · 100 KITS · 小說 / 電影 / 劇集</footer>
+<div id="toast">已複製完整指令</div>
+
+<script>
+var CATS=[
+ {id:'story',n:'故事概念',d:'從一句話長出可拍可寫的前提',ddc:'808.3'},
+ {id:'char',n:'人物設計',d:'動機、弧線、關係與聲音',ddc:'808.3'},
+ {id:'world',n:'世界觀設定',d:'規則、權力、日常與視覺',ddc:'808.3'},
+ {id:'struct',n:'結構與情節',d:'幕、拍、序列與節奏',ddc:'808.3'},
+ {id:'scene',n:'場景與分鏡',d:'目標、衝突、鏡頭與調度',ddc:'791.43'},
+ {id:'dialog',n:'對白與語言',d:'潛台詞、語感與刪減',ddc:'808.3'},
+ {id:'genre',n:'類型公式',d:'各類型的公約與變奏',ddc:'791.43'},
+ {id:'adapt',n:'改編與跨媒介',d:'小說、劇本、短片、IP',ddc:'791.43'},
+ {id:'prod',n:'提案與製作',d:'格式、預算、Pitch 與可行性',ddc:'791.43'},
+ {id:'fix',n:'診斷與修改',d:'找出劇本真正壞在哪',ddc:'808.3'}
+];
+
+var VAR={
+ 主角:['男性上班族','女性創業者','高中生','退休教師','刑警','單親媽媽','失業工程師','自由攝影師','外送員','返鄉青年','計程車司機'],
+ 角色:['內向的圖書館員','暴躁的老闆','沉默的司機','樂觀的護理師','自負的律師','失語的少年','精算師','街頭藝人'],
+ 角色A:['控制欲強的兄長','失意的鋼琴家','務實的會計','理想主義記者','離家的長女'],
+ 角色B:['依賴型的妹妹','務實的伴侶','野心勃勃的同事','沉默的父親','返家的么子'],
+ 反派:['體制內的長官','自認正義的檢察官','主角的舊友','企業繼承人','宗教領袖','失控的父親','冷靜的醫生'],
+ 社會:['階級由基因決定','記憶可以買賣','年齡必須服從配額','宗教統治一切'],
+ 世界:['現代都市','近未來台北','架空王國','末日後荒原','民國時期','古裝武俠','深海殖民地','山中的封閉村落'],
+ 世界觀:['記憶可交易','夢境可錄製','階級由基因決定','亡者可短暫歸來','時間可借貸'],
+ 能力:['讀取他人記憶','預見十秒後','讓謊言成真','操控溫度','聽見物品的記憶'],
+ 故事:['一名外送員在暴雨夜撿到一只行李箱','一位母親在女兒失蹤十年後收到她的語音訊息','一個不會說謊的男孩被選為談判代表'],
+ 一句話:['(用一句話寫下你的故事)','以主角的慾望開頭','以衝突開頭','以結果承諾開頭'],
+ 概念:['(一句話寫下核心概念)','高概念（一句話就懂）','類型混搭','原創世界觀'],
+ 情境:['深夜的超商','婚禮前一小時','停電的電梯','葬禮後的餐桌','颱風夜的派出所'],
+ 場景:['老舊公寓的樓梯間','醫院走廊','雨中的公車站','公司年會的後台','只有一盞燈的廚房'],
+ 地點:['台北','台中','高雄','香港','上海','東京','虛構城市','無名小鎮'],
+ 時間:['當代','1990 年代','近未來','民國初年','無明確年代'],
+ 年代:['1990 年代','2000 年代','近未來','1980 年代'],
+ 案件:['密室中的失蹤','連續的匿名信','十年前的火災','一具無名屍','被刪除的監視畫面'],
+ 真相:['兇手是最親近的人','死者其實自願','一切是保險詐欺','目擊者說謊'],
+ 目標:['找到失蹤的妹妹','拿回被侵占的房子','證明自己的清白','阻止一場拆遷','把父親的骨灰送回老家'],
+ 阻礙:['體制不願承認錯誤','家人隱瞞真相','時間只剩三天','沒有人相信他','簽證與錢都不夠'],
+ 代價:['失去工作','失去孩子的信任','自己的自由','一條人命','與家族決裂'],
+ 衝突:['父子對立','同事競爭','階級差距','價值觀衝突','舊帳未清'],
+ 情緒:['壓抑的憤怒','說不出口的思念','羞恥','釋然','混著恨的依賴'],
+ 主題:['原諒是否等於遺忘','階級能否被跨越','真相的代價','家的意義','自由與責任'],
+ 核心意象:['一只空鳥籠','反覆出現的海','壞掉的時鐘','同一條街的四季','沒有寄出的信'],
+ 關係:['父子','姊妹','夫妻','師生','多年好友','上司與下屬','青梅竹馬'],
+ 類型:['懸疑','科幻','愛情','恐怖','動作','喜劇','文藝','奇幻','犯罪','家庭'],
+ 類型A:['懸疑','科幻','愛情','恐怖','動作','喜劇','文藝'],
+ 類型B:['家庭','職場','公路','法庭','校園','災難','奇幻'],
+ 市場:['華語院線','國際影展','串流平台','短片競賽','校園放映'],
+ 平台:['Netflix','Disney+','公視','YouTube','院線','國際影展'],
+ 篇幅:['10 分鐘短片','90 分鐘長片','6 集迷你劇','120 分鐘長片'],
+ 預算:['低成本（300 萬以下）','中成本（3000 萬）','高成本（破億）'],
+ 結局期待:['主角得到原諒','主角獨自離開','真相公開但無人相信','兩人從此不再見面'],
+ 故事大綱:['(貼上你的故事大綱或三幕摘要)','三幕結構','四段結構','英雄旅程'],
+ 設定:['(貼上世界觀設定)','現代都市','架空世界','歷史背景','近未來'],
+ 對白:['(貼上對白)','口語自然','文雅簡練','帶方言腔'],
+ 片段:['(貼上片段)','開場','轉折','高潮','結尾'],
+ 劇本:['(貼上劇本場景)','短片 10 分鐘','長片 90 分鐘','影集 45 分鐘'],
+ 原作:['(貼上原作內容或摘要)','原創','改編小說','改編真實事件'],
+ 角色清單:['(列出角色與關係)','主角＋對手','三人組','群像'],
+ 人物:['(列出人物與簡述)','主角','對手','導師','配角'],
+ 素材:['(貼上素材)','訪談紀錄','新聞報導','既有草稿'],
+ 想法:['(寫下你的初步想法)','從一個畫面開始','從一個問題開始','從一個人物開始']
+};
+var LONG={'故事大綱':1,'設定':1,'對白':1,'片段':1,'劇本':1,'原作':1,'角色清單':1,'人物':1,'素材':1};
+
+var DB=[
+/* ===== 故事概念 ===== */
+{c:'story',t:'Logline 生成器',d:'一句話說清主角、目標、阻力、代價。',g:'logline,一句話,提案',l:1,p:'幫我寫 5 個版本的 logline。\n\n素材：主角 {主角}／目標 {目標}／阻力 {阻礙}／代價 {代價}／類型 {類型}\n\n每個版本 40 字內，必須含：誰、要什麼、被什麼擋住、失敗會怎樣。\n五個版本分別偏重：懸念、情感、衝突、反常識、市場感。\n最後指出哪一版最適合提案，並說明它鉤住了什麼。'},
+{c:'story',t:'高概念壓力測試',d:'這個點子撐得起 90 分鐘嗎？',g:'高概念,測試,可行性',l:2,p:'我的故事點子是：{一句話}\n\n請嚴格檢驗：\n1. 它是否能在 30 秒內讓人聽懂並想問「然後呢」\n2. 它有沒有「必然的衝突」——不需要巧合就能持續產生戲\n3. 它可以生出幾種不同場景？（少於 5 種就是警訊）\n4. 觀眾會問的第一個問題是什麼，故事能不能回答\n5. 這個點子最像哪三部已存在的作品，我如何避免重複\n6. 如果做成 10 分鐘短片，該保留哪個核心\n7. 需要修改哪一個元素才能讓它更強'},
+{c:'story',t:'題材混搭實驗',d:'兩個類型碰撞，找出沒人做過的縫。',g:'混搭,類型,創新',l:2,p:'請用「{類型A}」＋「{類型B}」幫我生出 8 個故事方向。\n\n要求：\n1. 每個方向一句話 premise，含主角處境與核心衝突\n2. 標註它主要繼承 A 的什麼、B 的什麼\n3. 指出最可能失敗的地方（兩種語調打架）\n4. 哪一個最適合低成本製作\n5. 哪一個最適合系列化\n6. 幫我選出最好的三個，並說明理由'},
+{c:'story',t:'主題挖掘',d:'先想清楚在講什麼，再想怎麼講。',g:'主題,意義,深度',l:2,p:'我的故事大致是：{故事大綱}\n\n請幫我挖主題：\n1. 這個故事表面在講什麼、底層在問什麼問題\n2. 用一句「主張句」寫出主題（不是名詞，是判斷）\n3. 反主題是什麼（故事必須認真對待的相反立場）\n4. 哪個角色代表正題、哪個代表反題\n5. 結局如何「回答」而不是「說教」\n6. 三個會讓主題變得說教的寫法，我要避開\n7. 如果主題太模糊，該補哪一場戲'},
+{c:'story',t:'片名三十選',d:'片名要能賣，也要能記。',g:'片名,命名,行銷',l:1,p:'幫我為這個故事取 30 個片名。\n\n故事：{故事}\n類型：{類型}\n核心意象：{核心意象}\n\n分五組各 6 個：\n1. 單一意象（一個物件、一個動作）\n2. 人物指向（名字、身分、稱謂）\n3. 時間與地點\n4. 懸念式（不完整、留白）\n5. 反諷式（與內容形成張力）\n\n每個名字後面標：適合的市場（華語／國際）、可能的誤解。最後選三個並說明。'},
+{c:'story',t:'開場畫面設計',d:'第一分鐘要建立世界、人物與問題。',g:'開場,第一幕,鉤子',l:2,p:'請為「{故事}」設計 5 個開場方式。\n\n每個開場說明：\n1. 第一個畫面是什麼（具體到鏡頭）\n2. 它在 30 秒內建立了什麼（世界／人物／危機）\n3. 觀眾會產生的第一個問題\n4. 與結局的呼應關係\n5. 成本與拍攝難度\n\n最後推薦一個，並說明為什麼它比另外四個更適合這個故事。'},
+{c:'story',t:'結局先行設計',d:'先決定最後一刻，再倒推整部片。',g:'結局,倒推,設計',l:3,p:'我想先確定結局，再回推結構。\n\n故事：{故事}\n主角：{主角}\n我期待他最後：{結局期待}\n\n請給三個結局方案：\n1. 滿足型（期待被兌現，但有代價）\n2. 反轉型（重新定義前面的所有事件）\n3. 開放型（把問題交還給觀眾）\n\n每個方案寫：最後一場戲的畫面、主角的最後一個動作、觀眾離場時的情緒。再說明各方案需要前面鋪哪些伏筆。'},
+{c:'story',t:'系列宇宙潛力',d:'能不能長出第二部、第三部。',g:'系列,IP,宇宙',l:2,p:'請評估「{故事}」的系列化潛力。\n\n世界觀：{世界觀}\n主角：{主角}\n\n分析：\n1. 這個世界是否「可擴張」（有新區域、新陣營、新規則）\n2. 最適合的系列形態（續集／前傳／外傳／同宇宙新主角）\n3. 三個可以直接長出來的續集鉤子\n4. 哪些設定會限制擴張（一次用完就沒了）\n5. 第一集該保留什麼、不能一次講完\n6. 系列化的風險：觀眾疲乏、成本膨脹'},
+{c:'story',t:'同類作品定位',d:'知道自己站在誰旁邊。',g:'定位,競品,市場',l:2,p:'我的作品：{一句話}\n請幫我定位。\n\n請列出 5 部可比的已發行作品，並分析：\n1. 每部的核心賣點與目標觀眾\n2. 我的作品與它最像的地方、最不同的地方\n3. 觀眾為什麼會從那部片過來看我這部\n4. 我可能被批評「像某某」的三個點，如何處理\n5. 最適合的上映／出版定位（檔期、平台、讀者群）\n6. 一句可用於宣傳的比較句（不要貶低對方）'},
+{c:'story',t:'十分鐘短片前提',d:'短片不是長片的縮小版。',g:'短片,前提,精煉',l:1,p:'我想把「{概念}」做成 10 分鐘短片。\n\n請幫我重設前提：\n1. 只能保留一個衝突、一個轉折、一個結果\n2. 主角在開場就必須已經在麻煩裡\n3. 需要幾個角色（越少越好）\n4. 需要幾個場景（越少越好）\n5. 一句話寫出短片的「鉤子—翻轉—餘韻」\n6. 哪些長片元素必須砍掉，為什麼\n7. 短片版本的結尾該停在哪一格'},
+
+/* ===== 人物 ===== */
+{c:'char',t:'主角三維檔案',d:'生理、社會、心理，缺一不可。',g:'人物,檔案,立體',l:1,p:'請幫我建立主角檔案。\n\n設定：{主角}\n故事背景：{故事}\n\n分三層輸出：\n1. 生理：外表、習慣動作、身體限制、說話聲音\n2. 社會：家庭、階級、工作、朋友、敵人、日常開銷\n3. 心理：核心恐懼、核心慾望、自我認知、不願承認的事\n\n最後補：\n- 他最常說的一句口頭禪\n- 他絕對不會做的事\n- 一個只有他會有的小動作\n- 觀眾第一次見到他時，應該誤解他什麼'},
+{c:'char',t:'Want 與 Need',d:'他想要的，和他真正需要的。',g:'動機,弧線,需求',l:2,p:'主角：{主角}／處境：{故事}\n\n請幫我釐清：\n1. Want（外部目標，一句話，可被拍攝）\n2. Need（內在缺口，他自己不知道）\n3. 兩者衝突的具體時刻（他必須二選一）\n4. 他的「謊言」——相信了什麼錯誤的事\n5. 什麼事件能擊碎這個謊言\n6. 結局他得到 Want 還是 Need，代價是什麼\n7. 如果兩者其實一致，這個故事會缺什麼'},
+{c:'char',t:'人物弧線設計',d:'從相信到懷疑，再到新的平衡。',g:'弧線,轉變,成長',l:3,p:'請為「{角色}」設計完整弧線。\n\n起始狀態：{情境}\n\n輸出五個節點：\n1. 初始信念（他如何看世界）\n2. 第一次裂縫（什麼動搖了他）\n3. 中間的墮落或反抗（他做了什麼錯的選擇）\n4. 最低點（他失去什麼、看見什麼）\n5. 新的平衡（他改變了什麼、沒改變什麼）\n\n每個節點給一個「可拍成畫面」的具體事件。最後檢查：這個弧線是否與主題「{主題}」呼應。'},
+{c:'char',t:'反派動機建構',d:'反派要在他自己的故事裡是主角。',g:'反派,動機,對立',l:2,p:'反派：{反派}／他阻礙主角的什麼：{目標}\n\n請建構：\n1. 他的核心信念（一句他真心相信的話）\n2. 這個信念從哪個創傷或經驗來\n3. 他的方法為什麼「在他看來」是合理的\n4. 他絕不會跨越的那條線\n5. 他與主角的鏡像關係（他們哪裡相似）\n6. 觀眾可能同情他的哪一點\n7. 三個讓他從「壞人」變成「人」的細節\n8. 他的失敗應該是因為什麼，而不是因為笨'},
+{c:'char',t:'配角功能檢查',d:'每個配角都要有存在的理由。',g:'配角,功能,精簡',l:2,p:'我的角色清單：{角色清單}\n\n請逐一檢查每個配角：\n1. 他推動了什麼情節\n2. 他揭露了主角的哪一面\n3. 他承擔了什麼主題功能\n4. 如果刪掉他，故事會缺什麼（若答案是「沒差」，建議合併或刪除）\n5. 他是否有自己的慾望（不是只為主角服務）\n6. 建議合併哪兩個角色以精簡\n\n最後重新給出一份精簡後的角色表。'},
+{c:'char',t:'人物關係網',d:'關係要有張力，不只是稱謂。',g:'關係,群像,張力',l:2,p:'角色與關係：{角色清單}\n\n請繪出關係網並分析：\n1. 每組關係的「表面關係」與「真實關係」\n2. 每組關係的核心矛盾（一句話）\n3. 哪三組關係最有戲，值得發展\n4. 哪組關係只是功能性、可以簡化\n5. 誰掌握誰的秘密\n6. 如果某個祕密被揭開，誰會失去最多\n7. 建議增加哪一條關係線來製造壓力'},
+{c:'char',t:'角色聲音指紋',d:'閉上眼睛，能不能聽出是誰在說話。',g:'對白,聲音,辨識',l:3,p:'請為以下角色設計「聲音指紋」：{角色清單}\n\n每位包含：\n1. 句長習慣（短句／長句／愛插話）\n2. 常用詞與禁用詞\n3. 他如何處理情緒（直接／轉移／沉默）\n4. 他談自己時用什麼視角\n5. 一句只有他會說的台詞\n\n最後寫一段多人對話，把名字遮住，測試我能不能分辨誰在說話。'},
+{c:'char',t:'創傷與缺陷',d:'傷口決定他會在哪裡犯錯。',g:'創傷,缺陷,心理',l:3,p:'角色：{角色}／他的過去：{故事}\n\n請設計：\n1. 一個具體的創傷事件（時間、地點、他當時幾歲）\n2. 他從中學到的錯誤結論（生存策略）\n3. 這個策略在成年後如何傷害他\n4. 什麼情境會觸發他（具體的感官線索）\n5. 他的防衛機制（否認、投射、控制、討好…）\n6. 故事中哪一場戲會讓他不得不面對\n7. 他最終是克服、接納，還是被它毀掉\n\n避免心理學術語堆砌，要寫成可演出的行為。'},
+{c:'char',t:'群像戲配置',d:'每個人都要有自己的戰場。',g:'群像,多線,配置',l:3,p:'我想寫一個群像故事，場景是「{情境}」。\n\n請設計：\n1. 每個角色的獨立目標（彼此衝突）\n2. 每條線的主題變奏（同一個問題的不同答案）\n3. 誰與誰必然碰撞，為什麼\n4. 交會點設計（哪幾場戲讓多線同時發生）\n5. 戲份分配原則（如何避免有人被邊緣化）\n6. 誰是「黏合劑」角色\n7. 結尾如何讓多線收束在同一畫面'},
+{c:'char',t:'人物傳記時間線',d:'寫之前先知道他怎麼長成現在這樣。',g:'傳記,時間線,背景',l:2,p:'請為「{角色}」建立 0 到故事開始的傳記時間線。\n\n故事年代：{時間}\n\n輸出：\n1. 每 5 年一個節點，標註年齡與關鍵事件\n2. 三個「形塑他性格」的轉折\n3. 他失去過什麼、得到過什麼\n4. 他與家人的關係變化\n5. 他現在最懷念哪一段時光\n6. 他最想刪掉的一段記憶\n\n最後用 200 字寫一段「他為什麼是現在的他」。'},
+
+/* ===== 世界觀 ===== */
+{c:'world',t:'世界規則手冊',d:'規則寫清楚，故事才不會作弊。',g:'世界觀,規則,設定',l:2,p:'我的世界是：{世界}\n\n請幫我寫規則手冊：\n1. 這個世界與現實最大的三個差異\n2. 每個差異的「代價」與「限制」（不能只有好處）\n3. 誰能使用、如何取得、如何失去\n4. 違反規則會發生什麼\n5. 規則的例外與例外的原因\n6. 故事中絕對不能打破的三條鐵律\n7. 目前設定中最容易自相矛盾的地方'},
+{c:'world',t:'社會結構與權力',d:'誰有權、誰沒有、為什麼。',g:'社會,權力,階級',l:2,p:'世界：{世界}。核心設定：{社會}\n\n請設計社會結構：\n1. 權力來源（血統、財富、武力、知識、信仰、技術）\n2. 階層劃分與比例\n3. 底層的日常困境（具體到吃什麼、住哪）\n4. 上升通道與其代價\n5. 維持秩序的機制（法律、監控、宗教、習俗）\n6. 目前最大的不正義\n7. 哪一群人最可能反抗，為什麼現在還沒反\n8. 主角站在哪個位置，這讓他看見什麼、看不見什麼'},
+{c:'world',t:'日常細節清單',d:'世界觀的說服力藏在早餐裡。',g:'細節,生活感,設定',l:1,p:'世界：{世界}。核心設定：{世界觀}\n\n請給我 40 個日常細節。\n\n分組：\n- 吃什麼、怎麼吃（5）\n- 住什麼、怎麼住（5）\n- 怎麼工作、怎麼通勤（5）\n- 怎麼戀愛、怎麼結婚（5）\n- 怎麼治病、怎麼死（5）\n- 怎麼娛樂、怎麼慶祝（5）\n- 語言與禁忌（5）\n- 錢與交易（5）\n\n每個細節要能「拍出來」，並標註它揭示了這個社會的什麼。'},
+{c:'world',t:'地理與動線',d:'空間決定故事怎麼走。',g:'地理,空間,動線',l:2,p:'故事發生在：{地點}。類型：{類型}\n\n請設計地理：\n1. 主要地點清單（5–8 個）與各自功能\n2. 它們之間的距離與交通方式\n3. 主角的移動路線（隨劇情如何變化）\n4. 哪個地點是安全區、哪個是危險區\n5. 空間的垂直關係（誰在高處、誰在低處）\n6. 一個「只能從這裡看到那裡」的關鍵視線\n7. 哪個地點應該在結局被摧毀或改變'},
+{c:'world',t:'能力代價設計',d:'沒有代價的能力，就沒有戲。',g:'能力,代價,平衡',l:3,p:'世界中的特殊能力：{能力}\n\n請設計代價系統：\n1. 使用時立刻付的代價（體力、疼痛、記憶、時間）\n2. 長期累積的代價\n3. 社會如何看待使用者（崇拜、恐懼、隔離）\n4. 能力的上限與失效條件\n5. 不同人使用同一能力的不同結果\n6. 最殘酷的一種使用方式\n7. 主角願意付到什麼程度，以及他拒絕的那一次\n\n避免「只是很累」這種無效代價。'},
+{c:'world',t:'歷史年表',d:'現在的問題，都是過去的帳。',g:'歷史,年表,背景',l:2,p:'世界：{世界}。核心設定：{世界觀}\n\n請建立影響現在的三百年歷史。\n\n輸出：\n1. 每 50 年一個時代，各一段\n2. 三場改變格局的戰爭或災難\n3. 一份被官方篡改的歷史，以及真相\n4. 現在的政治格局如何從過去長出來\n5. 主角的家族／陣營在歷史中的位置\n6. 一個「老一輩記得、年輕一代不知道」的事件\n7. 故事開始時，哪段歷史正要被翻出來'},
+{c:'world',t:'文化與語言',d:'語言是世界的骨頭。',g:'文化,語言,習俗',l:3,p:'世界：{世界}。請設計文化與語言。\n\n1. 五個獨有的詞（附意思與使用情境）\n2. 三個禁忌與違反後果\n3. 問候與告別的儀式\n4. 對死亡、性、階級的態度\n5. 諺語三句（反映價值觀）\n6. 稱呼系統（誰能直呼誰的名字）\n7. 一個外來者最容易犯的錯\n8. 這些文化如何影響主角的選擇'},
+{c:'world',t:'陣營與衝突',d:'多方角力，故事才有縱深。',g:'陣營,衝突,政治',l:2,p:'世界：{世界}。主題：{主題}\n\n請設計 3–5 個陣營。\n\n每個陣營給：\n- 名稱與象徵\n- 核心訴求（一句話）\n- 手段與底線\n- 資源與弱點\n- 領袖與其私心\n- 與其他陣營的關係\n\n最後：\n1. 目前的力量平衡\n2. 什麼事件會打破平衡\n3. 主角被夾在哪兩方之間\n4. 哪個陣營其實是對的（即使主角反對它）'},
+{c:'world',t:'視覺基調',d:'美術不是裝飾，是敘事。',g:'視覺,美術,色調',l:2,p:'故事：{故事}。類型：{類型}\n\n請設計視覺基調：\n1. 三個主色與各自代表什麼\n2. 光線策略（硬光／柔光／自然光，隨劇情如何變化）\n3. 材質與紋理（金屬、木、水、塵）\n4. 鏡頭比例與構圖傾向\n5. 不同陣營／地點的視覺差異\n6. 主角的視覺變化（開場 vs 結局）\n7. 一個反覆出現的視覺母題\n8. 參考片單與「參考它的哪一點」'},
+{c:'world',t:'世界觀漏洞檢查',d:'讀者比你想像的會問問題。',g:'漏洞,檢查,邏輯',l:3,p:'我的世界設定如下：{設定}\n\n請找出漏洞：\n1. 十個讀者一定會問的問題，我是否都有答案\n2. 哪些設定是「方便劇情」而存在的\n3. 資源、人口、經濟是否算得通\n4. 能力／科技是否會讓其他衝突變得無意義\n5. 哪些規則在不同章節有矛盾\n6. 文化與地理是否互相支持\n7. 最該補強的三個設定，以及補強方式'},
+
+/* ===== 結構 ===== */
+{c:'struct',t:'三幕骨架',d:'鋪陳、對抗、解決，比例要對。',g:'三幕,骨架,比例',l:1,p:'故事：{故事}。類型：{類型}\n\n請建立三幕結構。\n\n1. 第一幕（約 25%）：日常、擾動、決定進入\n2. 第二幕（約 50%）：升級、midpoint 反轉、最低點\n3. 第三幕（約 25%）：反攻、最終對決、新日常\n\n每個幕給：\n- 開場與結束時主角的狀態\n- 三個關鍵事件\n- 幕末的轉折點（不可逆的決定）\n- 觀眾此時的期待與疑問\n\n最後檢查：第二幕是否夠長、是否有中段疲軟的風險。'},
+{c:'struct',t:'十五拍結構',d:'Save the Cat 的節拍表，適合商業類型。',g:'beat sheet,節拍,商業',l:2,p:'用 15 拍結構拆解「{故事}」，給每拍：名稱、事件、頁數位置、主角狀態。\n\n1 開場畫面／2 主題陳述／3 鋪陳／4 催化劑／5 爭論／6 進入第二幕／7 B 故事／8 玩樂與遊戲／9 中點／10 壞人逼近／11 全盤皆輸／12 靈魂黑夜／13 進入第三幕／14 結局／15 終場畫面\n\n要求：中點必須是「假勝利」或「假失敗」；第 11 拍要失去最重要的東西。最後指出哪幾拍目前是空的。'},
+{c:'struct',t:'英雄旅程十二階段',d:'神話結構，適合成長與冒險。',g:'英雄旅程,神話,成長',l:2,p:'用英雄旅程拆解「{故事}」：\n\n1 平凡世界／2 冒險召喚／3 拒絕召喚／4 遇見導師／5 跨越門檻／6 試煉、盟友、敵人／7 逼近核心／8 苦難／9 獎賞／10 歸返之路／11 復活／12 帶著靈藥歸來\n\n每階段給：具體事件、主角的內在變化、象徵物。\n最後檢查：第 8 與第 11 階段是否夠重，否則故事會洩氣。'},
+{c:'struct',t:'八序列法',d:'電視與長片都適用的段落思維。',g:'序列,段落,節奏',l:3,p:'用八序列法規劃「{故事}」（{篇幅}）。\n\n每序列給：目的、主要事件、結尾的「小高潮」、主角的新困境。\n\n序列 1–2（第一幕）／3–6（第二幕）／7–8（第三幕）\n\n要求：\n1. 每個序列都有自己的問題與解決\n2. 每序列結尾都讓情況更糟一點\n3. 標出哪個序列承擔主題轉折\n4. 指出哪個序列目前最弱、該補什麼'},
+{c:'struct',t:'轉折點設計',d:'每一次轉折，都要改變方向而不是程度。',g:'轉折,plot twist,升級',l:3,p:'故事：{故事}。主角：{主角}\n\n請設計關鍵轉折：\n1. 第一轉折（進入第二幕）：主角別無選擇的時刻\n2. 中點轉折：從被動變主動，或真相翻轉\n3. 第二轉折（進入第三幕）：一切失去\n4. 最終轉折：勝利的代價\n\n每個轉折說明：之前他相信什麼、之後他相信什麼、觀眾的期待如何被打破。\n最後檢查是否有「假轉折」（只是變得更忙，方向沒變）。'},
+{c:'struct',t:'支線編織',d:'支線要映照主線，不是分散注意力。',g:'支線,副線,主題',l:3,p:'主線：{故事}。我想加入的支線：{想法}\n\n請分析：\n1. 每條支線與主線的主題關係（同構、對照、反諷）\n2. 支線出現與收束的時機\n3. 支線是否會搶走主線的張力\n4. 支線角色與主角的關係變化\n5. 哪條支線可以合併、哪條必須獨立\n6. 建議刪除的支線與理由\n7. 支線如何在高潮時回到主線'},
+{c:'struct',t:'節奏曲線',d:'張力要有起伏，不能一路滿。',g:'節奏,張力,曲線',l:2,p:'請為「{故事}」畫出張力曲線。\n\n用 0–10 標註每個主要場景的張力，輸出：\n1. 場景清單與張力值\n2. 曲線形狀描述（幾個高峰、幾個谷底）\n3. 連續三個以上同值的地方（節奏平的警訊）\n4. 高潮是否為最高點\n5. 哪裡需要「呼吸場景」（情感緩衝）\n6. 哪裡可以壓縮、哪裡應該拉長\n7. 建議調整後的新曲線'},
+{c:'struct',t:'懸念與伏筆',d:'伏筆要公平，揭曉要痛快。',g:'懸念,伏筆,揭曉',l:3,p:'故事：{故事}。核心謎團：{案件}\n\n請設計：\n1. 三條線索：一條明、一條暗、一條誤導\n2. 每條線索出現的時機與形式\n3. 觀眾應該比主角早知、同時知、還是晚知\n4. 揭曉場景的設計（如何讓觀眾回頭重看前面）\n5. 哪些伏筆太明顯、哪些太隱晦\n6. 一個「第二次觀看才發現」的細節\n7. 避免「作弊式揭曉」的檢查清單'},
+{c:'struct',t:'章節場次大綱',d:'從骨架到可施工的清單。',g:'大綱,章節,場次',l:2,p:'請把「{故事}」拆成章節／場次大綱（{篇幅}）。\n\n格式：編號｜地點｜時間｜人物｜目的｜衝突｜結果｜字數或時長\n\n要求：\n1. 每場都要有「進場目的」與「出場變化」\n2. 標出視角人物（小說）或主鏡頭（電影）\n3. 標出可合併的場次\n4. 標出資訊揭露的節點\n5. 每三場檢查一次節奏\n6. 最後統計總場次、總字數／時長，判斷是否合理'},
+{c:'struct',t:'十分鐘短片結構',d:'短片靠一個轉折活著。',g:'短片,結構,精煉',l:1,p:'把「{概念}」寫成 10 分鐘短片結構。\n\n1. 0–1 分：鉤子（直接進衝突）\n2. 1–3 分：建立人物與處境（用行為不用說明）\n3. 3–6 分：升級，出現第一個意外\n4. 6–8 分：轉折（信息或立場翻轉）\n5. 8–9.5 分：選擇與代價\n6. 9.5–10 分：餘韻（一個畫面）\n\n要求：只有一個主要場景、兩個角色以內；最後一格必須讓人想再看一次前面。'},
+
+/* ===== 場景與分鏡 ===== */
+{c:'scene',t:'場景目標衝突轉折',d:'每場戲都要改變什麼。',g:'場景,衝突,變化',l:1,p:'我的一場戲是：{場景}。\n\n請用「目標—衝突—轉折」檢查並改寫：\n1. 誰在這場戲想要什麼（具體、當下）\n2. 誰或什麼阻擋他\n3. 這場戲結束時，狀況改變了什麼\n4. 如果沒有改變，這場戲是否該刪或合併\n5. 進場時間是否太早、出場是否太晚\n6. 改寫建議：讓衝突更早出現、讓轉折更痛\n7. 給我一版 300 字的場景示範'},
+{c:'scene',t:'分鏡腳本',d:'從文字到可拍的鏡頭表。',g:'分鏡,storyboard,鏡頭',l:2,p:'請把這場戲寫成分鏡腳本：\n\n{片段}\n\n表格欄位：鏡號｜景別｜角度｜鏡頭運動｜畫面內容｜台詞／音效｜時長\n\n要求：\n1. 開場用什麼鏡頭建立空間\n2. 關鍵情緒用什麼景別（特寫／過肩／俯拍）\n3. 鏡頭運動要有動機，不要無意義推拉\n4. 標出可刪的鏡頭（節省成本）\n5. 總時長估算\n6. 哪一個鏡頭是整場的「點」'},
+{c:'scene',t:'鏡頭語言選擇',d:'景別與角度就是態度。',g:'鏡頭,景別,視角',l:2,p:'這場戲的情緒是：{情緒}。人物關係：{關係}。\n\n請說明該用什麼鏡頭語言：\n1. 景別選擇（遠景建立孤獨／特寫放大情緒）\n2. 攝影機高度（平視、俯視、仰視）與權力關係\n3. 焦距（廣角變形 vs 長焦壓縮）\n4. 運動（手持、滑軌、固定）\n5. 構圖（置中、三分、留白方向）\n6. 兩個「反常規」的選擇及其效果\n7. 一整場的鏡頭計畫（6–8 個鏡頭）'},
+{c:'scene',t:'場面調度',d:'人在空間裡怎麼動，決定戲怎麼走。',g:'調度,走位,空間',l:3,p:'場景：{場景}。人物：{角色清單}。衝突：{衝突}\n\n請設計場面調度：\n1. 每個人的起始位置與理由\n2. 誰掌握空間的主導權（高低、出入口、光線）\n3. 走位隨衝突如何變化\n4. 一個「跨越界線」的動作（誰侵入誰的空間）\n5. 道具如何被使用（不是擺設）\n6. 結尾的構圖與開場的對照\n7. 用文字畫一張平面圖'},
+{c:'scene',t:'蒙太奇設計',d:'時間壓縮，靠的是並置。',g:'蒙太奇,剪輯,時間',l:2,p:'我需要一段蒙太奇來表現：{想法}\n\n請設計：\n1. 用幾個鏡頭、總時長\n2. 每個鏡頭的畫面內容（具體）\n3. 鏡頭之間的邏輯（因果、對比、遞進、重複）\n4. 音樂與聲音的處理\n5. 開始與結束的狀態差異（必須有變化）\n6. 一個「打破節奏」的鏡頭（避免單調）\n7. 如果沒有音樂，怎麼靠畫面本身說服人'},
+{c:'scene',t:'動作場面編排',d:'動作要有目標、障礙與空間邏輯。',g:'動作,打鬥,編排',l:3,p:'動作場面地點：{場景}。人物：{角色清單}。目標：{目標}\n\n請編排：\n1. 場景空間與可用物件\n2. 雙方的目標（不是「打贏」，而是具體要拿到什麼）\n3. 五個動作節拍（誰占上風、如何翻轉）\n4. 地形與道具如何參與\n5. 主角的弱點如何在動作中被利用\n6. 一個「安靜的瞬間」放在哪裡\n7. 結尾的身體狀態與情緒\n8. 安全與拍攝可行性提醒'},
+{c:'scene',t:'情緒節拍表',d:'一場戲裡的情緒不能只有一種。',g:'情緒,節拍,表演',l:2,p:'這場戲：{場景}。我希望觀眾感受到：{情緒}\n\n請拆出情緒節拍：\n1. 每 15–30 秒一個情緒轉換點\n2. 標註角色當下的「表面情緒」與「真實情緒」\n3. 哪個節拍是「壓抑」、哪個是「爆發」\n4. 演員的可用動作提示（不要寫「他很難過」）\n5. 台詞與沉默的分配\n6. 結尾情緒與開場情緒的落差'},
+{c:'scene',t:'轉場設計',d:'轉場不是過渡，是意義的碰撞。',g:'轉場,剪輯,意義',l:2,p:'場景 A：{場景}／場景 B：{情境}\n\n請設計 5 種轉場：\n1. 動作匹配（A 的動作接到 B 的動作）\n2. 聲音橋（A 的聲音延續到 B）\n3. 圖形匹配（形狀、顏色、構圖呼應）\n4. 概念對比（A 的結果成為 B 的諷刺）\n5. 時間跳躍（用一個物件標記時間流逝）\n\n每個說明它為觀眾製造了什麼意義，最後推薦最適合這個故事的一種。'},
+{c:'scene',t:'空間與美術設計',d:'環境要說人物的故事。',g:'美術,空間,陳設',l:2,p:'角色：{角色}。空間類型：{情境}\n\n請設計空間：\n1. 三個空間各自透露他的什麼\n2. 牆上有什麼、桌上有什麼、垃圾筒裡有什麼\n3. 光線從哪裡來\n4. 哪個物件是「他離不開的東西」\n5. 空間的整潔程度與其原因\n6. 與另一個角色的空間對比\n7. 隨著劇情，空間應該如何改變（細節變化）'},
+{c:'scene',t:'聲畫對位',d:'聲音與畫面一致很安全，相反才有意思。',g:'聲音,配樂,對位',l:3,p:'這場戲：{場景}。畫面情緒：{情緒}\n\n請設計聲音：\n1. 環境音三層（遠、中、近）\n2. 哪些聲音應該被放大、哪些被抽掉\n3. 音樂進出的時間點與理由\n4. 聲畫同步 vs 聲畫對位的選擇\n5. 一個「只有觀眾聽到、角色聽不到」的聲音\n6. 沉默的使用位置\n7. 結尾的聲音處理（延續或斷裂）'},
+
+/* ===== 對白 ===== */
+{c:'dialog',t:'對白潛台詞',d:'人物不說的，才是重點。',g:'潛台詞,對白,張力',l:2,p:'這場戲的表面目的：{情境}。真實目的：{衝突}\n\n請寫一段對白：\n1. 角色們談論 A，實際在談 B\n2. 不直接說出情緒與需求\n3. 用行動與物件轉移話題\n4. 至少三次「答非所問」\n5. 結尾一句話讓潛台詞浮出水面（但不說破）\n6. 附註：每句台詞的真正意思是什麼'},
+{c:'dialog',t:'角色語感差異',d:'三個人說話，要像三個人。',g:'語感,角色,辨識',l:2,p:'角色清單：{角色清單}\n\n請寫一段三人對話（主題：{主題}），並確保：\n1. 每人的句長不同\n2. 每人有自己的口頭禪或說話習慣\n3. 對同一件事的關注點不同\n4. 有人會打斷、有人會沉默\n5. 遮住名字也能分辨誰在說話\n\n寫完後附分析：每人的語言特徵是什麼。'},
+{c:'dialog',t:'爭吵戲',d:'吵架不是比大聲，是比誰更痛。',g:'衝突,爭吵,情緒',l:2,p:'角色A：{角色A}／角色B：{角色B}／關係：{關係}／導火線：{衝突}\n\n請寫一場爭吵：\n1. 開場是小事，逐步升級\n2. 雙方都在爭「自己是對的」，但真正想要的是被理解\n3. 至少一次「翻舊帳」\n4. 一次短暫的示弱，然後立刻收回\n5. 一句真正傷人的話（針對對方最脆弱處）\n6. 結尾不是和解，是疲憊\n7. 附註：這場吵架之後，關係改變了什麼'},
+{c:'dialog',t:'告白與分手',d:'情感場景要具體，不要抽象。',g:'情感,告白,分手',l:2,p:'情境：{關係} 的轉折（告白／分手／挽留）。角色：{角色A} 與 {角色B}。地點：{場景}\n\n請寫這場戲：\n1. 不要用「我愛你」開頭\n2. 用一個具體回憶代替抽象表白\n3. 其中一人始終沒有正面回應\n4. 有一個物理動作承擔情緒（遞東西、轉身、收拾）\n5. 一句說了一半的話\n6. 結尾停在動作而非台詞\n7. 給我兩個版本：一個說出口、一個永遠沒說'},
+{c:'dialog',t:'說明性對白的隱藏',d:'世界觀不能靠人物互相解釋。',g:'exposition,說明,技巧',l:3,p:'我需要傳達的資訊：{設定}\n\n請設計 5 種「不著痕跡」的傳達方式：\n1. 爭執中順帶說出\n2. 對陌生人解釋（有理由）\n3. 透過誤解與糾正\n4. 透過制度或文件（公告、帳單、新聞）\n5. 透過一個不懂的人提問\n每種給一段示範對白，並標註它隱藏了哪些資訊。最後指出哪一種最適合我的故事語調。'},
+{c:'dialog',t:'獨白設計',d:'獨白要有對象，才不會變成朗讀。',g:'獨白,旁白,內心',l:2,p:'角色：{角色}。他此刻的處境：{情境}\n\n請寫三段獨白：\nA. 對自己說（自我說服）\nB. 對不在場的人說（對話式獨白）\nC. 對觀眾說（打破第四面牆）\n\n要求：\n1. 口語、有停頓、有自我修正\n2. 不要總結人生道理\n3. 每段 120 字內\n4. 最後一句要留下一個未解的疑問\n5. 標註適合放在故事的哪個位置'},
+{c:'dialog',t:'喜劇節奏',d:'笑點靠鋪墊與節奏，不靠形容詞。',g:'喜劇,節奏,笑點',l:2,p:'情境：{情境}。角色：{角色}\n\n請寫一段喜劇對白：\n1. 建立一個正常的期待\n2. 用三拍鋪墊，第四拍翻轉\n3. 至少一個「沉默的反應」比台詞更好笑\n4. 角色越認真，越好笑\n5. 不要用「搞笑」的形容詞\n6. 給我兩個版本：冷面版與誇張版\n7. 標註笑點在第幾句'},
+{c:'dialog',t:'方言與時代語',d:'語言要對得上人物與年代。',g:'方言,時代,語感',l:3,p:'角色背景：{角色}。故事年代：{年代}。\n\n請：\n1. 給出他的用詞特徵（5 個具體詞彙或語法）\n2. 那個年代的人不會說的詞（避免穿越）\n3. 三句只有他會說的話\n4. 對不同對象的語言切換（對長輩／對朋友／對官方）\n5. 方言使用的比例建議（避免觀眾聽不懂）\n6. 需要加註或改寫的地方'},
+{c:'dialog',t:'對白刪減',d:'刪掉一半，戲通常會更好。',g:'刪減,精煉,改稿',l:1,p:'請刪減以下對白：\n\n{對白}\n\n規則：\n1. 刪掉所有問候、客套、重複\n2. 刪掉角色已經知道的資訊\n3. 刪掉解釋情緒的台詞\n4. 把長句拆成短句或動作\n5. 能用手勢、眼神取代的就刪\n6. 目標：至少刪掉 40% 字數\n\n輸出：刪減後版本＋每處刪除的理由。最後告訴我，刪完後戲是否更清楚。'},
+{c:'dialog',t:'沉默與停頓',d:'不說的那一刻，最響。',g:'沉默,停頓,節奏',l:2,p:'這場戲：{情境}。情緒高點在對話的中後段。\n\n請設計沉默：\n1. 在哪一句之後應該停頓（幾秒）\n2. 停頓時角色在做什麼（不能只是站著）\n3. 誰先打破沉默，用什麼方式\n4. 一個「該回答卻不回答」的時刻\n5. 收尾用沉默還是用一句話\n6. 給出演員與導演的提示（不要寫「氣氛凝重」）'},
+
+/* ===== 類型 ===== */
+{c:'genre',t:'懸疑線索鏈',d:'線索要公平，誤導要誠實。',g:'懸疑,線索,推理',l:3,p:'案件：{案件}。真相：{真相}。\n\n請設計線索鏈：\n1. 五條真線索，各自指向什麼\n2. 三條誤導線索，如何「誠實地」誤導\n3. 每條線索出現的時機與方式\n4. 偵探在哪一步推理錯誤\n5. 讀者可以自己解開的關鍵點\n6. 揭曉時需要回頭解釋的三件事\n7. 檢查：是否有「讀者不可能知道」的作弊線索'},
+{c:'genre',t:'恐怖氣氛堆疊',d:'恐怖來自預期，不是血。',g:'恐怖,氣氛,懸疑',l:3,p:'場景：{場景}。恐懼來源：{類型}\n\n請設計氣氛：\n1. 前 3 分鐘建立「正常」，讓觀眾放鬆\n2. 第一個異常（微小、可解釋）\n3. 第二個異常（無法解釋，但不現身）\n4. 第一次現身（點到為止）\n5. 聲音與寂靜的運用\n6. 空間的壓迫感（視線、出口、光線）\n7. 最恐怖的一刻：什麼都沒有發生\n8. 收尾：留下一個未解的細節'},
+{c:'genre',t:'愛情片節拍',d:'相遇、靠近、誤會、重逢。',g:'愛情,節拍,情感',l:2,p:'角色A：{角色A}／角色B：{角色B}／阻礙：{阻礙}\n\n請安排愛情節拍：\n1. 相遇（不完美、有摩擦）\n2. 被迫共處\n3. 第一次真正的理解\n4. 靠近（一個具體的親密瞬間）\n5. 誤會或外部阻礙\n6. 分開（各自回到原本的生活）\n7. 重逢（其中一人主動，付出代價）\n8. 結尾（不一定是在一起）\n\n每拍給一場具體戲，並標註情感溫度（1–10）。'},
+{c:'genre',t:'動作片節奏',d:'動作片是關於目標，不是關於打鬥。',g:'動作,節奏,場面',l:2,p:'故事：{故事}。主角目標：{目標}\n\n請安排動作節奏：\n1. 開場動作（展示能力與世界）\n2. 第一次失敗（能力不足）\n3. 升級（敵人更強）\n4. 中點大場面（規模最大）\n5. 最低點（失去盟友或武器）\n6. 最終對決（用學到的東西）\n7. 收尾（代價與新平衡）\n\n每場標註：地點、對手、目標物、時長、預算級別。'},
+{c:'genre',t:'科幻概念自洽',d:'一個改變，推到底。',g:'科幻,設定,邏輯',l:3,p:'核心科幻設定：{世界觀}\n\n請檢驗並擴展：\n1. 這個技術／現象如何運作（三條規則）\n2. 它如何改變經濟、勞動、家庭、法律\n3. 誰受益、誰被淘汰\n4. 它創造了什麼新職業、新犯罪\n5. 二十年後社會的樣子\n6. 最常見的邏輯漏洞（能源、規模、倫理）\n7. 一個「沒人想過但必然發生」的後果\n8. 故事應該聚焦在哪一個人的哪一天'},
+{c:'genre',t:'奇幻規則設計',d:'魔法要有成本，世界才有重量。',g:'奇幻,魔法,規則',l:2,p:'世界：{世界}。能力系統：{能力}\n\n請設計：\n1. 力量來源與取得方式\n2. 使用成本（身體、時間、記憶、道德）\n3. 上限與禁忌\n4. 誰被禁止使用，為什麼\n5. 力量與政治的關係\n6. 日常生活中的應用\n7. 一個「規則被推到極限」的場景\n8. 主角的特殊之處（不是天生更強）'},
+{c:'genre',t:'傳記片真實與戲劇',d:'改編真人真事，要對得起人也要好看。',g:'傳記,真人,改編',l:3,p:'人物：{角色}。真實事件：{故事}。我想強調的：{主題}\n\n請處理：\n1. 哪些必須忠於事實（不可改）\n2. 哪些可以壓縮、合併、虛構（並標註）\n3. 時間線如何取捨\n4. 衝突如何集中到少數人物身上\n5. 家屬與當事人的敏感點\n6. 結尾該停在人生的哪一刻\n7. 片尾字幕要交代什麼\n8. 法律與名譽風險提醒'},
+{c:'genre',t:'喜劇前提設計',d:'喜劇來自「錯的人放在錯的位置」。',g:'喜劇,premise,設計',l:2,p:'我想要一部關於「{想法}」的喜劇。\n\n請給我 8 個前提：\n1. 每個一句話：誰、被迫做什麼、為什麼不能退出\n2. 標註喜劇類型（情境／肢體／對白／黑色）\n3. 最大的笑點來源（階級錯位、性別錯位、常識失效）\n4. 情感核心（喜劇也要有真心）\n5. 哪個最容易拍、哪個最難\n6. 推薦三個並說明理由'},
+{c:'genre',t:'災難片規模',d:'災難是背景，人性是前台。',g:'災難,規模,群像',l:3,p:'災難類型：{類型}。地點：{地點}。主角：{主角}\n\n請設計：\n1. 災難的科學／邏輯基礎\n2. 時間軸（預兆、爆發、高峰、餘波）\n3. 三個不同空間的視角（高層、地面、地下）\n4. 主角的具體目標（找家人／逃出去／救人）\n5. 三次「以為安全了」的假象\n6. 犧牲與選擇\n7. 規模與預算的對應（哪些用暗示而非展示）\n8. 結尾：重建還是荒蕪'},
+{c:'genre',t:'文藝片留白',d:'不解釋，讓觀眾自己抵達。',g:'文藝,留白,氛圍',l:3,p:'故事：{故事}。核心情緒：{情緒}\n\n請設計留白：\n1. 哪些資訊刻意不交代（人物過去、關係原因）\n2. 用什麼替代解釋（物件、習慣、空間）\n3. 一場「什麼都沒發生」但極重要的戲\n4. 長鏡頭的安置位置\n5. 對白與沉默的比例\n6. 結尾如何停在未完成\n7. 觀眾離場時應該帶著什麼問題'},
+
+/* ===== 改編 ===== */
+{c:'adapt',t:'小說改劇本',d:'從內心戲到外部行動。',g:'改編,小說,劇本',l:3,p:'小說內容：{原作}\n\n請改編成劇本場次：\n1. 把小說的內心描寫轉成可拍的行為\n2. 保留哪些對白、刪掉哪些\n3. 壓縮時間與人物\n4. 找出「電影時刻」（可視化的高潮）\n5. 旁白要用多少、用在哪\n6. 哪些情節必須合併\n7. 給出 3 場戲的劇本示範（含場景標題與動作描述）'},
+{c:'adapt',t:'劇本改小說',d:'從畫面回到文字，補上內心。',g:'改編,劇本,小說',l:2,p:'劇本：{劇本}\n\n請改寫成小說段落：\n1. 選擇視角人物（誰的眼睛）\n2. 補上劇本沒有的感官細節\n3. 把動作寫成心理\n4. 對白加上語氣與停頓\n5. 保留劇本的節奏，不要拖長\n6. 一段 800 字的示範\n7. 說明改編時最容易失去的是什麼'},
+{c:'adapt',t:'長片改短片',d:'砍到只剩一件事。',g:'短片,改編,精簡',l:2,p:'長片故事：{故事}\n\n請改成 12 分鐘短片：\n1. 只保留一個衝突\n2. 刪掉所有支線與次要角色\n3. 從哪一場開始（不必從頭）\n4. 用什麼取代前半段的鋪陳\n5. 轉折放在第幾分鐘\n6. 結尾如何提前抵達\n7. 列出被刪掉的情節與理由'},
+{c:'adapt',t:'短片擴長片',d:'短片是種子，不是藍圖。',g:'擴寫,長片,發展',l:3,p:'短片概念：{概念}\n\n請擴展為 90 分鐘長片：\n1. 短片中哪一部分是真正的「電影核心」\n2. 需要新增哪些角色與支線\n3. 第二幕的衝突從哪裡來\n4. 短片的結尾在長片中應該是第幾幕\n5. 世界觀需要擴張到什麼程度\n6. 風險：把短片拉長會變成灌水\n7. 給出三幕大綱'},
+{c:'adapt',t:'IP 改編評估',d:'這個 IP 值不值得買／改。',g:'IP,評估,授權',l:3,p:'原作：{原作}\n類型：{類型}／想改成：{篇幅}\n\n請評估：\n1. 原作的核心魅力是什麼（不能丟的）\n2. 原作粉絲最在意什麼\n3. 改成影像後的難點（篇幅、結構、視覺）\n4. 需要保留／捨棄／新增的元素\n5. 目標觀眾是原作粉還是新觀眾\n6. 授權與改編權限要注意什麼\n7. 成功與失敗的類似案例\n8. 建議的改編策略'},
+{c:'adapt',t:'真人真事改編',d:'在真實與戲劇之間找平衡。',g:'真人真事,改編,倫理',l:3,p:'真實事件：{故事}。當事人：{角色}\n\n請規劃：\n1. 時間線與關鍵事實\n2. 戲劇化處理的邊界\n3. 需要取得誰的授權與同意\n4. 涉及真實人物的名譽風險\n5. 哪些情節必須查證\n6. 如何處理仍在世者的感受\n7. 片尾說明與免責\n8. 建議的敘事視角'},
+{c:'adapt',t:'遊戲漫畫改編',d:'互動媒介轉線性敘事的難題。',g:'遊戲,漫畫,改編',l:3,p:'原作：{原作}。媒介特性：{類型}\n\n請分析：\n1. 原作最適合改編的段落（不是全部）\n2. 主角如何從「玩家」變成「角色」\n3. 世界觀資訊如何展示而非講解\n4. 動作場面的改編策略\n5. 粉絲期待與新觀眾理解的平衡\n6. 哪些標誌性元素必須出現\n7. 建議的改編形式（電影／影集／動畫）'},
+{c:'adapt',t:'舞台劇改電影',d:'打開空間，但保留張力。',g:'舞台劇,電影,改編',l:2,p:'舞台劇：{原作}。主要場景：{場景}\n\n請改編：\n1. 如何打開單一場景（增加地點而不失去張力）\n2. 對白的密度如何調整\n3. 表演尺度從劇場到鏡頭的轉換\n4. 保留哪些「劇場性」的時刻\n5. 時間與空間的自由如何運用\n6. 刪減哪些獨白\n7. 一幕的改編示範'},
+{c:'adapt',t:'跨文化改編',d:'換一個文化，要換一套邏輯。',g:'跨文化,本地化,改編',l:3,p:'原作文化：{地點}。目標文化：{市場}。故事核心：{故事}\n\n請處理：\n1. 哪些價值觀需要調整（家庭、個人、權威）\n2. 哪些情節在目標文化中不成立\n3. 語言與幽默的轉換\n4. 宗教與習俗的敏感點\n5. 選角與地域設定的調整\n6. 保留哪些普世情感\n7. 可能引發爭議的地方'},
+{c:'adapt',t:'系列化切分',d:'一部電影的素材，能不能變成三季。',g:'系列,劇集,切分',l:3,p:'素材：{故事}。想做成：{篇幅}\n\n請切分：\n1. 每一季／每一集的核心衝突\n2. 主線與單元劇的比例\n3. 每季結尾的懸念\n4. 角色弧線如何跨季發展\n5. 哪些素材要留到後面\n6. 預算與拍攝排程的考量\n7. 第一季第一集該怎麼開'},
+
+/* ===== 提案與製作 ===== */
+{c:'prod',t:'劇本格式規範',d:'格式不對，專業讀者第一眼就扣分。',g:'格式,劇本,規範',l:1,p:'請教我在「{市場}」標準下撰寫劇本格式。\n\n1. 頁面設定（字體、邊界、行距）\n2. 場景標題寫法（內外景、地點、時間）\n3. 動作描述的規範（時態、長度、大寫使用）\n4. 角色名與對白的排版\n5. 旁白、電話、畫外音的標註\n6. 轉場的使用時機\n7. 一頁等於幾分鐘\n8. 給我一頁範例'},
+{c:'prod',t:'預算級別對應寫法',d:'同樣的故事，可以用三種錢拍。',g:'預算,製作,規模',l:3,p:'故事：{故事}\n\n請給三個預算版本：\nA. 低成本（少場景、少演員、少特效）\nB. 中成本\nC. 高成本\n\n每個版本說明：\n1. 需要幾個主要場景\n2. 演員人數與級別\n3. 動作／特效場面的處理\n4. 哪些戲必須改寫\n5. 視覺上的替代方案\n6. 哪個版本最適合這個故事'},
+{c:'prod',t:'Pitch Deck 架構',d:'十頁之內，讓人想投資。',g:'pitch,提案,募資',l:2,p:'專案：{故事}。目標：{市場}\n\n請規劃 10 頁 Pitch Deck：\n1. Logline\n2. 類型與目標觀眾\n3. 故事摘要（三幕各一句）\n4. 角色介紹（主角、反派、關鍵配角）\n5. 視覺風格與參考\n6. 導演闡述（為什麼是我）\n7. 市場與可比作品\n8. 預算與資金用途\n9. 時程與團隊\n10. 聯絡與下一步\n\n每頁給標題與 3 個要點，並標註最容易被打槍的一頁。'},
+{c:'prod',t:'三十秒口頭提案',d:'電梯裡遇到金主，你能講完嗎。',g:'pitch,口頭,提案',l:1,p:'專案：{故事}\n\n請寫三個版本的 30 秒口頭提案：\nA. 對投資人（市場與回報）\nB. 對導演／演員（角色與挑戰）\nC. 對觀眾（情感與鉤子）\n\n每個版本 100 字內，結構：\n1. 一句鉤子\n2. 三句故事\n3. 一句「為什麼現在」\n\n最後給一句「如果對方只記得一句話，我要他記住哪句」。'},
+{c:'prod',t:'導演闡述',d:'說明你為什麼非拍這個不可。',g:'導演,闡述,創作',l:3,p:'專案：{故事}。主題：{主題}\n\n請幫我寫導演闡述：\n1. 我與這個故事的個人連結\n2. 我想探討的核心問題\n3. 視覺與聲音的策略\n4. 表演方向\n5. 參考作品與我借鑑的具體元素\n6. 我為什麼是說這個故事的人\n7. 我希望觀眾離場時帶走什麼\n\n語氣：真誠、具體、不浮誇。800 字內。'},
+{c:'prod',t:'選角需求描述',d:'寫清楚你要什麼，才不會浪費彼此時間。',g:'選角,casting,角色',l:1,p:'角色：{角色}。\n\n請寫選角需求：\n1. 外型描述（具體但不冒犯）\n2. 氣質與能量\n3. 需要的表演能力（喜劇節奏、動作、方言、唱歌）\n4. 明星度需求（知名度 vs 適合度）\n5. 化學反應需求（與哪個角色）\n6. 不要什麼類型\n7. 試鏡片段建議（給兩場戲）'},
+{c:'prod',t:'拍攝可行性檢查',d:'寫得出來，拍不出來，都是空。',g:'可行性,製作,風險',l:3,p:'劇本場景清單：{片段}\n\n請檢查：\n1. 每個場景的拍攝難度（地點、許可、天氣、時間）\n2. 兒童、動物、群眾演員的需求\n3. 特效與後期比重\n4. 夜戲與外景比例\n5. 高風險動作場面\n6. 可替代的拍法（省錢但不失效果）\n7. 建議調整的三場戲與理由'},
+{c:'prod',t:'場地與資源清單',d:'前期準備決定現場不慌。',g:'場地,資源,前置',l:1,p:'劇本：{故事}。拍攝規模：{篇幅}\n\n請列出：\n1. 場景清單與使用天數\n2. 每場景需要的陳設與道具\n3. 特殊器材（穩定器、燈光、收音）\n4. 人員編制\n5. 交通與住宿需求\n6. 許可與保險\n7. 天氣備案\n8. 每日拍攝順序建議'},
+{c:'prod',t:'影展與平台定位',d:'先想清楚要去哪裡，才知道怎麼剪。',g:'影展,平台,發行',l:2,p:'作品：{故事}。類型：{類型}。時長：{篇幅}\n\n請分析：\n1. 適合的影展級別與類型（競賽／觀摩／市場展）\n2. 各平台的內容偏好\n3. 首映策略（哪個影展先）\n4. 需要準備的材料（劇照、預告、導演的話）\n5. 報名時程與費用\n6. 上線與影展的衝突\n7. 如果沒有入選，備案是什麼'},
+{c:'prod',t:'開發時程規劃',d:'從現在到開拍，每一步要多久。',g:'時程,開發,管理',l:2,p:'專案：{故事}。目前階段：{想法}。目標：{篇幅}\n\n請規劃：\n1. 各階段的交付物（treatment、初稿、修訂稿）\n2. 每階段所需時間\n3. 需要誰參與、何時介入\n4. 資金到位的節點\n5. 前置期（勘景、選角、讀本）\n6. 風險緩衝\n7. 最可能延誤的環節與對策'},
+
+/* ===== 診斷與修改 ===== */
+{c:'fix',t:'劇本 Coverage',d:'用專業讀稿格式，說清楚好不好。',g:'coverage,評估,讀稿',l:2,p:'請用業界 coverage 格式評估以下劇本：\n\n{劇本}\n\n輸出：\n1. Logline（你理解到的）\n2. 一句話評語\n3. 優點（3 點，具體）\n4. 缺點（3 點，具體）\n5. 結構評估（幕、節奏、轉折）\n6. 人物評估（動機、弧線、可信度）\n7. 對白評估\n8. 市場潛力\n9. 評級（推薦／考慮／不推薦）與理由\n10. 三個最該修的點'},
+{c:'fix',t:'中段疲軟診斷',d:'第二幕為什麼撐不住。',g:'第二幕,疲軟,節奏',l:3,p:'我的第二幕：{故事大綱}\n\n請診斷：\n1. 主角在中段是否有明確的目標\n2. 是否只是「事件不斷發生」而沒有推進\n3. 中點是否有真正的翻轉\n4. 反派是否在中段施加壓力\n5. 支線是否分散主線張力\n6. 是否有重複的場景功能\n7. 三個具體的修補方案'},
+{c:'fix',t:'動機不通排查',d:'觀眾不相信，戲就垮了。',g:'動機,可信度,邏輯',l:2,p:'情節：{角色} 做了「{想法}」。\n\n請檢查：\n1. 他為什麼現在做，而不是更早或更晚\n2. 他有沒有其他更合理的選擇\n3. 他的性格是否支持這個決定\n4. 觀眾需要知道什麼才會相信\n5. 這個決定對他來說的代價\n6. 如果動機不足，該補哪一場戲\n7. 給出三個可替代的處理方式'},
+{c:'fix',t:'結局不滿足診斷',d:'不是悲或喜的問題，是沒有兌現。',g:'結局,滿足,期待',l:3,p:'我的結局：{結局期待}。前面的鋪陳：{故事大綱}\n\n請診斷：\n1. 觀眾期待的是什麼（類型公約）\n2. 結局兌現了什麼、沒兌現什麼\n3. 主角的選擇是否由他的弧線決定\n4. 反派的失敗是否合理\n5. 是否有「機械降神」\n6. 情感是否抵達高潮\n7. 三個修改方向與各自代價'},
+{c:'fix',t:'節奏拖沓診斷',d:'哪裡該剪，哪裡只是感覺慢。',g:'節奏,剪輯,長度',l:2,p:'請診斷以下段落的節奏：\n\n{片段}\n\n1. 標出資訊重複的段落\n2. 標出「進場太早、出場太晚」的場景\n3. 標出可以合併的相鄰場景\n4. 標出缺乏衝突的場景\n5. 標出說明性過重的段落\n6. 建議刪減的總長度\n7. 給出刪減後的場次順序'},
+{c:'fix',t:'邏輯漏洞排查',d:'觀眾會抓到的，通常是最基本的。',g:'邏輯,漏洞,情節',l:3,p:'故事：{故事大綱}\n\n請找出邏輯漏洞：\n1. 角色為什麼不報警／不求助／不直接說清楚\n2. 時間線是否對得上\n3. 資訊取得是否合理\n4. 能力與資源是否突然出現\n5. 反派為什麼不早點動手\n6. 巧合是否過多\n7. 每個漏洞給一個「一句話就能補」的修法'},
+{c:'fix',t:'主題失焦診斷',d:'講了很多，但不知道在講什麼。',g:'主題,聚焦,剪裁',l:3,p:'故事：{故事大綱}。我以為的主題：{主題}\n\n請診斷：\n1. 故事實際在講什麼（從情節反推）\n2. 哪幾條線在講不同的事\n3. 哪一場戲最能代表主題\n4. 哪些內容偏離主題、應該刪或改\n5. 主角的最終選擇是否回答主題\n6. 結局是否給出立場\n7. 建議保留與刪除的清單'},
+{c:'fix',t:'對白不可信診斷',d:'不像人說的話，觀眾會出戲。',g:'對白,可信度,改稿',l:2,p:'請診斷以下對白：\n\n{對白}\n\n1. 標出「解釋劇情」的台詞\n2. 標出「角色知道但不必說」的資訊\n3. 標出「每句都太完整」的地方\n4. 標出情緒形容詞（他生氣地說）\n5. 標出所有人說話方式太像的段落\n6. 給出改寫版本\n7. 說明改了什麼、為什麼更可信'},
+{c:'fix',t:'回饋分析',d:'觀眾說的問題，通常不是真正的問題。',g:'回饋,測試,分析',l:2,p:'我收到的回饋：\n\n{素材}\n\n請幫我分析：\n1. 把意見分成「事實觀察」「個人偏好」「錯誤理解」\n2. 找出重複出現三次以上的問題（訊號）\n3. 找出互相矛盾的意見，該怎麼判斷\n4. 哪些是症狀，哪些是病因\n5. 哪些建議我應該忽略\n6. 三個最該優先處理的問題\n7. 需要再找哪一類觀眾驗證'},
+{c:'fix',t:'改稿優先級',d:'一次只改一件事，才改得動。',g:'改稿,優先級,流程',l:1,p:'我的劇本問題：{想法}\n\n請排出改稿順序：\n1. 先修結構還是先修對白（說明理由）\n2. 分成三輪：結構輪、場景輪、語言輪\n3. 每輪的具體任務與完成標準\n4. 每輪之後該找誰讀\n5. 哪些問題可以暫時不管\n6. 如何避免改 A 壞 B\n7. 給出這一週的具體行動清單'}
+];
+
+var LV={1:'入門',2:'進階',3:'專家'};
+var state={q:'',cat:'all'};
+var VALS={};
+
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+function varNames(p){
+  var out=[], re=/\{([^{}]+)\}/g, m;
+  while((m=re.exec(p))){ if(out.indexOf(m[1])<0) out.push(m[1]); }
+  return out;
+}
+
+function buildHTML(p,vals){
+  return esc(p).replace(/\{([^{}]+)\}/g,function(m,k){
+    var v=vals&&vals[k];
+    if(v) return '<mark>'+esc(v)+'</mark>';
+    return '<span class="ph">{'+esc(k)+'}</span>';
+  });
+}
+function buildPlain(p,vals){
+  return p.replace(/\{([^{}]+)\}/g,function(m,k){
+    var v=vals&&vals[k];
+    return v? v : '【'+k+'】';
+  });
+}
+
+var DLN=0;
+function fieldHTML(idx,k,cur){
+  DLN++; var listId='dl'+DLN;
+  if(LONG[k] || !VAR[k]){
+    return '<textarea data-k="'+esc(k)+'" rows="2" placeholder="輸入 '+esc(k)+'…">'+esc(cur||'')+'</textarea>';
+  }
+  var sel=String(cur||'').split(/[、,，]/).map(function(s){return s.trim();});
+  var chips=VAR[k].map(function(o){
+    return '<button type="button" class="vo'+(sel.indexOf(o)>=0?' on':'')+'" data-k="'+esc(k)+'" data-v="'+esc(o)+'">'+esc(o)+'</button>';
+  }).join('');
+  return '<div class="vfield"><div class="vchips">'+chips+'</div>'+
+    '<input type="text" data-k="'+esc(k)+'" placeholder="" autocomplete="off" value="'+esc(cur||'')+'"></div>';
+}
+
+function render(){
+  var q=state.q.toLowerCase();
+  var wrap=document.getElementById('list');
+  wrap.innerHTML='';
+  var total=0, gi=0;
+  CATS.forEach(function(cat){
+    if(!q && state.cat!=='all' && state.cat!==cat.id) return;
+    var items=[];
+    DB.forEach(function(x,i){
+      if(x.c!==cat.id) return;
+      if(q){
+        var ws=q.split(/\s+/).filter(Boolean);
+        var vh=varNames(x.p).map(function(k){return k+' '+(VAR[k]?VAR[k].join(' '):'');}).join(' ');
+        var hay=(x.t+' '+x.d+' '+x.p+' '+x.g+' '+(cat.n||'')+' '+(cat.d||'')+' '+(cat.ddc||'')+' '+vh).toLowerCase();
+        if(!ws.every(function(w){return hay.indexOf(w)>=0;})) return;
+      }
+      items.push({x:x,i:i});
+    });
+    if(!items.length) return;
+    total+=items.length; gi++;
+    var sec=document.createElement('section');
+    sec.className='sec';
+    var hd=document.createElement('div');
+    hd.className='sechd';
+    hd.innerHTML='<h2>'+String(gi).padStart(2,'0')+' '+cat.n+'</h2><span>'+cat.d+'</span><b>'+items.length+' 組</b>';
+    sec.appendChild(hd);
+    var grid=document.createElement('div');
+    grid.className='grid';
+    items.forEach(function(it){
+      var x=it.x, idx=it.i, names=varNames(x.p), vals=VALS[idx]||{};
+      var card=document.createElement('article');
+      card.className='card';
+      card.dataset.idx=idx;
+      var vh='';
+      if(names.length){
+        vh='<div class="vars"><div class="vhd">參數 · 下拉選單或自填 <b>'+names.length+'</b></div>'+
+          names.map(function(k){
+            return '<div class="vrow"><label title="'+esc(k)+'">'+esc(k)+'</label>'+fieldHTML(idx,k,vals[k])+'</div>';
+          }).join('')+'</div>';
+      }
+      card.innerHTML='<h3><span class="ddc" title="DDC 杜威十進分類">'+cat.ddc+'</span><b>'+esc(x.t)+'</b><span class="lv lv'+x.l+'">'+LV[x.l]+'</span></h3>'+
+        '<div class="d">'+esc(x.d)+'</div>'+
+        '<div class="p">'+buildHTML(x.p,vals)+'</div>'+vh+
+        '<div class="ft"><span class="tag">#'+x.g.split(',')[0]+'</span><button class="btn main" data-copy="'+idx+'">複製完整指令</button></div>';
+      grid.appendChild(card);
+    });
+    sec.appendChild(grid);
+    wrap.appendChild(sec);
+  });
+  if(!total) wrap.innerHTML='<div class="empty">沒有符合「'+esc(state.q||'')+'」的指令。搜尋已涵蓋本庫全部條目：標題、說明、提示詞全文、標籤、分類、DDC、變數與選項。<br><br>換個關鍵詞，或到其他資料庫找：<br><a href="./index.html">主題庫 3,000</a> ・ <a href="./ai-prompt-atlas.html">指令大全 1,300</a> ・ <a href="./story-atlas.html">創作包 100</a> ・ <a href="./product-atlas.html">商機包 110</a> ・ <a href="./mgmt-atlas.html">五管包 250</a> ・ <a href="./ai-resources.html">資源庫 320</a></div>';
+  document.getElementById('shown').textContent=total+' / 100';
+  document.getElementById('count').textContent=total;
+}
+
+document.getElementById('q').addEventListener('input',function(e){
+  var v=e.target.value.trim(); state.q=v;
+  if(v){
+    state.cat='all';
+    Array.prototype.forEach.call(document.querySelectorAll('.chip[data-cat]'),function(x){x.classList.toggle('on',x.dataset.cat==='all');});
+  }
+  render();
+});
+Array.prototype.forEach.call(document.querySelectorAll('.chip[data-cat]'),function(b){
+  b.addEventListener('click',function(){
+    Array.prototype.forEach.call(document.querySelectorAll('.chip[data-cat]'),function(x){x.classList.remove('on');});
+    b.classList.add('on'); state.cat=b.dataset.cat; render();
+  });
+});
+
+var listEl=document.getElementById('list');
+listEl.addEventListener('input',function(e){
+  var t=e.target;
+  if(!t.dataset || !t.dataset.k) return;
+  var card=t.closest('.card'), idx=card.dataset.idx, k=t.dataset.k;
+  VALS[idx]=VALS[idx]||{};
+  VALS[idx][k]=t.value.trim();
+  card.querySelector('.p').innerHTML=buildHTML(DB[idx].p, VALS[idx]);
+});
+
+function copyText(str,done){
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(str).then(done,function(){fb();done();});
+  }else{ fb(); done(); }
+  function fb(){
+    var ta=document.createElement('textarea');
+    ta.value=str; ta.style.position='fixed'; ta.style.top='0'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{document.execCommand('copy');}catch(err){}
+    ta.remove();
+  }
+}
+
+listEl.addEventListener('click',function(e){
+  var vo=e.target.closest('.vo');
+  if(vo){
+    var card0=vo.closest('.card'), idx0=card0.dataset.idx, k0=vo.dataset.k, v0=vo.dataset.v;
+    var inp0=vo.closest('.vfield').querySelector('[data-k]');
+    var arr=String(inp0.value||'').split(/[、,，]/).map(function(s){return s.trim();}).filter(Boolean);
+    var pos=arr.indexOf(v0);
+    if(pos>=0) arr.splice(pos,1); else arr.push(v0);
+    inp0.value=arr.join('、');
+    VALS[idx0]=VALS[idx0]||{}; VALS[idx0][k0]=inp0.value;
+    vo.classList.toggle('on', pos<0);
+    card0.querySelector('.p').innerHTML=buildHTML(DB[idx0].p, VALS[idx0]);
+    return;
+  }
+  var btn=e.target.closest('[data-copy]');
+  if(!btn) return;
+  var idx=btn.dataset.copy;
+  copyText(buildPlain(DB[idx].p, VALS[idx]||{}),function(){
+    btn.textContent='已複製 ✓'; btn.classList.add('done');
+    var t=document.getElementById('toast'); t.classList.add('on');
+    setTimeout(function(){t.classList.remove('on');},1500);
+    setTimeout(function(){btn.textContent='複製完整指令';btn.classList.remove('done');},1800);
+  });
+});
+
+render();
+</script>
+@
+<script>window.PA_CHROME={page:'story',href:{ind:'./ind-atlas.html',all:'./all-atlas.html',mgmt:'./mgmt-atlas.html',prod:'./product-atlas.html',main:'./ai-prompt-atlas.html',prompts:'./ai-prompts.html',story:'./story-atlas.html',res:'./ai-resources.html'}};</script>
+<script src="./chrome.js" defer></script>
+</body>
+</html>

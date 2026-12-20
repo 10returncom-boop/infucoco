@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/atlas-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/atlas-16.png">
+<link rel="alternate icon" href="/assets/icons/atlas.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/atlas-180.png">
+<meta name="theme-color" content="#2D1B69">
+<title>產品指令庫 110 條｜infucoco AI 指令庫</title>
+<meta name="description" content="商品定位、賣點拆解、文案與 Landing Page 的 110 條指令，從能賣的東西開始想。">
+<meta name="author" content="infucoco">
+<link rel="canonical" href="https://infucoco.com/ai-prompt-atlas/product-atlas">
+<link rel="alternate" hreflang="zh-TW" href="https://infucoco.com/ai-prompt-atlas/product-atlas">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="infucoco 文創數字的異想世界">
+<meta property="og:title" content="產品指令庫 110 條｜infucoco AI 指令庫">
+<meta property="og:description" content="商品定位、賣點拆解、文案與 Landing Page 的 110 條指令，從能賣的東西開始想。">
+<meta property="og:url" content="https://infucoco.com/ai-prompt-atlas/product-atlas">
+<meta property="og:image" content="https://infucoco.com/assets/og/bronze-atlas.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="產品指令庫 110 條｜infucoco AI 指令庫">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="產品指令庫 110 條｜infucoco AI 指令庫">
+<meta name="twitter:description" content="商品定位、賣點拆解、文案與 Landing Page 的 110 條指令，從能賣的東西開始想。">
+<meta name="twitter:image" content="https://infucoco.com/assets/og/bronze-atlas.jpg">
+
+<meta name="author" content="infucoco">
+
+<meta name="author" content="infucoco">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@600;700;900&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f7f5f9;--panel:#fff;--panel2:#f1edf7;--line:#e6e0ee;--line2:#d3c9e2;
+  --txt:#191325;--txt2:#504463;--txt3:#8779a0;
+  --acc:#7c3aed;--acc2:#c026d3;--code:#faf7fe;--code-t:#3f3157;
+  --fill:#efe4ff;--fill-t:#5b1fb8;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --sans:'Noto Sans SC',-apple-system,'Microsoft JhengHei','PingFang TC',sans-serif;
+  --serif:'Noto Serif SC','Songti TC',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:var(--sans);line-height:1.7;
+  background-image:radial-gradient(820px 440px at 8% -8%,rgba(124,58,237,.10),transparent 60%),radial-gradient(700px 400px at 92% 0%,rgba(192,38,211,.08),transparent 60%);
+  background-attachment:fixed;}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px}
+.mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#fff;font-family:var(--mono);font-size:12px;
+  background:linear-gradient(135deg,#7c3aed,#c026d3)}
+.nm{font-family:var(--serif);font-weight:900;font-size:16px}
+.nm em{font-style:normal;color:var(--acc)}
+.sub{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.5px}
+#q{flex:1;min-width:190px;padding:9px 13px;border-radius:9px;border:1px solid var(--line);background:var(--panel);color:var(--txt);font-family:var(--sans);font-size:13px;outline:none}
+#q:focus{border-color:rgba(124,58,237,.5);box-shadow:0 0 0 3px rgba(124,58,237,.1)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+.hero{background:linear-gradient(160deg,#fff,#f4effc);border:1px solid var(--line);border-radius:16px;padding:26px 24px;margin-bottom:16px}
+.hero h1{font-family:var(--serif);font-size:clamp(22px,3vw,32px);font-weight:900;line-height:1.32;margin-bottom:8px}
+.hero h1 span{background:linear-gradient(100deg,#7c3aed,#c026d3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:13px;color:var(--txt2);max-width:700px}
+.hero .hint{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.hero .hint span{font-size:11.5px;color:var(--acc);background:rgba(124,58,237,.08);border:1px solid rgba(124,58,237,.2);border-radius:6px;padding:3px 8px}
+.filters{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-bottom:18px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:var(--panel);position:sticky;top:58px;z-index:40}
+.chip{font-size:12px;padding:4px 10px;border-radius:7px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);transition:.15s;white-space:nowrap}
+.chip:hover{border-color:var(--line2);color:var(--txt)}
+.chip.on{background:rgba(124,58,237,.11);border-color:rgba(124,58,237,.45);color:var(--acc)}
+.lbl{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.4px}
+.spacer{flex:1}
+.count{font-family:var(--mono);font-size:11px;color:var(--txt3)}
+.sec{margin-bottom:34px}
+.ddc{font-family:var(--mono);font-size:9.5px;font-weight:500;color:var(--acc);background:rgba(124,58,237,.09);
+  border:1px solid rgba(124,58,237,.24);border-radius:4px;padding:2px 5px;flex-shrink:0;white-space:nowrap;margin-top:1px}
+.sechd{display:flex;align-items:baseline;gap:10px;padding-bottom:9px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.sechd h2{font-family:var(--serif);font-size:18px;font-weight:700}
+.sechd span{font-size:11.5px;color:var(--txt3)}
+.sechd b{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--txt3);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(370px,1fr));gap:13px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:9px;transition:border-color .18s,box-shadow .18s}
+.card:hover{border-color:rgba(124,58,237,.3);box-shadow:0 14px 32px -22px rgba(25,19,37,.32)}
+.card h3{font-size:14px;font-weight:700;display:flex;align-items:flex-start;gap:7px}
+.card h3 b{font-weight:700;flex:1}
+.lv{font-family:var(--mono);font-size:9px;padding:2px 5px;border-radius:5px;margin-top:2px;flex-shrink:0}
+.lv1{color:#0b8a63;background:rgba(11,138,99,.1);border:1px solid rgba(11,138,99,.28)}
+.lv2{color:#7c3aed;background:rgba(124,58,237,.1);border:1px solid rgba(124,58,237,.26)}
+.lv3{color:#b3186b;background:rgba(179,24,107,.09);border:1px solid rgba(179,24,107,.24)}
+.d{font-size:12.5px;color:var(--txt2);line-height:1.6}
+.vars{border:1px dashed var(--line2);border-radius:9px;padding:9px 10px;background:#fcfaff;display:flex;flex-direction:column;gap:7px}
+.vhd{font-family:var(--mono);font-size:9.5px;color:var(--txt3);letter-spacing:1.2px;display:flex;align-items:center;gap:6px}
+.vhd b{color:var(--acc);font-weight:500}
+.vrow{display:flex;align-items:flex-start;gap:7px}
+.vrow label{flex:none;min-width:74px;max-width:92px;font-size:11px;color:var(--txt2);font-family:var(--mono);background:var(--panel2);border:1px solid var(--line);border-radius:5px;padding:3px 5px;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:help}
+.vrow input,.vrow textarea{flex:1;min-width:0;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;font-family:var(--sans);font-size:11.5px;color:var(--txt);outline:none}
+.vrow input:focus,.vrow textarea:focus{border-color:rgba(124,58,237,.5);box-shadow:0 0 0 3px rgba(124,58,237,.09)}
+.vrow textarea{resize:vertical;min-height:42px;line-height:1.55}
+.vfield{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.vchips{display:flex;flex-wrap:wrap;gap:4px}
+.vo{font-size:10px;padding:1px 7px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);line-height:1.6;flex:none}
+.vo:hover{border-color:rgba(124,58,237,.5);color:var(--acc)}
+.vo.on{background:rgba(124,58,237,.12);border-color:var(--acc);color:var(--acc);font-weight:600}
+.vo.on:after{content:" ✓";font-size:9px}
+.p{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:10px;font-family:var(--mono);font-size:11.5px;line-height:1.75;color:var(--code-t);white-space:pre-wrap;word-break:break-word;max-height:170px;overflow:auto}
+.p mark{background:var(--fill);color:var(--fill-t);border-radius:3px;padding:0 2px;font-weight:500}
+.p .ph{background:#fff3d6;color:#8a5a00;border-radius:3px;padding:0 2px;border:1px dashed #e0b463}
+.ft{display:flex;gap:6px;align-items:center;margin-top:auto}
+.ft .tag{font-size:10px;color:var(--txt3);background:var(--panel2);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-family:var(--mono)}
+.btn{margin-left:auto;font-size:11px;padding:5px 12px;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);white-space:nowrap}
+.btn:hover{border-color:rgba(124,58,237,.45);color:var(--acc)}
+.btn.main{background:linear-gradient(135deg,#7c3aed,#c026d3);color:#fff;border:none;font-weight:700}
+.btn.main:hover{color:#fff;filter:brightness(1.06)}
+.btn.done{background:#f3ecff;color:var(--acc);border:1px solid rgba(124,58,237,.45)}
+.empty{padding:60px 20px;text-align:center;color:var(--txt3);font-size:13px}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);background:#191325;color:#fff;font-size:12.5px;font-weight:700;padding:8px 16px;border-radius:8px;opacity:0;pointer-events:none;transition:.22s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+footer{text-align:center;padding:24px;font-size:11px;color:var(--txt3);font-family:var(--mono)}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.bar{padding:10px 14px}.wrap{padding:16px 14px 60px}.filters{top:54px;overflow-x:auto}.vrow label{min-width:62px}}
+.xnav{border-bottom:1px solid var(--line);background:#fff}
+.xnav .in{max-width:1240px;margin:0 auto;padding:7px 20px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.xnav .lb{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.2px;margin-right:2px}
+.xnav a{font-size:12px;padding:3px 10px;border-radius:7px;border:1px solid var(--line);color:var(--txt2);text-decoration:none;background:#fff}
+.xnav a:hover{border-color:rgba(124,58,237,.5);color:var(--acc)}
+.xnav a.on{background:rgba(124,58,237,.1);border-color:rgba(124,58,237,.4);color:var(--acc);font-weight:700}
+</style>
+
+<style id="premium-ui">
+/* ===== 墨・紙・銅 設計層 v5.1（全元件皆有底色）===== */
+:root{
+  --bg:#efece4;--paper:#fbf9f3;--paper2:#f4f0e7;--paper3:#eeeade;
+  --panel:#fbf9f3;--panel2:#f2eee5;--line:#e2ddd1;--line2:#cdc7b9;
+  --txt:#16171a;--txt2:#23252a;--txt3:#33353b;
+  --acc:#1f2b3d;--acc2:#a0784a;
+  --shadow:0 1px 2px rgba(22,23,26,.05),0 10px 28px rgba(22,23,26,.05);
+  --sans:'Noto Sans SC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;
+  --serif:'Noto Serif SC','Songti TC',serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg)!important;
+  background-image:linear-gradient(180deg,#f2efe7 0%,#ebe7de 100%)!important;background-attachment:fixed!important;
+  color:var(--txt);font-family:var(--sans);line-height:1.72;letter-spacing:.005em;
+  -webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+::selection{background:#dde2ea;color:#16171a}
+a{color:var(--acc)}
+/* ---------- 頂欄 ---------- */
+header{background:rgba(251,249,243,.92)!important;backdrop-filter:blur(18px) saturate(140%);
+  border-bottom:1px solid var(--line)!important;box-shadow:none!important}
+.mark{background:var(--txt)!important;background-image:none!important;border-radius:9px!important;
+  font-weight:600;letter-spacing:.06em;box-shadow:none!important}
+.nm{font-family:var(--serif);font-weight:700!important;letter-spacing:.01em;color:var(--txt)}
+.nm em{color:var(--acc2)!important;font-style:normal;font-weight:700}
+.sub{font-family:var(--mono);font-size:9.5px!important;letter-spacing:.16em;color:var(--txt3)!important;text-transform:uppercase}
+.stat{color:var(--txt3)!important;font-size:10.5px!important;letter-spacing:.04em}
+.stat b{color:var(--txt)!important;font-weight:600}
+/* ---------- 版面 ---------- */
+.wrap{padding:22px 20px 64px}
+.hero{background:var(--paper)!important;background-image:none!important;border:1px solid var(--line)!important;
+  border-radius:18px!important;padding:26px 28px!important;box-shadow:var(--shadow)}
+.hero h1{font-family:var(--serif);font-size:clamp(22px,2.5vw,30px)!important;font-weight:700!important;
+  line-height:1.34;letter-spacing:-.01em;margin-bottom:10px}
+.hero h1 span{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--acc2)!important;font-weight:700}
+.hero p{font-size:13px!important;line-height:1.85;color:var(--txt2)!important;max-width:900px}
+h1,h2,h3,h4,h5,.nm,.hero h1,.det h4,.bx h3,.modal h3,.sechd{font-weight:700!important;letter-spacing:-.005em}
+/* ---------- 分頁：分段控制器 ---------- */
+.tabs{background:#e7e3d8!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  padding:5px!important;gap:3px!important;box-shadow:inset 0 1px 2px rgba(22,23,26,.04)!important;backdrop-filter:blur(12px)}
+.tab{background:#f7f3ea!important;border:1px solid transparent!important;color:var(--txt2)!important;
+  border-radius:10px!important;padding:6px 12px!important;font-weight:500!important;letter-spacing:.01em;
+  transition:background .16s,color .16s,box-shadow .16s!important}
+.tab:hover{background:#fdfbf5!important;color:var(--txt)!important}
+.tab.on{background:#fffdf8!important;border-color:var(--line)!important;color:var(--txt)!important;font-weight:600!important;
+  box-shadow:0 1px 2px rgba(22,23,26,.07),0 2px 6px rgba(22,23,26,.04)!important}
+.tab.on i{color:var(--acc2)!important}
+.tab i{font-size:9.5px!important;color:var(--txt3)!important;letter-spacing:.03em}
+.tab .caret{opacity:.55!important;font-size:0!important;width:5px;height:5px;margin-left:7px;display:inline-block;
+  border-right:1.4px solid #3a3c42;border-bottom:1.4px solid #3a3c42;transform:rotate(45deg) translateY(-2px)}
+.tab:hover .caret{border-color:var(--txt)!important}
+/* ---------- 子分頁 chips ---------- */
+.subtabs{background:#f2eee4!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 10px!important;margin:2px 0 10px!important}
+.fchip{background:#fdfbf6!important;border:1px solid var(--line)!important;color:var(--txt2)!important;
+  border-radius:999px!important;font-weight:500!important;font-size:12px!important;padding:5px 13px!important;
+  transition:background .14s,color .14s,border-color .14s!important}
+.fchip:hover{background:#fff!important;border-color:var(--line2)!important;color:var(--txt)!important}
+.fchip.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important;font-weight:600!important}
+.fchip.on b{color:rgba(255,255,255,.62)!important}
+.fchip b{color:var(--txt3)!important;font-weight:500!important;font-size:10.5px!important;margin-left:5px}
+/* ---------- 工具列／篩選／變數 ---------- */
+.tools{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 12px!important;margin:0 0 8px!important;color:var(--txt3)!important;font-size:11.5px!important;
+  gap:10px!important;box-shadow:0 1px 2px rgba(22,23,26,.03)}
+.tools button,.tools a{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important;padding:5px 11px!important}
+.tools button:hover,.tools a:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.tools button.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.filters{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 12px!important;margin:0 0 8px!important;color:var(--txt3)!important;font-size:11.5px!important;gap:8px!important}
+.filters select,.fsel,.vset input,.vset select{background:#fdfbf6!important;border:1px solid var(--line)!important;
+  border-radius:8px!important;color:var(--txt)!important;font-weight:500!important;font-size:11.5px!important}
+.filters button{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important;padding:5px 10px!important}
+.filters button:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.filters button.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.filters button.on i{color:rgba(255,255,255,.62)!important}
+.vset{margin:0 0 10px!important;flex-wrap:wrap!important;background:var(--paper)!important;
+  border:1px solid var(--line)!important;border-radius:12px!important;color:var(--txt2)!important;padding:9px 14px!important}
+.vset b{color:var(--txt)!important;font-size:10.5px!important;letter-spacing:.12em;text-transform:uppercase;font-weight:600!important}
+.vset label{color:var(--txt3)!important;font-size:11px!important}
+.vset .hint{color:var(--txt3)!important;font-size:10.5px!important}
+/* ---------- 列表 ---------- */
+.list{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:var(--shadow);overflow:hidden}
+.ghead{background:#f3efe6!important;border-bottom:1px solid var(--line2)!important;color:var(--txt3)!important;
+  font-size:9.5px!important;letter-spacing:.14em!important;text-transform:uppercase;padding:10px 16px!important;font-weight:600!important}
+.grp{background:#f6f2e9!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important;
+  color:var(--txt)!important;font-weight:600!important;font-size:12px!important;letter-spacing:.02em;padding:8px 16px!important}
+.grp b{color:var(--txt3)!important;font-weight:500!important;letter-spacing:.06em}
+.row{background:#fdfbf6!important;border-bottom:1px solid #eae5d9!important;border-left:0!important;
+  padding:9px 16px!important;font-size:13px!important;border-radius:0!important;transition:background .14s!important}
+.row:hover{background:#f7f3ea!important}
+.row.open{background:#fffdf8!important;box-shadow:inset 2px 0 0 var(--acc)!important}
+.row.cur{background:#f7f3ea!important;outline:1px solid var(--line2)!important;outline-offset:-1px!important}
+.row .no{color:#33353b!important;font-size:10px!important;letter-spacing:.04em}
+.row .tt{font-weight:600!important;color:var(--txt)!important;letter-spacing:.005em}
+.row .tt em{font-weight:400!important;color:var(--txt3)!important;font-size:12px!important}
+.row .ct{color:var(--txt3)!important;font-size:11.5px!important}
+.row .dd{color:var(--txt2)!important;font-size:10px!important;letter-spacing:.06em}
+.row .pn{color:#33353b!important;font-size:10px!important}
+.row .lv{color:var(--txt3)!important;font-size:10px!important;letter-spacing:.06em;border:1px solid var(--line)!important;
+  border-radius:5px;padding:0 5px;justify-self:center;background:#f4f0e6}
+.row .no .st{color:#c2beb2!important}
+.row .no .st.on{color:var(--acc2)!important}
+.row .tt .tgx{background:#efe9dc!important;color:#2b2d33!important;border:0!important;border-radius:5px!important;
+  font-weight:500!important;font-size:9px!important;padding:1px 5px!important;letter-spacing:.03em}
+.row .tt .tgx:hover{background:var(--txt)!important;color:#fff!important}
+.row .tt .lb{background:#f4ede2!important;color:#6b4a24!important;opacity:1!important;font-size:9px!important;
+  border-radius:4px!important;letter-spacing:.04em;padding:1px 5px!important}
+/* ---------- 展開詳情 ---------- */
+.det{background:#f6f2e9!important;border-bottom:1px solid #eae5d9!important;padding:14px 18px 20px 72px!important}
+.det .meta{color:var(--txt3)!important;font-size:10.5px!important;letter-spacing:.06em}
+.det .dh{color:var(--acc2)!important;font-size:10px!important;letter-spacing:.16em!important;text-transform:uppercase;font-weight:600}
+.det .dh span{color:var(--txt3)!important;letter-spacing:.02em;text-transform:none}
+.det .box,.det .pre{background:#fdfbf5!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  color:#33353b!important;font-size:12px!important;line-height:1.95!important;padding:16px 18px!important}
+.det .box.raw{background:#f3efe6!important}
+.det .smp{background:#f8f5ed!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  color:#3a3c42!important;font-size:12px!important;line-height:1.95!important;padding:16px 18px!important}
+.det .pc{background:#fdfbf5!important;border:1px solid var(--line)!important;border-radius:9px!important;
+  color:var(--txt2)!important;font-size:11px!important;padding:5px 10px!important}
+.det .pc b{color:var(--txt)!important;font-weight:600!important;letter-spacing:.04em}
+.det .pc i{color:var(--txt3)!important;font-size:10.5px!important}
+.det .acts button,.det .acts a{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important}
+.det .acts button:hover,.det .acts a:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.score>b{color:var(--txt)!important;font-size:15px!important;font-weight:600!important}
+.score i{color:var(--txt3)!important}
+.score .bad{color:#a4443c!important}
+/* ---------- 按鈕 ---------- */
+button{background:#f5f1e8!important;border:1px solid var(--line)!important;color:var(--txt)!important;
+  border-radius:9px!important;font-weight:500!important;letter-spacing:.01em;transition:background .14s,border-color .14s!important}
+button:hover{background:#fdfbf6!important;border-color:var(--line2)!important}
+button.pri,.cbar button.pri,.modal .ma button.pri{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important;font-weight:600!important}
+button.pri:hover{background:#000!important}
+button.on,.pv button.on,.chk.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.pv button{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:999px!important;
+  color:var(--txt3)!important;font-weight:500!important;font-size:11.5px!important}
+.pv button.on{background:var(--txt)!important;color:#fff!important;font-weight:600!important}
+.chk{background:#fdfbf6!important;border:1px solid var(--line2)!important;border-radius:4px!important}
+.chk.on{background:var(--acc)!important;border-color:var(--acc)!important}
+/* ---------- 輸入框 ---------- */
+input,select,textarea,.vin,.vfield{background:#fdfbf6!important;border:1px solid var(--line2)!important;
+  border-radius:9px!important;color:var(--txt)!important;font-size:13px!important}
+input::placeholder,textarea::placeholder{color:#3a3c42!important}
+input:focus,select:focus,textarea:focus,.vin:focus{background:#fff!important;border-color:var(--acc)!important;
+  box-shadow:0 0 0 3px rgba(31,43,61,.08)!important;outline:none!important}
+#q{border-radius:10px!important;font-size:13px!important;padding:10px 14px!important;background:#f6f2e9!important}
+#q:focus{background:#fffdf8!important}
+/* ---------- 標籤／徽章 ---------- */
+.tag,.tgx,.badge{background:#efe9dc!important;color:#2b2d33!important;border:0!important;border-radius:5px!important;
+  font-weight:500!important;letter-spacing:.03em}
+.ddc{background:#f4f0e6!important;color:var(--txt3)!important;border:1px solid var(--line)!important;
+  border-radius:5px!important;font-weight:500!important;letter-spacing:.08em;font-size:9.5px!important}
+.lv{background:#f4f0e6!important;color:var(--txt2)!important;border:1px solid var(--line)!important;border-radius:5px!important;font-weight:500!important}
+/* ---------- 卡片 ---------- */
+.card,.pe,.rc,[class*="card"],[class*="item"],[class*="tile"],[class*="cl-"],.vcl,.litem,.trow{
+  background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 1px 2px rgba(22,23,26,.04)!important;transition:box-shadow .18s,border-color .18s!important}
+.card:hover,.pe:hover,.rc:hover,[class*="card"]:hover{box-shadow:0 8px 24px rgba(22,23,26,.08)!important;border-color:var(--line2)!important}
+.card h3,.pe b,[class*="card"] h3{font-weight:600!important;letter-spacing:-.005em}
+.card{padding:18px!important}
+/* ---------- 下拉 ---------- */
+.tabdd{background:#fdfbf6!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  box-shadow:0 16px 40px rgba(22,23,26,.14)!important;padding:7px!important}
+.tabdd button{background:transparent!important;color:var(--txt2)!important;font-weight:500!important;border-radius:8px!important}
+.tabdd button:hover{background:#f3efe6!important;color:var(--txt)!important}
+.tabdd button b{color:var(--txt3)!important;font-weight:500!important}
+/* ---------- 區塊標題 ---------- */
+.sechd{display:flex!important;align-items:baseline!important;gap:12px!important;margin:28px 0 12px!important;
+  padding:8px 14px!important;background:#f3efe6!important;border:1px solid var(--line)!important;border-radius:10px!important;background-image:none!important}
+.sechd h2{font-size:15px!important;font-weight:600!important;letter-spacing:.01em!important;color:var(--txt)!important}
+.sechd span{font-size:11.5px!important;color:var(--txt3)!important;letter-spacing:.02em}
+.sechd b{margin-left:auto!important;font-family:var(--mono)!important;font-size:10.5px!important;color:var(--txt3)!important;font-weight:500!important;letter-spacing:.08em}
+/* ---------- 其他 ---------- */
+.grid{align-items:start!important}
+.cbar{background:rgba(251,249,243,.96)!important;border-top:1px solid var(--line)!important;
+  box-shadow:0 -6px 24px rgba(22,23,26,.08)!important;backdrop-filter:blur(16px)}
+.cbar b{color:var(--txt)!important}
+.modal{background:rgba(22,23,26,.38)!important;backdrop-filter:blur(3px)}
+.modal .bx{background:var(--paper)!important;border-radius:18px!important;box-shadow:0 32px 80px rgba(22,23,26,.22)!important}
+.modal .ob{background:#f4f0e7!important;border:1px solid var(--line)!important;border-radius:12px!important;color:#33353b!important}
+.modal .sub2{color:var(--txt3)!important}
+.empty{color:var(--txt2)!important}
+.more button{background:#f5f1e8!important;border:1px solid var(--line2)!important;color:var(--txt)!important;font-weight:500!important}
+footer.paft,.pah-ft,footer{background:#f4f0e7!important;border-top:1px solid var(--line)!important;
+  color:var(--txt3)!important;letter-spacing:.12em!important}
+#toast{background:var(--txt)!important;border-radius:10px!important;font-size:12.5px!important;letter-spacing:.02em}
+/* ---------- 站台導覽 ---------- */
+.pah-nav{background:#f7f3ea!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.pah-in a:not(.on),.pah-in .pah-btn:not(.on){background:#fdfbf6!important;border:1px solid var(--line)!important;
+  color:var(--txt2)!important;border-radius:8px!important;font-weight:500!important;padding:5px 10px!important}
+.pah-in a:not(.on):hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fff!important}
+.pah-in a.on,.pah-in .pah-btn.on{background:var(--txt)!important;border:1px solid var(--txt)!important;color:#fff!important;font-weight:600!important}
+.pah-mega,.pnav{background:#fbf9f3!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 18px 44px rgba(22,23,26,.14)!important}
+.mega-t,.pnav a:not(.on){background:transparent!important;border:0!important;color:var(--txt2)!important}
+.mega-t:hover,.pnav a:not(.on):hover{background:#f3efe6!important;color:var(--txt)!important}
+/* ---------- 側欄 ---------- */
+.side,.sidebar,aside{background:transparent!important}
+.side{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;padding:12px!important}
+.side .chip,.tb{background:transparent!important;border:0!important;border-radius:7px!important;color:var(--txt2)!important;
+  font-weight:500!important;font-size:11.5px!important;padding:5px 9px!important;line-height:1.6!important}
+.side .chip:hover,.tb:hover{background:#f3efe6!important;color:var(--txt)!important}
+.side .chip.on,.tb.on,.chip.on,.vchip.on{background:var(--txt)!important;border:0!important;color:#fff!important;font-weight:600!important}
+.chip,.vchip{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;font-weight:500!important}
+@media(max-width:760px){
+  .hero{padding:18px 16px!important;border-radius:14px!important}
+  .row{padding:10px 12px!important;font-size:12.5px!important}
+  .det{padding:12px 12px 18px 12px!important}
+  .det .box,.det .smp{padding:12px 12px!important;font-size:11.5px!important}
+  .sechd{margin:20px 0 10px!important}
+}
+
+/* ===== v5.2 非黑文字全部深色粗體 ===== */
+.row .ct,.row .dd,.row .pn,.row .no,.row .lv,.row .tt em,.row .no .st.on,
+.det .meta,.det .dh span,.det .pc i,.det .pc,.score i,.grp b,.sechd span,.sechd b,
+.tab i,.tab .caret,.fchip b,.tabdd button b,.vset label,.vset .hint,.vset b,
+.tools,.tools>span:last-child,.filters,.tools span,.stat,.sub,.hero p,
+.tag,.tgx,.ddc,.badge,.lv,.empty,.empty a,.pah-lb,.pah-bot,.pah-fc p,.pah-mg h4,
+.modal .sub2,.more button,.pv button,.pv button.on,.filters button i,.det .acts a,
+.card p,.card span,.card li,.pe p,.pe span,.rc p,.rc span{color:#23252a!important;font-weight:700!important}
+.row .tt em,.det .pc i,.fchip b,.tab i,.sechd b,.pah-bot,.sub,.stat{font-weight:600!important}
+.ddc,.lv,.badge,.tgx,.tag{font-weight:700!important;color:#2b2d33!important}
+
+/* ===== v5.3 元件色系區隔：卡片藍／按鈕藍灰／分頁綠／標籤橘／晶片黃 ===== */
+.card,.pe,.rc,[class*="card"],[class*="item"],[class*="tile"],[class*="cl-"],.vcl,.litem,.trow{
+  background:#f1f7fd!important;border:1px solid #d5e2f0!important}
+.card:hover,.pe:hover,.rc:hover,[class*="card"]:hover{background:#f8fbff!important;border-color:#c2d3e6!important}
+button,.tools button,.tools a,.filters button,.det .acts button,.det .acts a,.more button,#fClear,.pv button{
+  background:#e9eff8!important;border:1px solid #d2deee!important;color:#1b2a3d!important}
+button:hover,.tools button:hover,.tools a:hover,.filters button:hover,.det .acts button:hover,.det .acts a:hover,.pv button:hover{
+  background:#f4f8fd!important;border-color:#bccde2!important}
+button.pri,.cbar button.pri,.modal .ma button.pri,button.on,.pv button.on,.chk.on{
+  background:#1f2b3d!important;border-color:#1f2b3d!important;color:#fff!important}
+.tabs{background:#e2ece5!important;border:1px solid #cddfd4!important}
+.tab{background:#eef6f0!important;border:1px solid #d8e9de!important;color:#2b3a33!important}
+.tab:hover{background:#f7fcf9!important;border-color:#c3dccd!important;color:#1f3a2c!important}
+.tab.on{background:#1f3a2c!important;border-color:#1f3a2c!important;color:#fff!important;box-shadow:0 2px 8px rgba(31,58,44,.18)!important}
+.tab.on i,.tab.on .caret{color:rgba(255,255,255,.8)!important;border-color:#fff!important}
+.tab i{color:#3d5a4b!important}
+.tag,.tgx,.badge{background:#fbe6d2!important;color:#6b4423!important;border:1px solid #f0cfb0!important}
+.ddc{background:#fbe6d2!important;color:#6b4423!important;border:1px solid #f0cfb0!important}
+.lv{background:#fdf1e3!important;color:#6b4423!important;border:1px solid #f2d8c1!important}
+.row .tt .lb{background:#f7e0c9!important;color:#5f3a1a!important}
+.fchip{background:#fdf3d8!important;border:1px solid #ecdbae!important;color:#463f28!important}
+.fchip:hover{background:#fffdf3!important;border-color:#e3d09a!important;color:#332f22!important}
+.fchip.on{background:#1f2b3d!important;border-color:#1f2b3d!important;color:#fff!important}
+.fchip b{color:#77694a!important}
+.fchip.on b{color:rgba(255,255,255,.7)!important}
+.subtabs{background:#f2f0e2!important;border-color:#e6e1cd!important}
+.det .pc{background:#f3f7fc!important;border:1px solid #dce5f1!important}
+.det .box,.det .smp{background:#f8fafc!important;border:1px solid #e2e9f2!important}
+.chip,.vchip{background:#e9eff8!important;border:1px solid #d2deee!important}
+.side .chip.on,.tb.on,.chip.on,.vchip.on{background:#1f2b3d!important;color:#fff!important;border:1px solid #1f2b3d!important}
+</style>
+  
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="logo">
+      <div class="mark">Aa</div>
+      <div>
+        <div class="nm">小說・電影<em>創作指令包</em></div>
+        <div class="sub">STORY ATLAS · 110 KITS</div>
+      </div>
+    </div>
+    <input id="q" type="search" placeholder="搜尋商機、選品、定價、通路…">
+    <span class="count" id="count">110</span>
+  </div>
+</header>
+<div class="xnav"><div class="in">
+  <span class="lb">PROMPT ATLAS</span>
+  <a href="./ai-prompt-atlas.html">指令大全 1300</a>
+  <a href="./ai-prompts.html">主題庫 1000</a>
+  <a href="./story-atlas.html">創作包 100</a>
+      <a href="./product-atlas.html" class="on">商機包 110</a>
+  <a href="./ai-resources.html">資源庫 320</a>
+</div></div>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>找出能賣的，<span>做成商品</span></h1>
+    <p>110 組商機與數位商品指令：市場掃描、選品、驗證、定價、打造、上架、文案、交付到擴張。每個變數可複選，選完即時生成完整指令，一鍵複製貼進 AI。</p>
+    <div class="hint"><span>① 下拉選變數</span><span>② 預覽即時填好</span><span>③ 複製完整指令</span></div>
+  </div>
+
+  <div class="filters">
+    <span class="lbl">類別</span>
+    <button class="chip on" data-cat="all">全部</button>
+    <button class="chip" data-cat="trend">市場趨勢</button>
+    <button class="chip" data-cat="idea">商機選品</button>
+    <button class="chip" data-cat="valid">需求驗證</button>
+    <button class="chip" data-cat="money">定價獲利</button>
+    <button class="chip" data-cat="build">商品打造</button>
+    <button class="chip" data-cat="brand">品牌包裝</button>
+    <button class="chip" data-cat="launch">上架通路</button>
+    <button class="chip" data-cat="copy">銷售文案</button>
+    <button class="chip" data-cat="ops">交付自動化</button>
+    <button class="chip" data-cat="scale">成長擴張</button>
+    <button class="chip" data-cat="blue">藍海缺口</button>
+    <span class="spacer"></span>
+    <span class="count" id="shown">110 / 110</span>
+  </div>
+
+  <div id="list"></div>
+</div>
+
+<footer>PRODUCT ATLAS · 110 KITS · 商機 / 選品 / 定價 / 上架 / 擴張</footer>
+<div id="toast">已複製完整指令</div>
+
+<script>
+var CATS=[
+ {id:'trend',n:'市場與趨勢',d:'先看需求在哪裡、往哪裡走',ddc:'658.8'},
+ {id:'idea',n:'商機與選品',d:'從裂縫裡挑出真的能賣的',ddc:'658.1'},
+ {id:'valid',n:'需求驗證',d:'花小錢確認有人願意付',ddc:'658.8'},
+ {id:'money',n:'定價與獲利',d:'價格、成本、現金流一次算清',ddc:'658.15'},
+ {id:'build',n:'數位商品打造',d:'規格、流程、交付與授權',ddc:'005.1'},
+ {id:'brand',n:'品牌與包裝',d:'命名、定位、視覺與信任',ddc:'658.8'},
+ {id:'launch',n:'上架與通路',d:'平台、抽成、開賣節奏',ddc:'658.87'},
+ {id:'copy',n:'銷售與文案',d:'讓人看懂、相信、下單',ddc:'659.1'},
+ {id:'ops',n:'交付與自動化',d:'賣出去之後不出事',ddc:'658.5'},
+ {id:'scale',n:'成長與擴張',d:'從一個商品長成一門生意',ddc:'658.4'},
+ {id:'blue',n:'藍海缺口',d:'還沒有人站的位置在哪',ddc:'338.04'}
+];
+
+var VAR={
+ 企業採購:['政府採購','企業大量採購','學校機構','非營利組織'],
+ 市場:['台灣','香港','東南亞','日本','歐美','全球華語','中國大陸'],
+ 客群:['上班族','自由工作者','小型創業者','學生','家長','專業人士','企業採購','內容創作者'],
+ 產業:['教育培訓','健康保健','美妝保養','寵物','家居生活','餐飲','服飾','軟體工具','金融理財','文創設計'],
+ 類型:['電子書','線上課程','模板工具','會員訂閱','顧問服務','實體小物','軟體 SaaS','套裝組合'],
+ 預算:['1 萬內','1-5 萬','5-20 萬','20-50 萬','50 萬以上'],
+ 時程:['兩週內','一個月','三個月','半年'],
+ 價格:['99 元以下','100-500 元','500-1500 元','1500-5000 元','5000 元以上'],
+ 平台:['自有官網','蝦皮','Pinkoi','Udemy','Gumroad','Etsy','Amazon','LINE 社群'],
+ 資源:['只有我自己','1-2 位兼職','小團隊','有外包預算'],
+ 目標:['月入 3 萬','月入 10 萬','建立品牌','被動收入','驗證需求','擴大既有事業'],
+ 競品:['幾乎沒有','一兩家','多家競爭','巨頭主導'],
+ 法規:['食品','化妝品','醫療器材','保健食品','補習教育','營建','金融','跨境電商'],
+ 壁壘:['專業執照','地方關係','資料累積','信任口碑','流程繁瑣','語言門檻'],
+ 規模:['個人','2-5 人','6-20 人','20 人以上'],
+ 現況:['還沒開始','已有雛形','已開賣','穩定營收','成長停滯'],
+ 數據:['沒有數據','只有粗略感覺','有基本銷售數字','有完整後台數據'],
+ 痛點:['沒客人','有流量不轉換','客單價太低','退貨率高','做不出差異','產能不足'],
+ 語言:['繁體中文','簡體中文','英文','日文','雙語'],
+ 地區:['台灣','香港','新加坡','日本','美國','歐洲'],
+ 格式:['PDF','影片','Notion 模板','Excel 模板','線上工具','實體'],
+ 能力:['設計','寫作','教學','程式','行銷','顧問'],
+ 通路:['自有網站','電商平台','社群','實體店','經銷','線上課程平台'],
+ 素材:['(貼上你的資料或初稿)','產品照片與規格','客戶回饋','既有文案']
+};
+var LONG={'素材':1};
+
+var DB=[
+/* ===== 市場與趨勢 ===== */
+{c:'trend',t:'需求熱度掃描',d:'先確認有沒有人真的在找。',g:'需求,關鍵字,趨勢',l:1,p:'請幫我掃描「{產業}」的需求熱度。\n客群：{客群}／市場：{市場}\n1. 列出 8 個買家會實際搜尋的詞，分「問題詞／解法詞／比較詞」\n2. 每類詞代表的需求強度與購買意圖\n3. 哪些詞已被大品牌佔滿、哪些還沒\n4. 從用詞變化看出正在上升或退燒\n5. 三個我還沒注意到的鄰近需求\n6. 結論：該做窄還是做廣，理由是什麼'},
+{c:'trend',t:'市場規模估算',d:'用可查的數字推算，不用感覺。',g:'TAM,規模,估算',l:2,p:'請用由上而下與由下而上兩種方法估算「{產業}」在「{市場}」的市場規模。\n目標客群：{客群}；價格帶：{價格}\n1. 需要哪些公開數字（人口、家戶、滲透率、客單價）\n2. 兩種算法的結果與差異原因\n3. 可服務市場（SAM）怎麼切\n4. 三年內合理可取得的市佔\n5. 哪些假設最脆弱、怎麼驗證\n6. 一句話結論：這個市場夠不夠養活我'},
+{c:'trend',t:'趨勢時間軸',d:'分清結構性變化與一時熱度。',g:'趨勢,時間軸,判斷',l:2,p:'請分析「{產業}」未來三年的變化，並排出時間軸。\n現況：{現況}；市場：{市場}\n1. 三個結構性變化（附觀察依據，不要口號）\n2. 哪些是短期雜訊、為什麼\n3. 每個變化的受益者與受害者\n4. 機會窗口何時開、何時關\n5. 現在到明年該準備什麼\n6. 如果判斷錯了，代價有多大'},
+{c:'trend',t:'客群痛點地圖',d:'痛點要具體到一句話。',g:'痛點,客群,訪談',l:1,p:'請幫我畫出「{客群}」在「{產業}」的痛點地圖。\n市場：{市場}；價格帶：{價格}\n1. 一天中會遇到這個問題的三個時刻\n2. 他們現在怎麼解決、花多少錢與時間\n3. 五句他們會對朋友說的抱怨原話\n4. 痛點分級：不做會怎樣、做了會怎樣\n5. 哪個痛點最願意付錢、哪個只是抱怨\n6. 用一句話寫出可賣的痛點陳述'},
+{c:'trend',t:'消費場景拆解',d:'買的人在哪裡、什麼時候買。',g:'場景,通路,時機',l:2,p:'請拆解「{類型}」在「{市場}」的消費場景。\n客群：{客群}；通路：{通路}\n1. 五個會產生購買動機的具體場景\n2. 每個場景的決策時間長短\n3. 場景對應的內容形式與平台\n4. 哪個場景最容易切入、成本最低\n5. 場景中的替代方案是什麼\n6. 一句話：我應該在哪個場景攔住他'},
+{c:'trend',t:'競品密度分析',d:'對手多不等於不能做，要看結構。',g:'競品,密度,差異',l:2,p:'請分析「{產業}」在「{市場}」的競品密度。\n競品狀況：{競品}；我的類型：{類型}\n1. 直接競品、間接競品、替代方案各列出\n2. 價格帶分布與空缺\n3. 對手的共同弱點（抱怨區找）\n4. 進入門檻：技術、通路、品牌、資本\n5. 我如果現在進場，憑什麼被選\n6. 建議：避開正面戰場的三個做法'},
+{c:'trend',t:'價格帶分布',d:'先看別人賣多少，再決定站哪。',g:'價格,分布,定位',l:2,p:'請幫我整理「{產業}」在「{市場}」的價格帶分布。\n類型：{類型}；客群：{客群}\n1. 五個價格帶與各自的產品特徵\n2. 每個價格帶的買家期待（交付物、服務、保證）\n3. 哪個價格帶最擁擠、哪個有缺口\n4. 低價帶的陷阱與高價帶的門檻\n5. 我目前的價格：{價格}，落在哪裡、合理嗎\n6. 建議站哪個帶，以及需要補的能力'},
+{c:'trend',t:'通路趨勢判斷',d:'平台紅利會消失，要提前布局。',g:'通路,平台,紅利',l:2,p:'請分析「{產業}」在「{市場}」的通路變化。\n目前通路：{通路}；類型：{類型}\n1. 各通路目前的流量成本與抽成\n2. 哪些通路正在上升、哪些在衰退\n3. 平台規則改變的風險（抽成、演算法、審核）\n4. 自營通路與平台通路的比例建議\n5. 現在該先做哪一個、為什麼\n6. 六個月後要補的第二通路'},
+{c:'trend',t:'法規與平台風險',d:'先知道不能做什麼。',g:'法規,風險,合規',l:3,p:'請檢查「{類型}」賣到「{市場}」的法規與平台風險。\n產業：{產業}；客群：{客群}\n1. 可能涉及的法規類型（說明這不是法律意見）\n2. 宣傳用語的紅線（療效、保證、絕對化）\n3. 需要揭露的資訊（價格、退費、個資）\n4. 平台審核最常擋的內容\n5. 出事時的處理順序\n6. 該問專業人士的三個問題'},
+{c:'trend',t:'機會窗判斷',d:'什麼時候進、什麼時候不要進。',g:'機會,時機,決策',l:3,p:'請幫我判斷「{產業}」現在是不是進場時機。\n現況：{現況}；資源：{資源}；時程：{時程}\n1. 支持現在進場的三個理由\n2. 反對現在進場的三個理由\n3. 這個窗口大約還有多久\n4. 太早進與太晚進各會怎樣\n5. 最小成本的試探方式\n6. 明確的 go／no-go 判準'},
+
+/* ===== 商機與選品 ===== */
+{c:'idea',t:'商機裂縫挖掘',d:'大市場的邊角，往往最好做。',g:'商機,裂縫,切入',l:1,p:'請從「{產業}」找出五個可切入的裂縫。\n客群：{客群}／市場：{市場}\n1. 每個裂縫：誰被現有方案忽略、為什麼\n2. 他們現在花多少錢、忍受什麼\n3. 裂縫的規模夠不夠養一個小生意\n4. 需要的獨特能力或資源\n5. 三個月內能不能做出第一版\n6. 推薦一個，並說明為什麼是它'},
+{c:'idea',t:'選品五維評分',d:'需求、競爭、利潤、季節、複購。',g:'選品,評分,決策',l:2,p:'請用五維評分比較這三個商品方向。\n方向：{類型}／客群：{客群}／預算：{預算}\n1. 每一維給 1-5 分並說明依據：需求強度、競爭密度、毛利空間、季節穩定、複購可能\n2. 加權後排序（權重由你判斷並說明）\n3. 每個方向最致命的風險\n4. 哪一個最適合「{資源}」的資源條件\n5. 哪一個最容易在三個月內看到結果\n6. 最終建議與第一步'},
+{c:'idea',t:'數位商品類型對應',d:'你的能力適合哪種商品形態。',g:'數位商品,形態,能力',l:1,p:'我的能力是「{能力}」，想做「{類型}」。\n客群：{客群}；預算：{預算}\n1. 這個能力最適合的三種商品形態\n2. 每種的製作時間、可複製性、價格上限\n3. 哪一種最容易規模化\n4. 哪一種最容易被抄、怎麼防\n5. 從最小開始的第一步\n6. 一句話定位：我賣的是什麼'},
+{c:'idea',t:'內容資產變商品',d:'把已經做過的東西重新包裝。',g:'內容,再利用,資產',l:1,p:'我手上已累積：{素材}\n請幫我把它變成可賣的商品。\n客群：{客群}／市場：{市場}\n1. 現有內容可以拆成幾種商品\n2. 哪一種整理成本最低、最快能賣\n3. 需要補的內容與工時估計\n4. 定價建議與理由\n5. 第一版的範圍（不要做太大）\n6. 三個月後可以延伸的第二個商品'},
+{c:'idea',t:'技能變服務包',d:'把時間賣成產品，才有上限。',g:'服務,產品化,標準化',l:2,p:'我的專業是「{能力}」，目前以「{現況}」在接案。\n目標：{目標}；客群：{客群}\n1. 把服務拆成三個可標準化的套餐\n2. 每個套餐的交付物、時間、價格\n3. 哪些環節可以模板化、自動化\n4. 如何從計時收費改成計價值收費\n5. 不接的案子類型\n6. 三個月內提高客單價的具體做法'},
+{c:'idea',t:'痛點變工具',d:'重複做的動作，就是工具。',g:'工具,痛點,模板',l:2,p:'我在「{產業}」反覆做的動作是：{痛點}\n請幫我設計成一個可賣的工具。\n客群：{客群}／格式：{格式}\n1. 這個工具的輸入與輸出\n2. 使用者第一次打開要看到什麼\n3. 最難做的三個環節\n4. 用現成工具能不能先拼出來\n5. 定價與免費版本的界線\n6. 一週內做出可用版本的做法'},
+{c:'idea',t:'訂閱制設計',d:'訂閱賣的是持續的變化。',g:'訂閱,會員,留存',l:3,p:'我想做「{產業}」的訂閱制。\n客群：{客群}／價格：{價格}／市場：{市場}\n1. 訂閱者每月實際得到什麼（要具體）\n2. 前三個月的內容地圖\n3. 為什麼他不會第二個月就退訂\n4. 年繳與月繳的設計\n5. 交付節奏與形式\n6. 需要多少訂閱者才能打平\n7. 最常見的失敗原因'},
+{c:'idea',t:'小眾市場驗證',d:'越小越好做，但要夠痛。',g:'小眾,niche,驗證',l:2,p:'請評估「{客群}」中的一個小眾市場是否值得做。\n產業：{產業}／市場：{市場}\n1. 三個更窄的切法（依情境、身分、階段）\n2. 哪一個痛得最明顯\n3. 現在他們用什麼替代方案\n4. 這個群體在哪裡聚集\n5. 規模估算：可能有多少人、願意付多少\n6. 建議切哪一個，第一句話怎麼說'},
+{c:'idea',t:'組合商品設計',d:'一加一大於二的賣法。',g:'組合,套裝,客單價',l:2,p:'我有這些東西：{素材}\n請幫我設計組合商品。\n客群：{客群}／預算：{預算}\n1. 三種組合方式（入門組、完整組、旗艦組）\n2. 每組包含什麼、解決到哪一步\n3. 組合後的價格與原價對比\n4. 哪一組是主力、哪一組是誘餌\n5. 避免變成清庫存的感覺\n6. 上架時的呈現順序'},
+{c:'idea',t:'低庫存商品設計',d:'先賣再做，避免壓貨。',g:'庫存,預售,風險',l:2,p:'我想做「{類型}」，但不想壓庫存。\n預算：{預算}／市場：{市場}\n1. 哪些部分可以先賣後做\n2. 預售的說法與交付時間承諾\n3. 最小製作批量與成本\n4. 供應商的挑選與備援\n5. 賣不掉時的處理方式\n6. 什麼時候該改成現貨備貨'},
+
+/* ===== 需求驗證 ===== */
+{c:'valid',t:'需求訪談設計',d:'問過去，不問未來。',g:'訪談,需求,驗證',l:1,p:'請幫我設計「{產業}」的需求訪談。\n客群：{客群}／類型：{類型}\n1. 八個問題，全部問過去行為不問意願\n2. 每題的追問句\n3. 要取得的具體數字（花多少錢、多久一次）\n4. 怎麼判斷他在客套\n5. 訪談後的紀錄格式\n6. 幾個樣本才算夠'},
+{c:'valid',t:'預售測試',d:'有人先付錢，才算驗證。',g:'預售,驗證,現金流',l:2,p:'我想用預售驗證「{類型}」。\n價格：{價格}／客群：{客群}／時程：{時程}\n1. 預售頁要講清楚哪五件事\n2. 承諾的交付時間與違約處理\n3. 目標數量與判準（賣不到多少就停）\n4. 從哪裡找第一批 30 人\n5. 預售話術與反對意見回應\n6. 收到錢後的第一週要做什麼'},
+{c:'valid',t:'落地頁假門測試',d:'測點擊，不測嘴。',g:'landing page,測試,轉換',l:2,p:'請幫我設計「{類型}」的假門測試。\n客群：{客群}／平台：{平台}\n1. 一頁式文案結構（標題、痛點、方案、價格、按鈕）\n2. 按鈕後要顯示什麼才不失禮\n3. 要追蹤的三個指標與合理基準\n4. 多少流量、多少點擊才算有需求\n5. 測試時間與預算\n6. 結果的三種解讀與下一步'},
+{c:'valid',t:'競品購買拆解',d:'買一次對手的東西，看他怎麼交付。',g:'競品,拆解,體驗',l:2,p:'請幫我規劃拆解「{產業}」競品的購買流程。\n競品狀況：{競品}／類型：{類型}\n1. 要觀察的十個節點（從看到廣告到售後）\n2. 他在哪一步建立信任\n3. 交付物的品質與落差\n4. 他的定價策略與加購設計\n5. 值得抄與不該抄的地方\n6. 我可以做得更好的三個點'},
+{c:'valid',t:'社群訊號驗證',d:'看討論的密度與情緒。',g:'社群,訊號,觀察',l:1,p:'請教我如何在社群驗證「{產業}」的需求。\n客群：{客群}／平台：{平台}\n1. 要去哪三個地方看討論\n2. 哪些訊號代表真需求（不是抱怨）\n3. 怎麼分辨「很吵但沒人付錢」\n4. 可以主動發的一篇測試文\n5. 回覆中的關鍵字怎麼收集\n6. 兩週內能得到的結論'},
+{c:'valid',t:'定價敏感度測試',d:'價格不是算出來的，是測出來的。',g:'定價,測試,價格帶',l:2,p:'請幫我設計「{類型}」的價格測試。\n目前價格：{價格}／客群：{客群}\n1. 三個測試價位與各自的風險\n2. 用預售、問卷或分眾頁測試的優缺點\n3. 要觀察的不是點擊而是什麼\n4. 價格與交付內容怎麼配套\n5. 測試後怎麼定案\n6. 定價太低會造成的長期傷害'},
+{c:'valid',t:'最小可賣版本',d:'先賣 60 分的東西，再補到 90。',g:'MVP,範圍,交付',l:1,p:'我想做「{類型}」，請幫我定義最小可賣版本。\n客群：{客群}／時程：{時程}／資源：{資源}\n1. 一定要有的三件事\n2. 可以之後再補的五件事\n3. 第一版交付的具體形式\n4. 定價與「首發優惠」的說法\n5. 買家會抱怨什麼、怎麼先講清楚\n6. 兩週內完成的排程'},
+{c:'valid',t:'失敗條件預設',d:'先寫好什麼情況下要停。',g:'停損,判準,風險',l:2,p:'我要投入「{類型}」，預算「{預算}」，時程「{時程}」。\n請幫我預設失敗條件：\n1. 三個可量化的停損點（時間、金額、轉換率）\n2. 每個停損點對應的判斷時機\n3. 哪些是「再撐一下就會好」的假訊號\n4. 停下來之後怎麼收尾\n5. 保留哪些資產可以再用\n6. 什麼情況下應該加碼而不是停'},
+{c:'valid',t:'驗證時程規劃',d:'兩週能驗證的，不要拖兩個月。',g:'時程,驗證,排程',l:1,p:'請幫我規劃「{類型}」的兩週驗證計畫。\n預算：{預算}／客群：{客群}\n1. 第 1-3 天：要做完什麼\n2. 第 4-7 天：從哪裡拿到第一批回應\n3. 第 8-11 天：怎麼測試付費意願\n4. 第 12-14 天：整理與判斷\n5. 每天的產出物\n6. 如果前三天就卡住，替代方案'},
+{c:'valid',t:'驗證結果判讀',d:'數據會說話，但要聽對。',g:'數據,判讀,決策',l:2,p:'我的驗證數據：{數據}\n請幫我判讀。\n類型：{類型}／目標：{目標}\n1. 這些數字能證明什麼、不能證明什麼\n2. 樣本量是否足夠\n3. 有沒有 survivor bias 或誘導\n4. 三種可能的解讀\n5. 該繼續、調整還是停止\n6. 下一步最該補的一個數據'},
+
+/* ===== 定價與獲利 ===== */
+{c:'money',t:'成本結構拆解',d:'看不見的成本最貴。',g:'成本,結構,毛利',l:1,p:'請幫我拆解「{類型}」的成本結構。\n規模：{規模}／資源：{資源}\n1. 一次性成本（製作、設計、設備）\n2. 經常性成本（平台、金流、客服、行銷）\n3. 每賣一份的變動成本\n4. 常被忽略的隱形成本（時間、退費、稅）\n5. 打平需要賣幾份\n6. 哪一項最該先削減'},
+{c:'money',t:'定價三層架構',d:'用一個價格賣給所有人，是浪費。',g:'定價,分層,客單價',l:2,p:'請為「{類型}」設計三層定價。\n客群：{客群}／目前價格：{價格}／市場：{市場}\n1. 入門層：解決一個小問題、價格與內容\n2. 主力層：完整解決、價格與內容\n3. 旗艦層：加服務或客製、價格與內容\n4. 三層之間如何引導升級\n5. 每層的毛利與人力成本\n6. 只賣一層的話該賣哪一層'},
+{c:'money',t:'毛利與回收期',d:'多久能回本，決定能不能撐。',g:'毛利,回收期,現金',l:2,p:'請幫我計算「{類型}」的毛利與回收期。\n預算：{預算}／價格：{價格}／規模：{規模}\n1. 毛利率與淨利率估算\n2. 固定投入多久能回收\n3. 三種銷量情境下的損益\n4. 現金流最緊張的時間點\n5. 需要準備多少週轉金\n6. 什麼數字出現時該調整模式'},
+{c:'money',t:'免費到付費漏斗',d:'免費要有明確的下一站。',g:'漏斗,免費,轉換',l:2,p:'請設計「{類型}」的免費到付費路徑。\n客群：{客群}／價格：{價格}\n1. 免費提供什麼、為什麼願意給\n2. 免費到付費的三個觸發點\n3. 轉換頁要說的一句話\n4. 合理的轉換率範圍\n5. 不下單的人怎麼留住\n6. 免費策略最容易犯的錯'},
+{c:'money',t:'訂閱與買斷取捨',d:'看你的價值是「一次」還是「每天」。',g:'訂閱,買斷,模式',l:3,p:'請比較「{類型}」做訂閱制與買斷制的差異。\n客群：{客群}／價格：{價格}／資源：{資源}\n1. 兩種模式的收入曲線\n2. 對交付人力與內容更新的要求\n3. 客戶終身價值比較\n4. 哪一種更適合我的資源條件\n5. 混合制的設計（買斷＋訂閱加值）\n6. 建議與轉換時機'},
+{c:'money',t:'折扣策略',d:'折扣要有理由，否則傷品牌。',g:'折扣,促銷,定價',l:1,p:'請幫我設計「{類型}」的折扣策略。\n價格：{價格}／客群：{客群}／平台：{平台}\n1. 五種有理由的折扣（早鳥、組合、回頭客、量大、節慶）\n2. 每種的幅度上限\n3. 折扣對毛利的實際影響\n4. 不該做的折扣類型\n5. 如何避免養成等折扣的習慣\n6. 折扣話術的三個寫法'},
+{c:'money',t:'漲價時機',d:'漲價是策略，不是貪心。',g:'漲價,價值,溝通',l:2,p:'我目前價格「{價格}」，想調整。\n現況：{現況}／客群：{客群}\n1. 現在該漲價的三個訊號\n2. 漲價前要先補的價值\n3. 漲幅建議與分段方式\n4. 對舊客戶的處理（保留、通知、補償）\n5. 漲價公告的寫法\n6. 漲價後流失多少算正常'},
+{c:'money',t:'退款與風險成本',d:'退款率要算進定價裡。',g:'退款,風險,成本',l:2,p:'請幫我評估「{類型}」的退款與風險成本。\n價格：{價格}／市場：{市場}／平台：{平台}\n1. 合理的退款率範圍\n2. 退款的常見原因\n3. 退款對毛利的影響\n4. 該如何寫退款政策（合法且清楚）\n5. 預防退款的三個做法\n6. 惡意退款的處理'},
+{c:'money',t:'現金流排程',d:'賺錢不等於有錢。',g:'現金流,排程,週轉',l:2,p:'請幫我排出「{類型}」的現金流。\n預算：{預算}／時程：{時程}／平台：{平台}\n1. 每月固定支出清單\n2. 平台撥款的時間差\n3. 收入與支出的時間軸\n4. 最缺錢的月份與缺口\n5. 可以延後付款的項目\n6. 三條現金流安全線'},
+{c:'money',t:'財務儀表板',d:'四個數字就能管一門生意。',g:'儀表板,指標,管理',l:2,p:'請幫我設計「{類型}」的一頁財務儀表板。\n數據：{數據}／規模：{規模}\n1. 最該看的四個數字與公式\n2. 各自的健康區間\n3. 多久更新一次、誰負責\n4. 哪個數字惡化時要立即行動\n5. 常見的數字假象\n6. 用 Excel 或 Notion 的欄位設計'},
+
+/* ===== 數位商品打造 ===== */
+{c:'build',t:'商品規格書',d:'先寫規格，才不會做歪。',g:'規格,範圍,交付',l:1,p:'請幫我寫「{類型}」的商品規格書。\n客群：{客群}／價格：{價格}／格式：{格式}\n1. 這個商品解決什麼問題、不解決什麼\n2. 內容大綱與章節\n3. 交付形式與檔案格式\n4. 使用情境與範例\n5. 完成標準（什麼叫做完）\n6. 明確不包含的項目'},
+{c:'build',t:'交付物清單',d:'買家收到什麼，要能列出來。',g:'交付,清單,期待',l:1,p:'請幫我列「{類型}」的完整交付物清單。\n價格：{價格}／格式：{格式}\n1. 主商品與附贈物\n2. 每個檔案的命名與格式\n3. 使用說明與索引\n4. 售後支援的範圍\n5. 哪些是「看起來有但沒用」的東西，該刪\n6. 交付包裝的呈現方式'},
+{c:'build',t:'製作流程與工時',d:'估時不準，就會拖垮進度。',g:'流程,工時,排程',l:2,p:'請幫我規劃「{類型}」的製作流程。\n時程：{時程}／資源：{資源}／格式：{格式}\n1. 五個階段的順序與產出\n2. 每階段的預估工時（含緩衝）\n3. 可以外包的部分\n4. 最容易卡住的環節\n5. 每週檢查點\n6. 如果只剩一半時間，該砍什麼'},
+{c:'build',t:'模板商品設計',d:'模板賣的是省時間。',g:'模板,工具,設計',l:1,p:'請幫我設計一個「{產業}」用的模板商品。\n客群：{客群}／格式：{格式}／價格：{價格}\n1. 模板要解決的那一個動作\n2. 欄位與結構設計\n3. 範例資料怎麼填\n4. 使用說明要幾頁\n5. 可編輯性與相容性\n6. 讓它值得付費的三個細節'},
+{c:'build',t:'課程商品結構',d:'課程不是把知道的都講一遍。',g:'課程,結構,教學',l:2,p:'請幫我規劃「{產業}」的線上課程。\n客群：{客群}／時長：{時程}／價格：{價格}\n1. 學完能做的三件事（可驗收）\n2. 章節順序與每章時長\n3. 每章的練習與範例\n4. 影片、講義、模板的搭配\n5. 完課率怎麼拉高\n6. 定價與市場同類課程的差異'},
+{c:'build',t:'工具型商品規格',d:'工具要解決一個明確動作。',g:'工具,規格,自動化',l:2,p:'請幫我定義「{產業}」的小工具商品。\n客群：{客群}／能力：{能力}／價格：{價格}\n1. 輸入、處理、輸出的完整流程\n2. 最小功能集\n3. 使用門檻與教學需求\n4. 資料儲存與隱私\n5. 免費版與付費版的界線\n6. 用現成平台先做的方案'},
+{c:'build',t:'會員內容規劃',d:'會員要的是「一直有新的」。',g:'會員,內容,排程',l:2,p:'請幫我規劃「{產業}」的會員內容。\n客群：{客群}／價格：{價格}／資源：{資源}\n1. 每月固定產出的三種內容\n2. 内容日曆（四週）\n3. 互動與社群機制\n4. 三個月後的內容庫存策略\n5. 如何避免內容疲乏\n6. 會員續訂的關鍵時刻'},
+{c:'build',t:'品質檢查清單',d:'上架前先自己拆一次台。',g:'品質,檢查,交付',l:1,p:'請給我一張「{類型}」的上架前檢查表。\n格式：{格式}／價格：{價格}\n1. 內容完整性（錯字、斷鏈、順序）\n2. 檔案可用性（開啟、相容、行動裝置）\n3. 說明清楚度（買家能不能自己上手）\n4. 法律面（授權、個資、免責）\n5. 購買流程測試\n6. 三個最容易漏掉的細節'},
+{c:'build',t:'版本與更新政策',d:'更新是價值，也是負擔。',g:'版本,更新,承諾',l:2,p:'請幫我訂「{類型}」的版本與更新政策。\n價格：{價格}／規模：{規模}\n1. 買一次包含哪些更新\n2. 大版本是否另外收費\n3. 更新頻率的承諾（不要過度承諾）\n4. 舊版本的支援期限\n5. 通知與交付方式\n6. 如何讓更新變成回購機會'},
+{c:'build',t:'授權條款草案',d:'說清楚能不能商用，避免糾紛。',g:'授權,條款,商用',l:3,p:'請幫我起草「{類型}」的授權條款要點。\n客群：{客群}／價格：{價格}／市場：{市場}\n1. 個人使用與商業使用的界線\n2. 可否修改、轉售、再授權\n3. 團隊與企業購買的規則\n4. 免責與責任限制\n5. 爭議處理與適用法律\n6. 需要在商品頁揭露的事項（提醒：正式條款仍應請律師審閱）'},
+
+/* ===== 品牌與包裝 ===== */
+{c:'brand',t:'命名與網域',d:'好名字要好唸、好記、好搜。',g:'命名,網域,品牌',l:1,p:'請幫我的「{類型}」品牌命名。\n客群：{客群}／市場：{市場}／語言：{語言}\n1. 十個名字，分「功能型／情感型／造字型」\n2. 每個名字的發音難度與記憶點\n3. 網域與社群帳號的可用性檢查方向\n4. 是否有不雅諧音或商標風險\n5. 三個最推薦與理由\n6. 商標檢索的下一步（提醒需委託專業檢索）'},
+{c:'brand',t:'定位一句話',d:'一句話說清你為誰解決什麼。',g:'定位,主張,差異',l:1,p:'請幫我寫「{類型}」的定位句。\n客群：{客群}／痛點：{痛點}／競品：{競品}\n1. 五個版本的定位句（各自角度不同）\n2. 每句的差異化在哪\n3. 哪一句最不像競品會說的話\n4. 用這句話檢查：商品、價格、文案是否一致\n5. 哪一句最適合放在首頁\n6. 一句話的內部版（給團隊看的）'},
+{c:'brand',t:'視覺風格方向',d:'風格要能說出理由。',g:'視覺,風格,設計',l:2,p:'請幫我定「{類型}」的視覺方向。\n客群：{客群}／價格：{價格}\n1. 三種風格方向與各自給人的感覺\n2. 色彩、字體、版面的建議\n3. 哪一種最符合價格帶\n4. 需要避免的俗氣元素\n5. 與競品的視覺區隔\n6. 給設計師的一頁 brief'},
+{c:'brand',t:'包裝與封面設計',d:'封面就是貨架上的推銷員。',g:'封面,包裝,轉換',l:2,p:'請幫我規劃「{類型}」的封面與包裝。\n平台：{平台}／客群：{客群}／價格：{價格}\n1. 封面要傳達的三個訊息\n2. 標題字級與擺放位置\n3. 縮圖到手機尺寸還看不看得清\n4. 需要的一致性元素（系列感）\n5. 常見的醜設計錯誤\n6. 三個封面草稿的文字描述'},
+{c:'brand',t:'商品頁架構',d:'一頁要走完說服流程。',g:'商品頁,架構,說服',l:2,p:'請幫我設計「{類型}」的商品頁架構。\n客群：{客群}／價格：{價格}／平台：{平台}\n1. 由上到下的十個區塊順序\n2. 每塊要回答買家的哪個疑問\n3. 標題、副標、按鈕的文案位置\n4. 需要哪些圖與示範\n5. 價格與保證放在哪裡\n6. 手機版最該先看到什麼'},
+{c:'brand',t:'信任元素設計',d:'陌生人為什麼要先把錢給你。',g:'信任,見證,保證',l:2,p:'請幫我設計「{類型}」的信任元素。\n客群：{客群}／現況：{現況}／價格：{價格}\n1. 可以放的五種信任證明\n2. 沒有客戶見證時可以放什麼\n3. 退款保證怎麼寫才有說服力\n4. 專業資格的呈現方式\n5. 避免誇大而傷害信任的說法\n6. 放在頁面的哪個位置'},
+{c:'brand',t:'品牌故事',d:'故事要連到買家的問題。',g:'故事,品牌,情感',l:2,p:'請幫我寫「{類型}」的品牌故事。\n我的背景：{能力}／客群：{客群}／痛點：{痛點}\n1. 300 字版本：我為什麼做這個\n2. 100 字版本：放在商品頁\n3. 故事裡要出現的具體場景\n4. 不要用的矯情句型\n5. 結尾如何連回買家的問題\n6. 故事與商品之間的那一句橋'},
+{c:'brand',t:'差異化主張',d:'如果只是比較便宜，就完了。',g:'差異化,主張,競爭',l:2,p:'請幫我找出「{類型}」的差異化。\n競品：{競品}／客群：{客群}／痛點：{痛點}\n1. 五個可能的差異化角度\n2. 哪些是對手很難抄的\n3. 哪些是對手一抄就沒用的\n4. 買家真的在意哪一個\n5. 用一句話說出差異\n6. 需要為此放棄的客群'},
+{c:'brand',t:'品牌語氣',d:'同一個意思，語氣決定誰喜歡你。',g:'語氣,文案,一致性',l:1,p:'請幫我定「{類型}」的品牌語氣。\n客群：{客群}／價格：{價格}\n1. 三個語氣形容詞與反義詞\n2. 適合的句型與長度\n3. 應該避免的詞\n4. 同一句話的三種語氣示範\n5. 客服與社群也要一致的規則\n6. 語氣檢查清單'},
+{c:'brand',t:'商標與品牌保護',d:'先查再用，省下後面的麻煩。',g:'商標,保護,檢索',l:3,p:'我想用「{類型}」這個方向做品牌，市場是「{市場}」。\n請給我商標與品牌保護的檢索清單：\n1. 需要檢索的類別方向\n2. 檢索前的關鍵字組合\n3. 常見的駁回原因\n4. 網域與社群帳號的同步註冊\n5. 什麼時候該委託商標事務所\n6. 提醒：以上為一般性說明，實際仍須專業檢索與申請'},
+
+/* ===== 上架與通路 ===== */
+{c:'launch',t:'上架通路選擇',d:'哪裡的人願意買你的東西。',g:'通路,平台,選擇',l:1,p:'請幫我選「{類型}」的上架通路。\n客群：{客群}／市場：{市場}／價格：{價格}\n1. 三個最適合的通路與理由\n2. 各通路的流量特性與買家心態\n3. 上架門檻與審核\n4. 先做一個還是同時鋪\n5. 哪個通路最適合驗證\n6. 三個月後的第二通路'},
+{c:'launch',t:'平台抽成比較',d:'售價一樣，實拿差很多。',g:'抽成,費用,比較',l:2,p:'請比較「{類型}」在這些平台的成本：{平台}。\n價格：{價格}／市場：{市場}\n1. 各平台抽成、金流、稅務成本\n2. 隱藏費用（上架費、廣告、退款）\n3. 實拿金額試算表\n4. 哪個平台適合低價、哪個適合高價\n5. 自營官網的固定成本\n6. 建議組合與理由'},
+{c:'launch',t:'開賣節奏',d:'開賣不是按下上架鍵。',g:'開賣,節奏,預熱',l:2,p:'請幫我規劃「{類型}」的 14 天開賣節奏。\n客群：{客群}／平台：{平台}／預算：{預算}\n1. 前 7 天：預熱、名單、內容\n2. 第 8 天：開賣日的動作\n3. 第 9-11 天：跟進與見證\n4. 第 12-14 天：收尾與漲價\n5. 每天要發的內容\n6. 沒賣動時的補救'},
+{c:'launch',t:'預熱名單',d:'先有人等，才有得賣。',g:'名單,預熱,email',l:1,p:'請幫我設計「{類型}」的預熱名單流程。\n客群：{客群}／平台：{平台}\n1. 用什麼誘因換聯絡方式\n2. 名單頁要寫什麼\n3. 三封預熱信的內容與時間\n4. 開賣當天的通知方式\n5. 名單轉換率合理範圍\n6. 沒有名單時的替代做法'},
+{c:'launch',t:'首日活動設計',d:'首日要的是動能，不是利潤。',g:'首日,活動,動能',l:2,p:'請幫我設計「{類型}」的開賣首日活動。\n價格：{價格}／客群：{客群}／平台：{平台}\n1. 首日限定的設計（不要傷長期價格）\n2. 限量與限時的寫法\n3. 需要提前準備的素材\n4. 首日要追的三個數字\n5. 賣太好與賣太差各自的應變\n6. 首日之後怎麼接'},
+{c:'launch',t:'聯盟與分銷',d:'讓別人替你賣，要先算清楚。',g:'聯盟,分銷,佣金',l:2,p:'請幫我規劃「{類型}」的聯盟分銷。\n價格：{價格}／客群：{客群}\n1. 合理的佣金比例\n2. 適合找哪類推廣者\n3. 分潤追蹤方式\n4. 提供給推廣者的素材包\n5. 防止削價與品牌傷害的規則\n6. 什麼階段才適合做聯盟'},
+{c:'launch',t:'跨境上架',d:'換市場要換一整套。',g:'跨境,上架,在地化',l:3,p:'我想把「{類型}」賣到「{地區}」。\n價格：{價格}／語言：{語言}\n1. 需要翻譯與在地化的部分\n2. 稅務與金流（VAT、匯率、手續費）\n3. 平台選擇與帳號申請\n4. 定價換算與競爭力\n5. 物流與退貨\n6. 先小規模測試的做法'},
+{c:'launch',t:'上架清單檢查',d:'少一個設定，就少一批客人。',g:'上架,檢查,清單',l:1,p:'請給我一張「{類型}」上架「{平台}」的檢查表。\n價格：{價格}／客群：{客群}\n1. 標題、描述、關鍵字\n2. 圖片數量與規格\n3. 價格、折扣、運費設定\n4. 退款與客服政策\n5. 金流與稅務設定\n6. 上架後 24 小時要做的測試'},
+{c:'launch',t:'定價與促銷同調',d:'促銷不能打壞定價。',g:'促銷,定價,一致性',l:2,p:'請幫我檢查「{類型}」的定價與促銷是否一致。\n價格：{價格}／平台：{平台}／客群：{客群}\n1. 原價與促銷價的差距是否合理\n2. 平台活動的折扣是否會虧\n3. 不同通路價格是否衝突\n4. 促銷語言會不會傷害信任\n5. 促銷後的價格回復方式\n6. 建議的促銷頻率'},
+{c:'launch',t:'開賣風險預案',d:'先想好出錯怎麼辦。',g:'風險,預案,開賣',l:3,p:'請幫我寫「{類型}」開賣的風險預案。\n平台：{平台}／價格：{價格}／規模：{規模}\n1. 五個可能出錯的環節\n2. 每個的徵兆與處理步驟\n3. 客服量暴增的應對\n4. 金流或平台故障的備案\n5. 負評出現的處理\n6. 什麼情況該暫停銷售'},
+
+/* ===== 銷售與文案 ===== */
+{c:'copy',t:'銷售頁文案',d:'從痛點走到下單。',g:'文案,銷售頁,轉換',l:2,p:'請幫我寫「{類型}」的銷售頁文案。\n客群：{客群}／痛點：{痛點}／價格：{價格}\n1. 主標題（三版）與副標\n2. 痛點段：三個具體場景\n3. 方案段：怎麼解決\n4. 證明段：內容清單與見證\n5. 價格段：定價理由與保證\n6. 行動呼籲（三種語氣）\n7. 常見反對意見與回應'},
+{c:'copy',t:'痛點開場',d:'前三行沒抓住，就沒了。',g:'開場,痛點,文案',l:1,p:'請幫我寫「{類型}」的五個開場。\n客群：{客群}／痛點：{痛點}\n1. 場景式（他正在經歷的一刻）\n2. 數字式（一個具體對比）\n3. 反問式（讓他心裡點頭）\n4. 錯誤式（他一直做錯的事）\n5. 宣言式（一個立場）\n每版 50 字內，並標註適合哪個平台。'},
+{c:'copy',t:'見證與案例',d:'具體的結果，比形容詞有力。',g:'見證,案例,信任',l:2,p:'請幫我整理「{類型}」的見證與案例。\n客群：{客群}／素材：{素材}\n1. 三種見證格式（短句、案例、數據）\n2. 每個見證要有的具體細節\n3. 沒有真實客戶時的替代做法\n4. 見證放在頁面的位置\n5. 避免誇大與不實的方法\n6. 邀請客戶提供見證的問法'},
+{c:'copy',t:'常見問答',d:'把疑慮寫出來，就少一半阻礙。',g:'FAQ,疑慮,文案',l:1,p:'請幫我寫「{類型}」的商品頁 FAQ。\n客群：{客群}／痛點：{痛點}／價格：{價格}\n1. 十個買家真正會問的問題\n2. 針對價格、效果、時間、退費的回答\n3. 回答要先承認再解釋\n4. 哪些問題不該正面回答、該怎麼轉\n5. 放在頁面的位置\n6. 可以用在客服的版本'},
+{c:'copy',t:'短影音腳本',d:'三十秒讓人停下來。',g:'短影音,腳本,流量',l:2,p:'請幫我寫「{類型}」的短影音腳本。\n客群：{客群}／痛點：{痛點}／平台：{平台}\n1. 前 3 秒的鉤子（三版）\n2. 15 秒的問題示範\n3. 10 秒的解法展示\n4. 5 秒的行動呼籲\n5. 分鏡與字幕重點\n6. 不需要出鏡的拍法'},
+{c:'copy',t:'社群貼文組',d:'一週五篇，各有任務。',g:'社群,貼文,內容',l:2,p:'請幫我規劃「{類型}」一週的社群貼文。\n客群：{客群}／平台：{平台}／痛點：{痛點}\n1. 五篇的任務分配（教育、故事、證據、互動、銷售）\n2. 每篇的開頭句\n3. 適合的格式（圖文、短片、輪播）\n4. 什麼時候發\n5. 哪一篇負責導購\n6. 成效怎麼看'},
+{c:'copy',t:'電子郵件序列',d:'五封信，從陌生到購買。',g:'email,序列,自動化',l:2,p:'請幫我寫「{類型}」的五封歡迎信序列。\n客群：{客群}／價格：{價格}\n1. 每封的主旨（含開信率考量）\n2. 每封的單一目的\n3. 內容長度與格式\n4. 寄送間隔\n5. 哪一封放優惠\n6. 不買的人怎麼繼續 nurturing'},
+{c:'copy',t:'廣告投遞文案',d:'廣告是買注意力，不是買點讚。',g:'廣告,投放,文案',l:2,p:'請幫我寫「{類型}」的廣告文案。\n客群：{客群}／平台：{平台}／預算：{預算}\n1. 三組不同角度的文案（痛點、結果、好奇）\n2. 每組的標題與描述\n3. 適合的受眾設定方向\n4. 素材建議（圖或影片）\n5. 判斷成效的指標\n6. 什麼時候該停掉一支廣告'},
+{c:'copy',t:'商品標題 SEO',d:'被搜到，才有機會被買。',g:'SEO,標題,關鍵字',l:1,p:'請幫我寫「{類型}」的商品標題與關鍵字。\n客群：{客群}／平台：{平台}／市場：{市場}\n1. 五個標題版本（含主要關鍵字）\n2. 長尾關鍵字清單\n3. 平台搜尋的排序因素\n4. 標題字數與符號使用\n5. 描述中該自然出現的詞\n6. 避免的關鍵字堆疊'},
+{c:'copy',t:'一比一比較文案',d:'幫買家做決定，就是幫自己成交。',g:'比較,文案,決策',l:2,p:'請幫我寫「{類型}」與替代方案的比較。\n競品：{競品}／客群：{客群}／價格：{價格}\n1. 比較表欄位（功能、價格、時間、支援）\n2. 誠實呈現對手優勢\n3. 我的差異要用具體場景說明\n4. 什麼情況下建議買家選別人\n5. 比較表的視覺呈現\n6. 放在銷售頁的位置'},
+
+/* ===== 交付與自動化 ===== */
+{c:'ops',t:'交付 SOP',d:'賣出去那一刻，才是開始。',g:'SOP,交付,流程',l:1,p:'請幫我寫「{類型}」的交付 SOP。\n平台：{平台}／規模：{規模}\n1. 付款後 1 分鐘內發生什麼\n2. 自動寄送的信件內容\n3. 手動介入的節點\n4. 交付失敗的補救\n5. 交付完成的確認方式\n6. 交付後的第一次接觸'},
+{c:'ops',t:'客服話術',d:'回答得快，也要回答得對。',g:'客服,話術,回應',l:1,p:'請幫我寫「{類型}」的客服話術。\n客群：{客群}／價格：{價格}\n1. 十個最常被問的問題與標準回覆\n2. 退款要求的回應模板\n3. 情緒性抱怨的處理順序\n4. 不能承諾的事情怎麼說\n5. 回覆時間的標準\n6. 需要轉人工的判斷'},
+{c:'ops',t:'自動化流程',d:'把重複的事交給系統。',g:'自動化,工具,流程',l:2,p:'請幫我設計「{類型}」的自動化流程。\n平台：{平台}／規模：{規模}／資源：{資源}\n1. 哪些環節可以自動化\n2. 建議的工具組合\n3. 觸發條件與動作\n4. 失敗時的通知與重試\n5. 資料存放位置\n6. 先做哪一段最省時間'},
+{c:'ops',t:'退款處理',d:'處理得好，會變成口碑。',g:'退款,客服,口碑',l:1,p:'請幫我設計「{類型}」的退款處理流程。\n價格：{價格}／平台：{平台}\n1. 退款政策的寫法\n2. 收到申請後的處理步驟與時限\n3. 不同原因的處理方式\n4. 如何詢問原因而不冒犯\n5. 退款後的挽回動作\n6. 記錄與分析退款原因'},
+{c:'ops',t:'買家 onboarding',d:'第一次使用的體驗決定評價。',g:'onboarding,體驗,留存',l:2,p:'請幫我設計「{類型}」的買家 onboarding。\n客群：{客群}／格式：{格式}\n1. 第一封信要說什麼\n2. 前 7 天的三步驟引導\n3. 讓他在 10 分鐘內得到第一個成果\n4. 常見卡點與提示\n5. 什麼時候邀請他給評價\n6. 沒有使用的人怎麼喚回'},
+{c:'ops',t:'評價蒐集',d:'評價是最便宜的行銷。',g:'評價,口碑,蒐集',l:1,p:'請幫我設計「{類型}」的評價蒐集流程。\n平台：{平台}／客群：{客群}\n1. 邀請的時機與方式\n2. 問卷要問的三個問題\n3. 怎麼引導寫出有細節的評價\n4. 負評的回應方式\n5. 評價的展示位置\n6. 獎勵評價的界線（避免違規）'},
+{c:'ops',t:'內容更新排程',d:'商品要活著，才有回購。',g:'更新,排程,內容',l:1,p:'請幫我排「{類型}」的內容更新計畫。\n規模：{規模}／資源：{資源}\n1. 每季更新的內容類型\n2. 更新的優先順序\n3. 誰負責、花多少時間\n4. 更新後如何通知買家\n5. 如何把更新變成行銷素材\n6. 什麼內容該淘汰'},
+{c:'ops',t:'數據追蹤表',d:'沒有紀錄，就沒有優化。',g:'數據,追蹤,報表',l:2,p:'請幫我設計「{類型}」的數據追蹤表。\n平台：{平台}／數據：{數據}\n1. 每天要記的三個數字\n2. 每週要看的五個指標\n3. 欄位與公式設計\n4. 資料從哪裡來\n5. 異常的判斷門檻\n6. 一頁式週報格式'},
+{c:'ops',t:'資安與備份',d:'一次遺失，可能就結束了。',g:'資安,備份,風險',l:2,p:'請幫我檢查「{類型}」的資安與備份。\n格式：{格式}／規模：{規模}\n1. 需要備份的資料清單\n2. 備份頻率與存放位置\n3. 帳號與權限管理\n4. 客戶資料的保護\n5. 平台帳號被鎖的應變\n6. 三個最常見的疏忽'},
+{c:'ops',t:'客訴升級機制',d:'小事處理不好，會變公關事件。',g:'客訴,升級,危機',l:2,p:'請幫我設計「{類型}」的客訴升級機制。\n規模：{規模}／平台：{平台}\n1. 三級分類與對應處理人\n2. 每一級的 response 時限\n3. 需要留存的紀錄\n4. 公開負評的處理順序\n5. 何時該主動道歉與補償\n6. 事後檢討與流程修改'},
+
+/* ===== 成長與擴張 ===== */
+{c:'scale',t:'成長瓶頸診斷',d:'找到那一個卡住的點。',g:'瓶頸,診斷,成長',l:2,p:'我的「{類型}」目前：{現況}。\n數據：{數據}／痛點：{痛點}\n1. 用三個指標判斷卡在哪一段（流量、轉換、客單、回購）\n2. 最可能的瓶頸與依據\n3. 不要同時改三件事的理由\n4. 接下來 30 天只做的一件事\n5. 預期改善幅度\n6. 怎麼驗證有效'},
+{c:'scale',t:'第二商品線',d:'一個商品養不活，但也不能亂開。',g:'商品線,擴張,組合',l:2,p:'我的主力商品是「{類型}」，價格「{價格}」。\n客群：{客群}／現況：{現況}\n1. 三個可能的第二商品方向\n2. 哪一個與現有客群重疊最高\n3. 開發成本與時間\n4. 會不會侵蝕主力商品\n5. 建議的推出順序\n6. 判斷失敗的指標'},
+{c:'scale',t:'價格階梯擴張',d:'從低價走到高價，要有橋。',g:'價格階梯,升級,客單',l:2,p:'請幫我設計「{類型}」的價格階梯。\n目前價格：{價格}／客群：{客群}\n1. 從入門到高階的四層\n2. 每層的交付與人力\n3. 升級的觸發點\n4. 每層之間的價差比例\n5. 高價層需要的信任資產\n6. 先補哪一層最有效'},
+{c:'scale',t:'授權與白標',d:'把商品賣給別人的客人。',g:'授權,白標,B2B',l:3,p:'我想把「{類型}」做成授權或白標。\n規模：{規模}／市場：{市場}\n1. 適合的授權對象\n2. 授權範圍與限制\n3. 收費模式（買斷、分潤、年費）\n4. 品牌呈現方式\n5. 品質控管\n6. 合約要寫清楚的四件事'},
+{c:'scale',t:'團隊分工',d:'一個人做不完時，先分出去什麼。',g:'團隊,分工,外包',l:2,p:'我的「{類型}」目前規模「{規模}」，資源「{資源}」。\n1. 最該先外包的三件事\n2. 絕對不能外包的事\n3. 兼職與全職的配置\n4. 如何寫職務說明\n5. 交接需要的文件\n6. 人力成本與產出的比例'},
+{c:'scale',t:'跨市場在地化',d:'同一套東西，換市場要換說法。',g:'在地化,跨市場,調整',l:3,p:'請幫我把「{類型}」調整到「{地區}」。\n語言：{語言}／價格：{價格}／客群：{客群}\n1. 需要改的用語與例子\n2. 價格與付款習慣\n3. 平台與通路差異\n4. 文化與法規敏感點\n5. 保留不變的核心\n6. 小規模測試的做法'},
+{c:'scale',t:'品牌聯名',d:'借別人的信任，換自己的成長。',g:'聯名,合作,曝光',l:2,p:'請幫我規劃「{類型}」的聯名合作。\n客群：{客群}／規模：{規模}\n1. 適合的合作對象類型\n2. 雙方各出什麼\n3. 分潤與成本分攤\n4. 宣傳節奏\n5. 品牌風險與審核\n6. 合作前的三個確認'},
+{c:'scale',t:'從商品到平台',d:'什麼時候該做平台，什麼時候不該。',g:'平台,生態,擴張',l:3,p:'我的「{類型}」已有「{現況}」。\n規模：{規模}／資源：{資源}\n1. 現在做平台的三個條件是否具備\n2. 平台需要哪一邊先起來\n3. 冷啟動的做法\n4. 與現有商品的關係\n5. 失敗的代價\n6. 建議：先做工具還是先做平台'},
+{c:'scale',t:'退出與估值',d:'賣掉也是一種成功。',g:'退出,估值,併購',l:3,p:'請幫我評估「{類型}」的退出選項。\n現況：{現況}／數據：{數據}／規模：{規模}\n1. 可能的買家類型\n2. 估值通常看哪三個數字\n3. 需要整理的文件與帳務\n4. 提高估值的做法\n5. 交易流程與時程\n6. 什麼情況下不該賣'},
+{c:'scale',t:'三年路線圖',d:'先想終點，再排今年的路。',g:'路線圖,策略,三年',l:3,p:'請幫我排「{類型}」的三年路線圖。\n目標：{目標}／資源：{資源}／市場：{市場}\n1. 第一年：驗證與站穩\n2. 第二年：規模化與第二商品\n3. 第三年：品牌與通路\n4. 每階段的關鍵指標\n5. 需要提前準備的能力\n6. 三個可能讓計畫失敗的假設'},
+/* ===== 藍海缺口 ===== */
+{c:'blue',t:'法規異動微訂閱',d:'小電商最怕的不是行銷，是被罰。',g:'法規,訂閱,電商',l:2,p:'請幫我設計一個「{法規}」電商法規微訂閱服務。\n市場：{市場}；客群：{客群}；價格帶：{價格}\n1. 目標客戶最常踩的五個違規地雷（標示、宣稱、登錄、稅務、進口）\n2. 每月要監看的官方公告來源與頻率\n3. 月報該有的四段內容（異動、影響、該做什麼、範例）\n4. 定價與年繳誘因、退訂風險\n5. 如何用一次免費健檢換取名單\n6. 三個月內做到 30 位訂閱戶的路徑'},
+{c:'blue',t:'長照補助代辦教練',d:'流程複雜到家人自己跑不完。',g:'長照,補助,代辦',l:2,p:'請幫我規劃「長照與身障補助代辦陪跑」服務。\n地區：{地區}；客群：{客群}；價格帶：{價格}\n1. 從住院到拿到補助的完整流程與時間\n2. 家屬最常卡住的三個環節\n3. 服務範圍：文件清單、陪同、追件、申復\n4. 收費結構（一次性／分階段／成功費的合法性）\n5. 與居服單位、社工的分工與轉介\n6. 一個月能接幾案、毛利怎麼算'},
+{c:'blue',t:'二代接班數位盤點',d:'老工廠有訂單，沒有流程。',g:'接班,傳產,數位化',l:3,p:'請設計「傳產二代接班前的 90 天數位盤點」方案。\n產業：{產業}；規模：{規模}；預算：{預算}\n1. 進場前要拿到的六份資料\n2. 現場訪談要問老師傅的十個問題\n3. 把口頭經驗變成 SOP 的方法與取捨\n4. 先數位化哪三段（報價、排程、庫存）與順序理由\n5. 90 天里程碑與交付物清單\n6. 收費與後續維護合約怎麼談'},
+{c:'blue',t:'冷門展會名單包',d:'大展人人搶，小展沒人服務。\n',g:'展會,B2B,名單',l:2,p:'請幫我設計針對「{產業}」冷門專業展的展前展後服務包。\n市場：{市場}；客群：{企業採購}；語言：{語言}\n1. 這類展的買家結構與決策鏈\n2. 展前：話術卡、樣品清單、預約信範本\n3. 展中：名片與對話紀錄的最小欄位\n4. 展後：名單清洗、分級、跟進節奏\n5. 收費方式與可外包環節\n6. 如何用一届展的成果賣第二年'},
+{c:'blue',t:'烘焙工作室成本工具',d:'通用 ERP 解決不了配方成本。',g:'烘焙,成本,工具',l:2,p:'請幫我設計一個給「{客群}」用的配方成本與接單排程工具。\n類型：{類型}；價格帶：{價格}；平台：{平台}\n1. 一張配方表需要哪些欄位（原料、損耗、單位換算）\n2. 從配方到售價的三層計算（材料、工時、間接費用）\n3. 接單排程要解決的衝突（產能、冷藏、取貨時段）\n4. MVP 只做三個功能的話是哪三個\n5. 用試算表先賣、再轉成工具的遷移路徑\n6. 定價與同類工具差異化'},
+{c:'blue',t:'素養招生文案包',d:'家長聽不懂素養，招生就卡住。',g:'補習,文案,家長',l:1,p:'請幫我寫一套「{產業}」招生用的素養說明與文案包。\n客群：{客群}；地區：{地區}；目標：{目標}\n1. 用家長聽得懂的三句話解釋素養\n2. 五個家長最常問的疑慮與回應\n3. 三篇貼文：痛點、成果、班級日常\n4. 一頁式課程說明（含家長可觀察的進步指標）\n5. 試聽轉報名的三個節點話術\n6. 不能講的宣稱與合规紅線'},
+{c:'blue',t:'新住民行政代辦',d:'文件、表單、補助，三重門檻。',g:'新住民,代辦,雙語',l:2,p:'請設計「新住民與移工雙語行政代辦」服務。\n語言：{語言}；地區：{地區}；價格帶：{價格}\n1. 最常被委託的八種文件與流程\n2. 哪些可代辦、哪些必須本人到場\n3. 收費表與常見爭議\n4. 與仲介、NGO、公部門的協作方式\n5. 雙語表單填寫指引的製作規格\n6. 建立信任的三個做法（避免被當成剝削）'},
+{c:'blue',t:'廣告用語預檢',d:'送審前先掃一遍，省下重做。',g:'法規,廣告,預檢',l:3,p:'請幫我做「{法規}」廣告文案送審前預檢流程。\n產業：{產業}；市場：{市場}；格式：{格式}\n1. 絕對化與療效宣稱的判定界線\n2. 常見可通過的改寫方式（附前後對照）\n3. 必須附的警語、字級與位置\n4. 檢核表：12 項逐條打勾\n5. 平台與主管機關的差異\n6. 服務定價與責任界線（不保證過審）'},
+{c:'blue',t:'宗教場域數位化',d:'點燈、法會、香油錢還停在紙本。',g:'宗教,數位化,金流',l:3,p:'請規劃「{產業}」場域的數位化整合方案。\n地區：{地區}；規模：{規模}；預算：{預算}\n1. 現況痛點：名冊、收據、年度統計\n2. 線上點燈與法會報名的流程設計\n3. 金流、收據與稅務處理\n4. 長輩使用門檻的降低方法（大字、代填、現場協助）\n5. 資料保存與隱私\n6. 導入節奏與收費模式'},
+{c:'blue',t:'小型碳盤查陪跑',d:'大廠被要求，小廠沒人教。',g:'ESG,碳盤查,中小企業',l:3,p:'請設計給中小企業的簡化碳盤查陪跑服務。\n產業：{產業}；規模：{規模}；預算：{預算}\n1. 盤查邊界怎麼定（範疇一、二的取捨）\n2. 三個月可完成的資料清單\n3. 排放係數來源與常見錯誤\n4. 客戶（大廠）會要求的文件格式\n5. 減量建議的優先順序與成本\n6. 收費與後續年度更新方案'}
+];
+
+var LV={1:'入門',2:'進階',3:'專家'};
+var state={q:'',cat:'all'};
+var VALS={};
+
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+function varNames(p){
+  var out=[], re=/\{([^{}]+)\}/g, m;
+  while((m=re.exec(p))){ if(out.indexOf(m[1])<0) out.push(m[1]); }
+  return out;
+}
+
+function buildHTML(p,vals){
+  return esc(p).replace(/\{([^{}]+)\}/g,function(m,k){
+    var v=vals&&vals[k];
+    if(v) return '<mark>'+esc(v)+'</mark>';
+    return '<span class="ph">{'+esc(k)+'}</span>';
+  });
+}
+function buildPlain(p,vals){
+  return p.replace(/\{([^{}]+)\}/g,function(m,k){
+    var v=vals&&vals[k];
+    return v? v : '【'+k+'】';
+  });
+}
+
+var DLN=0;
+function fieldHTML(idx,k,cur){
+  DLN++; var listId='dl'+DLN;
+  if(LONG[k] || !VAR[k]){
+    return '<textarea data-k="'+esc(k)+'" rows="2" placeholder="輸入 '+esc(k)+'…">'+esc(cur||'')+'</textarea>';
+  }
+  var sel=String(cur||'').split(/[、,，]/).map(function(s){return s.trim();});
+  var chips=VAR[k].map(function(o){
+    return '<button type="button" class="vo'+(sel.indexOf(o)>=0?' on':'')+'" data-k="'+esc(k)+'" data-v="'+esc(o)+'">'+esc(o)+'</button>';
+  }).join('');
+  return '<div class="vfield"><div class="vchips">'+chips+'</div>'+
+    '<input type="text" data-k="'+esc(k)+'" placeholder="" autocomplete="off" value="'+esc(cur||'')+'"></div>';
+}
+
+function render(){
+  var q=state.q.toLowerCase();
+  var wrap=document.getElementById('list');
+  wrap.innerHTML='';
+  var total=0, gi=0;
+  CATS.forEach(function(cat){
+    if(!q && state.cat!=='all' && state.cat!==cat.id) return;
+    var items=[];
+    DB.forEach(function(x,i){
+      if(x.c!==cat.id) return;
+      if(q){
+        var ws=q.split(/\s+/).filter(Boolean);
+        var vh=varNames(x.p).map(function(k){return k+' '+(VAR[k]?VAR[k].join(' '):'');}).join(' ');
+        var hay=(x.t+' '+x.d+' '+x.p+' '+x.g+' '+(cat.n||'')+' '+(cat.d||'')+' '+(cat.ddc||'')+' '+vh).toLowerCase();
+        if(!ws.every(function(w){return hay.indexOf(w)>=0;})) return;
+      }
+      items.push({x:x,i:i});
+    });
+    if(!items.length) return;
+    total+=items.length; gi++;
+    var sec=document.createElement('section');
+    sec.className='sec';
+    var hd=document.createElement('div');
+    hd.className='sechd';
+    hd.innerHTML='<h2>'+String(gi).padStart(2,'0')+' '+cat.n+'</h2><span>'+cat.d+'</span><b>'+items.length+' 組</b>';
+    sec.appendChild(hd);
+    var grid=document.createElement('div');
+    grid.className='grid';
+    items.forEach(function(it){
+      var x=it.x, idx=it.i, names=varNames(x.p), vals=VALS[idx]||{};
+      var card=document.createElement('article');
+      card.className='card';
+      card.dataset.idx=idx;
+      var vh='';
+      if(names.length){
+        vh='<div class="vars"><div class="vhd">參數 · 下拉選單或自填 <b>'+names.length+'</b></div>'+
+          names.map(function(k){
+            return '<div class="vrow"><label title="'+esc(k)+'">'+esc(k)+'</label>'+fieldHTML(idx,k,vals[k])+'</div>';
+          }).join('')+'</div>';
+      }
+      card.innerHTML='<h3><span class="ddc" title="DDC 杜威十進分類">'+cat.ddc+'</span><b>'+esc(x.t)+'</b><span class="lv lv'+x.l+'">'+LV[x.l]+'</span></h3>'+
+        '<div class="d">'+esc(x.d)+'</div>'+
+        '<div class="p">'+buildHTML(x.p,vals)+'</div>'+vh+
+        '<div class="ft"><span class="tag">#'+x.g.split(',')[0]+'</span><button class="btn main" data-copy="'+idx+'">複製完整指令</button></div>';
+      grid.appendChild(card);
+    });
+    sec.appendChild(grid);
+    wrap.appendChild(sec);
+  });
+  if(!total) wrap.innerHTML='<div class="empty">沒有符合「'+esc(state.q||'')+'」的指令。搜尋已涵蓋本庫全部條目：標題、說明、提示詞全文、標籤、分類、DDC、變數與選項。<br><br>換個關鍵詞，或到其他資料庫找：<br><a href="./index.html">主題庫 3,000</a> ・ <a href="./ai-prompt-atlas.html">指令大全 1,300</a> ・ <a href="./story-atlas.html">創作包 100</a> ・ <a href="./product-atlas.html">商機包 110</a> ・ <a href="./mgmt-atlas.html">五管包 250</a> ・ <a href="./ai-resources.html">資源庫 320</a></div>';
+  document.getElementById('shown').textContent=total+' / '+DB.length;
+  document.getElementById('count').textContent=total;
+}
+
+document.getElementById('q').addEventListener('input',function(e){
+  var v=e.target.value.trim(); state.q=v;
+  if(v){
+    state.cat='all';
+    Array.prototype.forEach.call(document.querySelectorAll('.chip[data-cat]'),function(x){x.classList.toggle('on',x.dataset.cat==='all');});
+  }
+  render();
+});
+Array.prototype.forEach.call(document.querySelectorAll('.chip[data-cat]'),function(b){
+  b.addEventListener('click',function(){
+    Array.prototype.forEach.call(document.querySelectorAll('.chip[data-cat]'),function(x){x.classList.remove('on');});
+    b.classList.add('on'); state.cat=b.dataset.cat; render();
+  });
+});
+
+var listEl=document.getElementById('list');
+listEl.addEventListener('input',function(e){
+  var t=e.target;
+  if(!t.dataset || !t.dataset.k) return;
+  var card=t.closest('.card'), idx=card.dataset.idx, k=t.dataset.k;
+  VALS[idx]=VALS[idx]||{};
+  VALS[idx][k]=t.value.trim();
+  card.querySelector('.p').innerHTML=buildHTML(DB[idx].p, VALS[idx]);
+});
+
+function copyText(str,done){
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(str).then(done,function(){fb();done();});
+  }else{ fb(); done(); }
+  function fb(){
+    var ta=document.createElement('textarea');
+    ta.value=str; ta.style.position='fixed'; ta.style.top='0'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{document.execCommand('copy');}catch(err){}
+    ta.remove();
+  }
+}
+
+listEl.addEventListener('click',function(e){
+  var vo=e.target.closest('.vo');
+  if(vo){
+    var card0=vo.closest('.card'), idx0=card0.dataset.idx, k0=vo.dataset.k, v0=vo.dataset.v;
+    var inp0=vo.closest('.vfield').querySelector('[data-k]');
+    var arr=String(inp0.value||'').split(/[、,，]/).map(function(s){return s.trim();}).filter(Boolean);
+    var pos=arr.indexOf(v0);
+    if(pos>=0) arr.splice(pos,1); else arr.push(v0);
+    inp0.value=arr.join('、');
+    VALS[idx0]=VALS[idx0]||{}; VALS[idx0][k0]=inp0.value;
+    vo.classList.toggle('on', pos<0);
+    card0.querySelector('.p').innerHTML=buildHTML(DB[idx0].p, VALS[idx0]);
+    return;
+  }
+  var btn=e.target.closest('[data-copy]');
+  if(!btn) return;
+  var idx=btn.dataset.copy;
+  copyText(buildPlain(DB[idx].p, VALS[idx]||{}),function(){
+    btn.textContent='已複製 ✓'; btn.classList.add('done');
+    var t=document.getElementById('toast'); t.classList.add('on');
+    setTimeout(function(){t.classList.remove('on');},1500);
+    setTimeout(function(){btn.textContent='複製完整指令';btn.classList.remove('done');},1800);
+  });
+});
+
+render();
+</script>
+@
+<script>window.PA_CHROME={page:'product',href:{ind:'./ind-atlas.html',all:'./all-atlas.html',mgmt:'./mgmt-atlas.html',prod:'./product-atlas.html',main:'./ai-prompt-atlas.html',prompts:'./ai-prompts.html',story:'./story-atlas.html',res:'./ai-resources.html'}};</script>
+<script src="./chrome.js" defer></script>
+</body>
+</html>

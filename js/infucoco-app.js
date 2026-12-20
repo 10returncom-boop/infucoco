@@ -35,7 +35,7 @@
             <a class="popover-dropdown__link" href="quiz.html">心靈療癒</a>
             <a class="popover-dropdown__link" href="gallery.html">infu世界</a>
             <a class="popover-dropdown__link" href="stickers.html">數位商品</a>
-            <a class="popover-dropdown__link" href="shop.html">周邊</a>
+            <a class="popover-dropdown__link" href="/shop/">周邊</a>
             <a class="popover-dropdown__link" href="member.html">會員</a>
             <a class="popover-dropdown__link" href="about.html">關於</a>
             <div class="popover-dropdown__title" style="grid-column:1/-1;margin:10px 0 2px">工具百寶箱</div>
