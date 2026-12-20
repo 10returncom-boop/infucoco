@@ -49,7 +49,7 @@ EXCLUDE_DIRS = {"_backup", "_shots", ".git", "__pycache__", "node_modules",
                 # 2026-12-20：以下為舊版鏡像資料夾（每份都是首頁複本、標題重複），不進 sitemap
                 "about", "blank", "collection", "emoji", "font", "kaomoji",
                 "nickname", "sitemap", "symbols", "text-tools"}
-EXCLUDE_FILES = {"404.html", "index-v2.html"}  # index-v2 已轉為首頁轉址頁
+EXCLUDE_FILES = {"404.html", "index-v2.html", "index_old.html"}  # index-v2 轉址頁、index_old 舊版首頁（noindex）皆不進 sitemap
 EXCLUDE_PATTERNS = [r"play\.html@", r"backup", r"\.bak$"]
 # ================================================
 

@@ -98,7 +98,7 @@ for p in pages:
         no_viewport.append(rel(p))
     if not re.search(r'<html[^>]+lang="zh-Hant', s):
         no_lang.append(rel(p))
-    if re.search(r'name="robots"[^>]*noindex', s) and 'index-v2' not in p and '404' not in p:
+    if re.search(r'name="robots"[^>]*noindex', s) and 'index-v2' not in p and 'index_old' not in p and '404' not in p:
         noindex_pages.append(rel(p))
     if re.search(r'(?:href|src)="(?:file://|[A-Za-z]:\\)', s):
         abs_paths.append(rel(p))
