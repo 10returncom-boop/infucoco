@@ -96,12 +96,12 @@ body.v2{
 .v2-hero h1 .v2-rip:nth-child(7){animation-delay:.48s}
 .v2-hero h1 .v2-rip:nth-child(8){animation-delay:.56s}
 @keyframes v2Rip{0%,100%{transform:translateY(0)}45%{transform:translateY(-8px)}}
-.v2-scroll{position:absolute;left:50%;bottom:158px;z-index:3;width:13px;height:13px;margin-left:-7px;border-right:2px solid rgba(255,255,255,.75);border-bottom:2px solid rgba(255,255,255,.75);transform:rotate(45deg);animation:v2Arrow 1.9s ease-in-out infinite}
+.v2-scroll{position:absolute;left:50%;bottom:38px;z-index:3;width:13px;height:13px;margin-left:-7px;border-right:2px solid rgba(255,255,255,.75);border-bottom:2px solid rgba(255,255,255,.75);transform:rotate(45deg);animation:v2Arrow 1.9s ease-in-out infinite}
 @keyframes v2Arrow{0%,100%{transform:translateY(0) rotate(45deg);opacity:.45}50%{transform:translateY(9px) rotate(45deg);opacity:1}}
 
 /* ---------- INTRO：原 Hero 文字下移後的新面板 ---------- */
-.v2-intro{position:relative;z-index:6;margin-top:-132px}
-.v2-intro__card{max-width:960px;margin:0 auto;background:rgba(255,253,248,.985);border:1px solid var(--line);border-radius:36px;box-shadow:0 40px 100px rgba(27,24,19,.26);padding:44px 46px 34px;text-align:center}
+.v2-intro{position:relative;z-index:6;margin-top:56px}
+.v2-intro__card{max-width:840px;margin:0 auto;background:linear-gradient(158deg,#FFFCF6 0%,#FDF1E3 40%,#FAEDF2 68%,#F1ECFB 100%);border:1px solid rgba(27,24,19,.09);border-radius:32px;box-shadow:0 28px 70px rgba(27,24,19,.14);padding:34px 40px 28px;text-align:center}
 .v2-pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
 .v2-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 15px;border-radius:999px;background:var(--paper2);border:1px solid var(--line);font-size:.74rem;font-weight:800;color:var(--soft);letter-spacing:.04em}
 .v2-pill b{background:linear-gradient(100deg,#E36B00,#C2539A 55%,#3552CC);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:900}
@@ -142,8 +142,8 @@ body.v2{
 .v2-stats b i{font-style:normal;background:linear-gradient(100deg,#E36B00,#C2539A 58%,#3552CC);-webkit-background-clip:text;background-clip:text;color:transparent}
 .v2-stats span{font-size:.72rem;color:var(--soft);letter-spacing:.08em}
 @media(max-width:720px){
-  .v2-intro{margin-top:-88px}
-  .v2-intro__card{padding:30px 20px 26px;border-radius:26px}
+  .v2-intro{margin-top:32px}
+  .v2-intro__card{max-width:94%;padding:26px 18px 22px;border-radius:24px}
   .v2-stats{grid-template-columns:repeat(2,1fr);gap:10px 0}
   .v2-stats div:nth-child(2){border-right:0}
   .v2-stats div:nth-child(3),.v2-stats div:nth-child(4){padding-top:12px}
@@ -359,7 +359,7 @@ body.v2{
       <div class="v2-engine v2-engine--warm v2-rv">
         <div class="v2-engine__k">Soft Side</div>
         <h3>文創宇宙</h3>
-        <p>給疲憊的時候用。故事、金句、心靈測驗、療癒遊戲，還有可以直接帶走的貼圖與周邊。</p>
+        <p>給疲憊的時候用。故事、金句、心靈測驗、療癒遊戲，還有可以直接帶走的貼圖與插畫。</p>
         <div class="v2-engine__links">
           <a href="stories.html">療癒故事</a><a href="quotes.html">心靈金句</a><a href="quiz.html">心靈療癒</a><a href="game-hub/index.html">療癒遊戲</a><a href="stickers.html">數位商品</a><a href="infucoco-iconlib/index.html">工具百寶箱</a>
         </div>
@@ -547,4 +547,5 @@ body.v2{
 <script src="js/infucoco-app.js" defer></script>
 </body>
 </html>
+
 
