@@ -638,3 +638,34 @@ html body .hero.hero-index .hots .hot:hover{
   html body .hero.hero-index .pentries .pe b{font-size:.8rem!important}
   html body .hero.hero-index .pentries .pe span{font-size:.82rem!important}
 }
+
+/* ============================================================
+   v20 · 側欄選中態 + 指令卡密度 2026-12-20
+   原因：選中項是一整條紫粉漸層長條，卡片又大又鬆
+   改法：選中改墨色實心；卡片改小圓角、縮內距、加緊行高
+   ============================================================ */
+html body .chip.chip{
+  background:#FFFDF8!important;background-image:none!important;
+  border:1px solid #E7DCCB!important;color:#4A4238!important;
+  box-shadow:none!important;
+}
+html body .chip.chip:hover{
+  background:#fff!important;border-color:#D9C9AF!important;color:#1B1813!important;
+}
+html body .chip.chip.on{
+  background-image:none!important;background:#1B1813!important;
+  border-color:#1B1813!important;color:#fff!important;
+  box-shadow:none!important;font-weight:700!important;
+}
+html body aside .tb.on,html body aside a.tb.on{
+  background:#FFF3E4!important;color:#1B1813!important;
+  box-shadow:inset 3px 0 0 #E36B00!important;border-radius:8px!important;font-weight:700!important;
+}
+html body main .grid{
+  gap:10px!important;
+  grid-template-columns:repeat(auto-fill,minmax(300px,1fr))!important;
+}
+html body main .card.itm{border-radius:14px!important;padding:14px 15px!important}
+html body main .card.itm h3{font-size:13.5px!important;line-height:1.5!important}
+html body main .card.itm .p{font-size:12.6px!important;line-height:1.72!important;margin-top:8px!important}
+html body main .card.itm .ft{margin-top:10px!important;gap:6px!important}
