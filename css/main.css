@@ -595,3 +595,34 @@ a[href*="/shop/"],a[href$="/shop"],[href*="shop/index.html"]{display:none!import
 }
 .story-hero img{max-height:440px;object-fit:cover;object-position:center}
 .story-sec{background:#fff;border:1px solid rgba(24,21,16,.07);border-radius:22px;padding:22px 24px;box-shadow:0 14px 34px rgba(24,21,16,.06)}
+
+/* ===== 金句頁滿版 HERO ===== */
+.q-hero{position:relative;min-height:min(80vh,620px);display:flex;align-items:center;justify-content:center;overflow:hidden;isolation:isolate;background:#141018}
+.q-hero__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;z-index:0}
+.q-hero__veil{position:absolute;inset:0;z-index:1;background:
+  radial-gradient(ellipse 78% 72% at 50% 46%, rgba(14,11,18,.62) 0%, rgba(14,11,18,.42) 48%, rgba(14,11,18,.20) 76%, rgba(14,11,18,.34) 100%),
+  linear-gradient(180deg, rgba(14,11,18,.62) 0%, rgba(14,11,18,.18) 36%, rgba(14,11,18,.30) 72%, rgba(14,11,18,.72) 100%)}
+.q-hero__inner{position:relative;z-index:2;width:100%;max-width:940px;padding:96px 24px 80px;text-align:center;color:#fff}
+.q-hero__kicker{display:inline-block;margin:0 0 18px;padding:6px 16px;border-radius:999px;font-size:.76rem;letter-spacing:.16em;color:#FFEBD2;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(8px)}
+.q-hero__title{font-family:'Noto Serif TC','Songti TC','PMingLiU',serif;font-size:clamp(2rem,5.2vw,3.6rem);font-weight:900;line-height:1.24;margin:0 0 18px;color:#fff;text-shadow:0 4px 26px rgba(0,0,0,.55)}
+.q-hero__title .hl{color:#FFD79A;text-shadow:0 4px 26px rgba(227,107,0,.55),0 2px 4px rgba(0,0,0,.5)}
+.q-hero__lead{max-width:640px;margin:0 auto 26px;font-size:clamp(.92rem,1.2vw,1.05rem);line-height:2;color:rgba(255,255,255,.88);text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.q-hero__today{max-width:660px;margin:0 auto;padding:24px 26px;border-radius:20px;background:rgba(255,253,248,.93);border:1px solid rgba(255,255,255,.5);box-shadow:0 22px 60px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.7);backdrop-filter:blur(10px)}
+.q-hero__label{display:block;font-size:.72rem;letter-spacing:.2em;color:#A8752A;margin-bottom:10px}
+.q-hero__today p#q-today{margin:0;font-family:'Noto Serif TC','Songti TC','PMingLiU',serif;font-size:clamp(1.1rem,2.2vw,1.5rem);line-height:1.9;color:#241F19;font-weight:700}
+.q-hero__main{margin-top:6px}
+.q-hero__main .btn-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px!important}
+/* 金句牆 */
+.q-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.q-card{position:relative;display:flex;flex-direction:column;gap:8px;padding:18px 20px 20px;border-radius:16px;background:var(--card,#fff);border:1px solid var(--line,rgba(28,26,21,.10));box-shadow:0 6px 18px rgba(24,21,16,.06);overflow:visible;min-height:0;transition:transform .18s,box-shadow .18s}
+.q-card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(24,21,16,.12)}
+.q-card .tag{align-self:flex-start;font-size:.7rem;padding:3px 11px;border-radius:999px;background:var(--paper2,#F7E8FF);color:#6B4E9E;border:1px solid rgba(107,78,158,.16)}
+.q-card p{margin:0;font-family:'Noto Serif TC','Songti TC','PMingLiU',serif;font-size:1rem;line-height:1.85;color:#2A251E;font-weight:600;letter-spacing:.01em}
+.q-card img,.q-card .ovl{display:none}
+@media(max-width:900px){.q-wall{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){
+  .q-hero{min-height:78vh}
+  .q-hero__inner{padding:76px 18px 60px}
+  .q-hero__today{padding:20px 18px;border-radius:16px}
+  .q-wall{grid-template-columns:1fr;gap:12px}
+}
