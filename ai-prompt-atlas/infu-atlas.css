@@ -669,3 +669,210 @@ html body main .card.itm{border-radius:14px!important;padding:14px 15px!importan
 html body main .card.itm h3{font-size:13.5px!important;line-height:1.5!important}
 html body main .card.itm .p{font-size:12.6px!important;line-height:1.72!important;margin-top:8px!important}
 html body main .card.itm .ft{margin-top:10px!important;gap:6px!important}
+
+/* ============================================================
+   v21 · 側欄「高級立體感」重設 2026-12-20
+   原因：每個區塊各自一個圓角框、純文字居中、選中是死黑色平塊 → 扁平、廉價
+   改法：整塊一張紙卡；區塊間用虛線分隔；標題小字加字距＋橘點；
+        檢視模式改凹槽分段控制；分類 chip 改兩欄、選中為墨色漸層＋上緣高光
+   ============================================================ */
+html body aside.side{
+  background:#FFFDF8!important;
+  border:1px solid rgba(27,24,19,.08)!important;
+  border-radius:20px!important;
+  padding:8px 10px 12px!important;
+  box-shadow:
+    0 1px 0 rgba(255,255,255,.95) inset,
+    0 2px 6px rgba(27,24,19,.05),
+    0 26px 60px -36px rgba(27,24,19,.55)!important;
+  scrollbar-width:thin;
+}
+html body aside.side::-webkit-scrollbar{width:8px}
+html body aside.side::-webkit-scrollbar-thumb{background:rgba(27,24,19,.16);border-radius:8px}
+html body aside.side::-webkit-scrollbar-track{background:transparent}
+
+/* 區塊：拆掉各自邊框，改成同一張紙上的分節 */
+html body aside.side .sblock{
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  padding:0!important;
+  margin:0!important;
+  box-shadow:none!important;
+}
+html body aside.side .sblock + .sblock{
+  border-top:1px dashed #E9DFCE!important;
+  margin-top:2px!important;
+  padding-top:2px!important;
+}
+html body aside.side .shd{
+  display:flex!important;align-items:center!important;gap:7px!important;
+  font-size:10.5px!important;font-weight:800!important;
+  letter-spacing:.18em!important;color:#9A8F7F!important;
+  text-transform:uppercase!important;
+  padding:12px 6px 8px!important;margin:0!important;
+  text-align:left!important;
+}
+html body aside.side .shd::before{
+  content:""!important;width:5px!important;height:5px!important;border-radius:50%!important;
+  background-image:linear-gradient(135deg,#E36B00,#C2539A)!important;flex:0 0 auto!important;
+}
+
+/* 全站導覽列 */
+html body aside.side .slist{display:block!important;padding:0 2px!important}
+html body aside.side a.tb,
+html body aside.side button.tb{
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  width:100%!important;text-align:left!important;
+  padding:8px 10px!important;margin:1px 0!important;
+  font-size:13px!important;color:#463F34!important;
+  border:0!important;border-radius:9px!important;background:transparent!important;
+  box-shadow:inset 0 0 0 0 transparent!important;
+  transition:background .15s,box-shadow .15s,color .15s!important;
+}
+html body aside.side a.tb:hover,
+html body aside.side button.tb:hover{
+  background:linear-gradient(180deg,#FFF9EF,#FFF3E4)!important;
+  box-shadow:inset 3px 0 0 #E36B00,0 1px 2px rgba(27,24,19,.04)!important;
+  color:#1B1813!important;
+}
+html body aside.side a.tb.on{
+  background:linear-gradient(180deg,#FFF6E8,#FFEEDA)!important;
+  box-shadow:inset 3px 0 0 #E36B00!important;
+  color:#1B1813!important;font-weight:700!important;
+}
+
+/* 有 chip 的清單 → 兩欄 */
+html body aside.side .slist:has(.chip){
+  display:grid!important;
+  grid-template-columns:1fr 1fr!important;
+  gap:6px!important;
+  padding:2px 0 10px!important;
+}
+html body aside.side .chip{
+  width:100%!important;
+  padding:8px 10px!important;
+  font-size:12.2px!important;
+  text-align:left!important;
+  border-radius:10px!important;
+  border:1px solid #EBE1D1!important;
+  background:#fff!important;background-image:none!important;
+  color:#463F34!important;
+  box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 1px 2px rgba(27,24,19,.04)!important;
+  transition:transform .14s,box-shadow .14s,background .14s!important;
+}
+html body aside.side .chip:hover{
+  background:#FFFCF5!important;
+  border-color:#DCCCB2!important;color:#1B1813!important;
+  box-shadow:0 1px 0 #fff inset,0 6px 14px -10px rgba(27,24,19,.8)!important;
+}
+html body aside.side .chip.on{
+  background-image:linear-gradient(180deg,#3A3025 0%,#1B1813 100%)!important;
+  background-color:#1B1813!important;
+  border-color:transparent!important;color:#FFF6E9!important;
+  font-weight:700!important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.18),
+    0 6px 14px -8px rgba(27,24,19,.85)!important;
+}
+
+/* 檢視模式 → 凹槽分段控制 */
+html body aside.side .sblock:nth-child(2) .slist{
+  display:flex!important;gap:4px!important;
+  padding:4px!important;
+  background:#F3E9D8!important;
+  border-radius:12px!important;
+  box-shadow:inset 0 1px 3px rgba(27,24,19,.10)!important;
+}
+html body aside.side .vchip{
+  flex:1 1 0!important;
+  border:0!important;background:transparent!important;
+  border-radius:9px!important;
+  padding:8px 4px!important;
+  font-size:12.2px!important;text-align:center!important;
+  color:#6E6558!important;box-shadow:none!important;
+}
+html body aside.side .vchip.on{
+  background:linear-gradient(180deg,#FFFFFF,#FBF3E6)!important;
+  background-image:linear-gradient(180deg,#FFFFFF,#FBF3E6)!important;
+  color:#1B1813!important;font-weight:700!important;
+  box-shadow:0 1px 2px rgba(27,24,19,.14),0 8px 16px -10px rgba(27,24,19,.45)!important;
+}
+
+/* 底部統計 */
+html body aside.side .sstat{
+  border-top:1px solid #EAE0CF!important;
+  background:linear-gradient(180deg,rgba(255,253,248,.7),#FFFDF8)!important;
+  margin-top:4px!important;padding:10px 6px 2px!important;
+  font-size:11.5px!important;color:#8A8072!important;
+}
+@media(max-width:560px){
+  html body aside.side{padding:10px 8px 14px!important}
+  html body aside.side .slist:has(.chip){gap:5px!important}
+  html body aside.side .chip{font-size:11.8px!important;padding:7px 8px!important}
+}
+
+/* v21b · 側欄細節精修：清單細線、chip 微漸層、選中加暖光 */
+html body aside.side a.tb,
+html body aside.side button.tb{
+  padding:8px 10px!important;
+  box-shadow:inset 0 -1px 0 rgba(231,220,203,.5)!important;
+  border-radius:8px!important;
+}
+html body aside.side .slist > *:last-child.tb{box-shadow:none!important}
+html body aside.side a.tb:hover,
+html body aside.side button.tb:hover{
+  box-shadow:inset 3px 0 0 #E36B00,0 6px 14px -10px rgba(27,24,19,.7)!important;
+}
+html body aside.side a.tb.on{
+  background:linear-gradient(180deg,#FFF7EA 0%,#FFEFDD 100%)!important;
+  box-shadow:inset 3px 0 0 #E36B00,inset 0 -1px 0 rgba(231,220,203,.5)!important;
+}
+html body aside.side .chip{
+  padding:7px 9px!important;
+  font-size:12px!important;
+  background-image:linear-gradient(180deg,#FFFFFF 0%,#FCF7EE 100%)!important;
+  box-shadow:
+    0 1px 0 rgba(255,255,255,.95) inset,
+    0 1px 2px rgba(27,24,19,.05)!important;
+}
+html body aside.side .chip:hover{
+  background-image:linear-gradient(180deg,#FFFFFF 0%,#FFF6E8 100%)!important;
+  box-shadow:0 1px 0 rgba(255,255,255,.95) inset,0 6px 14px -10px rgba(27,24,19,.75)!important;
+}
+html body aside.side .chip.on{
+  background-image:linear-gradient(180deg,#463A2B 0%,#1B1813 62%,#120F0C 100%)!important;
+  box-shadow:
+    0 1px 0 rgba(255,255,255,.22) inset,
+    0 1px 3px rgba(27,24,19,.5),
+    0 8px 16px -10px rgba(227,107,0,.55)!important;
+  color:#FFF7EC!important;
+}
+html body aside.side .vchip{
+  background-image:none!important;box-shadow:none!important;padding:7px 4px!important;
+}
+html body aside.side .vchip.on{
+  background-image:linear-gradient(180deg,#FFFFFF 0%,#FAF2E4 100%)!important;
+  box-shadow:0 1px 0 #fff inset,0 1px 2px rgba(27,24,19,.16),0 8px 16px -10px rgba(27,24,19,.5)!important;
+}
+
+/* v21c · 修正檢視模式文字色、選中墨色加暖調 */
+html body aside.side .vchip{color:#6E6558!important}
+html body aside.side .vchip.on{
+  color:#1B1813!important;
+  background-image:linear-gradient(180deg,#FFFFFF 0%,#FBF3E5 100%)!important;
+}
+html body aside.side .chip.on{
+  background-image:linear-gradient(180deg,#4B3C2C 0%,#271F16 62%,#191410 100%)!important;
+}
+
+/* v21d · 檢視模式文字色（拉高權重） */
+html body aside.side .chip.vchip{color:#6E6558!important;font-weight:600!important}
+html body aside.side .chip.vchip.on{color:#1B1813!important;font-weight:800!important}
+
+/* v21e · 檢視模式選中：白瓷底（覆蓋墨色漸層） */
+html body aside.side .chip.vchip.on{
+  background-image:linear-gradient(180deg,#FFFFFF 0%,#FBF3E5 100%)!important;
+  border:1px solid #E6D8C2!important;
+  box-shadow:0 1px 0 #fff inset,0 1px 2px rgba(27,24,19,.14),0 8px 16px -10px rgba(27,24,19,.5)!important;
+}
