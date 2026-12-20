@@ -1074,3 +1074,67 @@ html body .ix-stats{
 }
 body.ix-wide .side{margin:16px 0 16px 16px!important}
 body.ix-wide .ix-index__hd{padding-right:clamp(18px,3vw,28px)!important}
+
+/* v29 · 消除 hero 中間空白：左欄放寬、右欄固定 420、間距收窄（2026-12-20） */
+html body .ix-hero__grid{
+  grid-template-columns:minmax(0,1fr) minmax(320px,420px)!important;
+  gap:clamp(20px,3vw,44px)!important;
+  max-width:1480px!important;
+  align-items:center!important;
+}
+html body .ix-dek{max-width:none!important;max-width:56ch!important}
+html body .ix-title{font-size:clamp(36px,4.2vw,68px)!important}
+@media(max-width:1040px){
+  html body .ix-hero__grid{grid-template-columns:1fr!important;gap:22px!important;align-items:start!important}
+}
+
+/* v30 · 修中間空白：1280 以下 hero 改上下堆疊、目錄改兩欄；數據帶置中（2026-12-20） */
+@media(max-width:1280px){
+  html body .ix-hero__grid{
+    grid-template-columns:1fr!important;
+    gap:clamp(18px,2.4vw,28px)!important;
+    align-items:start!important;
+  }
+  html body .ix-index{
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    column-gap:0!important;
+  }
+  html body .ix-index__hd{grid-column:1/-1!important}
+  html body .ix-row--sum{grid-column:1/-1!important}
+  html body .ix-row:nth-child(odd of .ix-row){border-right:1px solid #F2EADC!important}
+}
+@media(min-width:1041px){
+  html body .ix-stat{
+    align-items:center!important;text-align:center!important;
+    padding-left:0!important;padding-right:0!important;
+  }
+}
+@media(max-width:1040px){
+  html body .ix-index{grid-template-columns:1fr!important}
+}
+
+/* v31 · 徹底消除中間空白：hero 改單欄滿版、目錄改 3 欄索引（2026-12-20） */
+html body .ix-hero__grid{
+  grid-template-columns:1fr!important;
+  gap:0!important;
+  align-items:start!important;
+  max-width:1720px!important;
+}
+html body .ix-lead{padding-bottom:clamp(18px,2.4vw,30px)!important}
+html body .ix-dek{max-width:74ch!important}
+html body .ix-title{font-size:clamp(38px,5.4vw,80px)!important;line-height:.98!important}
+html body .ix-index{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;column-gap:0!important;margin-top:4px!important}
+html body .ix-index__hd{grid-column:1/-1!important}
+html body .ix-row--sum{grid-column:1/-1!important}
+html body .ix-row{border-bottom:1px solid #F2EADC!important;grid-template-columns:30px 1fr auto!important;padding:10px 16px!important}
+html body .ix-row:nth-child(3n+3){border-right:0!important}
+@media(max-width:1040px){
+  html body .ix-index{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  html body .ix-row:nth-child(3n+3){border-right:1px solid #F2EADC!important}
+  html body .ix-row:nth-child(2n){border-right:0!important}
+}
+@media(max-width:640px){
+  html body .ix-index{grid-template-columns:1fr!important}
+  html body .ix-row{border-right:0!important}
+}
