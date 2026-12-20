@@ -1444,3 +1444,32 @@ html body .hero.hero-clean ~ .hots{
   justify-content:flex-start!important;
   padding-left:0!important;padding-right:0!important;
 }
+
+/* ============ v43 · 統計數字全部撤掉（總數、各庫數量、分區數量、篩選計數） ============ */
+html body .bar .count,
+html body .count,
+html body #shown,
+html body .sstat,
+html body aside .tb span,
+html body aside .sstat span,
+html body .mcol a span,
+html body .mcol a em,
+html body .mega .mcol a span,
+html body .sechd b,
+html body .sec .sechd b,
+html body .hero.hero-clean ~ .pentries .pe span,
+html body .tabs .tab i,
+html body .tabs .tab .n,
+html body .tools .count,
+html body .filters .count,
+html body .dqs,
+html body .score,
+html body .qscore{display:none!important}
+html body .bar .count{margin-left:0!important}
+
+/* ============ v44 · 沒有 SVG 的舊徽章不要被 font-size:0 清空；副標殘留數字收尾 ============ */
+html body .logo .mark:not(:has(svg)){
+  font-size:14px!important;line-height:1!important;letter-spacing:0!important;
+  color:#1B1813!important;display:flex!important;align-items:center!important;justify-content:center!important;
+}
+html body .logo .sub{letter-spacing:.2em!important}
