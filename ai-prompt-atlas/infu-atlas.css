@@ -1138,3 +1138,70 @@ html body .ix-row:nth-child(3n+3){border-right:0!important}
   html body .ix-index{grid-template-columns:1fr!important}
   html body .ix-row{border-right:0!important}
 }
+
+/* v32 · 全區靠左、padding 歸零（2026-12-20） */
+body.ix-wide .page{padding:0!important}
+body.ix-wide main.wrap{padding-left:0!important;padding-right:0!important}
+html body .ix-hero__grid{
+  padding-left:0!important;padding-right:0!important;
+  max-width:none!important;margin:0!important;
+}
+html body .ix-lead{padding-left:0!important}
+html body .ix-kicker{margin-left:0!important}
+html body .ix-cta{margin-left:0!important}
+html body .ix-hots{margin-left:0!important;padding-left:0!important}
+html body .ix-stats{max-width:none!important}
+html body .ix-stat{
+  padding:18px 0 20px!important;
+  align-items:flex-start!important;text-align:left!important;
+}
+html body .ix-index{border-radius:0!important;margin-left:0!important;margin-right:0!important}
+html body .ix-index__hd{padding-left:0!important;padding-right:12px!important}
+html body .ix-row{padding-left:0!important;padding-right:12px!important}
+html body .ix-row:hover{padding-left:8px!important}
+body.ix-wide #sections,
+body.ix-wide #pager{padding-left:0!important;padding-right:12px!important}
+body.ix-wide .side{margin:12px 0 12px 0!important}
+html body aside.side{padding-left:0!important;padding-right:0!important}
+html body aside.side .shd{padding-left:0!important}
+html body aside.side .slist{padding-left:0!important}
+html body aside.side a.tb,html body aside.side button.tb{padding-left:10px!important}
+html body aside.side .chip{padding-left:10px!important}
+@media(max-width:640px){
+  html body .ix-hero__grid{padding-left:0!important;padding-right:0!important}
+}
+
+/* v33 · 首頁改用 all-atlas 版 hero（滿版春日圖），移除 ix 版型 */
+body.ix-wide .ix-hero,body.ix-wide .ix-stats{display:none!important}
+html body .hero.hero-home{
+  display:flex!important;flex-direction:column!important;
+  align-items:center!important;justify-content:center!important;
+  text-align:center!important;
+  min-height:min(74vh,600px)!important;
+  padding:88px 24px 74px!important;
+  margin:0!important;
+}
+html body .hero.hero-home h1{
+  font-size:clamp(26px,4.2vw,54px)!important;
+  line-height:1.24!important;margin:0 0 20px!important;
+  letter-spacing:-.01em!important;
+}
+html body .hero.hero-home p{
+  max-width:1000px!important;margin:0 auto 22px!important;
+  font-size:clamp(13px,1.05vw,16.5px)!important;line-height:2.05!important;
+  text-align:center!important;
+}
+html body .hero.hero-home .hots{
+  display:flex!important;flex-wrap:wrap!important;justify-content:center!important;
+  gap:8px!important;max-width:1000px!important;margin:0 auto!important;
+}
+html body .hero.hero-home .hots .hot{
+  background:rgba(255,255,255,.82)!important;border:1px solid rgba(27,24,19,.12)!important;
+  border-radius:999px!important;padding:7px 15px!important;font-size:12.6px!important;
+  color:#3A342C!important;cursor:pointer!important;transition:all .16s!important;
+}
+html body .hero.hero-home .hots .hot:hover{background:#1B1813!important;color:#fff!important;border-color:#1B1813!important}
+@media(max-width:640px){
+  html body .hero.hero-home{min-height:64vh!important;padding:56px 18px 52px!important}
+  html body .hero.hero-home p{font-size:13px!important;line-height:1.95!important}
+}
