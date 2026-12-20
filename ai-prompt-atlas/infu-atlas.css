@@ -1240,3 +1240,94 @@ html body .hero.hero-home::after{display:none!important}
       linear-gradient(180deg, rgba(255,253,248,.5) 0%, rgba(255,253,248,.12) 44%, rgba(255,253,248,.66) 100%)!important;
   }
 }
+
+/* ============ v37 · 統一底色・刪霧面・hero 原圖不透明・畫面右移露女孩 ============ */
+/* 1) 全站底色統一（body / page / main / 側欄 / hero 底） */
+html body,html body .page,html body main.wrap,html body .wrap,
+html body aside.side,html body .side{
+  background-color:#FBF7EF!important;background-image:none!important;
+}
+html body aside.side{border-color:rgba(27,24,19,.08)!important}
+
+/* 2) hero：刪掉乳白霧面，底圖完全不透明 */
+html body .hero.hero-home::before,
+html body .hero::before{background:none!important;content:none!important;display:none!important}
+html body .hero.hero-home{
+  background-color:#FBF7EF!important;
+  background-image:url("../assets/webp/infucoco_daisy_spring_walk.webp")!important;
+  background-repeat:no-repeat!important;
+  background-attachment:scroll!important;
+  background-size:132% auto!important;
+  background-position:left 68%!important;
+  min-height:min(70vh,620px)!important;
+  position:relative!important;isolation:isolate!important;
+}
+/* 3) 文字留在左半，不壓到女孩（女孩約在 72%～82% 位置） */
+html body .hero.hero-home h1{max-width:min(980px,66%)!important;font-size:clamp(26px,3.05vw,48px)!important;text-shadow:0 1px 0 rgba(255,255,255,.95),0 2px 16px rgba(255,255,255,.95),0 0 34px rgba(255,253,248,.9)!important}
+html body .hero.hero-home p{max-width:min(760px,52%)!important;text-shadow:0 1px 2px rgba(255,255,255,.98),0 0 14px rgba(255,253,248,.96)!important}
+html body .hero.hero-home .hots{max-width:min(860px,56%)!important}
+html body .hero.hero-home .hots .hot{background:rgba(255,255,255,.9)!important}
+html body .hero.hero-home .hots .hotlb{color:#5A5145!important;text-shadow:0 1px 0 rgba(255,255,255,.95)!important}
+/* 4) 底部只留淡淡收邊，不再壓霧 */
+html body .hero.hero-home::after{
+  height:44px!important;
+  background:linear-gradient(180deg,rgba(251,247,239,0) 0%,rgba(251,247,239,.85) 78%,#FBF7EF 100%)!important;
+}
+
+@media(max-width:1000px){
+  html body .hero.hero-home{
+    background-size:auto 100%!important;
+    background-position:72% 60%!important;
+    align-items:center!important;text-align:center!important;padding:64px 18px 52px!important;
+  }
+  html body .hero.hero-home h1,
+  html body .hero.hero-home p,
+  html body .hero.hero-home .hots{max-width:none!important}
+  html body .hero.hero-home h1{font-size:clamp(23px,5.6vw,34px)!important}
+  html body .hero.hero-home p{font-size:13px!important;line-height:1.95!important}
+  html body .hero.hero-home .hots{justify-content:center!important}
+  /* 手機字疊在圖上，才需要一層薄霧；桌機不加 */
+  html body .hero.hero-home::before{
+    content:""!important;display:block!important;
+    background:linear-gradient(180deg,rgba(255,253,248,.62) 0%,rgba(255,253,248,.44) 52%,rgba(255,253,248,.12) 100%)!important;
+  }
+}
+
+/* ============ v37 · 站頭 LOGO 重做：紙感索引徽章＋襯線字標（去終端機味、去漸層字） ============ */
+.header .logo,html body .logo{align-items:center!important;gap:10px!important}
+html body .logo .mark{
+  width:34px!important;height:34px!important;border-radius:11px!important;
+  background:#FFFDF8!important;background-image:none!important;
+  border:1px solid rgba(27,24,19,.16)!important;color:#1B1813!important;
+  box-shadow:0 1px 0 #fff inset,0 6px 16px -10px rgba(27,24,19,.65),0 1px 2px rgba(27,24,19,.06)!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important;
+  font-size:0!important;
+}
+html body .logo .mark svg{display:block;width:21px;height:21px}
+html body .logo .nm{
+  font-family:'Noto Serif TC','Songti TC','PMingLiU',serif!important;
+  font-size:15.5px!important;font-weight:800!important;letter-spacing:.03em!important;
+  color:#1B1813!important;line-height:1.15!important;
+}
+html body .logo .nm em{
+  font-style:normal!important;font-weight:800!important;color:#1B1813!important;
+  -webkit-text-fill-color:#1B1813!important;background:none!important;background-image:none!important;
+}
+html body .logo .sub{
+  font-family:'Noto Sans TC',system-ui,sans-serif!important;
+  font-size:9px!important;font-weight:600!important;letter-spacing:.28em!important;
+  color:#A2968A!important;margin-top:3px!important;text-transform:uppercase!important;
+}
+/* 頁尾品牌徽章同步 */
+footer.site .fbrand .mark,footer.site .logo .mark{
+  background:#FFFDF8!important;background-image:none!important;border:1px solid rgba(27,24,19,.18)!important;
+  color:#1B1813!important;box-shadow:none!important;
+}
+footer.site .fbrand .nm{font-family:'Noto Serif TC',serif!important;letter-spacing:.03em!important}
+footer.site .fbrand .nm em{-webkit-text-fill-color:#FFF6E9!important;color:#FFF6E9!important;background:none!important}
+@media(max-width:640px){
+  html body .logo .mark{width:30px!important;height:30px!important;border-radius:10px!important}
+  html body .logo .mark svg{width:18px;height:18px}
+  html body .logo .nm{font-size:14px!important}
+  html body .logo .sub{font-size:8.4px!important;letter-spacing:.22em!important}
+}
