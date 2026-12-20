@@ -1,13 +1,16 @@
-import io, os
+import io, os, re, sys
 D = r"D:\_____325WWW______21站\infucoco.com\ai-prompt-atlas"
+VER = "?v=" + (sys.argv[1] if len(sys.argv) > 1 else "12")
 n = 0
 for fn in os.listdir(D):
     if not fn.endswith(".html"):
         continue
     p = os.path.join(D, fn)
     t = io.open(p, encoding="utf-8").read()
-    if "infu-atlas.css" in t and "infu-atlas.css?v=3" not in t:
-        t = t.replace('href="./infu-atlas.css"', 'href="./infu-atlas.css?v=3"')
-        io.open(p, "w", encoding="utf-8", newline="").write(t)
+    if "infu-atlas.css" not in t:
+        continue
+    nt = re.sub(r"infu-atlas\.css(\?v=\d+)?", "infu-atlas.css" + VER, t)
+    if nt != t:
+        io.open(p, "w", encoding="utf-8", newline="").write(nt)
         n += 1
-print("cache-bust 更新頁數：", n)
+print("更新頁數：", n, "版本：", VER)
