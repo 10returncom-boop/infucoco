@@ -1473,3 +1473,205 @@ html body .logo .mark:not(:has(svg)){
   color:#1B1813!important;display:flex!important;align-items:center!important;justify-content:center!important;
 }
 html body .logo .sub{letter-spacing:.2em!important}
+
+/* ============ v45 · 子頁 hero 換圖：game_g85（女孩全身作畫）＝滿版、不切人 ============ */
+html body .hero.hero-clean{
+  background-image:url("../assets/webp/game_g85.webp")!important;
+  background-size:cover!important;
+  background-position:center 64%!important;
+  background-color:#F7F3EA!important;
+  height:clamp(230px,29vw,400px)!important;
+}
+@media(max-width:1000px){
+  html body .hero.hero-clean{height:clamp(190px,34vw,300px)!important;background-position:center 62%!important}
+}
+@media(max-width:640px){
+  html body .hero.hero-clean{height:clamp(160px,44vw,240px)!important;background-position:center 60%!important}
+}
+
+/* v45b · 讓女孩全身（腳）完整落在 band 內 */
+html body .hero.hero-clean{
+  height:clamp(250px,32vw,440px)!important;
+  background-position:center 78%!important;
+}
+@media(max-width:1000px){
+  html body .hero.hero-clean{height:clamp(200px,36vw,320px)!important;background-position:center 74%!important}
+}
+@media(max-width:640px){
+  html body .hero.hero-clean{height:clamp(170px,46vw,250px)!important;background-position:center 70%!important}
+}
+
+/* v47 · 手機／平板：改用 contain 完整顯示整張圖，女孩一定全身 */
+@media(max-width:900px){
+  html body .hero.hero-clean{
+    height:auto!important;
+    aspect-ratio:16/9;
+    max-height:none!important;
+    background-size:contain!important;
+    background-repeat:no-repeat!important;
+    background-position:center!important;
+    background-color:#F7F3EA!important;
+  }
+}
+
+/* v48 · 桌機：加大 band 並下移取景，女孩從頭到鞋完整入鏡 */
+@media(min-width:901px){
+  html body .hero.hero-clean{
+    height:clamp(280px,38vw,520px)!important;
+    background-position:center 74%!important;
+    background-size:cover!important;
+  }
+}
+
+/* v49 · 換成已裁掉上方天空的圖，人物上移、不再有大片留白 */
+html body .hero.hero-clean{
+  background-image:url("../assets/webp/hero_atlas_girl.webp")!important;
+  background-size:cover!important;
+}
+@media(min-width:901px){
+  html body .hero.hero-clean{
+    height:clamp(260px,32vw,480px)!important;
+    background-position:center 52%!important;
+  }
+}
+@media(max-width:900px){
+  html body .hero.hero-clean{
+    height:auto!important;aspect-ratio:2048/853;max-height:none!important;
+    background-size:contain!important;background-position:center!important;
+    background-repeat:no-repeat!important;background-color:#F7F3EA!important;
+  }
+}
+
+/* v50 · hero 標題「神奇的指令」：壓在圖左側的乳白霧面上 */
+html body .hero.hero-clean{position:relative!important}
+html body .hero.hero-clean h1.hero-title{
+  position:absolute!important;left:clamp(18px,2.6vw,44px)!important;
+  bottom:clamp(16px,2.4vw,34px)!important;
+  clip-path:none!important;-webkit-clip-path:none!important;
+  width:auto!important;height:auto!important;overflow:visible!important;
+  margin:0!important;padding:.28em .62em!important;
+  display:inline-block!important;
+  font-family:"Noto Serif TC",serif!important;font-weight:900!important;
+  font-size:clamp(20px,2.3vw,34px)!important;letter-spacing:.06em!important;
+  line-height:1.2!important;color:#1B1813!important;
+  background:rgba(255,253,248,.90)!important;
+  border:1px solid rgba(231,220,203,.95)!important;
+  border-radius:10px!important;backdrop-filter:blur(6px)!important;
+  box-shadow:0 6px 20px rgba(40,30,15,.10)!important;
+}
+@media(max-width:640px){
+  html body .hero.hero-clean h1.hero-title{font-size:17px!important;left:12px!important;bottom:10px!important;padding:.24em .5em!important}
+}
+
+/* v51 · 側欄與頂欄統計數字全撤 */
+html body #sideList .cnt,
+html body .side .cnt,
+html body span:has(> #statTotal),
+html body span:has(> #statCat),
+html body .ddc{display:none!important}
+
+/* v52 · 標題改放到左上空白天空區，不壓到畫架與女孩 */
+html body .hero.hero-clean h1.hero-title{
+  top:clamp(16px,2vw,30px)!important;
+  bottom:auto!important;
+  left:clamp(18px,2.4vw,38px)!important;
+  background:rgba(255,253,248,.82)!important;
+  box-shadow:0 4px 14px rgba(40,30,15,.07)!important;
+}
+@media(max-width:640px){
+  html body .hero.hero-clean h1.hero-title{top:10px!important;left:10px!important;bottom:auto!important}
+}
+
+/* v53 · 標題下移到垂直中間，仍在左側空白帶 */
+html body .hero.hero-clean h1.hero-title{
+  top:50%!important;
+  bottom:auto!important;
+  transform:translateY(-50%)!important;
+}
+@media(max-width:640px){
+  html body .hero.hero-clean h1.hero-title{top:50%!important;transform:translateY(-50%)!important}
+}
+
+/* v54 · 上方再裁（36%）＋取景上移，人物在畫面占比更大 */
+@media(min-width:901px){
+  html body .hero.hero-clean{
+    height:clamp(280px,34vw,500px)!important;
+    background-position:center 34%!important;
+  }
+}
+@media(max-width:900px){
+  html body .hero.hero-clean{aspect-ratio:2048/737!important}
+}
+
+/* v55 · 上方裁 30%（留頭頂空間）＋取景微調，人物放大但不切頭 */
+html body .hero.hero-clean{background-position:center 45%!important}
+@media(min-width:901px){
+  html body .hero.hero-clean{height:clamp(280px,34vw,500px)!important}
+}
+@media(max-width:900px){
+  html body .hero.hero-clean{aspect-ratio:2048/807!important}
+}
+
+/* v56 · 標題水平置中，放在上方天空帶，不遮到女孩 */
+html body .hero.hero-clean h1.hero-title{
+  left:50%!important;
+  top:clamp(14px,3.6%,34px)!important;
+  bottom:auto!important;
+  transform:translateX(-50%)!important;
+}
+@media(max-width:640px){
+  html body .hero.hero-clean h1.hero-title{left:50%!important;top:12px!important;transform:translateX(-50%)!important}
+}
+
+/* v57 · 真正水平置中（max-content + auto margin），貼齊上方，離女孩還有一段距離 */
+html body .hero.hero-clean h1.hero-title{
+  left:0!important;right:0!important;
+  margin-left:auto!important;margin-right:auto!important;
+  width:-moz-max-content!important;width:max-content!important;max-width:calc(100% - 32px)!important;
+  top:clamp(10px,2.2%,24px)!important;bottom:auto!important;
+  transform:none!important;
+  text-align:center!important;
+}
+
+/* v57 · 標題放圖面正中（略偏左避開女孩），垂直置中 */
+html body .hero.hero-clean h1.hero-title{
+  left:0!important;right:9%!important;
+  margin-left:auto!important;margin-right:auto!important;
+  width:-moz-max-content!important;width:max-content!important;max-width:70%!important;
+  top:50%!important;bottom:auto!important;
+  transform:translateY(-50%)!important;
+  font-size:clamp(18px,2.05vw,30px)!important;
+  text-align:center!important;
+}
+@media(max-width:640px){
+  html body .hero.hero-clean h1.hero-title{right:6%!important;font-size:16px!important;max-width:80%!important}
+}
+
+/* v58 · 標題落在畫面中央偏左的空白雲層（垂直正中），右緣停在女孩手前 */
+html body .hero.hero-clean h1.hero-title{
+  left:0!important;right:18%!important;
+  margin-left:auto!important;margin-right:auto!important;
+  width:-moz-max-content!important;width:max-content!important;max-width:62%!important;
+  top:50%!important;bottom:auto!important;
+  transform:translateY(-50%)!important;
+  font-size:clamp(18px,2vw,29px)!important;
+}
+@media(max-width:900px){
+  html body .hero.hero-clean h1.hero-title{right:10%!important;max-width:76%!important;font-size:16px!important}
+}
+
+/* v59 · 再往左退，右緣完全離開女孩手臂 */
+html body .hero.hero-clean h1.hero-title{
+  right:26%!important;
+  font-size:clamp(17px,1.85vw,28px)!important;
+  max-width:56%!important;
+}
+@media(max-width:900px){
+  html body .hero.hero-clean h1.hero-title{right:14%!important;max-width:74%!important}
+}
+
+/* v60 · 標題再左移一點 */
+html body .hero.hero-clean h1.hero-title{right:34%!important}
+@media(max-width:900px){
+  html body .hero.hero-clean h1.hero-title{right:20%!important}
+}
