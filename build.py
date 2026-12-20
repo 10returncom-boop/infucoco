@@ -45,8 +45,11 @@ STATE_FILE = os.path.join(SITE_ROOT, ".seo_state.json")
 SITEMAP_FILE = os.path.join(SITE_ROOT, "sitemap.xml")
 
 # 排除規則（不進 sitemap / 不推送）
-EXCLUDE_DIRS = {"_backup", "_shots", ".git", "__pycache__", "node_modules"}
-EXCLUDE_FILES = {"404.html"}
+EXCLUDE_DIRS = {"_backup", "_shots", ".git", "__pycache__", "node_modules",
+                # 2026-12-20：以下為舊版鏡像資料夾（每份都是首頁複本、標題重複），不進 sitemap
+                "about", "blank", "collection", "emoji", "font", "kaomoji",
+                "nickname", "sitemap", "symbols", "text-tools"}
+EXCLUDE_FILES = {"404.html", "index-v2.html"}  # index-v2 已轉為首頁轉址頁
 EXCLUDE_PATTERNS = [r"play\.html@", r"backup", r"\.bak$"]
 # ================================================
 
@@ -76,9 +79,14 @@ def scan_html_files():
 
 
 def rel_to_url(rel_path):
-    """相對路徑 → 完整 URL（自動 URL encode 非 ASCII）"""
+    """相對路徑 → 完整 URL（自動 URL encode 非 ASCII）
+    index.html 一律收斂成目錄根網址，避免 /index.html 與 / 兩個重複 URL"""
     parts = rel_path.split("/")
+    if parts and parts[-1] == "index.html":
+        parts = parts[:-1]
     encoded_parts = [urllib.parse.quote(p, safe="") for p in parts]
+    if not encoded_parts:
+        return f"{BASE_URL}/"
     return f"{BASE_URL}/" + "/".join(encoded_parts)
 
 
