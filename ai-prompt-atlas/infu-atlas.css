@@ -502,3 +502,18 @@ html body .hero p{color:#3A342C!important;text-shadow:0 1px 0 rgba(255,255,255,.
 
 /* 漸層字不要白暈，避免被洗淡 */
 html body .hero h1 span{text-shadow:none!important;filter:drop-shadow(0 2px 6px rgba(255,255,255,.85))}
+
+/* ============ atlas 首頁 hero：內容置左 + 與下方清單無間距 ============ */
+html body .hero.hero-index{text-align:left!important;margin-bottom:0!important;padding-bottom:20px!important}
+html body .hero.hero-index .infu-pills{justify-content:flex-start!important;text-align:left!important}
+html body .hero.hero-index h1,
+html body .hero.hero-index p{margin-left:0!important;margin-right:0!important;text-align:left!important}
+html body .hero.hero-index p{max-width:none!important}
+html body .hero.hero-index .pentries{text-align:left!important}
+html body .hero.hero-index .hots{justify-content:flex-start!important;text-align:left!important}
+html body .hero.hero-index .nums{justify-content:flex-start!important}
+html body .hero.hero-index .nums div{text-align:left!important}
+/* 下方區塊緊貼 hero，不留空段 */
+html body .hero.hero-index + *{margin-top:0!important;padding-top:0!important}
+html body .hero.hero-index::after{display:none!important}
+html body .infu-index-after{margin-top:0!important;padding-top:0!important}
