@@ -1242,6 +1242,8 @@ html body .hero.hero-home::after{display:none!important}
 }
 
 /* ============ v37 · 統一底色・刪霧面・hero 原圖不透明・畫面右移露女孩 ============ */
+/* 0) 鎖住橫向溢出，避免整頁被推移 */
+html,html body{max-width:100%!important;overflow-x:hidden!important}
 /* 1) 全站底色統一（body / page / main / 側欄 / hero 底） */
 html body,html body .page,html body main.wrap,html body .wrap,
 html body aside.side,html body .side{
@@ -1257,9 +1259,9 @@ html body .hero.hero-home{
   background-image:url("../assets/webp/infucoco_daisy_spring_walk.webp")!important;
   background-repeat:no-repeat!important;
   background-attachment:scroll!important;
-  background-size:132% auto!important;
-  background-position:left 68%!important;
-  min-height:min(70vh,620px)!important;
+  background-size:126% auto!important;
+  background-position:left 60%!important;
+  min-height:min(74vh,660px)!important;
   position:relative!important;isolation:isolate!important;
 }
 /* 3) 文字留在左半，不壓到女孩（女孩約在 72%～82% 位置） */
@@ -1279,8 +1281,7 @@ html body .hero.hero-home::after{
     background-size:auto 100%!important;
     background-position:72% 60%!important;
     align-items:center!important;text-align:center!important;padding:64px 18px 52px!important;
-  }
-  html body .hero.hero-home h1,
+  }  html body .hero.hero-home h1,
   html body .hero.hero-home p,
   html body .hero.hero-home .hots{max-width:none!important}
   html body .hero.hero-home h1{font-size:clamp(23px,5.6vw,34px)!important}
@@ -1349,3 +1350,97 @@ html body .hero.hero-clean h1{
 }
 html body .hero.hero-clean::before,html body .hero.hero-clean::after{display:none!important}
 @media(max-width:640px){html body .hero.hero-clean{min-height:38vh!important}}
+
+/* ============ v39 · 站頭內容靠左（取消 1500 置中），中寬度不再擠到換行 ============ */
+html body header .bar,
+html body .bar{
+  max-width:none!important;margin:0!important;
+  padding:10px 16px!important;gap:12px!important;
+  justify-content:flex-start!important;align-items:center!important;
+}
+html body .bar .logo{margin-left:0!important}
+html body .bar .count{flex:0 0 auto!important;white-space:nowrap!important;margin-left:auto!important}
+html body .bar .searchwrap{flex:1 1 auto!important;min-width:0!important}
+@media(max-width:1320px){
+  html body .bar .pnav{display:none!important}
+  html body .bar .searchwrap{order:3}
+  html body .bar .count{order:2;margin-left:0!important}
+  html body .bar .burger{order:1}
+}
+
+/* ============ v40 · 子頁 hero：只留滿版圖、高度砍半、文字全撤（僅首頁保留文字） ============ */
+html body .hero.hero-clean{
+  height:clamp(170px,20vw,250px)!important;
+  min-height:0!important;max-height:none!important;
+  padding:0!important;margin:0 0 18px!important;
+  background-size:cover!important;background-position:center 52%!important;
+  display:block!important;overflow:hidden!important;border-radius:0!important;
+}
+html body .hero.hero-clean .eyebrow,
+html body .hero.hero-clean>p,
+html body .hero.hero-clean .hint,
+html body .hero.hero-clean .stat,
+html body .hero.hero-clean .nums,
+html body .hero.hero-clean .hots{display:none!important}
+html body .hero.hero-clean h1,
+html body .hero.hero-clean h2{
+  position:absolute!important;width:1px!important;height:1px!important;
+  overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;
+  border:0!important;padding:0!important;margin:-1px!important;
+}
+html body .hero.hero-clean::before,html body .hero.hero-clean::after{display:none!important}
+html body .hero.hero-clean .pentries,
+html body .hero.hero-clean .hots{margin:0!important}
+@media(max-width:640px){
+  html body .hero.hero-clean{height:clamp(140px,32vw,190px)!important;margin-bottom:12px!important}
+}
+
+/* ============ v41 · 搬出 hero 的「資料庫導覽／熱門搜尋」改成紙卡樣式 ============ */
+html body .hero.hero-clean ~ .pentries{
+  display:flex!important;flex-wrap:wrap!important;gap:8px!important;
+  padding:0 clamp(16px,2.6vw,40px)!important;margin:0 0 10px!important;
+}
+html body .hero.hero-clean ~ .pentries .pe{
+  display:inline-flex!important;align-items:center!important;gap:7px!important;
+  padding:9px 14px!important;border-radius:12px!important;
+  background:#FFFDF8!important;border:1px solid #E7DCCB!important;
+  color:#2A251E!important;text-decoration:none!important;
+  box-shadow:0 1px 0 #fff inset,0 3px 10px -6px rgba(27,24,19,.5)!important;
+  transition:transform .16s,box-shadow .16s!important;
+}
+html body .hero.hero-clean ~ .pentries .pe:hover{transform:translateY(-2px)!important;box-shadow:0 8px 18px -10px rgba(27,24,19,.6)!important}
+html body .hero.hero-clean ~ .pentries .pe b{color:#1B1813!important;font-weight:800!important;font-size:12.6px!important;line-height:1.2!important}
+html body .hero.hero-clean ~ .pentries .pe span{color:#B8438C!important;font-weight:800!important;font-size:11.6px!important;font-variant-numeric:tabular-nums}
+html body .hero.hero-clean ~ .pentries .pe.on{background-image:var(--infu-grad)!important;border-color:transparent!important}
+html body .hero.hero-clean ~ .pentries .pe.on b,
+html body .hero.hero-clean ~ .pentries .pe.on span{color:#fff!important}
+
+html body .hero.hero-clean ~ .hots{
+  display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:7px!important;
+  padding:0 clamp(16px,2.6vw,40px)!important;margin:0 0 16px!important;
+}
+html body .hero.hero-clean ~ .hots .hotlb{font-size:11px!important;letter-spacing:.16em!important;color:#9A8F7F!important;margin-right:4px}
+html body .hero.hero-clean ~ .hots .hot{
+  background:#FFFDF8!important;border:1px solid #E7DCCB!important;border-radius:999px!important;
+  padding:6px 13px!important;font-size:12.2px!important;color:#3A342C!important;cursor:pointer!important;
+  transition:all .16s!important;
+}
+html body .hero.hero-clean ~ .hots .hot:hover{background:#1B1813!important;color:#fff!important;border-color:#1B1813!important}
+
+/* ============ v42 · 子頁也吃同一套「側欄只佔一次」版面，hero 滿版貼邊 ============ */
+@media(min-width:1001px){
+  html body .page{grid-template-columns:264px minmax(0,1fr)!important;padding:0!important}
+  html body main.wrap{
+    margin-left:0!important;width:auto!important;max-width:none!important;min-width:0!important;
+    padding:0 clamp(16px,2.4vw,34px) 56px!important;overflow:visible!important;
+  }
+  html body .hero.hero-clean{
+    margin-left:calc(-1 * clamp(16px,2.4vw,34px))!important;
+    margin-right:calc(-1 * clamp(16px,2.4vw,34px))!important;
+  }
+}
+html body .hero.hero-clean ~ .pentries,
+html body .hero.hero-clean ~ .hots{
+  justify-content:flex-start!important;
+  padding-left:0!important;padding-right:0!important;
+}
