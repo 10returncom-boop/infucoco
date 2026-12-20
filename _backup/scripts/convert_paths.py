@@ -38,6 +38,36 @@ def convert(text, prefix):
     return out
 
 
+BARE = re.compile(r'\bhref="([^"]+)"')
+
+
+def fix_bare(text, base_dir):
+    """把依賴伺服器省略副檔名的相對連結，補成 xxx.html 或 dir/index.html"""
+    def repl(m):
+        val = m.group(1)
+        if not val or val.startswith(("#", "/", "mailto:", "tel:", "http", "//", "javascript:", "data:")):
+            return m.group(0)
+        if "'+" in val or "${" in val or "%" in val and not val.startswith("%"):
+            pass
+        m2 = re.match(r'^([^?#]*)([?#].*)?$', val)
+        path, tail = m2.group(1), m2.group(2) or ""
+        if not path or "'+" in path or "${" in path:
+            return m.group(0)
+        if path.endswith("/"):
+            if os.path.isfile(os.path.join(base_dir, path, "index.html")):
+                return 'href="%sindex.html%s"' % (path, tail)
+            return m.group(0)
+        last = path.split("/")[-1]
+        if "." in last:                      # 已有副檔名
+            return m.group(0)
+        if os.path.isfile(os.path.join(base_dir, path + ".html")):
+            return 'href="%s.html%s"' % (path, tail)
+        if os.path.isfile(os.path.join(base_dir, path, "index.html")):
+            return 'href="%s/index.html%s"' % (path, tail)
+        return m.group(0)
+    return BARE.sub(repl, text)
+
+
 if __name__ == "__main__":
     check = "--check" in sys.argv
     changed = 0
@@ -50,6 +80,7 @@ if __name__ == "__main__":
             text = f.read()
         scanned += 1
         new = convert(text, prefix)
+        new = fix_bare(new, os.path.dirname(path))
         if new != text:
             changed += 1
             if not check:

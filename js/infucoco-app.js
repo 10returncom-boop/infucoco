@@ -2,6 +2,13 @@
 (function(){
   "use strict";
 
+/* 站台根目錄：不論頁面在哪一層、或用 file:// 開，都能正確組出連結 */
+const ROOT = (function(){
+  const s = document.currentScript || document.querySelector('script[src$="infucoco-app.js"]');
+  return s ? s.src.replace(/[^/]*$/, "").replace(/js\/$/, "") : "";
+})();
+
+
   function toast(msg){
     let el = document.getElementById("toast");
     if(!el){
@@ -29,22 +36,22 @@
         <div class="popover-dropdown" id="tools-pop">
           <div class="popover-dropdown__head"><span class="popover-dropdown__title">快速跳轉</span><button class="icon-btn" id="pop-close" type="button" style="width:32px;height:32px" aria-label="關閉">×</button></div>
           <div class="popover-dropdown__grid">
-            <a class="popover-dropdown__link" href="quotes.html">金句</a>
-            <a class="popover-dropdown__link" href="stories.html">故事</a>
-            <a class="popover-dropdown__link" href="game-hub/index.html">遊戲</a>
-            <a class="popover-dropdown__link" href="quiz.html">心靈療癒</a>
-            <a class="popover-dropdown__link" href="gallery.html">infu世界</a>
-            <a class="popover-dropdown__link" href="stickers.html">數位商品</a>
-            <a class="popover-dropdown__link" href="/shop/">周邊</a>
-            <a class="popover-dropdown__link" href="member.html">會員</a>
-            <a class="popover-dropdown__link" href="about.html">關於</a>
+            <a class="popover-dropdown__link" href="${ROOT}quotes.html">金句</a>
+            <a class="popover-dropdown__link" href="${ROOT}stories.html">故事</a>
+            <a class="popover-dropdown__link" href="${ROOT}game-hub/index.html">遊戲</a>
+            <a class="popover-dropdown__link" href="${ROOT}quiz.html">心靈療癒</a>
+            <a class="popover-dropdown__link" href="${ROOT}gallery.html">infu世界</a>
+            <a class="popover-dropdown__link" href="${ROOT}stickers.html">數位商品</a>
+            <a class="popover-dropdown__link" href="https://infucoco.com/shop/">周邊</a>
+            <a class="popover-dropdown__link" href="${ROOT}member.html">會員</a>
+            <a class="popover-dropdown__link" href="${ROOT}about.html">關於</a>
             <div class="popover-dropdown__title" style="grid-column:1/-1;margin:10px 0 2px">工具百寶箱</div>
-            <a class="popover-dropdown__link" href="infucoco-iconlib/index.html">特殊符號</a>
-            <a class="popover-dropdown__link" href="infucoco-iconlib/emoji/index.html">Emoji</a>
-            <a class="popover-dropdown__link" href="infucoco-iconlib/kaomoji/index.html">顏文字</a>
-            <a class="popover-dropdown__link" href="infucoco-iconlib/blank/index.html">空白分隔</a>
-            <a class="popover-dropdown__link" href="infucoco-iconlib/font/index.html">花式字體</a>
-            <a class="popover-dropdown__link" href="infucoco-iconlib/text-tools/index.html">文字工具</a>
+            <a class="popover-dropdown__link" href="${ROOT}infucoco-iconlib/index.html">特殊符號</a>
+            <a class="popover-dropdown__link" href="${ROOT}infucoco-iconlib/emoji/index.html">Emoji</a>
+            <a class="popover-dropdown__link" href="${ROOT}infucoco-iconlib/kaomoji/index.html">顏文字</a>
+            <a class="popover-dropdown__link" href="${ROOT}infucoco-iconlib/blank/index.html">空白分隔</a>
+            <a class="popover-dropdown__link" href="${ROOT}infucoco-iconlib/font/index.html">花式字體</a>
+            <a class="popover-dropdown__link" href="${ROOT}infucoco-iconlib/text-tools/index.html">文字工具</a>
           </div>
         </div>
       </div>`;
