@@ -1,6 +1,1 @@
-/shop/api/*
-  Cache-Control: no-store
-  X-Robots-Tag: noindex
-
-/shop/*
-  X-Robots-Tag: noindex, nofollow
+# Cloudflare Pages 標頭設定（商店已移除，保留檔案給日後使用）

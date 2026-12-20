@@ -8,7 +8,7 @@
 """
 import os, re, sys, io
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SKIP_DIRS = {"_backup", "_存檔", "_shots", ".git", "node_modules", ".wrangler"}
 
 ATTR = re.compile(r'\b(href|src|poster|data-src|data-bg|action|srcset|data-srcset)="/(?!/)([^"]*)"')
@@ -87,3 +87,4 @@ if __name__ == "__main__":
                 with io.open(path, "w", encoding="utf-8", newline="") as f:
                     f.write(new)
     print("%s：掃描 %d 個 HTML，%s %d 個" % ("檢查" if check else "轉換", scanned, "需轉換" if check else "已轉換", changed))
+

@@ -42,7 +42,6 @@ const ROOT = (function(){
             <a class="popover-dropdown__link" href="${ROOT}quiz.html">心靈療癒</a>
             <a class="popover-dropdown__link" href="${ROOT}gallery.html">infu世界</a>
             <a class="popover-dropdown__link" href="${ROOT}stickers.html">數位商品</a>
-            <a class="popover-dropdown__link" href="https://infucoco.com/shop/">周邊</a>
             <a class="popover-dropdown__link" href="${ROOT}member.html">會員</a>
             <a class="popover-dropdown__link" href="${ROOT}about.html">關於</a>
             <div class="popover-dropdown__title" style="grid-column:1/-1;margin:10px 0 2px">工具百寶箱</div>

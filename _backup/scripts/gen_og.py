@@ -8,7 +8,7 @@ infucoco 各區塊 OG 分享圖 + favicon 產生器
 import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OG_DIR = os.path.join(ROOT, "assets", "og")
 ICON_DIR = os.path.join(ROOT, "assets", "icons")
 os.makedirs(OG_DIR, exist_ok=True)
@@ -284,6 +284,7 @@ if __name__ == "__main__":
     for s in SECTIONS:
         build_favicon(s["key"], s["icon"], s["c1"], s["c2"], s["accent"])
         print("ICON", s["key"])
+
 
 
 

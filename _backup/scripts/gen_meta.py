@@ -6,7 +6,7 @@ infucoco 全站 head 標籤統一器
 """
 import os, re, sys, io
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SITE = "https://infucoco.com"
 BRAND = "infucoco 文創數字的異想世界"
 
@@ -122,16 +122,9 @@ add("ai-prompt-atlas/404.html", "/ai-prompt-atlas/404", "找不到這個指令�
     "這個指令頁不存在。回到指令庫首頁，用搜尋或分類重新找一次。",
     "bronze-atlas", "atlas", "#2D1B69")
 
-# ---------- 選物 ----------
-add("shop.html", "/shop", "茶與香・線上選物｜infucoco",
-    "infucoco 線上選物：茶、香與日常小物，一杯茶的時間，把日子過得慢一點。",
-    "bronze-shop", "shop", "#96602F")
-add("shop/index.html", "/shop/", "茶與香・線上選物｜infucoco",
-    "infucoco 線上選物：商品分類、購物車、詢價單與訂單查詢，同一頁完成。",
-    "bronze-shop", "shop", "#96602F")
+'
 
-
-def esc(s):
+def esc'(s):
     return s.replace('"', "&quot;")
 
 
@@ -214,4 +207,6 @@ if __name__ == "__main__":
         if not r.startswith("缺少") and not r.startswith("找不到"):
             ok += 1
     print("---- 完成 %d / %d 頁 %s" % (ok, len(P), "(dry run)" if dry else ""))
+
+
 

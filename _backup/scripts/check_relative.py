@@ -2,7 +2,7 @@
 """模擬 file:// 開啟：把每頁的相對連結／資產逐一對應到磁碟，檢查是否存在"""
 import os, re, io, sys
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 PAGES = [
     "index.html", "index-v2.html", "404.html", "about.html", "member.html", "gallery.html",
     "stories.html", "fable-bridge-stars.html", "fable-cosmic-cafe.html", "fable-fireworks.html",
@@ -16,7 +16,6 @@ PAGES = [
     "ai-prompt-atlas/product-atlas.html", "ai-prompt-atlas/mgmt-atlas.html",
     "ai-prompt-atlas/ind-atlas.html", "ai-prompt-atlas/all-atlas.html",
     "ai-prompt-atlas/ai-resources.html", "ai-prompt-atlas/404.html",
-    "shop.html", "shop/index.html",
 ]
 ATTR = re.compile(r'\b(?:href|src|poster|data-src|data-bg)="([^"]+)"')
 
@@ -44,4 +43,6 @@ for page in PAGES:
 print("檢查 %d 筆相對連結／資產，缺檔 %d 筆" % (total, bad))
 for r in report[:25]:
     print("  ✗", r[0], "->", r[1], "|", os.path.relpath(r[2], ROOT) if r[2] else "")
+
+
 
