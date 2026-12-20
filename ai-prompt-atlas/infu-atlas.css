@@ -1031,3 +1031,46 @@ html body .ix-stat--note span{color:#B9A88E!important}
   html body .ix-stat:nth-child(2n){border-right:0!important}
   html body .ix-row{padding:11px 14px!important;grid-template-columns:28px 1fr auto!important}
 }
+
+/* ============================================================
+   v28 · 首頁滿版（full-bleed）2026-12-20
+   做法：hero 與數據帶用 100vw 突破容器；內距改由區塊自己控制
+   ============================================================ */
+body.ix-wide .page{max-width:none!important;padding-left:0!important;padding-right:0!important}
+body.ix-wide main.wrap{max-width:none!important;width:100%!important;padding:0 0 56px!important}
+body.ix-wide #sections,
+body.ix-wide #pager{padding-inline:clamp(14px,3.2vw,44px)!important}
+
+html body .ix-hero,
+html body .ix-stats{
+  width:100vw!important;
+  max-width:100vw!important;
+  margin-left:calc(50% - 50vw)!important;
+  margin-right:calc(50% - 50vw)!important;
+  border-radius:0!important;
+  box-sizing:border-box!important;
+}
+html body .ix-hero__grid{
+  padding-left:clamp(20px,4.6vw,84px)!important;
+  padding-right:clamp(20px,4.6vw,84px)!important;
+  padding-top:clamp(32px,5vw,72px)!important;
+  padding-bottom:clamp(26px,3.6vw,52px)!important;
+  max-width:1720px!important;
+  margin:0 auto!important;
+}
+html body .ix-stat{padding-left:clamp(20px,4.6vw,84px)!important}
+html body .ix-stat:last-child{padding-right:clamp(20px,4.6vw,84px)!important}
+@media(max-width:1040px){
+  html body .ix-stat{padding-left:clamp(16px,4vw,32px)!important}
+}
+
+/* v28b · 取消 100vw（避免與側欄重疊、避免出現橫向捲軸），改「容器全寬 + 區塊內距」 */
+html,body.ix-wide{overflow-x:hidden!important}
+html body .ix-hero,
+html body .ix-stats{
+  width:auto!important;max-width:none!important;
+  margin-left:0!important;margin-right:0!important;
+  border-radius:0!important;
+}
+body.ix-wide .side{margin:16px 0 16px 16px!important}
+body.ix-wide .ix-index__hd{padding-right:clamp(18px,3vw,28px)!important}
