@@ -1675,3 +1675,102 @@ html body .hero.hero-clean h1.hero-title{right:34%!important}
 @media(max-width:900px){
   html body .hero.hero-clean h1.hero-title{right:20%!important}
 }
+
+/* v61 · 短版 hero banner（8 子頁頂部滿版圖，含主題字） */
+html body img.atlas-hero-banner{display:block!important;width:100%!important;height:auto!important;aspect-ratio:2048/620;object-fit:cover;border-radius:16px!important;border:1px solid var(--line)!important;margin:0 0 18px!important;box-shadow:none!important}
+@media(max-width:640px){
+  html body img.atlas-hero-banner{border-radius:12px!important;margin-bottom:12px!important}
+}
+/* v62 · 短版 hero banner 上線：8 個子頁 hero 換成 2048×620 滿版主題橫幅（字已在圖內，舊白標籤隱藏） */
+html body .hero.hero-clean.hero-atlas-ai{background-image:url("../assets/webp/hero-atlas-ai-infucoco.webp")!important}
+html body .hero.hero-clean.hero-atlas-prompts{background-image:url("../assets/webp/hero-atlas-prompts-infucoco.webp")!important}
+html body .hero.hero-clean.hero-atlas-resources{background-image:url("../assets/webp/hero-atlas-resources-infucoco.webp")!important}
+html body .hero.hero-clean.hero-atlas-all{background-image:url("../assets/webp/hero-atlas-all-infucoco.webp")!important}
+html body .hero.hero-clean.hero-atlas-ind{background-image:url("../assets/webp/hero-atlas-ind-infucoco.webp")!important}
+html body .hero.hero-clean.hero-atlas-mgmt{background-image:url("../assets/webp/hero-atlas-mgmt-infucoco.webp")!important}
+html body .hero.hero-clean.hero-atlas-product{background-image:url("../assets/webp/hero-atlas-product-infucoco.webp")!important}
+html body .hero.hero-clean.hero-atlas-story{background-image:url("../assets/webp/hero-atlas-story-infucoco.webp")!important}
+html body .hero.hero-clean[class*="hero-atlas-"]{
+  background-size:cover!important;background-position:center center!important;background-repeat:no-repeat!important;
+  height:auto!important;min-height:0!important;max-height:none!important;
+  aspect-ratio:2048/620!important;padding:0!important;margin:0 0 18px!important;
+  border-radius:16px!important;overflow:hidden!important;
+}
+@media(max-width:900px){
+  html body .hero.hero-clean[class*="hero-atlas-"]{aspect-ratio:2048/620!important;min-height:0!important;border-radius:12px!important;margin-bottom:12px!important}
+}
+/* 舊的白色標籤（神奇的指令）已烘進圖，只在讀屏保留 */
+html body .hero.hero-clean[class*="hero-atlas-"] .hero-title,
+html body .hero.hero-clean[class*="hero-atlas-"] h1,
+html body .hero.hero-clean[class*="hero-atlas-"] p,
+html body .hero.hero-clean[class*="hero-atlas-"] .hint{
+  position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;
+  clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important;padding:0!important;
+  margin:-1px!important;background:none!important;box-shadow:none!important;color:transparent!important;
+}
+/* v63 · 短版 hero banner 改為 <img> 直出（背景 cover 在部分瀏覽器會放大失真），舊 hero 還原成文字卡 */
+html body img.atlas-hero-banner{
+  display:block!important;width:100%!important;height:auto!important;aspect-ratio:2048/620;
+  object-fit:cover;border-radius:16px!important;border:1px solid var(--line)!important;
+  margin:0 0 16px!important;box-shadow:0 10px 26px -18px rgba(27,24,19,.55)!important;
+}
+html body .hero.hero-clean[class*="hero-atlas-"]{
+  background-image:none!important;background:var(--paper)!important;
+  height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;
+  padding:clamp(18px,2.2vw,26px) clamp(16px,2.2vw,26px)!important;
+  margin:0 0 16px!important;border:1px solid var(--line)!important;border-radius:14px!important;overflow:visible!important;
+}
+html body .hero.hero-clean[class*="hero-atlas-"] h1,
+html body .hero.hero-clean[class*="hero-atlas-"] h1.hero-title{
+  position:static!important;width:auto!important;height:auto!important;overflow:visible!important;
+  clip-path:none!important;-webkit-clip-path:none!important;white-space:normal!important;
+  margin:0 0 8px!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;
+  color:var(--ink,#1B1813)!important;font-size:clamp(21px,2.5vw,29px)!important;line-height:1.35!important;
+  transform:none!important;left:auto!important;right:auto!important;bottom:auto!important;top:auto!important;max-width:none!important;
+}
+html body .hero.hero-clean[class*="hero-atlas-"] p{
+  position:static!important;width:auto!important;height:auto!important;clip-path:none!important;
+  margin:0!important;color:var(--txt2,#5C544A)!important;font-size:13.4px!important;line-height:1.85!important;
+}
+html body .hero.hero-clean[class*="hero-atlas-"] .hint{
+  position:static!important;width:auto!important;height:auto!important;clip-path:none!important;
+  margin-top:12px!important;display:flex!important;gap:8px!important;flex-wrap:wrap!important;
+}
+@media(max-width:640px){
+  html body img.atlas-hero-banner{border-radius:12px!important;margin-bottom:12px!important}
+}
+/* v64 · 舊 hero 卡精簡：只留說明文字（標題與三個小標已由 banner 表達） */
+html body .hero.hero-clean[class*="hero-atlas-"]{
+  padding:14px 18px!important;border-radius:12px!important;margin:0 0 14px!important;
+}
+html body .hero.hero-clean[class*="hero-atlas-"]>p{
+  display:block!important;visibility:visible!important;opacity:1!important;
+  position:static!important;width:auto!important;height:auto!important;clip-path:none!important;
+  margin:0!important;text-align:left!important;max-width:none!important;
+  color:#4A4339!important;font-size:13.2px!important;line-height:1.85!important;text-shadow:none!important;
+}
+html body .hero.hero-clean[class*="hero-atlas-"] .hero-title,
+html body .hero.hero-clean[class*="hero-atlas-"] h1{
+  position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;
+  clip-path:inset(50%)!important;margin:-1px!important;padding:0!important;border:0!important;
+}
+html body .hero.hero-clean[class*="hero-atlas-"] .hint{display:none!important}
+@media(max-width:640px){
+  html body .hero.hero-clean[class*="hero-atlas-"]{padding:12px 14px!important;margin-bottom:12px!important}
+  html body .hero.hero-clean[class*="hero-atlas-"]>p{font-size:12.6px!important;line-height:1.8!important}
+}
+/* v65 · 標題靠左、與說明同一軸線 */
+html body .hero.hero-clean[class*="hero-atlas-"] h1,
+html body .hero.hero-clean[class*="hero-atlas-"] h1.hero-title{
+  position:static!important;width:auto!important;height:auto!important;overflow:visible!important;
+  clip-path:none!important;-webkit-clip-path:none!important;white-space:normal!important;
+  left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;transform:none!important;
+  margin:0 0 6px!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;
+  text-align:left!important;color:#1B1813!important;font-size:clamp(19px,2.1vw,24px)!important;line-height:1.35!important;
+  max-width:none!important;display:block!important;
+}
+/* v66 · 說明段落正常換行（手機不橫向溢出） */
+html body .hero.hero-clean[class*="hero-atlas-"]>p{
+  white-space:normal!important;word-break:break-word!important;overflow-wrap:anywhere!important;
+  max-width:100%!important;text-align:left!important;
+}
