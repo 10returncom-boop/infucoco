@@ -1774,3 +1774,5 @@ html body .hero.hero-clean[class*="hero-atlas-"]>p{
   white-space:normal!important;word-break:break-word!important;overflow-wrap:anywhere!important;
   max-width:100%!important;text-align:left!important;
 }
+/* v67 · banner 加高到 2048×880，女主角完整入鏡 */
+html body img.atlas-hero-banner{aspect-ratio:2048/880!important}

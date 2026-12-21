@@ -439,7 +439,7 @@ button.pri,.cbar button.pri,.modal .ma button.pri,button.on,.pv button.on,.chk.o
 .side .chip.on,.tb.on,.chip.on,.vchip.on{background:#1f2b3d!important;color:#fff!important;border:1px solid #1f2b3d!important}
 </style>
   
-<link rel="stylesheet" href="./infu-atlas.css?v=66">
+<link rel="stylesheet" href="./infu-atlas.css?v=67">
 
 <script type="application/ld+json">
 {
@@ -9596,6 +9596,7 @@ function render(){
   syncCombo();
 }
 readHash();
+addEventListener('hashchange',function(){readHash();syncTabs();syncFilters();render();});
 (function(){var mm=/[#&]p=([^&]+)/.exec(location.hash);if(mm){var kk=decodeURIComponent(mm[1]);if(byKey(kk))jump(kk);}})();
 document.getElementById('modal').addEventListener('click',function(e){if(e.target===document.getElementById('modal'))closeModal();});
 syncTabs();
