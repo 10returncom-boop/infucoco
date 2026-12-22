@@ -284,11 +284,11 @@ body.v2{
 
 /* ---------- 姐妹站 ---------- */
 .v2-sisters{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.v2-sisters a{position:relative;display:flex;flex-direction:column;padding:0;border-radius:18px;background:var(--card);border:1px solid var(--line);box-shadow:0 14px 34px rgba(27,24,19,.1);transition:.25s;overflow:hidden;color:var(--ink)}
+.v2-sisters a{position:relative;display:flex;flex-direction:column;padding:0;border-radius:18px;background:linear-gradient(180deg,#EFEDF5 0%,#E4E1EC 100%);border:1px solid var(--line);box-shadow:0 14px 34px rgba(27,24,19,.1);transition:.25s;overflow:hidden;color:var(--ink)}
 .v2-sisters .shot{display:block;width:100%;height:150px;object-fit:cover;background:#EDE6D8;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
 .v2-sisters a:hover .shot{transform:scale(1.05)}
 .v2-sisters .dm-tag{position:absolute;top:9px;right:9px;z-index:2;font-family:"Fredoka",system-ui,sans-serif;font-size:.62rem;font-weight:600;letter-spacing:.04em;color:#fff;background:rgba(12,11,10,.52);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:3px 8px;line-height:1.2;pointer-events:none}
-.v2-sisters .sb{display:flex;flex-direction:column;gap:4px;padding:13px 16px 14px;flex:1 1 auto}
+.v2-sisters .sb{display:flex;flex-direction:column;gap:4px;padding:13px 16px 14px;flex:1 1 auto;background:transparent}
 .v2-sisters a:hover{transform:translateY(-5px) rotate(-.4deg);box-shadow:0 24px 54px rgba(27,24,19,.18);border-color:rgba(227,107,0,.35)}
 .v2-sisters a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,#E36B00,#C2539A 55%,#3552CC);transition:.32s}
 .v2-sisters a:hover::after{width:100%}
@@ -296,7 +296,7 @@ body.v2{
 .v2-sisters h3{font-size:.86rem;font-weight:900;line-height:1.45;letter-spacing:0}
 .v2-sisters p{font-size:.79rem;color:var(--soft);line-height:1.62;flex:1 1 auto;margin:0}
 .v2-sisters .dm{font-family:"Fredoka",system-ui,sans-serif;font-size:.7rem;letter-spacing:.05em;color:var(--orange);word-break:break-all;margin-top:4px}
-.v2-sisters a.is-hub{background:#fff;border-color:rgba(20,18,16,.14);color:#141210}
+.v2-sisters a.is-hub{background:linear-gradient(180deg,#EFEDF5 0%,#E4E1EC 100%);border-color:rgba(20,18,16,.14);color:#141210}
 .v2-sisters a.is-hub h3{color:#141210}
 .v2-sisters a.is-hub p{color:rgba(20,18,16,.72)}
 .v2-sisters a.is-hub .dm{color:#B04A00}
@@ -619,4 +619,8 @@ body.v2{
 <script src="js/infucoco-app.js" defer></script>
 </body>
 </html>
+
+
+
+
 
