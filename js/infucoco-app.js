@@ -52,6 +52,10 @@ const ROOT = (function(){
             <a class="popover-dropdown__link" href="${ROOT}infucoco-iconlib/blank/index.html">空白分隔</a>
             <a class="popover-dropdown__link" href="${ROOT}infucoco-iconlib/font/index.html">花式字體</a>
             <a class="popover-dropdown__link" href="${ROOT}infucoco-iconlib/text-tools/index.html">文字工具</a>
+            <div class="popover-dropdown__title" style="grid-column:1/-1;margin:10px 0 2px">姐妹站</div>
+            <a class="popover-dropdown__link sis" href="${ROOT}game-hub/index.html">遊戲追追追</a>
+            <a class="popover-dropdown__link sis" href="${ROOT}ai-prompt-atlas/index.html">AI 指令庫</a>
+            <a class="popover-dropdown__link sis" href="${ROOT}index.html#sisters">姊妹站</a>
           </div>
         </div>
       </div>`;
@@ -439,4 +443,43 @@ const ROOT = (function(){
   });
   document.addEventListener('click', function () { closeAll(null); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(null); });
+})();
+/* ===== 姐妹站：橘紫三鍵（面板 + 右下浮動選單）2026-12-22 ===== */
+(function () {
+  var R = (function () {
+    var s = document.querySelector('script[src$="infucoco-app.js"]');
+    return s ? s.src.replace(/[^/]*$/, '').replace(/js\/$/, '') : '';
+  })();
+  var ITEMS = [
+    { n: '遊戲追追追', h: R + 'game-hub/index.html' },
+    { n: 'AI 指令庫', h: R + 'ai-prompt-atlas/index.html' },
+    { n: '姊妹站', h: R + 'index.html#sisters' }
+  ];
+  function injectCss() {
+    if (document.getElementById('sis-style')) return;
+    var st = document.createElement('style');
+    st.id = 'sis-style';
+    st.textContent = [
+      '.popover-dropdown__link.sis{background:linear-gradient(135deg,#E36B00 0%,#C2539A 55%,#5B3E9E 100%)!important;border:1px solid rgba(255,255,255,.38)!important;box-shadow:0 4px 10px rgba(120,40,90,.45),0 1px 3px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.35),inset 0 -2px 4px rgba(0,0,0,.22)!important;color:#fff!important;font-weight:900;text-shadow:0 1px 2px rgba(0,0,0,.35)!important}',
+      '.popover-dropdown__link.sis:hover{background:linear-gradient(135deg,#F07F1A 0%,#D2639F 55%,#6B4BAE 100%)!important;filter:brightness(1.06);transform:translateY(-1px) scale(1.03)}',
+      '.float-actions .nav-list a.sis-float{background:linear-gradient(135deg,#E36B00 0%,#C2539A 55%,#5B3E9E 100%);color:#fff;box-shadow:0 6px 18px rgba(120,40,90,.45),inset 0 1px 0 rgba(255,255,255,.32);border:1px solid rgba(255,255,255,.28);text-shadow:0 1px 2px rgba(0,0,0,.35)}',
+      '.float-actions .nav-list a.sis-float:hover{background:linear-gradient(135deg,#F07F1A 0%,#D2639F 55%,#6B4BAE 100%)}',
+      '.float-actions .nav-list a.sis-sep{margin-top:8px}'
+    ].join('');
+    document.head.appendChild(st);
+  }
+  function initFloat() {
+    var list = document.querySelector('#float-nav .nav-list');
+    if (!list || list.querySelector('.sis-float')) return;
+    ITEMS.forEach(function (it, i) {
+      var a = document.createElement('a');
+      a.className = 'sis-float' + (i === 0 ? ' sis-sep' : '');
+      a.href = it.h;
+      a.textContent = it.n;
+      if (it.h.indexOf('index.html#sisters') === -1) { a.target = '_blank'; a.rel = 'noopener'; }
+      list.appendChild(a);
+    });
+  }
+  function boot() { injectCss(); initFloat(); }
+  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', boot); } else { boot(); }
 })();

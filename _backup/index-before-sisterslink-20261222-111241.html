@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/home-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/home-16.png">
+<link rel="alternate icon" href="assets/icons/home.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/home-180.png">
+<meta name="theme-color" content="#E36B00">
+<title>infucoco｜故事・遊戲・工具 × 5,320 條 AI 指令庫</title>
+<meta name="description" content="infucoco 文創數字的異想世界：睡前故事、療癒金句、七款小遊戲、文字工具，加上 100 主題 × 30 任務型態、5,320 條 AI 指令，一頁走完。">
+<meta name="author" content="infucoco">
+<link rel="canonical" href="https://infucoco.com/">
+<link rel="alternate" hreflang="zh-TW" href="https://infucoco.com/">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="infucoco 文創數字的異想世界">
+<meta property="og:title" content="infucoco｜故事・遊戲・工具 × 5,320 條 AI 指令庫">
+<meta property="og:description" content="infucoco 文創數字的異想世界：睡前故事、療癒金句、七款小遊戲、文字工具，加上 100 主題 × 30 任務型態、5,320 條 AI 指令，一頁走完。">
+<meta property="og:url" content="https://infucoco.com/">
+<meta property="og:image" content="https://infucoco.com/assets/og/infucoco-og-09-knowledge-full.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="infucoco｜故事・遊戲・工具 × 5,320 條 AI 指令庫">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="infucoco｜故事・遊戲・工具 × 5,320 條 AI 指令庫">
+<meta name="twitter:description" content="infucoco 文創數字的異想世界：睡前故事、療癒金句、七款小遊戲、文字工具，加上 100 主題 × 30 任務型態、5,320 條 AI 指令，一頁走完。">
+<meta name="twitter:image" content="https://infucoco.com/assets/og/infucoco-og-09-knowledge-full.jpg">
+
+<meta name="author" content="infucoco">
+
+<meta name="author" content="infucoco">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="author" content="infucoco">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"infucoco 文創數字的異想世界","url":"https://infucoco.com/","description":"故事、金句、療癒遊戲、工具百寶箱與 AI 指令庫整合入口。"}</script>
+<link rel="stylesheet" href="css/main.css">
+<style>
+/* ============================================================
+ infucoco V2 — 整合首頁
+ 設計語彙：奶油紙感（文創） × 深海藍（指令庫） × 橘紫漸層（品牌）
+ 字型：Noto Sans TC（思源黑體繁中）優先，缺字回退系統字型
+ ============================================================ */
+body.v2{
+  --paper:#FBF7EE;--paper2:#F4EDDF;--card:#FFFDF8;
+  --ink:#1B1813;--soft:#6E6757;
+  --orange:#E36B00;--purple:#7A5CC8;--mint:#3E9B6F;
+  --navy:#101A2E;--navy2:#16233B;--atlas:#3552CC;--teal:#12A08A;
+  --line:rgba(27,24,19,.12);
+  --rad:24px;
+  background:var(--paper);
+  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  color:var(--ink);
+}
+.v2-wrap{max-width:1240px;margin:0 auto;padding:0 24px;position:relative;z-index:2}
+.v2-sec{padding:88px 0;position:relative}
+#atlas,#world{scroll-margin-top:84px}
+#sisters{scroll-margin-top:84px}
+.v2-sec:nth-of-type(even){background:var(--paper2)}
+
+/* 章節標題 */
+.v2-head{margin-bottom:36px}
+.v2-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);margin-bottom:12px}
+.v2-eyebrow i{display:inline-block;width:26px;height:2px;background:currentColor;border-radius:2px;font-style:normal}
+.v2-head h2{font-size:clamp(1.9rem,4.6vw,3.4rem);font-weight:900;line-height:1.15;letter-spacing:-.02em}
+.v2-head h2 em{font-style:normal;color:var(--orange)}
+.v2-head p{color:var(--soft);max-width:640px;margin-top:12px;font-size:.98rem}
+.v2-head.center{text-align:center}
+.v2-head.center p{margin-left:auto;margin-right:auto}
+
+/* ---------- HERO：只留 infucoco 字標 ---------- */
+.v2-hero{position:relative;min-height:calc(100vh - 72px);min-height:calc(100svh - 72px);display:flex;align-items:flex-start;justify-content:center;overflow:hidden;background:#0C0B0A}
+.v2-hero__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.v2-hero__still{position:absolute;inset:0;background:url('assets/webp/infucoco_night_redapple_house_stand.webp') center/cover no-repeat;z-index:1;transition:opacity 1.4s ease}
+.v2-hero__still.fade{opacity:0}
+.v2-hero::after{content:"";position:absolute;inset:0;z-index:2;background:
+  radial-gradient(900px 520px at 20% 12%,rgba(227,107,0,.22),transparent 62%),
+  radial-gradient(820px 520px at 88% 72%,rgba(53,82,204,.3),transparent 64%),
+  linear-gradient(180deg,rgba(12,11,10,.52) 0%,rgba(12,11,10,.3) 46%,rgba(12,11,10,.9) 100%)}
+.v2-hero__inner{position:relative;z-index:3;width:100%;max-width:1240px;margin:0 auto;padding:46px 24px 0;text-align:center;color:#fff}
+.v2-hero h1{font-family:"Fredoka","Noto Sans TC",system-ui,sans-serif;font-size:clamp(1.9rem,5vw,3.5rem);font-weight:700;line-height:1;letter-spacing:.01em;margin:0;text-shadow:0 8px 30px rgba(0,0,0,.7)}
+.v2-hero h1 .v2-rip{display:inline-block;animation:v2Rip 2.6s ease-in-out infinite}
+.v2-hero h1 .v2-rip:nth-child(1){animation-delay:0s}
+.v2-hero h1 .v2-rip:nth-child(2){animation-delay:.08s}
+.v2-hero h1 .v2-rip:nth-child(3){animation-delay:.16s}
+.v2-hero h1 .v2-rip:nth-child(4){animation-delay:.24s}
+.v2-hero h1 .v2-rip:nth-child(5){animation-delay:.32s}
+.v2-hero h1 .v2-rip:nth-child(6){animation-delay:.4s}
+.v2-hero h1 .v2-rip:nth-child(7){animation-delay:.48s}
+.v2-hero h1 .v2-rip:nth-child(8){animation-delay:.56s}
+@keyframes v2Rip{0%,100%{transform:translateY(0)}45%{transform:translateY(-8px)}}
+.v2-scroll{position:absolute;left:50%;bottom:38px;z-index:3;width:13px;height:13px;margin-left:-7px;border-right:2px solid rgba(255,255,255,.75);border-bottom:2px solid rgba(255,255,255,.75);transform:rotate(45deg);animation:v2Arrow 1.9s ease-in-out infinite}
+@keyframes v2Arrow{0%,100%{transform:translateY(0) rotate(45deg);opacity:.45}50%{transform:translateY(9px) rotate(45deg);opacity:1}}
+
+/* ---------- HERO 雙按鈕 ---------- */
+.v2-hero__ctas{margin:30px 0 0}
+.v2-hero__ctas .v2-btn{box-shadow:0 14px 34px rgba(0,0,0,.34)}
+.v2-hero__ctas .v2-btn--solid:hover{transform:translateY(-3px)}
+@media(max-width:560px){
+  .v2-hero__ctas{gap:8px;margin-top:24px}
+  .v2-hero__ctas .v2-btn{padding:12px 18px;font-size:.86rem}
+}
+
+/* ---------- INTRO：原 Hero 文字下移後的新面板 ---------- */
+.v2-intro{position:relative;z-index:6;margin-top:56px}
+.v2-intro__card{max-width:none;width:100%;margin:0;background:linear-gradient(158deg,#FFFCF6 0%,#FDF1E3 40%,#FAEDF2 68%,#F1ECFB 100%);border:1px solid rgba(27,24,19,.09);border-radius:32px;box-shadow:0 28px 70px rgba(27,24,19,.14);padding:34px 40px 28px;text-align:center}
+.v2-pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
+.v2-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 15px;border-radius:999px;background:var(--paper2);border:1px solid var(--line);font-size:.74rem;font-weight:800;color:var(--soft);letter-spacing:.04em}
+.v2-pill b{background:linear-gradient(100deg,#E36B00,#C2539A 55%,#3552CC);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:900}
+.v2-intro h2{font-size:clamp(1.5rem,3.5vw,2.4rem);font-weight:900;line-height:1.32;letter-spacing:-.01em}
+.v2-intro h2 em{font-style:normal;color:var(--orange)}
+.v2-intro__p{max-width:660px;margin:14px auto 24px;color:var(--soft);font-size:.95rem;line-height:1.85}
+
+/* 搜尋框（淺色面板版） */
+.v2-search{max-width:640px;margin:0 auto 14px;display:flex;align-items:center;gap:8px;background:#F6F0E3;border-radius:999px;padding:7px 8px 7px 20px;border:1px solid rgba(27,24,19,.1);box-shadow:inset 0 1px 0 #fff}
+.v2-search input{flex:1;min-width:0;border:0;outline:none;background:transparent;font-size:.95rem;color:#1B1813;font-family:inherit;padding:9px 0}
+.v2-search input::placeholder{color:#9A9286}
+.v2-search button{flex:0 0 auto;border:0;cursor:pointer;border-radius:999px;padding:12px 24px;font-weight:900;font-size:.9rem;color:#fff;font-family:inherit;background:linear-gradient(120deg,#E36B00,#C2539A 55%,#3552CC);box-shadow:0 8px 20px rgba(194,83,154,.28);transition:.2s;white-space:nowrap}
+.v2-search button:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.v2-hots{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 auto;max-width:700px}
+.v2-hots span{font-size:.74rem;color:var(--soft);letter-spacing:.14em;text-transform:uppercase;align-self:center}
+.v2-hots a{font-size:.8rem;padding:5px 13px;border-radius:999px;border:1px solid var(--line);color:var(--ink);background:#fff;transition:.2s}
+.v2-hots a:hover{background:#1B1813;color:#fff;border-color:#1B1813}
+
+/* 按鈕 */
+.v2-ctas{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:24px 0 26px}
+.v2-btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;font-weight:900;font-size:.92rem;transition:.22s;border:1px solid transparent;font-family:inherit;cursor:pointer}
+.v2-btn--brand{background:linear-gradient(100deg,#E36B00,#C2539A 52%,#3552CC);color:#fff;box-shadow:0 12px 28px rgba(120,60,150,.26)}
+.v2-btn--brand:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.v2-btn--solid{background:linear-gradient(100deg,#FFD6AE 0%,#FFB7C8 44%,#D6C6F5 100%);color:#4A2433;box-shadow:0 12px 30px rgba(0,0,0,.24)}
+.v2-btn--solid:hover{transform:translateY(-3px) rotate(-1deg)}
+.v2-btn--outline{background:#fff;border-color:rgba(27,24,19,.16);color:var(--ink)}
+.v2-btn--outline:hover{background:#1B1813;color:#fff;border-color:#1B1813;transform:translateY(-2px)}
+.v2-btn--glass{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.36);color:#fff;backdrop-filter:blur(8px)}
+.v2-btn--glass:hover{background:#fff;color:#1B1813}
+.v2-btn--ink{background:#1B1813;color:#fff}
+.v2-btn--ink:hover{transform:translateY(-2px);background:#000}
+
+/* 統計條 */
+.v2-stats{display:grid;grid-template-columns:repeat(4,1fr);margin:0;border-top:1px solid var(--line);padding-top:20px}
+.v2-stats div{padding:2px 6px;text-align:center;border-right:1px solid var(--line)}
+.v2-stats div:last-child{border-right:0}
+.v2-stats b{display:block;font-family:"Fredoka",system-ui,sans-serif;font-size:1.5rem;font-weight:700;line-height:1.25;color:var(--ink)}
+.v2-stats b i{font-style:normal;background:linear-gradient(100deg,#E36B00,#C2539A 58%,#3552CC);-webkit-background-clip:text;background-clip:text;color:transparent}
+.v2-stats span{font-size:.72rem;color:var(--soft);letter-spacing:.08em}
+@media(max-width:720px){
+  .v2-intro{margin-top:32px}
+  .v2-intro__card{max-width:none;padding:26px 18px 22px;border-radius:24px}
+  .v2-stats{grid-template-columns:repeat(2,1fr);gap:10px 0}
+  .v2-stats div:nth-child(2){border-right:0}
+  .v2-stats div:nth-child(3),.v2-stats div:nth-child(4){padding-top:12px}
+}
+
+/* ---------- 雙引擎 ---------- */
+.v2-dual{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.v2-engine{position:relative;border-radius:var(--rad);padding:34px 30px;overflow:hidden;color:#fff;box-shadow:0 22px 56px rgba(27,24,19,.16)}
+.v2-engine--warm{background:linear-gradient(150deg,#E36B00 0%,#C2539A 46%,#7A5CC8 100%)}
+.v2-engine--cool{background:linear-gradient(150deg,#101A2E 0%,#1D2F5C 50%,#2C4AA8 100%)}
+.v2-engine::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;border:1px solid rgba(255,255,255,.18);right:-70px;top:-90px}
+.v2-engine__k{font-family:"Fredoka",system-ui,sans-serif;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;opacity:.8;margin-bottom:8px}
+.v2-engine h3{font-size:1.65rem;font-weight:900;margin-bottom:8px}
+.v2-engine p{font-size:.9rem;color:rgba(255,255,255,.86);line-height:1.75;margin-bottom:18px;max-width:420px}
+.v2-engine__links{display:flex;flex-wrap:wrap;gap:8px}
+.v2-engine__links a{padding:8px 15px;border-radius:999px;font-size:.82rem;font-weight:700;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);color:#fff;transition:.2s}
+.v2-engine__links a:hover{background:#fff;color:#1B1813;transform:translateY(-2px)}
+.v2-engine__foot{margin-top:20px;font-size:.78rem;color:rgba(255,255,255,.68)}
+.v2-bridge{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:22px;font-size:.8rem;color:var(--soft);text-align:center;flex-wrap:wrap}
+.v2-bridge b{font-weight:900;color:var(--orange)}
+@media(max-width:860px){.v2-dual{grid-template-columns:1fr}}
+
+/* ---------- AI 指令庫（深藍區） ---------- */
+.v2-atlas{background:linear-gradient(180deg,#0C1526 0%,#101A2E 40%,#0B1322 100%);color:#fff;padding:92px 0;position:relative;overflow:hidden}
+.v2-atlas::after{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#E36B00,#C2539A 34%,#3552CC 68%,#12A08A)}
+.v2-atlas::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(680px 380px at 12% 0%,rgba(53,82,204,.38),transparent 62%),
+  radial-gradient(620px 380px at 92% 22%,rgba(18,160,138,.24),transparent 64%);pointer-events:none}
+.v2-atlas .v2-eyebrow{color:#7FD8C8}
+.v2-atlas .v2-head h2{color:#fff}
+.v2-atlas .v2-head h2 em{color:#FFB347}
+.v2-atlas .v2-head p{color:rgba(255,255,255,.72)}
+.v2-atlas__bar{display:flex;align-items:center;gap:18px;flex-wrap:wrap;justify-content:space-between;margin-bottom:26px;padding:14px 18px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);border-radius:16px;backdrop-filter:blur(8px)}
+.v2-atlas__bar p{font-size:.82rem;color:rgba(255,255,255,.66);margin:0}
+.v2-atlas__bar b{color:#fff}
+.v2-db{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.v2-db a{position:relative;display:flex;flex-direction:column;gap:6px;padding:22px 22px 20px;border-radius:18px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);color:#fff;transition:.25s;overflow:hidden}
+.v2-db a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:linear-gradient(90deg,#FFB347,#8FB4FF,#7FD8C8);transition:.3s}
+.v2-db a:hover{background:rgba(255,255,255,.1);transform:translateY(-4px);border-color:rgba(255,255,255,.26)}
+.v2-db a:hover::after{width:100%}
+.v2-db__n{font-family:"Fredoka",system-ui,sans-serif;font-size:1.6rem;font-weight:700;line-height:1.1;background:linear-gradient(100deg,#FFD08A,#9FC0FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.v2-db__t{font-weight:900;font-size:1rem}
+.v2-db__d{font-size:.8rem;color:rgba(255,255,255,.62);line-height:1.6}
+.v2-db__tag{position:absolute;right:14px;top:14px;font-family:"Fredoka",system-ui,sans-serif;font-size:.64rem;letter-spacing:.1em;color:rgba(255,255,255,.42)}
+.v2-db a.is-wide{grid-column:span 2}
+@media(max-width:960px){.v2-db{grid-template-columns:repeat(2,1fr)}.v2-db a.is-wide{grid-column:span 2}}
+@media(max-width:560px){.v2-db{grid-template-columns:1fr}.v2-db a.is-wide{grid-column:span 1}}
+
+.v2-filters{margin-top:34px;display:grid;gap:18px}
+.v2-frow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.v2-frow>span{font-family:"Fredoka",system-ui,sans-serif;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.45);flex:0 0 108px}
+.v2-chip{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:rgba(255,255,255,.86);font-size:.82rem;font-weight:500;transition:.2s}
+.v2-chip em{font-style:normal;font-family:"Fredoka",system-ui,sans-serif;font-size:.68rem;color:#7FD8C8;letter-spacing:.06em}
+.v2-chip:hover{background:#fff;color:#101A2E;border-color:#fff}
+.v2-chip:hover em{color:#3552CC}
+
+/* 三步工作流 */
+.v2-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.v2-flow div{padding:22px;border-radius:18px;background:rgba(255,255,255,.05);border:1px dashed rgba(255,255,255,.18)}
+.v2-flow b{display:inline-flex;width:30px;height:30px;border-radius:50%;align-items:center;justify-content:center;font-family:"Fredoka",system-ui,sans-serif;font-size:.85rem;background:linear-gradient(135deg,#3552CC,#12A08A);color:#fff;margin-bottom:10px}
+.v2-flow h4{font-size:1rem;font-weight:900;margin-bottom:4px}
+.v2-flow p{font-size:.82rem;color:rgba(255,255,255,.66);line-height:1.7}
+@media(max-width:760px){.v2-flow{grid-template-columns:1fr}}
+
+/* ---------- Bento ---------- */
+.v2-bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:236px;gap:16px}
+.v2-bento a{position:relative;overflow:hidden;border-radius:var(--rad);background:var(--card);border:1px solid var(--line);box-shadow:0 18px 44px rgba(27,24,19,.13);transition:.3s}
+.v2-bento a:hover{transform:translateY(-6px) rotate(-.5deg);box-shadow:0 28px 64px rgba(27,24,19,.2)}
+.v2-bento img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.6s}
+.v2-bento a:hover img{transform:scale(1.07)}
+.v2-bento .ovl{position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,24,19,0) 42%,rgba(27,24,19,.78));display:flex;flex-direction:column;justify-content:flex-end;padding:20px;color:#fff}
+.v2-bento .tag{font-size:.7rem;font-weight:900;letter-spacing:.12em;color:#FFD08A;margin-bottom:5px}
+.v2-bento h3{font-size:1.22rem;font-weight:900;line-height:1.3}
+.v2-bento p{font-size:.82rem;color:rgba(255,255,255,.86);margin-top:2px}
+.v2-bento .big{grid-column:span 2;grid-row:span 2}
+.v2-bento .w2{grid-column:span 2}
+@media(max-width:900px){.v2-bento{grid-template-columns:repeat(2,1fr)}.v2-bento .big{grid-column:span 2}}
+@media(max-width:560px){.v2-bento{grid-template-columns:1fr;grid-auto-rows:220px}.v2-bento .big,.v2-bento .w2{grid-column:span 1}}
+
+/* ---------- 故事卡（原翻轉卡改版：行動裝置也能讀到全文） ---------- */
+.v2-flips{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.v2-story{position:relative;display:block;height:342px;border-radius:var(--rad);overflow:hidden;box-shadow:0 18px 44px rgba(27,24,19,.16)}
+.v2-story img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.v2-story:hover img{transform:scale(1.06)}
+.v2-story::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(27,24,19,.04) 30%,rgba(27,24,19,.58) 64%,rgba(27,24,19,.93) 100%);transition:.3s}
+.v2-story:hover::after{background:linear-gradient(180deg,rgba(27,24,19,.03) 18%,rgba(27,24,19,.66) 56%,rgba(27,24,19,.96) 100%)}
+.v2-story__body{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px 22px 24px;color:#fff}
+.v2-story__tag{display:block;font-size:.7rem;font-weight:900;letter-spacing:.14em;color:#FFD08A;margin-bottom:5px}
+.v2-story h3{font-size:1.18rem;font-weight:900;line-height:1.35}
+.v2-story p{font-size:.86rem;color:rgba(255,255,255,.9);line-height:1.7;margin-top:6px;max-height:0;opacity:0;overflow:hidden;transition:.35s}
+.v2-story .go{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:900;color:#1B1813;background:#FFD08A;border-radius:999px;opacity:0;transform:translateY(8px);transition:.35s;height:0;padding:0 16px;overflow:hidden}
+.v2-story:hover p,.v2-story:focus-visible p{max-height:120px;opacity:1}
+.v2-story:hover .go,.v2-story:focus-visible .go{opacity:1;transform:none;height:auto;padding:7px 16px;margin-top:12px}
+@media(max-width:860px){
+  .v2-flips{grid-template-columns:1fr}
+  .v2-story{height:auto;background:#1B1813}
+  .v2-story img{position:relative;height:210px}
+  .v2-story::after{display:none}
+  .v2-story__body{position:relative;padding:18px 20px 20px}
+  .v2-story p{max-height:none;opacity:1}
+  .v2-story .go{opacity:1;transform:none;height:auto;padding:7px 16px;margin-top:12px}
+}
+
+/* ---------- 遊戲 ---------- */
+.v2-games{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.v2-games a{display:block;border-radius:var(--rad);overflow:hidden;border:1px solid var(--line);background:var(--card);transition:.25s;box-shadow:0 16px 40px rgba(27,24,19,.12)}
+.v2-games a:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 26px 56px rgba(27,24,19,.2)}
+.v2-games .thumb{height:168px;background-size:cover;background-position:center;display:flex;align-items:flex-start;padding:12px}
+.v2-games .cat{background:rgba(27,24,19,.72);color:#fff;padding:4px 12px;border-radius:999px;font-size:.72rem;font-weight:900}
+.v2-games .info{padding:16px 18px 20px}
+.v2-games h4{font-size:1.04rem;font-weight:900}
+.v2-games p{font-size:.84rem;color:var(--soft);margin-top:4px;line-height:1.65}
+@media(max-width:860px){.v2-games{grid-template-columns:1fr}}
+.v2-more{text-align:center;margin-top:30px}
+
+/* ---------- 會員 CTA ---------- */
+.v2-join{background:linear-gradient(120deg,#E36B00 0%,#C2539A 42%,#5F3FA8 100%);color:#fff;border-radius:32px;padding:52px 44px;display:grid;grid-template-columns:1.35fr 1fr;gap:30px;align-items:center;box-shadow:0 28px 70px rgba(95,63,168,.28);position:relative;overflow:hidden}
+.v2-join::before{content:"";position:absolute;right:-60px;bottom:-90px;width:300px;height:300px;border-radius:50%;border:1px solid rgba(255,255,255,.22)}
+.v2-join h2{font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:900;line-height:1.25;margin-bottom:10px}
+.v2-join p{color:rgba(255,255,255,.9);font-size:.94rem;line-height:1.8;max-width:520px}
+.v2-join__btns{display:flex;flex-direction:column;gap:10px;align-items:stretch;max-width:280px;margin-left:auto}
+.v2-join__btns .v2-btn{justify-content:center}
+@media(max-width:860px){.v2-join{grid-template-columns:1fr;padding:38px 26px;text-align:center}.v2-join__btns{justify-content:center;margin:0 auto}}
+
+/* 進場微動（只用位移，不動透明度，任何環境都不會出現空白區塊） */
+.v2-rv{animation:v2In .65s cubic-bezier(.2,.8,.2,1) both}
+@keyframes v2In{from{transform:translateY(14px)}to{transform:none}}
+.v2-d1{animation-delay:.08s}.v2-d2{animation-delay:.16s}.v2-d3{animation-delay:.24s}
+@media(prefers-reduced-motion:reduce){.v2-rv{animation:none}.v2-hero h1 .v2-rip{animation:none}}
+
+/* ---------- 姐妹站 ---------- */
+.v2-sisters{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.v2-sisters a{position:relative;display:flex;flex-direction:column;gap:5px;padding:20px 19px 17px;border-radius:18px;background:var(--card);border:1px solid var(--line);box-shadow:0 14px 34px rgba(27,24,19,.1);transition:.25s;overflow:hidden;color:var(--ink)}
+.v2-sisters a:hover{transform:translateY(-5px) rotate(-.4deg);box-shadow:0 24px 54px rgba(27,24,19,.18);border-color:rgba(227,107,0,.35)}
+.v2-sisters a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,#E36B00,#C2539A 55%,#3552CC);transition:.32s}
+.v2-sisters a:hover::after{width:100%}
+.v2-sisters .ico{font-size:1.32rem;line-height:1.1;margin-bottom:2px}
+.v2-sisters h3{font-size:.96rem;font-weight:900;line-height:1.4}
+.v2-sisters p{font-size:.79rem;color:var(--soft);line-height:1.62;flex:1 1 auto;margin:0}
+.v2-sisters .dm{font-family:"Fredoka",system-ui,sans-serif;font-size:.7rem;letter-spacing:.05em;color:var(--orange);word-break:break-all;margin-top:4px}
+.v2-sisters a.is-hub{background:linear-gradient(150deg,#101A2E 0%,#1D2F5C 55%,#2C4AA8 100%);border-color:rgba(255,255,255,.14);color:#fff}
+.v2-sisters a.is-hub h3{color:#fff}
+.v2-sisters a.is-hub p{color:rgba(255,255,255,.76)}
+.v2-sisters a.is-hub .dm{color:#7FD8C8}
+@media(max-width:1024px){.v2-sisters{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.v2-sisters{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:460px){.v2-sisters{grid-template-columns:1fr}}
+
+/* 補充：沿用主站頁尾、浮動選單 */
+.v2-footlinks{display:flex;flex-wrap:wrap;gap:6px 14px}
+.v2-footlinks a{font-size:.82rem}
+</style>
+</head>
+<body class="v2">
+
+<header class="site-header"><div class="header-inner">
+<a href="https://infucoco.com/" class="logo" aria-label="infucoco 首頁"><span class="rip">i</span><span class="rip">n</span><span class="rip">f</span><span class="rip">u</span><span class="rip">c</span><span class="rip">o</span><span class="rip">c</span><span class="rip">o</span><small>文創數字的異想世界</small></a>
+<nav class="nav-links">
+  <a href="./index.html" class="active">首頁</a>
+  <span class="nav-dd"><button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">AI 指令庫<span class="nav-dd-arrow">▾</span></button><div class="nav-dd-panel"><a href="ai-prompt-atlas/index.html"><span class="mm-icon">⌘</span>指令庫首頁</a><a href="ai-prompt-atlas/ai-prompt-atlas.html"><span class="mm-icon">📚</span>指令大全 1,300</a><a href="ai-prompt-atlas/ai-prompts.html"><span class="mm-icon">🧩</span>主題指令庫 3,000</a><a href="ai-prompt-atlas/story-atlas.html"><span class="mm-icon">✍️</span>創作指令包 100</a><a href="ai-prompt-atlas/product-atlas.html"><span class="mm-icon">🛍️</span>商機商品包 110</a><a href="ai-prompt-atlas/mgmt-atlas.html"><span class="mm-icon">📊</span>管理五管包 250</a><a href="ai-prompt-atlas/ind-atlas.html"><span class="mm-icon">🏭</span>產業專業包 240</a><a href="ai-prompt-atlas/all-atlas.html"><span class="mm-icon">🗂️</span>全部指令 4,642</a><a href="ai-prompt-atlas/ai-resources.html"><span class="mm-icon">🔗</span>AI 資源庫 320</a></div></span>
+  <a href="infucoco-iconlib/index.html">工具</a>
+  <a href="stickers.html">數位商品</a>
+  <span class="nav-dd"><button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">infu百寶箱<span class="nav-dd-arrow">▾</span></button><div class="nav-dd-panel"><a href="quotes.html"><span class="mm-icon">✨</span>金句</a><a href="quiz.html"><span class="mm-icon">🧘</span>心靈療癒</a><a href="stories.html"><span class="mm-icon">📖</span>故事</a></div></span>
+  <a href="game-hub/index.html">遊戲</a><a href="member.html">會員</a><a href="about.html">關於</a>
+</nav>
+</div></header>
+
+<!-- ============ HERO：只留字標 ============ -->
+<section class="v2-hero">
+  <video class="v2-hero__video" src="assets/video/hero.mp4" autoplay muted loop playsinline preload="auto" poster="assets/webp/infucoco_night_redapple_house_stand.webp" aria-hidden="true"></video>
+  <div class="v2-hero__still" aria-hidden="true"></div>
+  <div class="v2-hero__inner">
+    <h1><span class="v2-rip">i</span><span class="v2-rip">n</span><span class="v2-rip">f</span><span class="v2-rip">u</span><span class="v2-rip">c</span><span class="v2-rip">o</span><span class="v2-rip">c</span><span class="v2-rip">o</span></h1>
+    <div class="v2-ctas v2-hero__ctas v2-rv">
+      <a class="v2-btn v2-btn--solid" href="game-hub/games/infucoco%E9%81%8A%E6%88%B2%E8%BF%BD%E8%BF%BD%E8%BF%BD/index.html">遊戲追追追</a>
+      <a class="v2-btn v2-btn--solid" href="ai-prompt-atlas/index.html">神奇的AI指令</a>
+    </div>
+  </div>
+  <span class="v2-scroll" aria-hidden="true"></span>
+</section>
+
+<!-- ============ 走進異想世界 ============ -->
+<section class="v2-sec" id="world">
+  <div class="v2-wrap">
+    <div class="v2-head v2-rv">
+      <span class="v2-eyebrow"><i></i>Imaginary World</span>
+      <h2>走進<em>異想世界</em></h2>
+      <p>每一張，都是一個可以躲進去的角落。</p>
+    </div>
+    <div class="v2-bento">
+      <a class="big v2-rv" href="star-blanket.html"><img src="assets/webp/infucoco_rooftop_city_cloud_moon.webp" alt="女孩躺在草地上，指著天上飛過的白鯨"><div class="ovl"><span class="tag">午後・雲上</span><h3>我們都在異想世界</h3><p>天空有鯨魚，草地有願意仰望的人</p></div></a>
+      <a class="v2-rv v2-d1" href="puppy-cuddle.html"><img src="assets/media/infucoco_window_dog_cuddle_moon.webp" alt="夜窗前女孩抱著小狗，窗外一輪明月" loading="eager" decoding="async"><div class="ovl"><span class="tag">夜窗</span><h3>小狗依偎</h3><p>把今天，靠在牠身上</p></div></a>
+      <a class="v2-rv v2-d2" href="hide-and-seek.html"><img src="assets/webp/infucoco_park_bench_mailbox_toy.webp" alt="扮裝的女孩在門口舉起雙手" loading="eager" decoding="async"><div class="ovl"><span class="tag">捉迷藏</span><h3>躲好了沒</h3><p>找到的，都是想被找到的</p></div></a>
+      <a class="w2 v2-rv v2-d3" href="welcome-home.html"><img src="assets/media/infucoco_entrance_squat_pet_mat.webp" alt="女孩與貓坐在月牙上，飄過夜晚村莊" loading="eager" decoding="async"><div class="ovl"><span class="tag">月牙</span><h3>回家的第一句話</h3><p>順著月光，就找得到回家的路</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 睡前故事 ============ -->
+<section class="v2-sec">
+  <div class="v2-wrap">
+    <div class="v2-head v2-rv">
+      <span class="v2-eyebrow"><i></i>Bedtime</span>
+      <h2>睡前<em>三則故事</em></h2>
+      <p>把游標停在卡片上，故事會多說一句。</p>
+    </div>
+    <div class="v2-flips">
+      <a class="v2-story v2-rv" href="fable-star-seed.html">
+        <img src="assets/webp/infucoco_hourglass_sprout_crowd_sit.webp" alt="沙漏裡長出幼苗，人們坐著等待" loading="eager" decoding="async">
+        <div class="v2-story__body"><span class="v2-story__tag">關於等待</span><h3>種下星星的種子</h3><p>最珍貴的成長，都發生在耐心的等待裡。</p><span class="go">讀全文 →</span></div>
+      </a>
+      <a class="v2-story v2-rv v2-d1" href="fable-fireworks.html">
+        <img src="assets/webp/infucoco_stage_spotlight_crowd_dusk.webp" alt="黃昏舞台上，聚光燈下的人群" loading="eager" decoding="async">
+        <div class="v2-story__body"><span class="v2-story__tag">關於祝福</span><h3>替別人的煙火鼓掌</h3><p>真心為別人喝采，就是為自己點燈。</p><span class="go">讀全文 →</span></div>
+      </a>
+      <a class="v2-story v2-rv v2-d2" href="fable-cosmic-cafe.html">
+        <img src="assets/webp/infucoco_afterwork_coffee_sidewalk.webp" alt="下班後人行道上一杯咖啡" loading="eager" decoding="async">
+        <div class="v2-story__body"><span class="v2-story__tag">關於休息</span><h3>星塵咖啡館</h3><p>允許自己休息，是給未來充電。</p><span class="go">讀全文 →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTRO：文字下移後的新面板 ============ -->
+<section class="v2-intro">
+  <div class="v2-wrap">
+    <div class="v2-intro__card v2-rv">
+      <div class="v2-pills">
+        <span class="v2-pill"><b>V2 整合版</b></span>
+        <span class="v2-pill">文創異想 × PROMPT ATLAS</span>
+        <span class="v2-pill">5,320 條指令已上線</span>
+      </div>
+      <h2>一座可以躲進去的世界，<br>一座查得到、抄得走的<em>指令庫</em></h2>
+      <p class="v2-intro__p">故事、金句、療癒遊戲與工具百寶箱，現在多了一層大腦：100 個主題 × 30 種任務型態的 AI 指令庫，依 DDC 杜威分類編目，填完變數就能複製使用。</p>
+
+      <form class="v2-search" action="ai-prompt-atlas/index.html" method="get" role="search">
+        <input type="search" name="q" id="v2q" placeholder="想找什麼指令？例：品牌定位、SEO、簡報、風險評估…" autocomplete="off" aria-label="搜尋 AI 指令">
+        <button type="submit">搜 5,320 條</button>
+      </form>
+      <div class="v2-hots">
+        <span>熱門</span>
+        <a href="ai-prompt-atlas/index.html?q=%E5%93%81%E7%89%8C%E5%AE%9A%E4%BD%8D">品牌定位</a>
+        <a href="ai-prompt-atlas/index.html?q=seo">SEO</a>
+        <a href="ai-prompt-atlas/index.html?q=%E7%B0%A1%E5%A0%B1">簡報</a>
+        <a href="ai-prompt-atlas/index.html?q=%E9%A0%90%E7%AE%97">預算</a>
+        <a href="ai-prompt-atlas/index.html?q=%E8%87%AA%E5%8B%95%E5%8C%96">自動化</a>
+        <a href="ai-prompt-atlas/index.html?q=%E9%A2%A8%E9%9A%AA">風險</a>
+        <a href="ai-prompt-atlas/index.html?q=%E6%95%99%E8%82%B2%E8%A8%93%E7%B7%B4">教育訓練</a>
+      </div>
+
+      <div class="v2-ctas">
+        <a class="v2-btn v2-btn--brand" href="#atlas">進入 AI 指令庫</a>
+        <a class="v2-btn v2-btn--outline" href="#world">走進異想世界</a>
+        <a class="v2-btn v2-btn--outline" href="game-hub/index.html">療癒遊戲</a>
+        <a class="v2-btn v2-btn--outline" href="infucoco-iconlib/index.html">工具百寶箱</a>
+      </div>
+
+      <div class="v2-stats">
+        <div><b><i>5,320</i></b><span>條指令</span></div>
+        <div><b><i>100</i></b><span>個主題</span></div>
+        <div><b><i>30</i></b><span>種任務型態</span></div>
+        <div><b><i>10</i></b><span>DDC 大類</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 雙引擎 ============ -->
+<section class="v2-sec" id="dual">
+  <div class="v2-wrap">
+    <div class="v2-head v2-rv">
+      <span class="v2-eyebrow"><i></i>Two Engines</span>
+      <h2>一邊<em>療癒</em>，一邊<em>做事</em></h2>
+      <p>V2 把兩個原本各自存在的世界接在一起：柔軟的內容宇宙，與精準的指令宇宙。同一個屋簷，兩種呼吸。</p>
+    </div>
+    <div class="v2-dual">
+      <div class="v2-engine v2-engine--warm v2-rv">
+        <div class="v2-engine__k">Soft Side</div>
+        <h3>文創宇宙</h3>
+        <p>給疲憊的時候用。故事、金句、心靈測驗、療癒遊戲，還有可以直接帶走的貼圖與插畫。</p>
+        <div class="v2-engine__links">
+          <a href="stories.html">療癒故事</a><a href="quotes.html">心靈金句</a><a href="quiz.html">心靈療癒</a><a href="game-hub/index.html">療癒遊戲</a><a href="stickers.html">數位商品</a><a href="infucoco-iconlib/index.html">工具百寶箱</a>
+        </div>
+        <div class="v2-engine__foot">入口：故事 → 一句話 → 一個可以躲五分鐘的角落。</div>
+      </div>
+      <div class="v2-engine v2-engine--cool v2-rv v2-d1">
+        <div class="v2-engine__k">Sharp Side</div>
+        <h3>指令宇宙</h3>
+        <p>要交東西的時候用。從入門指南到風險評估，30 種任務型態一次備齊，變數填完直接複製。</p>
+        <div class="v2-engine__links">
+          <a href="ai-prompt-atlas/index.html">指令庫首頁</a><a href="ai-prompt-atlas/ai-prompts.html">主題 3,000</a><a href="ai-prompt-atlas/ai-prompt-atlas.html">大全 1,300</a><a href="ai-prompt-atlas/story-atlas.html">創作 100</a><a href="ai-prompt-atlas/product-atlas.html">商機 110</a><a href="ai-prompt-atlas/mgmt-atlas.html">五管 250</a><a href="ai-prompt-atlas/ai-resources.html">資源庫 320</a>
+        </div>
+        <div class="v2-engine__foot">入口：找一條指令 → 換上你的資料 → 產出一份能交的工作。</div>
+      </div>
+    </div>
+    <div class="v2-bridge v2-rv"><b>V2 整合點</b><span>｜</span><span>同一個品牌、同一套視覺、同一條動線：內容導流到工具，工具回看內容。</span></div>
+  </div>
+</section>
+
+<!-- ============ AI 指令庫 ============ -->
+<section class="v2-atlas" id="atlas">
+  <div class="v2-wrap">
+    <div class="v2-head v2-rv">
+      <span class="v2-eyebrow"><i></i>Prompt Atlas</span>
+      <h2>AI 指令庫 <em>PROMPT ATLAS</em></h2>
+      <p>把提示詞當成基礎設施：統一編目、統一變數、統一輸出格式。全部標註 DDC 杜威十進分類，可索引、可交接、可追溯。</p>
+    </div>
+
+    <div class="v2-atlas__bar v2-rv">
+      <p>全站 <b>5,320</b> 條指令：6 個主題資料庫加 1 座資源庫，另有社群製作包 <b>322</b> 條以分頁收錄，全部可切換卡片、清單與表格檢視。</p>
+      <a class="v2-btn v2-btn--solid" href="ai-prompt-atlas/index.html">開啟指令庫首頁 →</a>
+    </div>
+
+    <div class="v2-db">
+      <a class="v2-rv" href="ai-prompt-atlas/ai-prompts.html"><span class="v2-db__tag">CORE</span><span class="v2-db__n">3,000</span><span class="v2-db__t">主題指令庫</span><span class="v2-db__d">100 個主題 × 30 種任務型態，最多人從這裡開始。</span></a>
+      <a class="v2-rv v2-d1" href="ai-prompt-atlas/ai-prompt-atlas.html"><span class="v2-db__tag">ATLAS</span><span class="v2-db__n">1,300</span><span class="v2-db__t">AI 指令大全</span><span class="v2-db__d">跨領域通用指令，寫作、分析、決策一次補齊。</span></a>
+      <a class="v2-rv v2-d2" href="ai-prompt-atlas/ai-resources.html"><span class="v2-db__tag">TOOLS</span><span class="v2-db__n">320</span><span class="v2-db__t">AI 資源庫</span><span class="v2-db__d">模型、資料集、工具與評測，選型不再靠感覺。</span></a>
+      <a class="v2-rv" href="ai-prompt-atlas/story-atlas.html"><span class="v2-db__tag">STORY</span><span class="v2-db__n">100</span><span class="v2-db__t">創作指令包</span><span class="v2-db__d">小說、影視、分鏡與角色設定，寫作前先立骨架。</span></a>
+      <a class="v2-rv v2-d1" href="ai-prompt-atlas/product-atlas.html"><span class="v2-db__tag">BIZ</span><span class="v2-db__n">110</span><span class="v2-db__t">商機商品包</span><span class="v2-db__d">選品、定位、上架與文案，電商現場即戰力。</span></a>
+      <a class="v2-rv v2-d2" href="ai-prompt-atlas/mgmt-atlas.html"><span class="v2-db__tag">MGMT</span><span class="v2-db__n">250</span><span class="v2-db__t">管理五管包</span><span class="v2-db__d">產、銷、人、發、財，五管各五十條管理指令。</span></a>
+      <a class="v2-rv" href="ai-prompt-atlas/ind-atlas.html"><span class="v2-db__tag">IND</span><span class="v2-db__n">240</span><span class="v2-db__t">產業專業包</span><span class="v2-db__d">垂直產業 know-how，把行話寫進指令裡。</span></a>
+      <a class="v2-rv v2-d1" href="ai-prompt-atlas/all-atlas.html#tab=soc"><span class="v2-db__tag">SOC</span><span class="v2-db__n">322</span><span class="v2-db__t">社群製作包</span><span class="v2-db__d">貼文、腳本、圖文與排程，一天份的社群一次出。</span></a>
+      <a class="v2-rv v2-d2 is-wide" href="ai-prompt-atlas/all-atlas.html"><span class="v2-db__tag">ALL</span><span class="v2-db__n">4,642</span><span class="v2-db__t">全部指令總清單</span><span class="v2-db__d">想看全貌就從這裡：可切換卡片、清單、表格三種檢視，也能匯出 TXT／MD／JSON。</span></a>
+    </div>
+
+    <div class="v2-filters v2-rv">
+      <div class="v2-frow">
+        <span>DDC 十大類</span>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=0"><em>000</em>總類・資訊科學</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=1"><em>100</em>哲學與心理</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=3"><em>300</em>社會科學</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=4"><em>400</em>語言</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=5"><em>500</em>自然科學</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=6"><em>600</em>技術應用</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=7"><em>700</em>藝術休閒</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=8"><em>800</em>文學</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=9"><em>900</em>史地旅遊</a>
+      </div>
+      <div class="v2-frow">
+        <span>任務型態</span>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E5%85%A5%E9%96%80%E6%8C%87%E5%8D%97">入門指南</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90">深度解析</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E6%AF%94%E8%BC%83%E9%81%B8%E5%9E%8B">比較選型</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E5%95%8F%E9%A1%8C%E8%A8%BA%E6%96%B7">問題診斷</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E5%9F%B7%E8%A1%8C%E6%B8%85%E5%96%AE">執行清單</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E8%85%B3%E6%9C%AC%E6%92%B0%E5%AF%AB">腳本撰寫</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0">風險評估</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E5%84%AA%E5%8C%96%E5%BB%BA%E8%AD%B0">優化建議</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E8%B6%A8%E5%8B%A2%E9%A0%90%E6%B8%AC">趨勢預測</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html">＋其他 21 種</a>
+      </div>
+    </div>
+
+    <div class="v2-flow v2-rv">
+      <div><b>1</b><h4>找</h4><p>用關鍵字搜尋，或直接點 DDC 分類與任務型態，先把範圍縮小。</p></div>
+      <div><b>2</b><h4>填</h4><p>每條指令都有變數膠囊，換成你的品牌、產品、數字，可複選。</p></div>
+      <div><b>3</b><h4>交</h4><p>一鍵複製完整指令，貼進任何模型就能跑；需要存檔可匯出 TXT／MD／JSON。</p></div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ============ 遊戲 ============ -->
+<section class="v2-sec">
+  <div class="v2-wrap">
+    <div class="v2-head v2-rv">
+      <span class="v2-eyebrow"><i></i>Play</span>
+      <h2>先玩<em>這幾款</em></h2>
+      <p>手指動一動，腦袋就可以休息一下。</p>
+    </div>
+    <div class="v2-games">
+      <a class="v2-rv" href="play.html"><div class="thumb" style="background-image:url('assets/webp/game_g01.webp')"><span class="cat">反應</span></div><div class="info"><h4>接住彩虹氣球</h4><p>彩虹慢慢升起，伸手，接住一整團春天。</p></div></a>
+      <a class="v2-rv v2-d1" href="play.html"><div class="thumb" style="background-image:url('assets/webp/game_g04.webp')"><span class="cat">反應</span></div><div class="info"><h4>捕捉發光的螢火蟲</h4><p>夜色輕輕關燈，我把螢火蟲捧在手心。</p></div></a>
+      <a class="v2-rv v2-d2" href="play.html"><div class="thumb" style="background-image:url('assets/webp/game_g07.webp')"><span class="cat">反應</span></div><div class="info"><h4>點泡泡大賽</h4><p>泡泡一顆一顆，碰一下，就笑出聲音。</p></div></a>
+    </div>
+    <div class="v2-more"><a class="v2-btn v2-btn--ink" href="game-hub/index.html">看更多療癒遊戲 →</a></div>
+  </div>
+</section>
+
+<!-- ============ 姐妹站 ============ -->
+<section class="v2-sec" id="sisters">
+  <div class="v2-wrap">
+    <div class="v2-head v2-rv">
+      <span class="v2-eyebrow"><i></i>Sister Sites</span>
+      <h2>姐妹站 <em>16 座</em></h2>
+      <p>同一個屋簷下的其他房間：命理、地產、古玩、音樂、文具、美甲、農業、寶石、沉香、寵物空間，一座一座都查得到。</p>
+    </div>
+    <div class="v2-sisters">
+      <a class="is-hub v2-rv" href="https://9return.com.tw/" target="_blank" rel="noopener"><span class="ico">🧭</span><h3>欣矩陣 ∞ 欣媒體</h3><p>跨產業垂直內容站點 × SEO／AEO／GEO 數位行銷整合平台，整個家族的地圖。</p><span class="dm">9return.com.tw</span></a>
+      <a class="v2-rv v2-d1" href="https://9return.com/" target="_blank" rel="noopener"><span class="ico">🏙️</span><h3>九回房地</h3><p>從一塊地到一間房：都更危老、土地開發、建築史與不動產試算。</p><span class="dm">9return.com</span></a>
+      <a class="v2-rv v2-d2" href="https://10return.com/" target="_blank" rel="noopener"><span class="ico">🔮</span><h3>念十回 星靈宇宙</h3><p>星座運勢、塔羅占卜、人類圖與紫微八字的完整指南。</p><span class="dm">10return.com</span></a>
+      <a class="v2-rv v2-d3" href="https://9turn.com/" target="_blank" rel="noopener"><span class="ico">💎</span><h3>九回錦</h3><p>硬資產投資典藏平台：看得懂，才收得下手。</p><span class="dm">9turn.com</span></a>
+      <a class="v2-rv" href="https://331.today/" target="_blank" rel="noopener"><span class="ico">🏺</span><h3>三三藝</h3><p>陶瓷古玩與器物收藏，把年份與窯口說成白話。</p><span class="dm">331.today</span></a>
+      <a class="v2-rv v2-d1" href="https://331.fyi/" target="_blank" rel="noopener"><span class="ico">📝</span><h3>fyi 知識筆記</h3><p>隨手查的常識與科普筆記，短、準、能帶走。</p><span class="dm">331.fyi</span></a>
+      <a class="v2-rv v2-d2" href="https://audizoo.com/" target="_blank" rel="noopener"><span class="ico">🎵</span><h3>音樂動物園</h3><p>用遊戲學音樂的六座互動站，耳朵先玩起來。</p><span class="dm">audizoo.com</span></a>
+      <a class="v2-rv v2-d3" href="https://erhuhu.com/" target="_blank" rel="noopener"><span class="ico">🎻</span><h3>樂呼呼</h3><p>國樂知識百科與每日時事專欄，樂器也有身世。</p><span class="dm">erhuhu.com</span></a>
+      <a class="v2-rv" href="https://penlulu.com/" target="_blank" rel="noopener"><span class="ico">🖋️</span><h3>Penlulu</h3><p>鋼筆身世圖譜與文具選購，最懂文具的白話圖鑑。</p><span class="dm">penlulu.com</span></a>
+      <a class="v2-rv v2-d1" href="https://nailput.com/" target="_blank" rel="noopener"><span class="ico">💅</span><h3>NailPut</h3><p>美甲知識與選購指南，最齊全的美甲知識庫。</p><span class="dm">nailput.com</span></a>
+      <a class="v2-rv v2-d2" href="https://fufuloo.com/" target="_blank" rel="noopener"><span class="ico">💍</span><h3>富富鹿</h3><p>看懂寶石與玉石：選購、鑑定、保養的白話百科。</p><span class="dm">fufuloo.com</span></a>
+      <a class="v2-rv v2-d3" href="https://oudzoo.com/" target="_blank" rel="noopener"><span class="ico">🪵</span><h3>Oudzoo 沉香百科</h3><p>最神秘的味道、最貴的木頭，產區與等級一次懂。</p><span class="dm">oudzoo.com</span></a>
+      <a class="v2-rv" href="https://eatscrew.com/" target="_blank" rel="noopener"><span class="ico">🔩</span><h3>Eatscrew 吃螺絲</h3><p>精密製造與製程百科，把公差講成人話。</p><span class="dm">eatscrew.com</span></a>
+      <a class="v2-rv v2-d1" href="https://liposow.com/" target="_blank" rel="noopener"><span class="ico">🌾</span><h3>農翔誌 LipoSow</h3><p>農業與無人機知識庫，田裡長出來的新科技。</p><span class="dm">liposow.com</span></a>
+      <a class="v2-rv v2-d2" href="https://petlogic.org/" target="_blank" rel="noopener"><span class="ico">🐾</span><h3>PetLogic 毛毛邏輯</h3><p>科學養寵，從理解毛孩的行為開始。</p><span class="dm">petlogic.org</span></a>
+      <a class="v2-rv v2-d3" href="https://zootecture.com/" target="_blank" rel="noopener"><span class="ico">🏠</span><h3>ZooTecture</h3><p>寵物空間設計與行為科普，人與毛孩共居的機能宅。</p><span class="dm">zootecture.com</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 會員 CTA ============ -->
+<section class="v2-sec">
+  <div class="v2-wrap">
+    <div class="v2-join v2-rv">
+      <div>
+        <h2>喜歡這裡的節奏？<br>把兩個世界都收進口袋。</h2>
+        <p>加入會員可以收藏指令、同步喜歡的故事，也能第一時間收到新指令包與新貼圖上架通知。</p>
+      </div>
+      <div class="v2-join__btns">
+        <a class="v2-btn v2-btn--solid" href="member.html">加入會員</a>
+        <a class="v2-btn v2-btn--glass" href="https://line.me/ti/p/331.today" target="_blank" rel="noopener">LINE 聯絡</a>
+        <a class="v2-btn v2-btn--glass" href="about.html">關於 infucoco</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer"><div class="footer-inner">
+<div class="footer-col"><h4 style="font-size:1.2rem">infucoco 文創數字的異想世界</h4><p>柔軟的內容，精準的工具。</p></div>
+<div class="footer-col"><details class="footer-drop"><summary>療癒</summary><ul><li><a href="quotes.html">心靈金句</a></li><li><a href="stories.html">療癒故事</a></li><li><a href="quiz.html">心靈療癒</a></li><li><a href="game-hub/index.html">療癒遊戲</a></li></ul></details></div>
+<div class="footer-col"><details class="footer-drop"><summary>AI 指令庫</summary><ul><li><a href="ai-prompt-atlas/index.html">指令庫首頁</a></li><li><a href="ai-prompt-atlas/ai-prompts.html">主題指令庫 3,000</a></li><li><a href="ai-prompt-atlas/ai-prompt-atlas.html">指令大全 1,300</a></li><li><a href="ai-prompt-atlas/all-atlas.html">全部指令 4,642</a></li><li><a href="ai-prompt-atlas/ai-resources.html">AI 資源庫 320</a></li></ul></details></div>
+<div class="footer-col"><details class="footer-drop"><summary>網站地圖</summary><ul><li><a href="infucoco-iconlib/index.html">工具百寶箱</a></li><li><a href="stickers.html">數位商品</a></li><li><a href="#sisters">姐妹站</a></li><li><a href="member.html">會員</a></li><li><a href="about.html">關於</a></li><li><a href="sitemap.html">完整地圖</a></li></ul></details></div>
+</div><div class="footer-credit">規劃×設計×開發×網路行銷：舒安境 Studi-O　<a href="tel:0968222201">0968-222201</a>　<a href="https://line.me/ti/p/331.today" target="_blank" rel="noopener">LINE</a></div><div class="footer-bottom" style="padding-top:10px"><p style="margin:0 0 6px">給疲憊的你，一座 infu 世界：故事 × 金句 × 遊戲 × 心靈療癒 × 數位商品 × AI 指令庫。</p><p style="margin:0">✉️ infucoco@gmail.com</p><p style="margin-top:6px">© 2026 infucoco 文創數字的異想世界</p></div><div class="footer-notice">著作權聲明：本網站圖文、角色 infucoco 與設計內容，未經授權不得轉載、重製或作為商業使用。<br>免責聲明：本站金句、故事與心靈測驗僅供休閒參考，不構成醫療或心理諮商建議；如有身心不適，請尋求專業協助。AI 指令庫內容為提示詞範例，使用前請自行核對資料正確性。</div></footer>
+
+<div class="float-actions" id="float-nav"><div class="nav-list"><a href="https://infucoco.com/">首頁</a><a href="https://infucoco.com/ai-prompt-atlas/">AI 指令庫</a><a href="https://infucoco.com/infucoco-iconlib/index.html">工具</a><a href="https://infucoco.com/game-hub/index.html">遊戲</a><a href="https://infucoco.com/quotes.html">金句</a><a href="https://infucoco.com/quiz.html">心靈療癒</a><a href="https://infucoco.com/stories.html">故事</a><a href="https://infucoco.com/gallery.html">infu百寶箱</a><a href="https://infucoco.com/stickers.html">數位商品</a><a href="https://infucoco.com/member.html">會員</a><a href="https://infucoco.com/about.html">關於</a></div><div class="fab-bar"><a href="https://infucoco.com/" class="home" title="回首頁">🏠</a><button class="back" onclick="history.back()" title="回上一頁">←</button><a href="https://line.me/ti/p/331.today" class="line-btn" target="_blank" rel="noopener" title="LINE 聯絡">LINE</a><button class="menu" onclick="document.getElementById('float-nav').classList.toggle('open')" aria-label="選單"></button></div></div>
+
+<script>
+(function(){
+  /* Hero 影片載入後淡出靜態底圖 */
+  var v=document.querySelector('.v2-hero__video'),s=document.querySelector('.v2-hero__still');
+  if(v&&s){
+    var fade=function(){s.classList.add('fade');};
+    v.addEventListener('playing',fade,{once:true});
+    v.addEventListener('canplay',function(){setTimeout(fade,600);},{once:true});
+    setTimeout(fade,3500);
+  }
+  /* 空字串不送出搜尋，避免帶到全站清單 */
+  var f=document.querySelector('.v2-search');
+  if(f){f.addEventListener('submit',function(e){
+    var i=document.getElementById('v2q');
+    if(!i||!i.value.trim()){e.preventDefault();if(i)i.focus();}
+  });}
+})();
+</script>
+<script src="js/infucoco-app.js" defer></script>
+</body>
+</html>
+
+
