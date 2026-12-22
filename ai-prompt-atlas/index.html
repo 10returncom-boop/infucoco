@@ -62,6 +62,11 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop
 .hero h1{font-family:var(--serif);font-size:clamp(22px,3vw,32px);font-weight:900;line-height:1.3;margin-bottom:8px}
 .hero h1 span{background:linear-gradient(100deg,#1f2b3d,#3552cc 60%,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p{font-size:13px;color:var(--txt2);max-width:620px}
+/* Hero 改為純圖：標題／說明／熱門搜尋文字全部移除 */
+.wrap .hero.hero-home--img{padding:0!important;border:0!important;background:#fff!important;background-image:none!important;border-radius:18px!important;overflow:hidden;box-shadow:0 16px 44px rgba(18,28,48,.14);display:block!important;min-height:0!important;height:auto!important;line-height:0;margin-bottom:18px!important}
+.wrap .hero.hero-home--img::before,.wrap .hero.hero-home--img::after{display:none!important;content:none!important}
+.wrap .hero.hero-home--img img{display:block;width:100%;height:auto;border-radius:18px}
+@media(max-width:640px){.wrap .hero.hero-home--img{border-radius:14px!important}.wrap .hero.hero-home--img img{border-radius:14px}}
 .filters{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-bottom:14px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:var(--panel)}
 .chip{font-size:12px;padding:4px 10px;border-radius:7px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);transition:.15s}
 .chip:hover{border-color:var(--line2);color:var(--txt)}
@@ -708,22 +713,8 @@ button.pri,.cbar button.pri,.modal .ma button.pri,button.on,.pv button.on,.chk.o
   </aside>
 
   <main class="wrap">
-    <div class="hero hero-home">
-      <h1>八個資料庫，<span>一張索引看完</span></h1>
-      <p>八個資料庫全部標註 DDC 杜威分類，變數是複選膠囊，填完就能複製完整指令。</p>
-      <div class="hots" id="hots">
-        <span class="hotlb">熱門搜尋</span>
-        <button class="hot" data-q="品牌定位">品牌定位</button>
-        <button class="hot" data-q="SEO">SEO</button>
-        <button class="hot" data-q="簡報">簡報</button>
-        <button class="hot" data-q="預算">預算</button>
-        <button class="hot" data-q="法規">法規</button>
-        <button class="hot" data-q="自動化">自動化</button>
-        <button class="hot" data-q="KPI">KPI</button>
-        <button class="hot" data-q="教育訓練">教育訓練</button>
-        <button class="hot" data-q="遷移">遷移</button>
-        <button class="hot" data-q="風險">風險</button>
-      </div>
+    <div class="hero hero-home hero-home--img">
+      <img src="../assets/webp/hero-atlas-prompts-infucoco.webp" alt="infucoco AI 指令索引" loading="eager" decoding="async">
     </div>
     <div id="sections"></div>
     <div id="pager"></div>

@@ -36,6 +36,7 @@ const ROOT = (function(){
         <div class="popover-dropdown" id="tools-pop">
           <div class="popover-dropdown__head"><span class="popover-dropdown__title">快速跳轉</span><button class="icon-btn" id="pop-close" type="button" style="width:32px;height:32px" aria-label="關閉">×</button></div>
           <div class="popover-dropdown__grid">
+            <a class="popover-dropdown__link" href="${ROOT}ai-prompt-atlas/index.html" style="grid-column:1/-1">infucoco AI指令庫</a>
             <a class="popover-dropdown__link" href="${ROOT}quotes.html">金句</a>
             <a class="popover-dropdown__link" href="${ROOT}stories.html">故事</a>
             <a class="popover-dropdown__link" href="${ROOT}game-hub/index.html">遊戲</a>

@@ -39,13 +39,36 @@
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"infucoco 文創數字的異想世界","url":"https://infucoco.com/","description":"infucoco 是誰？認識這個 3D 黏土小女孩與她的異想世界。"}</script>
 <link rel="stylesheet" href="css/main.css">
+<style>
+/* 姊妹站 */
+.sister-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.sister-grid a{display:block;padding:0;overflow:hidden;border-radius:14px;background:#fff;border:1px solid rgba(27,24,19,.12);box-shadow:0 10px 26px rgba(27,24,19,.08);transition:.22s;text-decoration:none}
+.sister-grid a img{display:block;width:100%;height:132px;object-fit:cover;background:#EDE6D8;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.sister-grid a:hover img{transform:scale(1.05)}
+.sister-grid .dm-tag{position:absolute;top:8px;right:8px;z-index:2;font-size:.62rem;font-weight:600;letter-spacing:.04em;color:#fff;background:rgba(12,11,10,.52);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:3px 8px;line-height:1.2;pointer-events:none}
+.sister-grid a{position:relative}
+.sister-grid .sis-b{padding:12px 15px 13px}
+.sister-grid a:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(27,24,19,.16);border-color:rgba(227,107,0,.35)}
+.sister-grid b{display:block;font-size:.86rem;color:#1B1813;font-weight:900;line-height:1.45}
+.sister-grid span{display:block;font-size:.78rem;color:#6E6757;line-height:1.6;margin-top:3px}
+.sister-grid i{display:block;font-style:normal;font-size:.7rem;color:#E36B00;margin-top:6px;letter-spacing:.04em;word-break:break-all}
+.sister-grid a.is-hub{background:linear-gradient(150deg,#101A2E,#1D2F5C 55%,#2C4AA8);border-color:rgba(255,255,255,.14)}
+.sister-grid a.is-hub b{color:#fff}
+.sister-grid a.is-hub span{color:rgba(255,255,255,.76)}
+.sister-grid a.is-hub i{color:#7FD8C8}
+.sister-more{margin-top:22px;text-align:center}
+#sisters{scroll-margin-top:84px}
+@media(max-width:900px){.sister-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.sister-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:420px){.sister-grid{grid-template-columns:1fr}}
+</style>
 
 </head>
 <body data-page="about">
 
 <header class="site-header"><div class="header-inner">
 <a href="https://infucoco.com/" class="logo" aria-label="infucoco 首頁"><span class="rip">i</span><span class="rip">n</span><span class="rip">f</span><span class="rip">u</span><span class="rip">c</span><span class="rip">o</span><span class="rip">c</span><span class="rip">o</span><small>文創數字的異想世界</small></a>
-<nav class="nav-links"> <a href="./index.html">首頁</a><a href="infucoco-iconlib/index.html">工具</a><a href="stickers.html">數位商品</a><span class="nav-dd"><button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">infu百寶箱<span class="nav-dd-arrow">▾</span></button><div class="nav-dd-panel"><a href="quotes.html"><span class="mm-icon">✨</span>金句</a><a href="quiz.html"><span class="mm-icon">🧘</span>心靈療癒</a><a href="stories.html"><span class="mm-icon">📖</span>故事</a></div></span><a href="game-hub/index.html">遊戲</a><a href="member.html">會員</a><a href="about.html" class="active">關於</a> </nav>
+<nav class="nav-links"> <a href="./index.html">首頁</a><a href="infucoco-iconlib/index.html">工具</a><a href="stickers.html">數位商品</a><span class="nav-dd"><button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">infu百寶箱<span class="nav-dd-arrow">▾</span></button><div class="nav-dd-panel"><a href="quotes.html"><span class="mm-icon">✨</span>金句</a><a href="quiz.html"><span class="mm-icon">🧘</span>心靈療癒</a><a href="stories.html"><span class="mm-icon">📖</span>故事</a></div></span><a href="game-hub/index.html">遊戲</a><a href="#sisters">姊妹站</a><a href="member.html">會員</a><a href="about.html" class="active">關於</a> </nav>
 </div></header>
 
 <section class="page-banner"><img src="assets/webp/banners/banner_about.webp" alt="雲朵山坡上女孩與小動物眺望彩色小屋群" loading="lazy"></section>
@@ -73,6 +96,36 @@
 <a class="card-b" href="game-hub/index.html"><img src="assets/webp/game_g01.webp" alt="療癒遊戲"><div class="ovl"><span class="tag">🎮 遊戲</span><h3>療癒遊戲</h3></div></a>
 <a class="card-b" href="quiz.html"><img src="assets/webp/infucoco_rooftop_city_cloud_moon.webp" alt="心靈療癒"><div class="ovl"><span class="tag">心靈療癒</span><h3>心靈療癒</h3></div></a>
 </div>
+</div>
+</section>
+
+<!-- ============ 姊妹站 ============ -->
+<section class="skew-sec" id="sisters" style="padding-top:110px">
+<div class="container">
+<div class="section-title"><span class="sec-no">姊妹站 · Sister Sites</span><h2>同一個屋簷下的<span class="rl">姊妹站</span></h2><p class="lead">infucoco 不是一個人長大的。同一個團隊把同樣的白話功力，分頭用在命理、房地、古玩、音樂、文具、美甲、農業、寶石、沉香、寵物空間上；想知道我們還在哪裡出沒，從這裡進去。</p></div>
+<div class="sister-grid">
+<a class="is-self" href="https://infucoco.com/" target="_blank" rel="noopener"><img src="assets/sisters/infucoco.webp" alt="infucoco 文創數字（本站）" loading="lazy" decoding="async"><span class="dm-tag">infucoco.com</span><div class="sis-b"><b>🍎 infucoco 數字異想世界｜遊戲／工具／AI 指令庫</b><span>你在的地方。3D 黏土小女孩的異想世界：金句、故事、遊戲與工具。</span></div></a>
+<a href="https://liposow.com/" target="_blank" rel="noopener"><img src="assets/sisters/liposow.webp" alt="農翔誌 LipoSow" loading="lazy" decoding="async"><span class="dm-tag">liposow.com</span><div class="sis-b"><b>🌾 農翔誌 LipoSow｜農業與無人機知識庫</b><span>農業與無人機知識庫，田裡長出來的新科技。</span></div></a>
+<a href="https://zootecture.com/" target="_blank" rel="noopener"><img src="assets/sisters/zootecture.webp" alt="ZooTecture" loading="lazy" decoding="async"><span class="dm-tag">zootecture.com</span><div class="sis-b"><b>🏠 寵物空間設計與行為科普｜ZooTecture 入梯空間 × PetLogic 毛行知識</b><span>寵物空間設計與行為科普，人與毛孩共居的機能宅。</span></div></a>
+<a href="https://nailput.com/" target="_blank" rel="noopener"><img src="assets/sisters/nailput.webp" alt="NailPut" loading="lazy" decoding="async"><span class="dm-tag">nailput.com</span><div class="sis-b"><b>💅 NailPut 美甲知識與選購指南｜最齊全美甲知識庫</b><span>美甲知識與選購指南，最齊全的美甲知識庫。</span></div></a>
+
+<a href="https://petlogic.org/" target="_blank" rel="noopener"><img src="assets/sisters/petlogic.webp" alt="PetLogic 毛毛邏輯" loading="lazy" decoding="async"><span class="dm-tag">petlogic.org</span><div class="sis-b"><b>🐾 PetLogic 毛毛邏輯｜科學養寵，從理解毛孩開始</b><span>科學養寵，從理解毛孩的行為開始。</span></div></a>
+<a href="https://oudzoo.com/" target="_blank" rel="noopener"><img src="assets/sisters/oudzoo.webp" alt="Oudzoo 沉香百科" loading="lazy" decoding="async"><span class="dm-tag">oudzoo.com</span><div class="sis-b"><b>🪵 Oudzoo 沉香知識百科｜最神秘的味道｜最貴的木頭</b><span>最神秘的味道、最貴的木頭，產區與等級一次懂。</span></div></a>
+<a href="https://fufuloo.com/" target="_blank" rel="noopener"><img src="assets/sisters/fufuloo.webp" alt="富富鹿" loading="lazy" decoding="async"><span class="dm-tag">fufuloo.com</span><div class="sis-b"><b>💍 fufuloo 富富鹿｜教你看懂富貴・有價資產選購鑑定保養</b><span>看懂寶石與玉石：選購、鑑定、保養的白話百科。</span></div></a>
+<a href="https://penlulu.com/" target="_blank" rel="noopener"><img src="assets/sisters/penlulu.webp" alt="Penlulu" loading="lazy" decoding="async"><span class="dm-tag">penlulu.com</span><div class="sis-b"><b>🖋️ Penlulu文具控的異想世界+鋼筆身世圖譜｜最懂鋼筆與文具的白話圖鑑</b><span>鋼筆身世圖譜與文具選購，最懂文具的白話圖鑑。</span></div></a>
+<a href="https://erhuhu.com/" target="_blank" rel="noopener"><img src="assets/sisters/erhuhu.webp" alt="樂呼呼" loading="lazy" decoding="async"><span class="dm-tag">erhuhu.com</span><div class="sis-b"><b>🎻 erhuhu 樂呼呼 | 國樂知識百科與每日時事專欄</b><span>國樂知識百科與每日時事專欄，樂器也有身世。</span></div></a>
+<a href="https://audizoo.com/" target="_blank" rel="noopener"><img src="assets/sisters/audizoo.webp" alt="音樂動物園" loading="lazy" decoding="async"><span class="dm-tag">audizoo.com</span><div class="sis-b"><b>🎵 audizoo 音樂動物園｜用遊戲學音樂的六座互動站</b><span>用遊戲學音樂的六座互動站，耳朵先玩起來。</span></div></a>
+<a href="https://audizoo.com/zeng-hou-yi-bells/" target="_blank" rel="noopener"><img src="assets/sisters/bells.webp" alt="曾侯乙編鐘" loading="lazy" decoding="async"><span class="dm-tag">audizoo.com</span><div class="sis-b"><b>🎼 曾侯乙編鐘｜來玩 2500 年前的十二律</b><span>戰國編鐘的發聲原理與音律結構，附鍵盤對照，可直接敲出五聲音階。</span></div></a>
+<a href="https://10return.com/chinese-classic-library/index.html" target="_blank" rel="noopener"><img src="assets/sisters/cls.webp" alt="念十回｜萬部經典庫" loading="lazy" decoding="async"><span class="dm-tag">10return.com</span><div class="sis-b"><b>📚 念十回｜萬部經典庫</b><span>易儒道佛子史詩集醫藝十藏，約一萬三千部古典文獻，免費全文檢索。</span></div></a>
+<a href="https://10return.com/" target="_blank" rel="noopener"><img src="assets/sisters/10return.webp" alt="念十回 星靈宇宙" loading="lazy" decoding="async"><span class="dm-tag">10return.com</span><div class="sis-b"><b>🔮 念十回 の 星靈宇宙｜星座運勢／塔羅占卜／易經／人類圖</b><span>星座運勢、塔羅占卜、人類圖與紫微八字的完整指南。</span></div></a>
+<a href="https://331.today/" target="_blank" rel="noopener"><img src="assets/sisters/331today.webp" alt="三三藝" loading="lazy" decoding="async"><span class="dm-tag">331.today</span><div class="sis-b"><b>🏺 三三藝 331.today</b><span>陶瓷古玩與器物收藏，把年份與窯口說成白話。</span></div></a>
+<a href="https://9return.com/" target="_blank" rel="noopener"><img src="assets/sisters/9return-com.webp" alt="九回房地" loading="lazy" decoding="async"><span class="dm-tag">9return.com</span><div class="sis-b"><b>🏙️ 九回房地｜從一塊地到一間房</b><span>從一塊地到一間房：都更危老、土地開發、建築史與不動產試算。</span></div></a>
+<a href="https://9turn.com/" target="_blank" rel="noopener"><img src="assets/sisters/9turn.webp" alt="九回錦" loading="lazy" decoding="async"><span class="dm-tag">9turn.com</span><div class="sis-b"><b>💎 九回錦 9turn 硬資產投資典藏平台</b><span>硬資產投資典藏平台：看得懂，才收得下手。</span></div></a>
+<a href="https://331.fyi/" target="_blank" rel="noopener"><img src="assets/sisters/331fyi.webp" alt="fyi 知識筆記" loading="lazy" decoding="async"><span class="dm-tag">331.fyi</span><div class="sis-b"><b>📝 fyi 知識筆記</b><span>隨手查的常識與科普筆記，短、準、能帶走。</span></div></a>
+<a href="https://eatscrew.com/" target="_blank" rel="noopener"><img src="assets/sisters/eatscrew.webp" alt="Eatscrew 吃螺絲" loading="lazy" decoding="async"><span class="dm-tag">eatscrew.com</span><div class="sis-b"><b>🔩 Eatscrew 吃螺絲 | 精密百科</b><span>精密製造與製程百科，把公差講成人話。</span></div></a>
+<a class="is-hub" href="https://9return.com.tw/" target="_blank" rel="noopener"><img src="assets/sisters/9return-com-tw.webp" alt="欣矩陣 ∞ 欣媒體" loading="lazy" decoding="async"><span class="dm-tag">9return.com.tw</span><div class="sis-b"><b>🧭 欣矩陣 ∞ 欣媒體｜跨產業垂直內容站點 × SEO/AEO/GEO 數位行銷整合平台</b><span>跨產業垂直內容站點 × SEO／AEO／GEO 數位行銷整合平台，整個家族的地圖。</span></div></a>
+</div>
+<div class="sister-more"><a href="index.html#sisters" class="btn dark">回首頁看姊妹站卡片 →</a></div>
 </div>
 </section>
 

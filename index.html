@@ -8,7 +8,7 @@
 <link rel="alternate icon" href="assets/icons/home.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/home-180.png">
 <meta name="theme-color" content="#E36B00">
-<title>infucoco｜故事・遊戲・工具 × 5,320 條 AI 指令庫</title>
+<title>infucoco 數字異想世界｜遊戲／工具／AI 指令庫</title>
 <meta name="description" content="infucoco 文創數字的異想世界：睡前故事、療癒金句、七款小遊戲、文字工具，加上 100 主題 × 30 任務型態、5,320 條 AI 指令，一頁走完。">
 <meta name="author" content="infucoco">
 <link rel="canonical" href="https://infucoco.com/">
@@ -16,15 +16,15 @@
 <meta property="og:locale" content="zh_TW">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="infucoco 文創數字的異想世界">
-<meta property="og:title" content="infucoco｜故事・遊戲・工具 × 5,320 條 AI 指令庫">
+<meta property="og:title" content="infucoco 數字異想世界｜遊戲／工具／AI 指令庫">
 <meta property="og:description" content="infucoco 文創數字的異想世界：睡前故事、療癒金句、七款小遊戲、文字工具，加上 100 主題 × 30 任務型態、5,320 條 AI 指令，一頁走完。">
 <meta property="og:url" content="https://infucoco.com/">
 <meta property="og:image" content="https://infucoco.com/assets/og/infucoco-og-09-knowledge-full.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="infucoco｜故事・遊戲・工具 × 5,320 條 AI 指令庫">
+<meta property="og:image:alt" content="infucoco 數字異想世界｜遊戲／工具／AI 指令庫">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="infucoco｜故事・遊戲・工具 × 5,320 條 AI 指令庫">
+<meta name="twitter:title" content="infucoco 數字異想世界｜遊戲／工具／AI 指令庫">
 <meta name="twitter:description" content="infucoco 文創數字的異想世界：睡前故事、療癒金句、七款小遊戲、文字工具，加上 100 主題 × 30 任務型態、5,320 條 AI 指令，一頁走完。">
 <meta name="twitter:image" content="https://infucoco.com/assets/og/infucoco-og-09-knowledge-full.jpg">
 
@@ -61,6 +61,7 @@ body.v2{
 .v2-wrap{max-width:1240px;margin:0 auto;padding:0 24px;position:relative;z-index:2}
 .v2-sec{padding:88px 0;position:relative}
 #atlas,#world{scroll-margin-top:84px}
+#sisters{scroll-margin-top:84px}
 .v2-sec:nth-of-type(even){background:var(--paper2)}
 
 /* 章節標題 */
@@ -96,6 +97,15 @@ body.v2{
 @keyframes v2Rip{0%,100%{transform:translateY(0)}45%{transform:translateY(-8px)}}
 .v2-scroll{position:absolute;left:50%;bottom:38px;z-index:3;width:13px;height:13px;margin-left:-7px;border-right:2px solid rgba(255,255,255,.75);border-bottom:2px solid rgba(255,255,255,.75);transform:rotate(45deg);animation:v2Arrow 1.9s ease-in-out infinite}
 @keyframes v2Arrow{0%,100%{transform:translateY(0) rotate(45deg);opacity:.45}50%{transform:translateY(9px) rotate(45deg);opacity:1}}
+
+/* ---------- HERO 雙按鈕 ---------- */
+.v2-hero__ctas{margin:0 0 22px}
+.v2-hero__ctas .v2-btn{box-shadow:0 14px 34px rgba(0,0,0,.34)}
+.v2-hero__ctas .v2-btn--solid:hover{transform:translateY(-3px)}
+@media(max-width:560px){
+  .v2-hero__ctas{gap:8px;margin:0 0 16px}
+  .v2-hero__ctas .v2-btn{padding:12px 18px;font-size:.86rem}
+}
 
 /* ---------- INTRO：原 Hero 文字下移後的新面板 ---------- */
 .v2-intro{position:relative;z-index:6;margin-top:56px}
@@ -272,6 +282,28 @@ body.v2{
 .v2-d1{animation-delay:.08s}.v2-d2{animation-delay:.16s}.v2-d3{animation-delay:.24s}
 @media(prefers-reduced-motion:reduce){.v2-rv{animation:none}.v2-hero h1 .v2-rip{animation:none}}
 
+/* ---------- 姐妹站 ---------- */
+.v2-sisters{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.v2-sisters a{position:relative;display:flex;flex-direction:column;padding:0;border-radius:18px;background:var(--card);border:1px solid var(--line);box-shadow:0 14px 34px rgba(27,24,19,.1);transition:.25s;overflow:hidden;color:var(--ink)}
+.v2-sisters .shot{display:block;width:100%;height:150px;object-fit:cover;background:#EDE6D8;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.v2-sisters a:hover .shot{transform:scale(1.05)}
+.v2-sisters .dm-tag{position:absolute;top:9px;right:9px;z-index:2;font-family:"Fredoka",system-ui,sans-serif;font-size:.62rem;font-weight:600;letter-spacing:.04em;color:#fff;background:rgba(12,11,10,.52);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:3px 8px;line-height:1.2;pointer-events:none}
+.v2-sisters .sb{display:flex;flex-direction:column;gap:4px;padding:13px 16px 14px;flex:1 1 auto}
+.v2-sisters a:hover{transform:translateY(-5px) rotate(-.4deg);box-shadow:0 24px 54px rgba(27,24,19,.18);border-color:rgba(227,107,0,.35)}
+.v2-sisters a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,#E36B00,#C2539A 55%,#3552CC);transition:.32s}
+.v2-sisters a:hover::after{width:100%}
+.v2-sisters .ico{font-size:1.32rem;line-height:1.1;margin-bottom:2px}
+.v2-sisters h3{font-size:.86rem;font-weight:900;line-height:1.45;letter-spacing:0}
+.v2-sisters p{font-size:.79rem;color:var(--soft);line-height:1.62;flex:1 1 auto;margin:0}
+.v2-sisters .dm{font-family:"Fredoka",system-ui,sans-serif;font-size:.7rem;letter-spacing:.05em;color:var(--orange);word-break:break-all;margin-top:4px}
+.v2-sisters a.is-hub{background:linear-gradient(150deg,#101A2E 0%,#1D2F5C 55%,#2C4AA8 100%);border-color:rgba(255,255,255,.14);color:#fff}
+.v2-sisters a.is-hub h3{color:#fff}
+.v2-sisters a.is-hub p{color:rgba(255,255,255,.76)}
+.v2-sisters a.is-hub .dm{color:#7FD8C8}
+@media(max-width:1024px){.v2-sisters{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.v2-sisters{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:460px){.v2-sisters{grid-template-columns:1fr}}
+
 /* 補充：沿用主站頁尾、浮動選單 */
 .v2-footlinks{display:flex;flex-wrap:wrap;gap:6px 14px}
 .v2-footlinks a{font-size:.82rem}
@@ -287,7 +319,7 @@ body.v2{
   <a href="infucoco-iconlib/index.html">工具</a>
   <a href="stickers.html">數位商品</a>
   <span class="nav-dd"><button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">infu百寶箱<span class="nav-dd-arrow">▾</span></button><div class="nav-dd-panel"><a href="quotes.html"><span class="mm-icon">✨</span>金句</a><a href="quiz.html"><span class="mm-icon">🧘</span>心靈療癒</a><a href="stories.html"><span class="mm-icon">📖</span>故事</a></div></span>
-  <a href="game-hub/index.html">遊戲</a><a href="member.html">會員</a><a href="about.html">關於</a>
+  <a href="game-hub/index.html">遊戲</a><a href="#sisters">姊妹站</a><a href="member.html">會員</a><a href="about.html">關於</a>
 </nav>
 </div></header>
 
@@ -296,6 +328,10 @@ body.v2{
   <video class="v2-hero__video" src="assets/video/hero.mp4" autoplay muted loop playsinline preload="auto" poster="assets/webp/infucoco_night_redapple_house_stand.webp" aria-hidden="true"></video>
   <div class="v2-hero__still" aria-hidden="true"></div>
   <div class="v2-hero__inner">
+    <div class="v2-ctas v2-hero__ctas v2-rv">
+      <a class="v2-btn v2-btn--solid" href="game-hub/index.html">遊戲追追追</a>
+      <a class="v2-btn v2-btn--solid" href="ai-prompt-atlas/index.html">神奇的AI指令</a>
+    </div>
     <h1><span class="v2-rip">i</span><span class="v2-rip">n</span><span class="v2-rip">f</span><span class="v2-rip">u</span><span class="v2-rip">c</span><span class="v2-rip">o</span><span class="v2-rip">c</span><span class="v2-rip">o</span></h1>
   </div>
   <span class="v2-scroll" aria-hidden="true"></span>
@@ -314,6 +350,39 @@ body.v2{
       <a class="v2-rv v2-d1" href="puppy-cuddle.html"><img src="assets/media/infucoco_window_dog_cuddle_moon.webp" alt="夜窗前女孩抱著小狗，窗外一輪明月" loading="eager" decoding="async"><div class="ovl"><span class="tag">夜窗</span><h3>小狗依偎</h3><p>把今天，靠在牠身上</p></div></a>
       <a class="v2-rv v2-d2" href="hide-and-seek.html"><img src="assets/webp/infucoco_park_bench_mailbox_toy.webp" alt="扮裝的女孩在門口舉起雙手" loading="eager" decoding="async"><div class="ovl"><span class="tag">捉迷藏</span><h3>躲好了沒</h3><p>找到的，都是想被找到的</p></div></a>
       <a class="w2 v2-rv v2-d3" href="welcome-home.html"><img src="assets/media/infucoco_entrance_squat_pet_mat.webp" alt="女孩與貓坐在月牙上，飄過夜晚村莊" loading="eager" decoding="async"><div class="ovl"><span class="tag">月牙</span><h3>回家的第一句話</h3><p>順著月光，就找得到回家的路</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 姐妹站 ============ -->
+<section class="v2-sec" id="sisters">
+  <div class="v2-wrap">
+    <div class="v2-head v2-rv">
+      <span class="v2-eyebrow"><i></i>Sister Sites</span>
+      <h2>姐妹站</h2>
+      <p>同一個屋簷下的其他房間：命理、地產、古玩、音樂、文具、美甲、農業、寶石、沉香、寵物空間，一座一座都查得到。</p>
+    </div>
+    <div class="v2-sisters">
+      <a class="is-self v2-rv" href="https://infucoco.com/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/infucoco.webp" alt="infucoco 文創數字（本站）" loading="lazy" decoding="async"><span class="dm-tag">infucoco.com</span><div class="sb"><h3>🍎 infucoco 數字異想世界｜遊戲／工具／AI 指令庫</h3><p>你在的地方。3D 黏土小女孩的異想世界：金句、故事、遊戲與工具。</p></div></a>
+      <a class="v2-rv v2-d1" href="https://liposow.com/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/liposow.webp" alt="農翔誌 LipoSow" loading="lazy" decoding="async"><span class="dm-tag">liposow.com</span><div class="sb"><h3>🌾 農翔誌 LipoSow｜農業與無人機知識庫</h3><p>農業與無人機知識庫，田裡長出來的新科技。</p></div></a>
+      <a class="v2-rv v2-d2" href="https://zootecture.com/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/zootecture.webp" alt="ZooTecture" loading="lazy" decoding="async"><span class="dm-tag">zootecture.com</span><div class="sb"><h3>🏠 寵物空間設計與行為科普｜ZooTecture 入梯空間 × PetLogic 毛行知識</h3><p>寵物空間設計與行為科普，人與毛孩共居的機能宅。</p></div></a>
+      <a class="v2-rv v2-d3" href="https://nailput.com/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/nailput.webp" alt="NailPut" loading="lazy" decoding="async"><span class="dm-tag">nailput.com</span><div class="sb"><h3>💅 NailPut 美甲知識與選購指南｜最齊全美甲知識庫</h3><p>美甲知識與選購指南，最齊全的美甲知識庫。</p></div></a>
+      
+      <a class="v2-rv v2-d1" href="https://petlogic.org/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/petlogic.webp" alt="PetLogic 毛毛邏輯" loading="lazy" decoding="async"><span class="dm-tag">petlogic.org</span><div class="sb"><h3>🐾 PetLogic 毛毛邏輯｜科學養寵，從理解毛孩開始</h3><p>科學養寵，從理解毛孩的行為開始。</p></div></a>
+      <a class="v2-rv v2-d2" href="https://oudzoo.com/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/oudzoo.webp" alt="Oudzoo 沉香百科" loading="lazy" decoding="async"><span class="dm-tag">oudzoo.com</span><div class="sb"><h3>🪵 Oudzoo 沉香知識百科｜最神秘的味道｜最貴的木頭</h3><p>最神秘的味道、最貴的木頭，產區與等級一次懂。</p></div></a>
+      <a class="v2-rv v2-d3" href="https://fufuloo.com/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/fufuloo.webp" alt="富富鹿" loading="lazy" decoding="async"><span class="dm-tag">fufuloo.com</span><div class="sb"><h3>💍 fufuloo 富富鹿｜教你看懂富貴・有價資產選購鑑定保養</h3><p>看懂寶石與玉石：選購、鑑定、保養的白話百科。</p></div></a>
+      <a class="v2-rv" href="https://penlulu.com/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/penlulu.webp" alt="Penlulu" loading="lazy" decoding="async"><span class="dm-tag">penlulu.com</span><div class="sb"><h3>🖋️ Penlulu文具控的異想世界+鋼筆身世圖譜｜最懂鋼筆與文具的白話圖鑑</h3><p>鋼筆身世圖譜與文具選購，最懂文具的白話圖鑑。</p></div></a>
+      <a class="v2-rv v2-d1" href="https://erhuhu.com/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/erhuhu.webp" alt="樂呼呼" loading="lazy" decoding="async"><span class="dm-tag">erhuhu.com</span><div class="sb"><h3>🎻 erhuhu 樂呼呼 | 國樂知識百科與每日時事專欄</h3><p>國樂知識百科與每日時事專欄，樂器也有身世。</p></div></a>
+      <a class="v2-rv v2-d2" href="https://audizoo.com/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/audizoo.webp" alt="音樂動物園" loading="lazy" decoding="async"><span class="dm-tag">audizoo.com</span><div class="sb"><h3>🎵 audizoo 音樂動物園｜用遊戲學音樂的六座互動站</h3><p>用遊戲學音樂的六座互動站，耳朵先玩起來。</p></div></a>
+      <a class="v2-rv v2-d1" href="https://audizoo.com/zeng-hou-yi-bells/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/bells.webp" alt="曾侯乙編鐘" loading="lazy" decoding="async"><span class="dm-tag">audizoo.com</span><div class="sb"><h3>🎼 曾侯乙編鐘｜來玩 2500 年前的十二律</h3><p>戰國編鐘的發聲原理與音律結構，附鍵盤對照，可直接敲出五聲音階。</p></div></a>
+      <a class="v2-rv v2-d3" href="https://10return.com/chinese-classic-library/index.html" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/cls.webp" alt="念十回｜萬部經典庫" loading="lazy" decoding="async"><span class="dm-tag">10return.com</span><div class="sb"><h3>📚 念十回｜萬部經典庫</h3><p>易儒道佛子史詩集醫藝十藏，約一萬三千部古典文獻，免費全文檢索。</p></div></a>
+      <a class="v2-rv" href="https://10return.com/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/10return.webp" alt="念十回 星靈宇宙" loading="lazy" decoding="async"><span class="dm-tag">10return.com</span><div class="sb"><h3>🔮 念十回 の 星靈宇宙｜星座運勢／塔羅占卜／易經／人類圖</h3><p>星座運勢、塔羅占卜、人類圖與紫微八字的完整指南。</p></div></a>
+      <a class="v2-rv v2-d1" href="https://331.today/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/331today.webp" alt="三三藝" loading="lazy" decoding="async"><span class="dm-tag">331.today</span><div class="sb"><h3>🏺 三三藝 331.today</h3><p>陶瓷古玩與器物收藏，把年份與窯口說成白話。</p></div></a>
+      <a class="v2-rv v2-d2" href="https://9return.com/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/9return-com.webp" alt="九回房地" loading="lazy" decoding="async"><span class="dm-tag">9return.com</span><div class="sb"><h3>🏙️ 九回房地｜從一塊地到一間房</h3><p>從一塊地到一間房：都更危老、土地開發、建築史與不動產試算。</p></div></a>
+      <a class="v2-rv v2-d3" href="https://9turn.com/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/9turn.webp" alt="九回錦" loading="lazy" decoding="async"><span class="dm-tag">9turn.com</span><div class="sb"><h3>💎 九回錦 9turn 硬資產投資典藏平台</h3><p>硬資產投資典藏平台：看得懂，才收得下手。</p></div></a>
+      <a class="v2-rv" href="https://331.fyi/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/331fyi.webp" alt="fyi 知識筆記" loading="lazy" decoding="async"><span class="dm-tag">331.fyi</span><div class="sb"><h3>📝 fyi 知識筆記</h3><p>隨手查的常識與科普筆記，短、準、能帶走。</p></div></a>
+      <a class="v2-rv v2-d1" href="https://eatscrew.com/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/eatscrew.webp" alt="Eatscrew 吃螺絲" loading="lazy" decoding="async"><span class="dm-tag">eatscrew.com</span><div class="sb"><h3>🔩 Eatscrew 吃螺絲 | 精密百科</h3><p>精密製造與製程百科，把公差講成人話。</p></div></a>
+            <a class="is-hub v2-rv" href="https://9return.com.tw/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/9return-com-tw.webp" alt="欣矩陣 ∞ 欣媒體" loading="lazy" decoding="async"><span class="dm-tag">9return.com.tw</span><div class="sb"><h3>🧭 欣矩陣 ∞ 欣媒體｜跨產業垂直內容站點 × SEO/AEO/GEO 數位行銷整合平台</h3><p>跨產業垂直內容站點 × SEO／AEO／GEO 數位行銷整合平台，整個家族的地圖。</p></div></a>
     </div>
   </div>
 </section>
@@ -481,9 +550,6 @@ body.v2{
   </div>
 </section>
 
-
-
-
 <!-- ============ 遊戲 ============ -->
 <section class="v2-sec">
   <div class="v2-wrap">
@@ -522,7 +588,7 @@ body.v2{
 <div class="footer-col"><h4 style="font-size:1.2rem">infucoco 文創數字的異想世界</h4><p>柔軟的內容，精準的工具。</p></div>
 <div class="footer-col"><details class="footer-drop"><summary>療癒</summary><ul><li><a href="quotes.html">心靈金句</a></li><li><a href="stories.html">療癒故事</a></li><li><a href="quiz.html">心靈療癒</a></li><li><a href="game-hub/index.html">療癒遊戲</a></li></ul></details></div>
 <div class="footer-col"><details class="footer-drop"><summary>AI 指令庫</summary><ul><li><a href="ai-prompt-atlas/index.html">指令庫首頁</a></li><li><a href="ai-prompt-atlas/ai-prompts.html">主題指令庫 3,000</a></li><li><a href="ai-prompt-atlas/ai-prompt-atlas.html">指令大全 1,300</a></li><li><a href="ai-prompt-atlas/all-atlas.html">全部指令 4,642</a></li><li><a href="ai-prompt-atlas/ai-resources.html">AI 資源庫 320</a></li></ul></details></div>
-<div class="footer-col"><details class="footer-drop"><summary>網站地圖</summary><ul><li><a href="infucoco-iconlib/index.html">工具百寶箱</a></li><li><a href="stickers.html">數位商品</a></li><li></li><li><a href="member.html">會員</a></li><li><a href="about.html">關於</a></li><li><a href="sitemap.html">完整地圖</a></li></ul></details></div>
+<div class="footer-col"><details class="footer-drop"><summary>網站地圖</summary><ul><li><a href="infucoco-iconlib/index.html">工具百寶箱</a></li><li><a href="stickers.html">數位商品</a></li><li><a href="#sisters">姐妹站</a></li><li><a href="member.html">會員</a></li><li><a href="about.html">關於</a></li><li><a href="sitemap.html">完整地圖</a></li></ul></details></div>
 </div><div class="footer-credit">規劃×設計×開發×網路行銷：舒安境 Studi-O　<a href="tel:0968222201">0968-222201</a>　<a href="https://line.me/ti/p/331.today" target="_blank" rel="noopener">LINE</a></div><div class="footer-bottom" style="padding-top:10px"><p style="margin:0 0 6px">給疲憊的你，一座 infu 世界：故事 × 金句 × 遊戲 × 心靈療癒 × 數位商品 × AI 指令庫。</p><p style="margin:0">✉️ infucoco@gmail.com</p><p style="margin-top:6px">© 2026 infucoco 文創數字的異想世界</p></div><div class="footer-notice">著作權聲明：本網站圖文、角色 infucoco 與設計內容，未經授權不得轉載、重製或作為商業使用。<br>免責聲明：本站金句、故事與心靈測驗僅供休閒參考，不構成醫療或心理諮商建議；如有身心不適，請尋求專業協助。AI 指令庫內容為提示詞範例，使用前請自行核對資料正確性。</div></footer>
 
 <div class="float-actions" id="float-nav"><div class="nav-list"><a href="https://infucoco.com/">首頁</a><a href="https://infucoco.com/ai-prompt-atlas/">AI 指令庫</a><a href="https://infucoco.com/infucoco-iconlib/index.html">工具</a><a href="https://infucoco.com/game-hub/index.html">遊戲</a><a href="https://infucoco.com/quotes.html">金句</a><a href="https://infucoco.com/quiz.html">心靈療癒</a><a href="https://infucoco.com/stories.html">故事</a><a href="https://infucoco.com/gallery.html">infu百寶箱</a><a href="https://infucoco.com/stickers.html">數位商品</a><a href="https://infucoco.com/member.html">會員</a><a href="https://infucoco.com/about.html">關於</a></div><div class="fab-bar"><a href="https://infucoco.com/" class="home" title="回首頁">🏠</a><button class="back" onclick="history.back()" title="回上一頁">←</button><a href="https://line.me/ti/p/331.today" class="line-btn" target="_blank" rel="noopener" title="LINE 聯絡">LINE</a><button class="menu" onclick="document.getElementById('float-nav').classList.toggle('open')" aria-label="選單"></button></div></div>
@@ -548,5 +614,4 @@ body.v2{
 <script src="js/infucoco-app.js" defer></script>
 </body>
 </html>
-
 
