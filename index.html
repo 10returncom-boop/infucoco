@@ -284,12 +284,12 @@ body.v2{
 
 /* ---------- 姐妹站 ---------- */
 .v2-sisters{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.v2-sisters a{position:relative;display:flex;flex-direction:column;padding:0;border-radius:18px;background:linear-gradient(180deg,#EFEDF5 0%,#E4E1EC 100%);border:1px solid var(--line);box-shadow:0 14px 34px rgba(27,24,19,.1);transition:.25s;overflow:hidden;color:var(--ink)}
+.v2-sisters a{position:relative;display:flex;flex-direction:column;padding:0;border-radius:18px;background:linear-gradient(180deg,#EFEDF5 0%,#E4E1EC 100%);border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 2px 4px rgba(27,24,19,.06),0 10px 20px -8px rgba(27,24,19,.16),0 22px 44px -18px rgba(76,52,140,.28);transition:.25s;overflow:hidden;color:var(--ink)}
 .v2-sisters .shot{display:block;width:100%;height:150px;object-fit:cover;background:#EDE6D8;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
 .v2-sisters a:hover .shot{transform:scale(1.05)}
 .v2-sisters .dm-tag{position:absolute;top:9px;right:9px;z-index:2;font-family:"Fredoka",system-ui,sans-serif;font-size:.62rem;font-weight:600;letter-spacing:.04em;color:#fff;background:rgba(12,11,10,.52);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:3px 8px;line-height:1.2;pointer-events:none}
 .v2-sisters .sb{display:flex;flex-direction:column;gap:4px;padding:13px 16px 14px;flex:1 1 auto;background:transparent}
-.v2-sisters a:hover{transform:translateY(-5px) rotate(-.4deg);box-shadow:0 24px 54px rgba(27,24,19,.18);border-color:rgba(227,107,0,.35)}
+.v2-sisters a:hover{transform:translateY(-7px) rotate(-.4deg);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 3px 6px rgba(27,24,19,.07),0 18px 32px -10px rgba(27,24,19,.2),0 34px 60px -22px rgba(76,52,140,.34);border-color:rgba(227,107,0,.35)}
 .v2-sisters a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,#E36B00,#C2539A 55%,#3552CC);transition:.32s}
 .v2-sisters a:hover::after{width:100%}
 .v2-sisters .ico{font-size:1.32rem;line-height:1.1;margin-bottom:2px}
@@ -619,6 +619,7 @@ body.v2{
 <script src="js/infucoco-app.js" defer></script>
 </body>
 </html>
+
 
 
 
