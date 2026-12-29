@@ -1,0 +1,1619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/atlas-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/icons/atlas-16.png">
+<link rel="alternate icon" href="../assets/icons/atlas.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/atlas-180.png">
+<meta name="theme-color" content="#2D1B69">
+<title>infucoco｜AI theme command library｜100 themes × 30 task types</title>
+<meta name="description" content="Infucoco AI instruction library homepage: 5,320 instructions, divided into 3,000 subject libraries, 1,300 instruction collections, creation packages, business opportunity packages, five-pipe packages, industry packages and resource libraries, all marked with DDC classification.">
+<meta name="author" content="infucoco">
+<link rel="canonical" href="https://infucoco.com/en/ai-prompt-atlas/">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="infucoco The whimsical world of cultural and creative digital">
+<meta property="og:title" content="AI theme command library｜100 themes × 30 task types">
+<meta property="og:description" content="Infucoco AI instruction library homepage: 5,320 instructions, divided into 3,000 subject libraries, 1,300 instruction collections, creation packages, business opportunity packages, five-pipe packages, industry packages and resource libraries, all marked with DDC classification.">
+<meta property="og:url" content="https://infucoco.com/ai-prompt-atlas/">
+<meta property="og:image" content="https://infucoco.com/en/assets/img/og/og-home-hero-shot-en-1200x630-02.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI theme command library｜100 themes × 30 task types">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI theme command library｜100 themes × 30 task types">
+<meta name="twitter:description" content="Infucoco AI instruction library homepage: 5,320 instructions, divided into 3,000 subject libraries, 1,300 instruction collections, creation packages, business opportunity packages, five-pipe packages, industry packages and resource libraries, all marked with DDC classification.">
+<meta name="twitter:image" content="https://infucoco.com/en/assets/img/og/og-home-hero-shot-en-1200x630-02.png">
+
+<meta name="author" content="infucoco">
+
+<meta name="author" content="infucoco">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@700;900&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f5f7fb;--panel:#fff;--panel2:#eef3f9;--line:#e2e8f1;--line2:#ccd7e5;
+  --txt:#101b2a;--txt2:#455869;--txt3:#7d8ea3;
+  --acc:#1f2b3d;--acc2:#3552cc;--code:#f7fafd;--code-t:#31465c;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --sans:'Noto Sans SC',-apple-system,'Microsoft JhengHei','PingFang TC',sans-serif;
+  --serif:'Noto Serif SC','Songti TC',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:var(--sans);line-height:1.7;
+  background-image:none;--x:radial-gradient(0,rgba(31,43,61,.05),transparent 60%),radial-gradient(700px 400px at 90% 0%,rgba(160,120,74,.05),transparent 60%);
+  background-attachment:fixed;}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px}
+.mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#fff;font-family:var(--mono);font-size:13px;
+  background:linear-gradient(135deg,#1f2b3d,#3552cc 60%,#7c3aed)}
+.nm{font-family:var(--serif);font-weight:900;font-size:16px}
+.nm em{font-style:normal;color:var(--acc)}
+.sub{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.5px}
+#q{flex:1;min-width:200px;padding:9px 13px;border-radius:9px;border:1px solid var(--line);background:var(--panel);color:var(--txt);font-family:var(--sans);font-size:13px;outline:none}
+#q:focus{border-color:#1f2b3d;box-shadow:0 0 0 3px rgba(31,43,61,.08)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+.hero{background:linear-gradient(160deg,#fff,#eef4fc);border:1px solid var(--line);border-radius:16px;padding:26px 24px;margin-bottom:18px}
+.hero h1{font-family:var(--serif);font-size:clamp(22px,3vw,32px);font-weight:900;line-height:1.3;margin-bottom:8px}
+.hero h1 span{background:linear-gradient(100deg,#1f2b3d,#3552cc 60%,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:13px;color:var(--txt2);max-width:620px}
+/* Hero */
+.wrap .hero.hero-home--img{padding:0!important;border:0!important;background:#fff!important;background-image:none!important;border-radius:18px!important;overflow:hidden;box-shadow:0 16px 44px rgba(18,28,48,.14);display:block!important;min-height:0!important;height:auto!important;line-height:0;margin-bottom:18px!important}
+.wrap .hero.hero-home--img::before,.wrap .hero.hero-home--img::after{display:none!important;content:none!important}
+.wrap .hero.hero-home--img img{display:block;width:100%;height:auto;border-radius:18px}
+@media(max-width:640px){.wrap .hero.hero-home--img{border-radius:14px!important}.wrap .hero.hero-home--img img{border-radius:14px}}
+.filters{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-bottom:14px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:var(--panel)}
+.chip{font-size:12px;padding:4px 10px;border-radius:7px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);transition:.15s}
+.chip:hover{border-color:var(--line2);color:var(--txt)}
+.chip.on{background:#1f2b3d;border-color:#1f2b3d;color:var(--acc)}
+.lbl{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.4px}
+.spacer{flex:1}
+.count{font-family:var(--mono);font-size:11px;color:var(--txt3)}
+.tb{font-size:11.5px;padding:3px 9px;border-radius:6px;border:1px solid var(--line2);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans)}
+.tb:hover{border-color:var(--acc);color:var(--acc);background:rgba(13,148,120,.06)}
+.tb.on{background:#1f2b3d;border-color:#1f2b3d;color:var(--acc)}
+.dchip{font-family:var(--mono);font-size:10.5px}
+#ddcMask{position:fixed;inset:0;background:rgba(16,27,42,.55);z-index:200;display:none;padding:22px;overflow:auto}
+#ddcMask.on{display:block}
+.dpanel{max-width:1080px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:0 30px 70px -30px rgba(16,27,42,.5)}
+.dpanel .phd{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.dpanel .phd h2{font-family:var(--serif);font-size:18px}
+.dpanel .phd span{font-size:11px;color:var(--txt3)}
+.dpanel .phd .x2{margin-left:auto;font-size:12px;padding:4px 10px;border-radius:7px;border:1px solid var(--line2);background:#fff;color:var(--txt2);cursor:pointer}
+.dclass{margin-bottom:13px;padding-bottom:11px;border-bottom:1px dashed var(--line)}
+.dclass h3{font-family:var(--mono);font-size:11px;color:var(--acc);margin-bottom:6px;letter-spacing:.6px}
+.dlist{display:flex;flex-wrap:wrap;gap:5px}
+.dlist a{font-size:11px;padding:2px 8px;border-radius:6px;border:1px solid var(--line);color:var(--txt2);background:#fff;cursor:pointer}
+.dlist a:hover{border-color:var(--acc);color:var(--acc)}
+.dlist a em{font-style:normal;font-family:var(--mono);font-size:9px;color:var(--txt3);margin-right:4px}
+.kbd{font-size:10px;padding:1px 5px;border:1px solid var(--line2);border-radius:4px;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:13px}
+/* */
+.list{display:flex;flex-direction:column;gap:7px}
+.lrow{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;transition:.16s}
+.lrow:hover{border-color:rgba(13,148,120,.35)}
+.lhd{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.lhd h3{font-size:13px;font-weight:600;display:flex;align-items:center;gap:7px;flex:0 0 auto}
+.lhd .ldesc{font-size:11.5px;color:var(--txt3);flex:1;min-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ldetail{margin-top:9px;padding-top:9px;border-top:1px dashed var(--line);display:flex;flex-direction:column;gap:8px}
+.lbtn{font-size:10.5px;padding:3px 9px;border-radius:6px;border:1px solid var(--line2);background:#fff;color:var(--txt2);cursor:pointer}
+.lbtn:hover{border-color:var(--acc);color:var(--acc)}
+/* */
+.tscroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.vtab{width:100%;border-collapse:collapse;font-size:12px;min-width:760px}
+.vtab thead th{position:sticky;top:0;background:var(--panel2);color:var(--txt2);font-weight:600;font-size:11px;
+  text-align:left;padding:8px 10px;border-bottom:1px solid var(--line2);white-space:nowrap;font-family:var(--mono);letter-spacing:.4px}
+.vtab td{padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+.vtab tbody:hover td{background:rgba(13,148,120,.035)}
+.vtab .tddc{font-family:var(--mono);font-size:10.5px;color:var(--acc);white-space:nowrap}
+.vtab .tt{font-weight:600;white-space:nowrap}
+.vtab .tm{color:var(--txt2);white-space:nowrap}
+.vtab .td2{color:var(--txt3);font-size:11.5px;max-width:260px}
+.vtab .tact{white-space:nowrap;text-align:right}
+.vtab .tact .lbtn{margin-right:5px}
+.vtab .tdet td{background:var(--code);padding:12px}
+.vtab .tdet .ldetail{border:0;margin:0;padding:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:8px;transition:.18s}
+.card:hover{border-color:rgba(13,148,120,.35);transform:translateY(-2px);box-shadow:0 14px 32px -18px rgba(16,27,42,.3)}
+.card h3{font-size:14px;font-weight:700;display:flex;align-items:flex-start;gap:7px}
+.card h3 b{font-weight:700;flex:1}
+.lv{font-family:var(--mono);font-size:9px;padding:2px 5px;border-radius:5px;margin-top:2px;flex-shrink:0}
+.lv1{color:#0b8a63;background:rgba(11,138,99,.1);border:1px solid rgba(11,138,99,.28)}
+.lv2{color:#3552cc;background:rgba(53,82,204,.1);border:1px solid rgba(53,82,204,.26)}
+.lv3{color:#7c3aed;background:rgba(124,58,237,.1);border:1px solid rgba(124,58,237,.26)}
+.p{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:10px;font-family:var(--mono);font-size:11.5px;line-height:1.7;color:var(--code-t);white-space:pre-wrap;word-break:break-word;max-height:120px;overflow:hidden;cursor:pointer;position:relative}
+.p.open{max-height:none}
+.p:after{content:"";position:absolute;left:0;right:0;bottom:0;height:30px;background:linear-gradient(transparent,var(--code));pointer-events:none}
+.p.open:after{display:none}
+.p mark{background:rgba(13,148,120,.16);color:#075e4c;border-radius:3px;padding:0 2px;font-weight:600}
+.p .ph{color:#a4622a;background:rgba(196,132,42,.12);border:1px dashed rgba(196,132,42,.45);border-radius:3px;padding:0 3px;font-size:10.5px}
+.vars{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px 9px;display:flex;flex-direction:column;gap:5px}
+.vhd{font-family:var(--mono);font-size:9.5px;color:var(--txt3);letter-spacing:.8px;display:flex;align-items:center;gap:8px}
+.vhd b{color:var(--acc);font-weight:700}
+.vbtns{margin-left:auto;display:flex;gap:5px}
+.vmini{font-family:var(--sans);font-size:10px;padding:1px 7px;border-radius:4px;border:1px solid var(--line2);background:#fff;color:var(--txt2);cursor:pointer}
+.vmini:hover{border-color:var(--acc);color:var(--acc)}
+.vrow{display:flex;align-items:flex-start;gap:6px}
+.vfield{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.vchips{display:flex;flex-wrap:wrap;gap:4px}
+.vopt{font-size:10px;padding:1px 7px;border-radius:20px;border:1px solid var(--line2);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);line-height:1.6}
+.vopt:hover{border-color:rgba(13,148,120,.5);color:var(--acc)}
+.vopt.on{background:rgba(13,148,120,.12);border-color:var(--acc);color:var(--acc);font-weight:600}
+.vopt.on:after{content:" ✓";font-size:9px}
+.vk{font-size:10.5px;color:var(--acc);background:#fff;border:1px solid rgba(13,148,120,.3);border-radius:4px;
+  padding:1px 5px;flex-shrink:0;min-width:52px;text-align:center;font-family:var(--mono)}
+.vin{flex:1;min-width:0;font-size:11.5px;padding:3px 7px;border-radius:5px;border:1px solid var(--line2);
+  background:#fff;color:var(--txt);font-family:var(--sans);outline:none}
+.vin:focus{border-color:rgba(13,148,120,.6);box-shadow:0 0 0 2px rgba(13,148,120,.12)}
+.vin::placeholder{color:#b6c2d0}
+.ft{display:flex;gap:6px;margin-top:auto}
+.ft .tag{font-size:10px;color:var(--txt3);background:var(--panel2);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-family:var(--mono)}
+.btn{margin-left:auto;font-size:11px;padding:4px 10px;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer}
+.btn:hover{border-color:#1f2b3d;color:var(--acc)}
+.btn.done{color:var(--acc);border-color:#1f2b3d}
+.sec{margin-bottom:36px}
+.ddc{font-family:var(--mono);font-size:9.5px;font-weight:500;color:var(--acc);background:rgba(31,43,61,.05);
+  border:1px solid rgba(13,148,120,.24);border-radius:4px;padding:2px 5px;flex-shrink:0;white-space:nowrap;margin-top:1px}
+.sechd{display:flex;align-items:baseline;gap:10px;padding-bottom:9px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.sechd h2{font-family:var(--serif);font-size:17.5px;font-weight:700}
+.sechd span{font-size:11.5px;color:var(--txt3)}
+.sechd b{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--txt3);font-weight:400}
+.fwrap{position:sticky;top:56px;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:11px;padding:9px 12px;margin-bottom:18px;display:flex;flex-direction:column;gap:8px}
+.frow{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.more{display:block;width:100%;margin-top:14px;padding:11px;border-radius:10px;border:1px dashed var(--line2);background:transparent;color:var(--txt2);cursor:pointer;font-size:12.5px}
+.more:hover{border-color:var(--acc);color:var(--acc);background:rgba(13,148,120,.06)}
+.empty{padding:60px 20px;text-align:center;color:var(--txt3);font-size:13px}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);background:var(--acc);color:#fff;font-size:12.5px;font-weight:700;padding:8px 16px;border-radius:8px;opacity:0;pointer-events:none;transition:.22s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+footer{text-align:center;padding:24px;font-size:11px;color:var(--txt3);font-family:var(--mono)}
+@media(max-width:960px){
+  .page{grid-template-columns:minmax(0,1fr);padding:14px}
+  .page .side{position:fixed;left:0;top:0;bottom:0;width:264px;z-index:120;border-radius:0;max-height:none;
+    transform:translateX(-102%);transition:transform .2s ease;box-shadow:0 0 40px rgba(0,0,0,.2)}
+  .page .side.open{transform:none}
+  .burger,.bar>.burger{display:block}
+  .mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .pnav{display:none}
+}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.bar{padding:10px 14px}.wrap{padding:0}.page .side{width:82vw}}
+.page{max-width:1460px;margin:0 auto;padding:16px 18px 56px;display:grid;grid-template-columns:238px minmax(0,1fr);gap:18px;align-items:start}
+.side{position:sticky;top:66px;max-height:calc(100vh - 84px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 11px;display:flex;flex-direction:column;gap:12px}
+.sblock{display:flex;flex-direction:column;gap:5px}
+.shd{font-family:var(--mono);font-size:9.5px;color:var(--txt3);letter-spacing:1.2px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.slist{display:flex;flex-direction:column;gap:3px}
+.side .chip{text-align:left;width:100%;padding:4px 8px;font-size:11.5px;border-color:transparent;background:transparent}
+.side .chip:hover{background:var(--panel2);border-color:transparent}
+.side .chip.on{background:rgba(31,43,61,.08);border-color:rgba(13,148,120,.28);color:var(--acc);font-weight:600}
+.side .tb{width:100%;text-align:left}
+.sstat{display:flex;flex-direction:column;gap:2px;border-top:1px solid var(--line);padding-top:8px}
+.wrap{max-width:none;margin:0;padding:0}
+/* Megamenu */
+.pnav{display:flex;align-items:center;gap:4px}
+.pnav a,.mega-t{font-size:12.5px;padding:5px 9px;border-radius:7px;color:var(--txt2);text-decoration:none;background:transparent;border:1px solid transparent;cursor:pointer;font-family:var(--sans)}
+.pnav a:hover,.mega-t:hover{background:var(--panel2);color:var(--txt)}
+.pnav a.on{background:#1f2b3d;border-color:rgba(13,148,120,.3);color:var(--acc);font-weight:700}
+.mega-t.on{background:#1f2b3d;border-color:rgba(13,148,120,.3);color:var(--acc)}
+#mega{display:none;border-top:1px solid var(--line);background:rgba(255,255,255,.98);backdrop-filter:blur(12px)}
+#mega.on{display:block}
+.mgrid{max-width:1460px;margin:0 auto;padding:16px 20px 20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.mcol h4{font-family:var(--mono);font-size:10px;color:var(--acc);letter-spacing:1.3px;margin-bottom:8px;padding-bottom:5px;border-bottom:1px dashed var(--line2)}
+.mcol a,.mcol button.mitem{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--txt2);text-decoration:none;padding:4px 6px;border-radius:6px;background:transparent;border:none;text-align:left;width:100%;cursor:pointer;font-family:var(--sans)}
+.mcol a:hover,.mcol button.mitem:hover{background:var(--panel2);color:var(--acc)}
+.mcol .mitem em{font-style:normal;font-family:var(--mono);font-size:9.5px;color:var(--txt3);flex-shrink:0;min-width:44px}
+.mcol a b{font-weight:600;color:var(--txt)}
+.mcol a span{margin-left:auto;font-family:var(--mono);font-size:9.5px;color:var(--txt3)}
+.searchwrap{flex:1;min-width:180px;position:relative;display:flex;align-items:center}
+.burger{display:none;font-size:15px;padding:5px 9px;border-radius:7px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer}
+footer.site{border-top:1px solid var(--line);background:var(--panel);padding:26px 20px 18px;margin-top:10px}
+.fgrid{max-width:1460px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:22px}
+.fcol h5{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.2px;margin-bottom:8px}
+.fcol a,.fcol span{display:block;font-size:11.5px;color:var(--txt2);text-decoration:none;padding:2px 0}
+.fcol a:hover{color:var(--acc)}
+.fbrand .nm{font-size:14px}
+.fbrand p{font-size:11.5px;color:var(--txt3);margin-top:6px;max-width:280px;line-height:1.7}
+.fbot{max-width:1460px;margin:16px auto 0;padding-top:12px;border-top:1px solid var(--line);display:flex;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:10px;color:var(--txt3)}
+.slist a.tb{display:block;text-align:center;text-decoration:none;box-sizing:border-box}
+.pentries{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px;max-width:760px}
+.pe{display:flex;align-items:baseline;gap:8px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 12px;text-decoration:none;transition:.16s}
+.pe b{font-size:12.5px;color:var(--txt);font-weight:600}
+.pe span{font-family:var(--mono);font-size:10.5px;color:var(--txt3);margin-left:auto}
+.pe:hover{border-color:#1f2b3d;box-shadow:0 6px 16px -12px rgba(13,148,120,.6)}
+.pe.on{border-color:var(--acc);background:rgba(31,43,61,.04)}
+.pe.on b,.pe.on span{color:var(--acc)}
+.hots{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:12px}
+.hotlb{font-family:var(--mono);font-size:9.5px;color:var(--txt3);letter-spacing:1px;margin-right:3px}
+.hot{font-size:11px;padding:3px 9px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:inherit}
+.hot:hover{border-color:rgba(13,148,120,.5);color:var(--acc);background:rgba(13,148,120,.06)}
+mark.hl{background:rgba(250,204,21,.35);color:inherit;border-radius:2px;padding:0 1px}
+.starbtn{border:none;background:transparent;color:#c3ced9;font-size:14px;cursor:pointer;line-height:1;padding:0 2px}
+.starbtn:hover{color:#f0b429}
+.starbtn.on{color:#f0b429}
+h3 .starbtn{float:right;margin-left:6px}
+#starOnly.on{border-color:var(--acc);color:var(--acc);background:rgba(31,43,61,.05)}
+#toTop{position:fixed;right:18px;bottom:18px;z-index:70;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.95);backdrop-filter:blur(8px);box-shadow:0 6px 18px -10px rgba(0,0,0,.4);cursor:pointer;color:var(--txt2);font-size:15px;display:none}
+#toTop.on{display:block}
+.slist select.tb{width:100%}
+</style>
+
+<style id="premium-ui">
+/* ===== ・・ v5.1===== */
+:root{
+  --bg:#efece4;--paper:#fbf9f3;--paper2:#f4f0e7;--paper3:#eeeade;
+  --panel:#fbf9f3;--panel2:#f2eee5;--line:#e2ddd1;--line2:#cdc7b9;
+  --txt:#16171a;--txt2:#23252a;--txt3:#33353b;
+  --acc:#1f2b3d;--acc2:#a0784a;
+  --shadow:0 1px 2px rgba(22,23,26,.05),0 10px 28px rgba(22,23,26,.05);
+  --sans:'Noto Sans SC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;
+  --serif:'Noto Serif SC','Songti TC',serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg)!important;
+  background-image:linear-gradient(180deg,#f2efe7 0%,#ebe7de 100%)!important;background-attachment:fixed!important;
+  color:var(--txt);font-family:var(--sans);line-height:1.72;letter-spacing:.005em;
+  -webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+::selection{background:#dde2ea;color:#16171a}
+a{color:var(--acc)}
+/* ---------- ---------- */
+header{background:rgba(251,249,243,.92)!important;backdrop-filter:blur(18px) saturate(140%);
+  border-bottom:1px solid var(--line)!important;box-shadow:none!important}
+.mark{background:var(--txt)!important;background-image:none!important;border-radius:9px!important;
+  font-weight:600;letter-spacing:.06em;box-shadow:none!important}
+.nm{font-family:var(--serif);font-weight:700!important;letter-spacing:.01em;color:var(--txt)}
+.nm em{color:var(--acc2)!important;font-style:normal;font-weight:700}
+.sub{font-family:var(--mono);font-size:9.5px!important;letter-spacing:.16em;color:var(--txt3)!important;text-transform:uppercase}
+.stat{color:var(--txt3)!important;font-size:10.5px!important;letter-spacing:.04em}
+.stat b{color:var(--txt)!important;font-weight:600}
+/* ---------- ---------- */
+.wrap{padding:22px 20px 64px}
+.hero{background:var(--paper)!important;background-image:none!important;border:1px solid var(--line)!important;
+  border-radius:18px!important;padding:26px 28px!important;box-shadow:var(--shadow)}
+.hero h1{font-family:var(--serif);font-size:clamp(22px,2.5vw,30px)!important;font-weight:700!important;
+  line-height:1.34;letter-spacing:-.01em;margin-bottom:10px}
+.hero h1 span{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--acc2)!important;font-weight:700}
+.hero p{font-size:13px!important;line-height:1.85;color:var(--txt2)!important;max-width:900px}
+h1,h2,h3,h4,h5,.nm,.hero h1,.det h4,.bx h3,.modal h3,.sechd{font-weight:700!important;letter-spacing:-.005em}
+/* ---------- ---------- */
+.tabs{background:#e7e3d8!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  padding:5px!important;gap:3px!important;box-shadow:inset 0 1px 2px rgba(22,23,26,.04)!important;backdrop-filter:blur(12px)}
+.tab{background:#f7f3ea!important;border:1px solid transparent!important;color:var(--txt2)!important;
+  border-radius:10px!important;padding:6px 12px!important;font-weight:500!important;letter-spacing:.01em;
+  transition:background .16s,color .16s,box-shadow .16s!important}
+.tab:hover{background:#fdfbf5!important;color:var(--txt)!important}
+.tab.on{background:#fffdf8!important;border-color:var(--line)!important;color:var(--txt)!important;font-weight:600!important;
+  box-shadow:0 1px 2px rgba(22,23,26,.07),0 2px 6px rgba(22,23,26,.04)!important}
+.tab.on i{color:var(--acc2)!important}
+.tab i{font-size:9.5px!important;color:var(--txt3)!important;letter-spacing:.03em}
+.tab .caret{opacity:.55!important;font-size:0!important;width:5px;height:5px;margin-left:7px;display:inline-block;
+  border-right:1.4px solid #3a3c42;border-bottom:1.4px solid #3a3c42;transform:rotate(45deg) translateY(-2px)}
+.tab:hover .caret{border-color:var(--txt)!important}
+/* ---------- chips ---------- */
+.subtabs{background:#f2eee4!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 10px!important;margin:2px 0 10px!important}
+.fchip{background:#fdfbf6!important;border:1px solid var(--line)!important;color:var(--txt2)!important;
+  border-radius:999px!important;font-weight:500!important;font-size:12px!important;padding:5px 13px!important;
+  transition:background .14s,color .14s,border-color .14s!important}
+.fchip:hover{background:#fff!important;border-color:var(--line2)!important;color:var(--txt)!important}
+.fchip.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important;font-weight:600!important}
+.fchip.on b{color:rgba(255,255,255,.62)!important}
+.fchip b{color:var(--txt3)!important;font-weight:500!important;font-size:10.5px!important;margin-left:5px}
+/* ---------- ---------- */
+.tools{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 12px!important;margin:0 0 8px!important;color:var(--txt3)!important;font-size:11.5px!important;
+  gap:10px!important;box-shadow:0 1px 2px rgba(22,23,26,.03)}
+.tools button,.tools a{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important;padding:5px 11px!important}
+.tools button:hover,.tools a:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.tools button.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.filters{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 12px!important;margin:0 0 8px!important;color:var(--txt3)!important;font-size:11.5px!important;gap:8px!important}
+.filters select,.fsel,.vset input,.vset select{background:#fdfbf6!important;border:1px solid var(--line)!important;
+  border-radius:8px!important;color:var(--txt)!important;font-weight:500!important;font-size:11.5px!important}
+.filters button{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important;padding:5px 10px!important}
+.filters button:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.filters button.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.filters button.on i{color:rgba(255,255,255,.62)!important}
+.vset{margin:0 0 10px!important;flex-wrap:wrap!important;background:var(--paper)!important;
+  border:1px solid var(--line)!important;border-radius:12px!important;color:var(--txt2)!important;padding:9px 14px!important}
+.vset b{color:var(--txt)!important;font-size:10.5px!important;letter-spacing:.12em;text-transform:uppercase;font-weight:600!important}
+.vset label{color:var(--txt3)!important;font-size:11px!important}
+.vset .hint{color:var(--txt3)!important;font-size:10.5px!important}
+/* ---------- ---------- */
+.list{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:var(--shadow);overflow:hidden}
+.ghead{background:#f3efe6!important;border-bottom:1px solid var(--line2)!important;color:var(--txt3)!important;
+  font-size:9.5px!important;letter-spacing:.14em!important;text-transform:uppercase;padding:10px 16px!important;font-weight:600!important}
+.grp{background:#f6f2e9!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important;
+  color:var(--txt)!important;font-weight:600!important;font-size:12px!important;letter-spacing:.02em;padding:8px 16px!important}
+.grp b{color:var(--txt3)!important;font-weight:500!important;letter-spacing:.06em}
+.row{background:#fdfbf6!important;border-bottom:1px solid #eae5d9!important;border-left:0!important;
+  padding:9px 16px!important;font-size:13px!important;border-radius:0!important;transition:background .14s!important}
+.row:hover{background:#f7f3ea!important}
+.row.open{background:#fffdf8!important;box-shadow:inset 2px 0 0 var(--acc)!important}
+.row.cur{background:#f7f3ea!important;outline:1px solid var(--line2)!important;outline-offset:-1px!important}
+.row .no{color:#33353b!important;font-size:10px!important;letter-spacing:.04em}
+.row .tt{font-weight:600!important;color:var(--txt)!important;letter-spacing:.005em}
+.row .tt em{font-weight:400!important;color:var(--txt3)!important;font-size:12px!important}
+.row .ct{color:var(--txt3)!important;font-size:11.5px!important}
+.row .dd{color:var(--txt2)!important;font-size:10px!important;letter-spacing:.06em}
+.row .pn{color:#33353b!important;font-size:10px!important}
+.row .lv{color:var(--txt3)!important;font-size:10px!important;letter-spacing:.06em;border:1px solid var(--line)!important;
+  border-radius:5px;padding:0 5px;justify-self:center;background:#f4f0e6}
+.row .no .st{color:#c2beb2!important}
+.row .no .st.on{color:var(--acc2)!important}
+.row .tt .tgx{background:#efe9dc!important;color:#2b2d33!important;border:0!important;border-radius:5px!important;
+  font-weight:500!important;font-size:9px!important;padding:1px 5px!important;letter-spacing:.03em}
+.row .tt .tgx:hover{background:var(--txt)!important;color:#fff!important}
+.row .tt .lb{background:#f4ede2!important;color:#6b4a24!important;opacity:1!important;font-size:9px!important;
+  border-radius:4px!important;letter-spacing:.04em;padding:1px 5px!important}
+/* ---------- ---------- */
+.det{background:#f6f2e9!important;border-bottom:1px solid #eae5d9!important;padding:14px 18px 20px 72px!important}
+.det .meta{color:var(--txt3)!important;font-size:10.5px!important;letter-spacing:.06em}
+.det .dh{color:var(--acc2)!important;font-size:10px!important;letter-spacing:.16em!important;text-transform:uppercase;font-weight:600}
+.det .dh span{color:var(--txt3)!important;letter-spacing:.02em;text-transform:none}
+.det .box,.det .pre{background:#fdfbf5!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  color:#33353b!important;font-size:12px!important;line-height:1.95!important;padding:16px 18px!important}
+.det .box.raw{background:#f3efe6!important}
+.det .smp{background:#f8f5ed!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  color:#3a3c42!important;font-size:12px!important;line-height:1.95!important;padding:16px 18px!important}
+.det .pc{background:#fdfbf5!important;border:1px solid var(--line)!important;border-radius:9px!important;
+  color:var(--txt2)!important;font-size:11px!important;padding:5px 10px!important}
+.det .pc b{color:var(--txt)!important;font-weight:600!important;letter-spacing:.04em}
+.det .pc i{color:var(--txt3)!important;font-size:10.5px!important}
+.det .acts button,.det .acts a{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important}
+.det .acts button:hover,.det .acts a:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.score>b{color:var(--txt)!important;font-size:15px!important;font-weight:600!important}
+.score i{color:var(--txt3)!important}
+.score .bad{color:#a4443c!important}
+/* ---------- ---------- */
+button{background:#f5f1e8!important;border:1px solid var(--line)!important;color:var(--txt)!important;
+  border-radius:9px!important;font-weight:500!important;letter-spacing:.01em;transition:background .14s,border-color .14s!important}
+button:hover{background:#fdfbf6!important;border-color:var(--line2)!important}
+button.pri,.cbar button.pri,.modal .ma button.pri{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important;font-weight:600!important}
+button.pri:hover{background:#000!important}
+button.on,.pv button.on,.chk.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.pv button{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:999px!important;
+  color:var(--txt3)!important;font-weight:500!important;font-size:11.5px!important}
+.pv button.on{background:var(--txt)!important;color:#fff!important;font-weight:600!important}
+.chk{background:#fdfbf6!important;border:1px solid var(--line2)!important;border-radius:4px!important}
+.chk.on{background:var(--acc)!important;border-color:var(--acc)!important}
+/* ---------- ---------- */
+input,select,textarea,.vin,.vfield{background:#fdfbf6!important;border:1px solid var(--line2)!important;
+  border-radius:9px!important;color:var(--txt)!important;font-size:13px!important}
+input::placeholder,textarea::placeholder{color:#3a3c42!important}
+input:focus,select:focus,textarea:focus,.vin:focus{background:#fff!important;border-color:var(--acc)!important;
+  box-shadow:0 0 0 3px rgba(31,43,61,.08)!important;outline:none!important}
+#q{border-radius:10px!important;font-size:13px!important;padding:10px 14px!important;background:#f6f2e9!important}
+#q:focus{background:#fffdf8!important}
+/* ---------- ---------- */
+.tag,.tgx,.badge{background:#efe9dc!important;color:#2b2d33!important;border:0!important;border-radius:5px!important;
+  font-weight:500!important;letter-spacing:.03em}
+.ddc{background:#f4f0e6!important;color:var(--txt3)!important;border:1px solid var(--line)!important;
+  border-radius:5px!important;font-weight:500!important;letter-spacing:.08em;font-size:9.5px!important}
+.lv{background:#f4f0e6!important;color:var(--txt2)!important;border:1px solid var(--line)!important;border-radius:5px!important;font-weight:500!important}
+/* ---------- ---------- */
+.card,.pe,.rc,[class*="card"],[class*="item"],[class*="tile"],[class*="cl-"],.vcl,.litem,.trow{
+  background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 1px 2px rgba(22,23,26,.04)!important;transition:box-shadow .18s,border-color .18s!important}
+.card:hover,.pe:hover,.rc:hover,[class*="card"]:hover{box-shadow:0 8px 24px rgba(22,23,26,.08)!important;border-color:var(--line2)!important}
+.card h3,.pe b,[class*="card"] h3{font-weight:600!important;letter-spacing:-.005em}
+.card{padding:18px!important}
+/* ---------- ---------- */
+.tabdd{background:#fdfbf6!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  box-shadow:0 16px 40px rgba(22,23,26,.14)!important;padding:7px!important}
+.tabdd button{background:transparent!important;color:var(--txt2)!important;font-weight:500!important;border-radius:8px!important}
+.tabdd button:hover{background:#f3efe6!important;color:var(--txt)!important}
+.tabdd button b{color:var(--txt3)!important;font-weight:500!important}
+/* ---------- ---------- */
+.sechd{display:flex!important;align-items:baseline!important;gap:12px!important;margin:28px 0 12px!important;
+  padding:8px 14px!important;background:#f3efe6!important;border:1px solid var(--line)!important;border-radius:10px!important;background-image:none!important}
+.sechd h2{font-size:15px!important;font-weight:600!important;letter-spacing:.01em!important;color:var(--txt)!important}
+.sechd span{font-size:11.5px!important;color:var(--txt3)!important;letter-spacing:.02em}
+.sechd b{margin-left:auto!important;font-family:var(--mono)!important;font-size:10.5px!important;color:var(--txt3)!important;font-weight:500!important;letter-spacing:.08em}
+/* ---------- ---------- */
+.grid{align-items:start!important}
+.cbar{background:rgba(251,249,243,.96)!important;border-top:1px solid var(--line)!important;
+  box-shadow:0 -6px 24px rgba(22,23,26,.08)!important;backdrop-filter:blur(16px)}
+.cbar b{color:var(--txt)!important}
+.modal{background:rgba(22,23,26,.38)!important;backdrop-filter:blur(3px)}
+.modal .bx{background:var(--paper)!important;border-radius:18px!important;box-shadow:0 32px 80px rgba(22,23,26,.22)!important}
+.modal .ob{background:#f4f0e7!important;border:1px solid var(--line)!important;border-radius:12px!important;color:#33353b!important}
+.modal .sub2{color:var(--txt3)!important}
+.empty{color:var(--txt2)!important}
+.more button{background:#f5f1e8!important;border:1px solid var(--line2)!important;color:var(--txt)!important;font-weight:500!important}
+footer.paft,.pah-ft,footer{background:#f4f0e7!important;border-top:1px solid var(--line)!important;
+  color:var(--txt3)!important;letter-spacing:.12em!important}
+#toast{background:var(--txt)!important;border-radius:10px!important;font-size:12.5px!important;letter-spacing:.02em}
+/* ---------- ---------- */
+.pah-nav{background:#f7f3ea!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.pah-in a:not(.on),.pah-in .pah-btn:not(.on){background:#fdfbf6!important;border:1px solid var(--line)!important;
+  color:var(--txt2)!important;border-radius:8px!important;font-weight:500!important;padding:5px 10px!important}
+.pah-in a:not(.on):hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fff!important}
+.pah-in a.on,.pah-in .pah-btn.on{background:var(--txt)!important;border:1px solid var(--txt)!important;color:#fff!important;font-weight:600!important}
+.pah-mega,.pnav{background:#fbf9f3!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 18px 44px rgba(22,23,26,.14)!important}
+.mega-t,.pnav a:not(.on){background:transparent!important;border:0!important;color:var(--txt2)!important}
+.mega-t:hover,.pnav a:not(.on):hover{background:#f3efe6!important;color:var(--txt)!important}
+/* ---------- ---------- */
+.side,.sidebar,aside{background:transparent!important}
+.side{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;padding:12px!important}
+.side .chip,.tb{background:transparent!important;border:0!important;border-radius:7px!important;color:var(--txt2)!important;
+  font-weight:500!important;font-size:11.5px!important;padding:5px 9px!important;line-height:1.6!important}
+.side .chip:hover,.tb:hover{background:#f3efe6!important;color:var(--txt)!important}
+.side .chip.on,.tb.on,.chip.on,.vchip.on{background:var(--txt)!important;border:0!important;color:#fff!important;font-weight:600!important}
+.chip,.vchip{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;font-weight:500!important}
+@media(max-width:760px){
+  .hero{padding:18px 16px!important;border-radius:14px!important}
+  .row{padding:10px 12px!important;font-size:12.5px!important}
+  .det{padding:12px 12px 18px 12px!important}
+  .det .box,.det .smp{padding:12px 12px!important;font-size:11.5px!important}
+  .sechd{margin:20px 0 10px!important}
+}
+
+/* ===== v5.2 ===== */
+.row .ct,.row .dd,.row .pn,.row .no,.row .lv,.row .tt em,.row .no .st.on,
+.det .meta,.det .dh span,.det .pc i,.det .pc,.score i,.grp b,.sechd span,.sechd b,
+.tab i,.tab .caret,.fchip b,.tabdd button b,.vset label,.vset .hint,.vset b,
+.tools,.tools>span:last-child,.filters,.tools span,.stat,.sub,.hero p,
+.tag,.tgx,.ddc,.badge,.lv,.empty,.empty a,.pah-lb,.pah-bot,.pah-fc p,.pah-mg h4,
+.modal .sub2,.more button,.pv button,.pv button.on,.filters button i,.det .acts a,
+.card p,.card span,.card li,.pe p,.pe span,.rc p,.rc span{color:#23252a!important;font-weight:700!important}
+.row .tt em,.det .pc i,.fchip b,.tab i,.sechd b,.pah-bot,.sub,.stat{font-weight:600!important}
+.ddc,.lv,.badge,.tgx,.tag{font-weight:700!important;color:#2b2d33!important}
+
+/* ===== v5.3 ===== */
+.card,.pe,.rc,[class*="card"],[class*="item"],[class*="tile"],[class*="cl-"],.vcl,.litem,.trow{
+  background:#f1f7fd!important;border:1px solid #d5e2f0!important}
+.card:hover,.pe:hover,.rc:hover,[class*="card"]:hover{background:#f8fbff!important;border-color:#c2d3e6!important}
+button,.tools button,.tools a,.filters button,.det .acts button,.det .acts a,.more button,#fClear,.pv button{
+  background:#e9eff8!important;border:1px solid #d2deee!important;color:#1b2a3d!important}
+button:hover,.tools button:hover,.tools a:hover,.filters button:hover,.det .acts button:hover,.det .acts a:hover,.pv button:hover{
+  background:#f4f8fd!important;border-color:#bccde2!important}
+button.pri,.cbar button.pri,.modal .ma button.pri,button.on,.pv button.on,.chk.on{
+  background:#1f2b3d!important;border-color:#1f2b3d!important;color:#fff!important}
+.tabs{background:#e2ece5!important;border:1px solid #cddfd4!important}
+.tab{background:#eef6f0!important;border:1px solid #d8e9de!important;color:#2b3a33!important}
+.tab:hover{background:#f7fcf9!important;border-color:#c3dccd!important;color:#1f3a2c!important}
+.tab.on{background:#1f3a2c!important;border-color:#1f3a2c!important;color:#fff!important;box-shadow:0 2px 8px rgba(31,58,44,.18)!important}
+.tab.on i,.tab.on .caret{color:rgba(255,255,255,.8)!important;border-color:#fff!important}
+.tab i{color:#3d5a4b!important}
+.tag,.tgx,.badge{background:#fbe6d2!important;color:#6b4423!important;border:1px solid #f0cfb0!important}
+.ddc{background:#fbe6d2!important;color:#6b4423!important;border:1px solid #f0cfb0!important}
+.lv{background:#fdf1e3!important;color:#6b4423!important;border:1px solid #f2d8c1!important}
+.row .tt .lb{background:#f7e0c9!important;color:#5f3a1a!important}
+.fchip{background:#fdf3d8!important;border:1px solid #ecdbae!important;color:#463f28!important}
+.fchip:hover{background:#fffdf3!important;border-color:#e3d09a!important;color:#332f22!important}
+.fchip.on{background:#1f2b3d!important;border-color:#1f2b3d!important;color:#fff!important}
+.fchip b{color:#77694a!important}
+.fchip.on b{color:rgba(255,255,255,.7)!important}
+.subtabs{background:#f2f0e2!important;border-color:#e6e1cd!important}
+.det .pc{background:#f3f7fc!important;border:1px solid #dce5f1!important}
+.det .box,.det .smp{background:#f8fafc!important;border:1px solid #e2e9f2!important}
+.chip,.vchip{background:#e9eff8!important;border:1px solid #d2deee!important}
+.side .chip.on,.tb.on,.chip.on,.vchip.on{background:#1f2b3d!important;color:#fff!important;border:1px solid #1f2b3d!important}
+</style>
+  
+<link rel="stylesheet" href="./infu-atlas.css?v=67">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebSite",
+ "name": "infucoco AI command library",
+ "alternateName": "AI theme command library｜100 themes × 30 task types",
+ "url": "https://infucoco.com/ai-prompt-atlas/",
+ "description": "Infucoco AI instruction library homepage: 5,320 instructions, divided into 3,000 subject libraries, 1,300 instruction collections, creation packages, business opportunity packages, five-pipe packages, industry packages and resource libraries, all marked with DDC classification.",
+ "inLanguage": "en",
+ "publisher": {
+  "@type": "Organization",
+  "name": "infucoco",
+  "url": "https://infucoco.com/"
+ }
+}
+</script>
+<!-- LANGPAIR:S -->
+<link rel="alternate" hreflang="zh-Hant" href="https://infucoco.com/ai-prompt-atlas/">
+<link rel="alternate" hreflang="en" href="https://infucoco.com/en/ai-prompt-atlas/">
+<link rel="alternate" hreflang="x-default" href="https://infucoco.com/ai-prompt-atlas/">
+<!-- LANGPAIR:E -->
+<style id='lx-switch-css'>.lx-switch{display:inline-flex;align-items:center;align-self:center;flex:0 0 auto;order:9999;height:1.9em;margin-left:10px;padding-left:10px;border-left:1px solid rgba(128,128,128,.42);color:inherit;opacity:.82;font-family:inherit;font-size:12.8px;font-weight:inherit;letter-spacing:.1em;line-height:1;text-decoration:none;white-space:nowrap}.lx-switch:hover,.lx-switch:focus-visible{opacity:1}@media(max-width:640px){.lx-switch{margin-left:6px;padding-left:6px;font-size:12px}}</style>
+</head>
+<body class="ix-wide">
+
+
+
+
+
+
+<header>
+  <div class="bar">
+    <button class="burger" id="burger" title="Show categories">☰</button>
+    <div class="logo">
+      <div class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" aria-hidden="true"><rect x="4" y="5.2" width="13" height="2.5" rx="1.25" fill="currentColor"/><rect x="4" y="10.75" width="16" height="2.5" rx="1.25" fill="currentColor" opacity=".5"/><rect x="4" y="16.3" width="9" height="2.5" rx="1.25" fill="url(#atlasGrad)"/><defs><linearGradient id="atlasGrad" x1="4" y1="0" x2="13" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#E36B00"/><stop offset="1" stop-color="#C2539A"/></linearGradient></defs></svg></div>
+      <div>
+        <div class="nm">AI theme<em>command library</em></div>
+        <div class="sub">PROMPT ATLAS</div>
+      </div>
+    </div>
+    <nav class="pnav">
+      <a href="./index.html" class="on">front page</a>
+      <a href="./ai-prompt-atlas.html">Instructions</a>
+      <a href="./ai-prompts.html">Theme library</a>
+      <a href="./story-atlas.html">Creation package</a>
+      <a href="./product-atlas.html">Business opportunity package</a>
+      <a href="./mgmt-atlas.html">five tube bag</a><a href="./ind-atlas.html">Industry package</a><a href="./all-atlas.html#tab=soc">community package</a>
+<a href="./all-atlas.html">full list</a>
+      <a href="./ai-resources.html">Resource library</a>
+      <button class="mega-t" id="megaBtn" aria-expanded="false">Whole site classification ▾</button>
+    </nav>
+<!-- LANGSW:S --><a class="lx-switch" href="../../ai-prompt-atlas/" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換為中文" title="切換為中文">中文</a><!-- LANGSW:E -->
+
+
+
+
+    <div class="searchwrap">
+      <input id="q" type="search" placeholder="Search for topics, task types or command content... (press / to focus)" autocomplete="off" style="width:100%">
+    </div>
+    <span class="count" id="count">3000</span>
+  </div>
+  <div id="mega">
+    <div class="mgrid">
+      <div class="mcol">
+        <h4>Six databases</h4>
+        <a href="./ai-prompt-atlas.html"><b>AI command collection</b><span>1300</span></a>
+        <a href="./ai-prompts.html"><b>Theme command library</b><span>1000</span></a>
+        <a href="./story-atlas.html"><b>Create command package</b><span>100</span></a>
+        <a href="./product-atlas.html"><b>Business opportunity product package</b><span>110</span></a>
+        <a href="./mgmt-atlas.html"><b>Management five-tube package</b><span>250</span></a><a href="./ind-atlas.html"><b>Industrial professional package</b><span>240</span></a>
+<a href="./all-atlas.html#tab=soc"><b>Community production package</b><span>322</span></a>
+<a href="./all-atlas.html"><b>Master list of all instructions</b><span>4,642</span></a>
+        <a href="./ai-resources.html"><b>AI resource library</b><span>320</span></a>
+      </div>
+      <div class="mcol">
+        <h4>DDC ten categories</h4>
+        <button class="mitem" data-jump="ddc" data-v="all"><em>ALL</em>All topics</button>
+        <button class="mitem" data-jump="ddc" data-v="0"><em>000</em>General category・Information science</button>
+        <button class="mitem" data-jump="ddc" data-v="1"><em>100</em>philosophy and psychology</button>
+        <button class="mitem" data-jump="ddc" data-v="3"><em>300</em>Social Sciences</button>
+        <button class="mitem" data-jump="ddc" data-v="4"><em>400</em>language</button>
+        <button class="mitem" data-jump="ddc" data-v="5"><em>500</em>natural science</button>
+        <button class="mitem" data-jump="ddc" data-v="6"><em>600</em>Technology application</button>
+        <button class="mitem" data-jump="ddc" data-v="7"><em>700</em></button>
+        <button class="mitem" data-jump="ddc" data-v="8"><em>800</em>literature</button>
+        <button class="mitem" data-jump="ddc" data-v="9"><em>900</em>Historical and geographical tourism</button>
+      </div>
+      <div class="mcol">
+        <h4>10 major areas</h4>
+        <button class="mitem" data-jump="group" data-v="all"><em>ALL</em>All areas</button>
+        <button class="mitem" data-jump="group" data-v="Marketing and Growth"><em>01</em>Marketing and Growth</button>
+        <button class="mitem" data-jump="group" data-v="Products and AI"><em>02</em>Products and AI</button>
+        <button class="mitem" data-jump="group" data-v="Engineering and efficiency"><em>03</em>Engineering and efficiency</button>
+        <button class="mitem" data-jump="group" data-v="Organization and Talent"><em>04</em>Organization and Talent</button>
+        <button class="mitem" data-jump="group" data-v="Operations and Finance"><em>05</em>Operations and Finance</button>
+        <button class="mitem" data-jump="group" data-v="Industry and Operations"><em>06</em>Industry and Operations</button>
+        <button class="mitem" data-jump="group" data-v="regulations and health"><em>07</em>regulations and health</button>
+        <button class="mitem" data-jump="group" data-v="Education and Research"><em>08</em>Education and Research</button>
+        <button class="mitem" data-jump="group" data-v="life and consumption"><em>09</em>life and consumption</button>
+        <button class="mitem" data-jump="group" data-v="design and public"><em>10</em>design and public</button>
+      </div>
+      <div class="mcol">
+        <h4>30 task types</h4>
+        <button class="mitem" data-jump="mode" data-v="all"><em>ALL</em>All types</button>
+        <button class="mitem" data-jump="mode" data-v="Getting Started Guide"><em>01</em>Getting Started Guide</button>
+        <button class="mitem" data-jump="mode" data-v="In-depth analysis"><em>02</em>In-depth analysis</button>
+        <button class="mitem" data-jump="mode" data-v="Compare options"><em>03</em>Compare options</button>
+        <button class="mitem" data-jump="mode" data-v="Problem diagnosis"><em>04</em>Problem diagnosis</button>
+        <button class="mitem" data-jump="mode" data-v="Execution Checklist"><em>05</em>Execution Checklist</button>
+        <button class="mitem" data-jump="mode" data-v="Scripting"><em>06</em></button>
+        <button class="mitem" data-jump="mode" data-v="risk assessment"><em>07</em>risk assessment</button>
+        <button class="mitem" data-jump="mode" data-v="Optimization suggestions"><em>08</em>Optimization suggestions</button>
+        <button class="mitem" data-jump="mode" data-v="Trend forecast"><em>09</em>Trend forecast</button>
+        <button class="mitem" id="megaMore" data-v="all"><em>＋21</em>Other types (view in sidebar)</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+  <aside class="side" id="side">
+    <div class="sblock">
+      <div class="shd">Full site tour</div>
+      <div class="slist">
+        <a class="tb" href="./index.html">⌂ Home</a>
+        <a class="tb" href="./ai-prompt-atlas.html">Instructions</a>
+        <a class="tb" href="./story-atlas.html">Creation package</a>
+        <a class="tb" href="./product-atlas.html">Business opportunity package</a>
+        <a class="tb" href="./mgmt-atlas.html">five tube bag</a>
+<a class="tb" href="./ind-atlas.html">Industry package</a>
+<a class="tb" href="./all-atlas.html#tab=soc">community package</a>
+        <a class="tb" href="./all-atlas.html">full list</a>
+        <a class="tb" href="./ai-resources.html">Resource library</a>
+      </div>
+    </div>
+    <div class="sblock">
+      <div class="shd">View mode</div>
+      <div class="slist">
+        <button class="chip vchip on" data-view="card">▤ Card</button>
+        <button class="chip vchip" data-view="list">☰ Checklist</button>
+        <button class="chip vchip" data-view="table">▦ Table</button>
+      </div>
+    </div>
+    <div class="sblock">
+      <div class="shd">DDC classification</div>
+      <div class="slist">
+        <button class="chip dchip on" data-ddc="all">all</button>
+        <button class="chip dchip" data-ddc="0">000 General category</button>
+        <button class="chip dchip" data-ddc="1">100 Philosophical Psychology</button>
+        <button class="chip dchip" data-ddc="3">300 Society</button>
+        <button class="chip dchip" data-ddc="4">400 languages</button>
+        <button class="chip dchip" data-ddc="5">500 Science</button>
+        <button class="chip dchip" data-ddc="6">600 Technology</button>
+        <button class="chip dchip" data-ddc="7">700 Art</button>
+        <button class="chip dchip" data-ddc="8">800 Literature</button>
+        <button class="chip dchip" data-ddc="9">900 history and places</button>
+      </div>
+    </div>
+    <div class="sblock">
+      <div class="shd">field</div>
+      <div class="slist">
+        <button class="chip on" data-group="all">All areas</button>
+        <button class="chip" data-group="Marketing and Growth">Marketing and Growth</button>
+        <button class="chip" data-group="Products and AI">Products and AI</button>
+        <button class="chip" data-group="Engineering and efficiency">Engineering and efficiency</button>
+        <button class="chip" data-group="Organization and Talent">Organization and Talent</button>
+        <button class="chip" data-group="Operations and Finance">Operations and Finance</button>
+        <button class="chip" data-group="Industry and Operations">Industry and Operations</button>
+        <button class="chip" data-group="regulations and health">regulations and health</button>
+        <button class="chip" data-group="Education and Research">Education and Research</button>
+        <button class="chip" data-group="life and consumption">life and consumption</button>
+        <button class="chip" data-group="design and public">design and public</button>
+      </div>
+    </div>
+    <div class="sblock">
+      <div class="shd">task type</div>
+      <div class="slist" id="modeChips">
+        <button class="chip on" data-mode="all">All types</button>
+      </div>
+    </div>
+    <div class="sblock">
+      <div class="shd">difficulty</div>
+      <div class="slist">
+        <button class="chip on" data-lv="all">All difficulties</button>
+        <button class="chip" data-lv="1">getting Started</button>
+        <button class="chip" data-lv="2">Advanced</button>
+        <button class="chip" data-lv="3">expert</button>
+      </div>
+    </div>
+    <div class="sblock">
+      <div class="shd">Sort and display</div>
+      <div class="slist">
+        <select id="sortSel" class="tb" style="text-align:left">
+          <option value="def">Default (DDC theme order)</option>
+          <option value="topic">by topic name</option>
+          <option value="mode">According to task type</option>
+          <option value="ddc">According to DDC encoding</option>
+          <option value="lv">According to difficulty</option>
+        </select>
+        <select id="limSel" class="tb" style="text-align:left">
+          <option value="10">Show 10 items per group</option>
+          <option value="30">Display 30 items per group</option>
+          <option value="100">Display 100 items per group</option>
+          <option value="999">Show all per group</option>
+        </select>
+        <button class="tb" id="starOnly">☆ View only collections</button>
+      </div>
+    </div>
+    <div class="sblock">
+      <div class="shd">tool</div>
+      <div class="slist">
+        <button class="tb" id="exAll">Expand all</button>
+        <button class="tb" id="cpAll">Copy all of this page</button>
+        <button class="tb" id="clrAll">Clear all variables</button>
+        <button class="tb" id="ddcTbl">DDC comparison table</button>
+        <button class="tb" id="expTxt">Export current results (TXT)</button>
+        <button class="tb" id="expMd">Export current results (MD)</button>
+        <button class="tb" id="expJson">Export current results (JSON)</button>
+      </div>
+    </div>
+    <div class="sstat">
+      <span class="count" id="shown">Show 3000 / 3000</span>
+      <span class="count" id="vstat">Filled variable 0</span>
+    </div>
+  </aside>
+
+  <main class="wrap">
+    <div class="hero hero-home hero-home--img">
+      <img src="../assets/webp/hero-atlas-prompts-infucoco.webp" alt="infucoco AI command index" loading="eager" decoding="async">
+    </div>
+    <div id="sections"></div>
+    <div id="pager"></div>
+  </main>
+</div>
+
+<footer class="site">
+  <div class="fgrid">
+    <div class="fcol fbrand">
+      <div class="logo"><div class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" aria-hidden="true"><rect x="4" y="5.2" width="13" height="2.5" rx="1.25" fill="currentColor"/><rect x="4" y="10.75" width="16" height="2.5" rx="1.25" fill="currentColor" opacity=".5"/><rect x="4" y="16.3" width="9" height="2.5" rx="1.25" fill="url(#atlasGrad)"/><defs><linearGradient id="atlasGrad" x1="4" y1="0" x2="13" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#E36B00"/><stop offset="1" stop-color="#C2539A"/></linearGradient></defs></svg></div><div><div class="nm">AI commands<em>Complete works</em></div><div class="sub">PROMPT ATLAS</div></div></div>
+      <p>Treat prompt words as infrastructure: unified cataloging, unified variables, and unified output format. The entire site is coded according to the DDC Dewey Decimal Classification and is indexable, transferable and traceable.</p>
+    </div>
+    <div class="fcol">
+      <h5>Six databases</h5>
+      <a href="./ai-prompt-atlas.html">AI command collection · 1300</a>
+      <a href="./ai-prompts.html">Theme command library · 3000</a>
+      <a href="./story-atlas.html">Creation Command Pack · 100</a><a href="./product-atlas.html">Business opportunity product package · 110</a><a href="./mgmt-atlas.html">Management Five-Tube Package · 250</a><a href="./ind-atlas.html">Industrial Professional Package · 240</a><a href="./all-atlas.html">Master list of all commands · 5,320</a>
+      <a href="./all-atlas.html#tab=soc">Community Pack · 322</a> ・ <a href="./ai-resources.html">AI Resource Library · 320</a>
+    </div>
+    <div class="fcol">
+      <h5>DDC classification</h5>
+      <a href="#" data-fddc="0">000 General category・Information science</a>
+      <a href="#" data-fddc="3">300 Social Sciences</a>
+      <a href="#" data-fddc="6">600 Applied Science and Technology</a>
+      <a href="#" data-fddc="7">700 Arts & Leisure</a>
+      <a href="#" data-fddc="8">800 Literature</a>
+    </div>
+    <div class="fcol">
+      <h5>Quick entry</h5>
+      <a href="#" data-fmode="Problem diagnosis">Problem Diagnosis Instructions</a>
+      <a href="#" data-fmode="Compare options">Compare selection instructions</a>
+      <a href="#" data-fmode="Automation design"></a>
+      <a href="#" data-fview="table">Switch table view</a>
+      <a href="#" id="fTbl">DDC comparison table</a>
+    </div>
+  </div>
+  <div class="fbot">
+    <span>© 2026 PROMPT ATLAS</span>
+    <span>100 TOPICS × 30 MODES = 3000</span>
+    <span>DDC DEWEY DECIMAL CLASSIFICATION</span>
+    <span>This machine is available offline · No external dependencies</span>
+  </div>
+</footer>
+
+<div id="ddcMask">
+  <div class="dpanel">
+    <div class="phd">
+      <h2>DDC Dewey Decimal Classification Comparison Table</h2>
+      <span>Click on a topic to jump to 10 instructions on that topic</span>
+      <button class="x2" id="ddcClose">closure</button>
+    </div>
+    <div id="ddcBody"></div>
+  </div>
+</div>
+<div id="toast">Copied</div>
+
+<script>
+const TOPICS = [
+ 'Brand positioning','content marketing','community management','short video','Live delivery','E-commerce product selection','Cross-border e-commerce','Customer Service Automation','business development','customer success',
+ 'product design','user research','Agile development','Technical architecture','Data Engineering','machine learning','LLM Application','RAG Knowledge Base','Agent development','prompt word project',
+ 'Web front-end','Backend API','mobile application','game development','DevOps','Cloud costs','Information security protection','Data visualization','Automated process','Office efficiency',
+ 'project management','Teamwork','telecommute','recruitment interview','staff training','performance management','Salary design','organizational change','corporate culture','Leadership',
+ 'business model','Financing','financial planning','cost control','Pricing strategy','supply chain','Procurement negotiation','Inventory management','Quality management','risk management',
+ 'Digital transformation of small and medium-sized enterprises','New venture growth','chain store','Franchise system','Catering operations','retail stores','manufacturing production','Agricultural science and technology','Logistics and distribution','Sustainable ESG',
+ 'Legal Compliance','Contract review','intellectual property','Personal data protection','medical care','mental health','fitness training','nutritious diet','sleep management','Silver hair care',
+ 'early childhood education','Teaching in primary and secondary schools','higher education','Online courses','language learning','exam preparation','Thesis research','Academic submission','scientific experiment','data analysis',
+ 'Investment and financial management','insurance planning','tax declaration','real estate','travel planning','Hotels and B&Bs','air traffic','event planning','wedding preparations','pet care',
+ 'interior design','construction project','clothing fashion','Beauty care','food development','film and television production','Music creation','Podcast management','news media','government public services'
+];
+
+/* DDC TOPICS */
+const DDC=[
+ '658.827','658.8','302.30285','302.23','658.87','658.87','658.84','658.812','658.85','658.812',
+ '658.575','658.834','005.1','004.2','005.74','006.31','006.35','005.74','006.3','006.3',
+ '006.76','005.276','005.355','794.8','005.1','004.6782','005.8','001.4226','005.1','651.8',
+ '658.404','658.4022','658.3123','658.311','658.3124','658.3125','658.32','658.406','658.4','658.4092',
+ '658.4012','658.15224','658.15','658.1552','658.816','658.5','658.72','658.787','658.562','658.155',
+ '658.4062','658.11','658.87','658.8708','647.95','658.87','658.5','630','658.788','658.4083',
+ '340','346','346.048','342.0858','610','616.89','613.71','613.2','613.794','362.6',
+ '372.21','373','378','371.334','418','371.26','001.42','808.066','507.2','001.422',
+ '332.6','368','336.2','333.33','910','647.94','387.7','394.2','395.22','636.0887',
+ '747','690','746.92','646.72','664','791.4302','781.3','791.446','070','351'
+];
+
+const MODES = [
+ {n:'Getting Started Guide',l:1,d:'Build a usable foundation from scratch in seven days',f:T=>`I want to learn "${T}" from scratch. Please give me:
+1. What problems is this field solving (in one sentence, no jargon)
+2. A seven-day entry path, with a specific task and self-checkable output every day
+3. The three most critical concepts are explained using life-like metaphors.
+4. The five most common mistakes newbies make
+5. A “no need to buy anything first” starting list
+Finally, ask me about my current level and then adjust the difficulty.`},
+ {n:'In-depth analysis',l:3,d:'Dismantle the underlying mechanism and key variables',f:T=>`Please use an expert’s perspective to dismantle the underlying logic of “${T}”:
+1. Core mechanism and operating principles (layered description)
+2. Three key variables and how they affect each other
+3. What common simplifications conceal
+4. Typical disputes and arguments from both sides in this field
+5. To judge whether a practice is good or not, what three indicators should you look at?
+6. Three directions worthy of further study
+Avoid broad definitions and use specific examples.`},
+ {n:'Compare options',l:2,d:'The trade-offs and fatal flaws of three mainstream practices',f:T=>`Please compare the three mainstream practices in the "${T}" field (if you judge that it should be another quantity, please explain):
+1. Table comparison: applicable scenarios, costs, difficulty of import, scalability, risks
+2. Each fatal injury (under what circumstances should you never choose)
+3. My situation is "Scale: {{Scale}}; Budget: {{Budget}}; Team capability: {{Team capability}}". Please give me your suggestions and reasons.
+4. The cost of turning back after making the wrong choice
+5. Which hypothesis should be tested before making a decision?`},
+ {n:'Problem diagnosis',l:3,d:'Deducing the root cause from the phenomenon without guessing the answer',f:T=>`I encountered a problem at "${T}": {{Specific phenomenon}}.
+Background: scale {{scale}}; time {{time}}; tried {{method tried}}
+please:
+1. List the five most likely causes, in order of likelihood
+2. Give a "minimum verification action" for each reason and explain what results you want to see.
+3. Point out what is missing from my current information
+4. Don’t give the solution first, confirm the reason first.
+5. If multiple reasons exist at the same time, how to arrange the processing order?`},
+ {n:'Execution Checklist',l:1,d:'A list of steps that you can follow to make progress',f:T=>`Please give me an executable list of "${T}":
+1. Preparation before starting (tools, materials, permissions)
+2. Steps in sequence, each step: what to do, what to produce, and how long it takes approximately
+3. Judgment criteria for completion of each step
+4. The three easiest links to get stuck and their solutions
+5. A checklist to check off
+Please start with a verb and don’t write vague instructions such as "appropriate processing".`},
+ {n:'Script writing',l:2,d:'Write words that can be spoken according to the occasion and object',f:T=>`Please help me write a script for "${T}".
+Occasion: to whom {{to whom}}; scene {{scene}}; duration {{duration}}
+Purpose: {{Purpose}}
+Require:
+1. Establish relevance in the first 30 seconds
+2. The main body is divided into three paragraphs, each paragraph has a key point.
+3. Attach a sentence to each paragraph: "If the other party responds like this, how can I answer it?"
+4. The ending gives a clear next step
+5. Mark paragraphs that can be omitted to facilitate cutting according to time.
+Write in spoken language, within {{word count}} words.`},
+ {n:'risk assessment',l:3,d:'Turn possible accidents into prepared ones',f:T=>`Please evaluate the risk of investing "${T}".
+My situation: resources {{resource}}; time {{time}}; goal {{goal}}
+Please output the risk table: Risk｜Type｜Probability｜Impact｜Early warning signal｜Countermeasures
+Require:
+1. At least eight items, including two items with low probability but high impact
+2. Each item must have observable early warning signals
+3. Distinguish between "can be reduced", "can be transferred" and "can only be accepted"
+4. Point out which item should stop investing once it happens
+5. Finally, three low-cost pre-verification actions are given`},
+ {n:'Optimization suggestions',l:2,d:'Find bottlenecks, uneven effort',f:T=>`Please diagnose my current situation at "${T}" and give me optimization suggestions.
+Current situation: practice {{practice}}; data {{data}}; pain points {{pain points}}
+Target: {{target}}
+please:
+1. Use three indicators to evaluate my current level (and explain how to measure them)
+2. Identify the bottlenecks that most affect the results (don’t list a bunch of average improvements)
+3. Give the three optimization actions and sort them according to "impact ÷ cost"
+4. The expected effect and verification method of each action
+5. What optimizations appear to be effective but actually hurt long-term results?`},
+ {n:'Automation design',l:3,d:'Which ones are left to machines and which ones are left to humans?',f:T=>`Please help me design the automated process for "${T}".
+Current approach: {{manual steps}}
+Frequency and quantity: {{frequency}}/{{quantity}}
+Available tools: {{Tools}}
+Please output:
+1. Process dismantling (which can be automated and which must be done manually)
+2. Recommended tool chain and connection methods
+3. Processing and notification when each node fails
+4. Data format and handover specifications
+5. Small-scale verification method before going online
+6. Estimated time savings and maintenance costs`},
+ {n:'Trend forecast',l:3,d:'Structural changes and opportunity windows within three years',f:T=>`Please analyze the changes in "${T}" in the next three years.
+Current situation: {{Current situation}}
+Please give:
+1. Three ongoing structural changes (with observational basis)
+2. Practices that may be replaced or marginalized
+3. New windows of opportunity and conditions for closing them
+4. Three scenarios (optimistic/baseline/conservative) and the preparations that should be made for each
+5. Capabilities or assets you should start accumulating now
+6. Which “trends” are actually noise and why?`},
+ {n:'instructional design',l:2,d:'Break down knowledge into absorbable lessons',f:T=>`Please design "${T}" into a deliverable lesson.
+Object: {{To whom}}; Level: {{Audience level}}; Duration: {{Duration}}
+1. Learning objectives (three acceptable descriptions)
+2. Course segmentation and configuration of each time period
+3. Each paragraph is equipped with a specific example or drill.
+4. Three understanding breakpoints and cracking methods
+5. After-class exercises and assessment questions (with answers)
+6. The five most likely questions students ask and their answers`},
+ {n:'Case dismantling',l:2,d:'Use a real case to understand how to do it',f:T=>`Please use a specific case to break down "${T}".
+Industry: {{Industry}}; Scale: {{Scale}}
+1. Background and goals (complete in three sentences)
+2. What they actually did (step-by-step)
+3. Key decision points and other options at the time
+4. Outcome data and costs
+5. Copiable and non-copiable parts
+6. How should I change it in my situation?`},
+ {n:'standard process',l:2,d:'Write SOPs that others can follow',f:T=>`Please write an SOP for "${T}".
+Frequency: {{frequency}}; Quantity: {{Quantity}}; Executor: {{Team capability}}
+1. Scope of application and prerequisites
+2. Step by step operation (action/input/output/responsible person)
+3. Exception handling and upgrade path
+4. Quality Checkpoints
+5. Version and record management methods
+6. How long does it take for a newbie to get started?`},
+ {n:'Check form',l:1,d:'A checklist to check off',f:T=>`Please give me a checklist for "${T}".
+Purpose: {{Purpose}}; User: {{To whom}}
+1. Divide into three sections: "Before starting/In progress/After completion"
+2. Each item is a yes/no question that can be checked, and the total number does not exceed 15 items.
+3. Mark the required inspections (red lines) and bonus points
+4. Each corresponding evidence or recording method
+5. Principles for handling failure`},
+ {n:'KPI indicators',l:2,d:'Use numbers to judge whether you are doing well or not',f:T=>`Please help me design a performance metric for "${T}".
+Target: {{target}}; existing data: {{data}}
+1. A leading indicator, a lagging indicator, and a quality indicator
+2. Definition, formula and data source of each indicator
+3. Reasonable baseline value and three-month target value
+4. Behavior that will distort indicators
+5. Four numbers that should be placed on a one-page dashboard`},
+ {n:'Competitive product analysis',l:2,d:'See clearly your opponent’s strengths and gaps',f:T=>`Please help me analyze the competing products of "${T}".
+My approach: {{Access}}; Opponent: {{Competition}}
+1. Competing product list and respective positioning (within three)
+2. Five dimensions of scoring (1-5)
+3. The real source of the opponent’s advantage (cost/channel/technology/brand)
+4. A gap that I can cut into
+5. How your opponent is most likely to counterattack
+6. Things worth doing and things not worth doing within three months`},
+ {n:'Interview outline',l:2,d:'Ask the right questions to get the facts',f:T=>`Please help me prepare an interview outline for "${T}".
+Object: {{To whom}}; Duration: {{Duration}}; Purpose: {{Purpose}}
+1. Claims to build trust in the first 30 seconds
+2. Main questions from easy to deep (no more than eight questions)
+3. The questioning direction and questioning sentence of each question
+4. Example of rewording of eliciting questions
+5. Specific facts and figures that must be obtained
+6. Closing and follow-up agreements`},
+ {n:'Briefing outline',l:2,d:'Tell one thing in ten pages',f:T=>`Please help me plan a presentation for "${T}".
+Object: {{To whom}}; Occasion: {{Scenario}}; Duration: {{Duration}}
+1. One sentence proposition (put on the first page)
+2. Page order and title within ten pages
+3. Type of evidence or diagram to be given on each page
+4. Three most likely questions and responses
+5. Specific decisions at the end
+6. One sentence reminder for each page`},
+ {n:'Copywriting',l:2,d:'Write a paragraph that will be read',f:T=>`Please help me write the copy for "${T}".
+Platform: {{Platform}}; Reader: {{To whom}}; Purpose: {{Purpose}}; Number of words: {{Number of words}}
+1. Three titles from different perspectives (curiosity/benefits/risks)
+2. Establish relevance in the first two sentences
+3. Use specific situations for the subject, without stacking adjectives
+4. A clear call to action
+5. List of generalities and exaggerations to avoid`},
+ {n:'Budgeting',l:3,d:'Let’s explain the money and gap clearly first',f:T=>`Please help me compile a budget for "${T}".
+Scale: {{Scale}}; Resources: {{Resources}}; Period: {{Time}}
+1. Breakdown of one-time costs and recurring costs
+2. Basis and possible gap for each estimate
+3. Three levels of plans (lite/standard/full)
+4. The three projects most likely to overspend
+5. Items that can be postponed or not spent now
+6. Under what circumstances should you stop losses?`},
+ {n:'Compliance',l:3,d:'Find the red lines first and then talk about how to do it',f:T=>`Please review the regulatory and compliance risks of "${T}".
+Region: {{Region}}; Industry: {{Industry}}
+1. Types of regulations that may apply (note that this is not legal advice)
+2. Three most commonly ignored obligations
+3. Records to be kept and how many years they should be kept
+4. Red lines of terms for external publicity
+5. Procedure in case of accident
+6. Three questions you should ask your lawyer`},
+ {n:'Education and training',l:2,d:'Let the team really do it',f:T=>`Please help me plan team training for "${T}".
+Team: {{Team Capability}}; Scale: {{Scale}}; Time: {{Time}}
+1. Three-stage training objectives
+2. Format of each stage (teaching/drilling/implementation)
+3. An implementation task that runs through the whole process
+4. How to accept what you have learned
+5. Common learning disabilities and treatments
+6. Implementation tracking 30 days after training`},
+ {n:'Acceptance criteria',l:2,d:'Before delivery, discuss how it will be considered completed.',f:T=>`Please help me set the acceptance criteria for "${T}".
+Execution method: {{Practice}}; Budget: {{Budget}}
+1. Must-pass items in terms of results
+2. Quantitative threshold of quality
+3. List of deliverables (documents, original files, permissions)
+4. Remedies and deadlines for failure to pass
+5. Linkage between balance payment and warranty
+6. How to conduct the acceptance meeting`},
+ {n:'migration plan',l:3,d:'Changing the system will not cause disaster',f:T=>`Please help me plan the migration of "${T}".
+Current situation: {{Current situation}}; Time: {{Time}}; Tool: {{Tool}}
+1. Migration scope and intentionally immovable parts
+2. Phased sequence and rollback points of each phase
+3. Data mapping and cleaning rules
+4. Parallel running period and comparison method
+5. Communication and training arrangements
+6. Recovery steps in case of accident`},
+ {n:'System integration',l:3,d:'Let the two sets of things really connect',f:T=>`Please design the integration of "${T}" with existing systems.
+Existing tools: {{Tools}}; Data volume: {{Quantity}}
+1. Information and directions to be exchanged
+2. Suggested integration method (API/file/manual)
+3. Field mapping and required rules
+4. Failure retry and duplicate data processing
+5. Permissions and audit records
+6. Minimum feasible scope of integration`},
+ {n:'effectiveness evaluation',l:2,d:'Continue, adjust, or stop',f:T=>`Please help me evaluate whether "${T}" is worth continuing.
+Practice: {{Practice}}; Data: {{Data}}; Input: {{Resources}}
+1. Three questions to determine whether it is really effective
+2. What the current data can and cannot prove
+3. Criteria for continuing/adjusting/stopping
+4. If we continue, key actions for next month
+5. If stopped, how to wrap up and retain assets?`},
+ {n:'proposal persuasion',l:2,d:'Make the other person willing to nod',f:T=>`Please help me write a proposal for "${T}".
+Target: {{Who}}; To strive for: {{Purpose}}; Budget: {{Budget}}
+1. The other party’s real concern for not nodding.
+2. Explain the value in one sentence
+3. Three paragraphs of argument (question/solution/evidence)
+4. Proactively explain costs and risks
+5. Give two options, not a requirement
+6. Next step of small commitment design`},
+ {n:'summary condensed',l:1,d:'Long content becomes one page',f:T=>`Please condense the content of "${T}".
+Material: {{Method}}; Target length: {{Number of words}}
+1. One sentence summary
+2. Three main points (one line each)
+3. Key figures that must be retained
+4. Types of details that can be deleted
+5. Two versions (executive version/executive version)`},
+ {n:'creative ideas',l:1,d:'Choose one of the ten ideas that can be done',f:T=>`Please come up with ten ideas for "${T}".
+Limit: {{Budget}}; Goal: {{Goal}}
+1. Ten ideas, one sentence per sentence + expected effect
+2. At least three low-cost testable
+3. Mark the boldest and safest one
+4. Two things you think will fail but are worth a try
+5. Choose one and explain how to verify it in the first week`},
+ {n:'Localization adjustment',l:2,d:'Changing the market is not just changing the language',f:T=>`Please adjust "${T}" to a version suitable for the local market.
+Region: {{Region}}; Language: {{Language}}; Target: {{To whom}}
+1. Terms and examples that need to be changed
+2. Potential cultural misunderstandings
+3. Differences in price and promotion habits
+4. Common local alternatives
+5. What core elements must remain unchanged
+6. Local verification method before going online`}
+];
+
+/* {{}} */
+const VOPT={
+ 'scale':['Individual/one person work','Small team of 2-5 people','Department of 6-20 people','50-200 people enterprise','Large organization/multi-department'],
+ 'Budget':['almost zero','Within 10,000','10,000-50,000','50,000-200,000','More than 200,000'],
+ 'Team ability':['Complete newbie','Some people do both','Have full-time responsibility','Have a dedicated team'],
+ 'specific phenomenon':['The results are not as good as expected','serious delays in progress','cost overruns','Customer/User Complaints','Unstable quality','Conflict within the team'],
+ 'time':['within a week','within a month','within three months','More than half a year'],
+ 'Tried methods':['Not tried yet','Adjusted the process','Changed tools','Added more people','Recruited external consultants'],
+ 'To whom':['potential customers','Existing customers','Director/Board of Directors','team member','Partners','public audience'],
+ 'scene':['one-to-one meeting','small group meeting','Large presentation','Online live broadcast','Telephone/Voice'],
+ 'duration':['1 minute','3 minutes','5 minutes','10 minutes','30 minutes'],
+ 'Purpose':['Obtain consent','Facilitate transaction','Persuade to change behavior','fight for resources','build trust','Ask for a referral'],
+ 'word count':['300','500','800','1200','2000'],
+ 'resource':['only myself','1-2 part-time assistants','small team','Can be outsourced if you have the budget'],
+ 'Target':['Effective within three months','Stable profit within one year','Build a long-term brand','Reduce risk','Passed review'],
+ 'practice':['Fully manual processing','Semi-automatic (Excel + manual)','There is a system but it is fragmented','Outsourced to manufacturers'],
+ 'data':['no data','Only a rough impression','There are monthly report figures','Has full dashboard'],
+ 'Pain points':['Too time consuming','Unstable quality','The cost is too high','customer churn','The team can’t do it'],
+ 'manual steps':['Manual entry one by one','Manual judgment classification','Manual notification and tracking','Manually compile reports'],
+ 'frequency':['every day','weekly','per month','quarterly','irregularly'],
+ 'quantity':['Within 10 pens','About 50 pens','hundreds of pens','Thousands of pens'],
+ 'tool':['Only use Excel/Google Sheets','There is Notion/Trello','Have CRM/ERP','There is Zapier／Make','Can write programs'],
+ 'current situation':['Just starting out','Stable growth','growth stagnation','is declining','Facing regulatory changes'],
+ 'audience level':['Complete newbie','Have some basics','skilled','expert'],
+ 'industry':['Retail e-commerce','manufacture','catering services','Education and training','medical health','Financial insurance','Software technology','Architecture','media content','Government non-profit'],
+ 'Competing products':['Not clear yet','a major rival','Two or three companies compete','multiple companies compete'],
+ 'platform':['Official website','Newsletter','social posts','short video','briefing','Physical literature'],
+ 'area':['Taiwan','Hongkong','Southeast Asia','Japan','Europe and America','Chinese mainland'],
+ 'language':['Traditional Chinese','Simplified Chinese','English','Japanese','bilingual']
+};
+const TOK=/\{\{([^{}]+)\}\}/g;
+function varsOf(tpl){const a=[];let m;TOK.lastIndex=0;while((m=TOK.exec(tpl))){if(!a.includes(m[1]))a.push(m[1]);}return a;}
+
+const LV={1:'getting Started',2:'Advanced',3:'expert'};
+const DB=[];
+TOPICS.forEach(T=>MODES.forEach(m=>DB.push({T,m,p:m.f(T)})));
+
+const GROUPS=[
+ {n:'Marketing and Growth',s:0},{n:'Products and AI',s:10},{n:'Engineering and efficiency',s:20},{n:'Organization and Talent',s:30},{n:'Operations and Finance',s:40},
+ {n:'Industry and Operations',s:50},{n:'regulations and health',s:60},{n:'Education and Research',s:70},{n:'life and consumption',s:80},{n:'design and public',s:90}
+];
+
+const wrap=document.getElementById('sections');
+const pager=document.getElementById('pager');
+let state={q:'',mode:'all',group:'all',ddc:'all',lv:'all',sort:'def',star:false,view:'card',lim:{}};
+try{const v=localStorage.getItem('pa_view');if(v==='list'||v==='table'||v==='card')state.view=v;}catch(e){}
+try{const s=localStorage.getItem('pa_sort');if(s)state.sort=s;}catch(e){}
+/* */
+let STARS=new Set();
+try{STARS=new Set(JSON.parse(localStorage.getItem('pa_stars')||'[]'));}catch(e){STARS=new Set();}
+function starKey(T,mn){return T+'|'+mn;}
+function saveStars(){try{localStorage.setItem('pa_stars',JSON.stringify([...STARS]));}catch(e){}}
+/* AND + */
+function qWords(){return state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);}
+function hl(s){
+  let o=escape(s);
+  qWords().forEach(w=>{
+    const e=escape(w).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+    o=o.replace(new RegExp(e,'gi'),m=>`<mark class="hl">${m}</mark>`);
+  });
+  return o;
+}
+
+/* ── ── */
+function attr(s){return escape(s).replace(/"/g,'&quot;');}
+function detailHtml(tpl,vs){
+  const varsHtml = vs.length ? `<div class="vars"><div class="vhd"><span>Variables <b class="vcount">0/${vs.length}</b>(can be selected)</span><span class="vbtns"><button class="vmini vex">Example</button><button class="vmini vcl">Clear</button></span></div>${
+    vs.map(k=>{
+      const opts=(VOPT[k]||[]).filter(o=>!/^（/.test(o));
+      const cur=(VALS[k]||'');
+      const chips=opts.map(o=>`<button type="button" class="vopt${cur.split(/[、,，]/).map(s=>s.trim()).includes(o)?' on':''}" data-k="${attr(k)}" data-v="${attr(o)}">${escape(o)}</button>`).join('');
+      return `<div class="vrow"><span class="vk" title="${attr(k)}">${escape(k)}</span>
+        <div class="vfield">
+                    ${chips?`<div class="vchips">${chips}</div>`:''}
+          <input class="vin" data-k="${attr(k)}" placeholder="" autocomplete="off" value="${attr(cur)}">
+        </div></div>`;
+    }).join('')}</div>` : '';
+  return `<div class="p" data-tpl="${attr(tpl)}">${paint(tpl,VALS)}</div>`+varsHtml;
+}
+function mkItem(x,G){
+  const tpl=x.m.f(x.T), vs=varsOf(tpl);
+  const ddc=DDC[TOPICS.indexOf(x.T)]||'';
+  const on=STARS.has(starKey(x.T,x.m.n));
+  const star=`<button class="starbtn${on?' on':''}" data-st="${attr(starKey(x.T,x.m.n))}" title="Favorites/Unfavorites">★</button>`;
+  const head=`<span class="ddc" title="DDC Dewey Decimal Classification">${ddc}</span><b>${hl(x.T)}｜${hl(x.m.n)}</b><span class="lv lv${x.m.l}">${LV[x.m.l]}</span>${star}`;
+  const det=detailHtml(tpl,vs);
+  if(state.view==='card'){
+    const c=document.createElement('article'); c.className='card itm';
+    c.innerHTML=`<h3>${head}</h3>${det}
+      <div class="ft"><span class="tag">#${escape(G.n)}</span><span class="tag">#${escape(x.T)}</span><button class="btn">Copy complete command</button></div>`;
+    return c;
+  }
+  if(state.view==='list'){
+    const c=document.createElement('div'); c.className='lrow itm';
+    c.innerHTML=`<div class="lhd"><h3>${head}</h3><span class="ldesc">${escape(x.m.d)}</span>
+      <button class="lbtn ltog">Expand</button><button class="btn">Copy</button></div>
+      <div class="ldetail" hidden>${det}</div>`;
+    return c;
+  }
+  const tb=document.createElement('tbody'); tb.className='itm';
+  tb.innerHTML=`<tr class="trow"><td class="tddc">${ddc}</td><td class="tt">${hl(x.T)}</td>
+    <td class="tm">${hl(x.m.n)}</td><td><span class="lv lv${x.m.l}">${LV[x.m.l]}</span></td>
+    <td class="td2">${escape(x.m.d)}</td>
+    <td class="tact">${star}<button class="lbtn ltog">Expand</button><button class="btn">Copy</button></td></tr>
+    <tr class="tdet" hidden><td colspan="6">${det}</td></tr>`;
+  return tb;
+}
+
+function render(){  const q=state.q.toLowerCase(); const words=qWords();
+  wrap.innerHTML=''; pager.innerHTML='';
+  let total=0, shown=0, any=false; window.__cur=[];
+  GROUPS.forEach((G,gi)=>{
+    if(state.group!=='all' && state.group!==G.n) return;
+    const topics=TOPICS.slice(G.s,G.s+10);
+    const items=[];
+    topics.forEach(T=>MODES.forEach(m=>{
+      if(!words.length){
+        if(state.mode!=='all' && m.n!==state.mode) return;
+        if(state.lv!=='all' && String(m.l)!==state.lv) return;
+        if(state.ddc!=='all' && (DDC[TOPICS.indexOf(T)]||'').charAt(0)!==state.ddc) return;
+        if(state.star && !STARS.has(starKey(T,m.n))) return;
+      }
+      if(words.length){
+        const gname=(GROUPS.find(gg=>TOPICS.slice(gg.s,gg.s+10).includes(T))||{}).n||'';
+        const body=m.f(T);
+        const vks=varsOf(body).map(k=>k+' '+(VOPT[k]?VOPT[k].join(' '):'')).join(' ');
+        const hay=(T+' '+m.n+' '+m.d+' '+body+' '+gname+' '+(DDC[TOPICS.indexOf(T)]||'')+' '+vks).toLowerCase();
+        const ok = state._or ? words.some(w=>hay.includes(w)) : words.every(w=>hay.includes(w));
+        if(!ok) return;
+      }
+      items.push({T,m});
+    }));
+    if(state.sort!=='def' && items.length>1){
+      const di=T=>DDC[TOPICS.indexOf(T)]||'9';
+      const mi=m=>String(MODES.indexOf(m)).padStart(2,'0');
+      items.sort((a,b)=>{
+        if(state.sort==='topic') return a.T.localeCompare(b.T,'zh-Hant');
+        if(state.sort==='mode') return a.m.n.localeCompare(b.m.n,'zh-Hant');
+        if(state.sort==='ddc') return di(a.T).localeCompare(di(b.T))||a.T.localeCompare(b.T,'zh-Hant');
+        if(state.sort==='lv') return a.m.l-b.m.l||mi(a.m).localeCompare(mi(b.m));
+        return 0;
+      });
+    }
+    if(!items.length) return;
+    any=true; total+=items.length;
+    items.forEach(it=>window.__cur.push({T:it.T,m:it.m.n,ddc:DDC[TOPICS.indexOf(it.T)]||'',l:it.m.l}));
+    const wide=(words.length||state.ddc!=='all'||state.lv!=='all'||state.star);
+    const base=state.mlim||10;
+    const lim = wide ? items.length : Math.min(items.length, (state.lim[G.n]||base));
+    const view = items.slice(0,lim);
+    shown += view.length;
+
+    const sec=document.createElement('section'); sec.className='sec';
+    const hd=document.createElement('div'); hd.className='sechd';
+    const ds=[...new Set(topics.map(T=>(DDC[TOPICS.indexOf(T)]||'0').charAt(0)))].sort();
+    hd.innerHTML=`<h2>${String(gi+1).padStart(2,'0')} ${G.n}</h2><span>${topics[0]} … ${topics[topics.length-1]}</span><span class="drange" title="The DDC hundreds category covered by this group topic">DDC ${ds.map(x=>x+'00').join('・')}</span><b>${items.length} Article</b>`;
+    sec.appendChild(hd);
+
+    const g=document.createElement('div');
+    if(state.view==='table'){
+      g.className='tscroll';
+      const t=document.createElement('table'); t.className='vtab';
+      t.innerHTML='<thead><tr><th class="hddc">DDC</th><th class="ht">Theme</th><th>Type</th><th>Difficulty</th><th class="hd2">Summary</th><th>Operation</th></tr></thead>';
+      view.forEach(x=>t.appendChild(mkItem(x,G)));
+      g.appendChild(t);
+    }else{
+      g.className = state.view==='list' ? 'list' : 'grid';
+      view.forEach(x=>g.appendChild(mkItem(x,G)));
+    }
+    sec.appendChild(g);
+
+    if(lim<items.length){
+      const b=document.createElement('button');
+      b.className='more';
+      b.textContent=`${G.n}: Load more (there are still ${items.length-lim} items)`;
+      b.onclick=()=>{state.lim[G.n]=lim+30;render();};
+      sec.appendChild(b);
+    }
+    wrap.appendChild(sec);
+  });
+  if(!any) wrap.innerHTML='<div class="empty">There is no command matching "'+escape(state.q)+'". The search has covered all 3,000 items (topics, types, descriptions, full text of prompt words, fields, DDCs, variables and options). <br><br>Change the keyword, or search in other databases:<br><a href="./ai-prompt-atlas.html">Instructions 1,300</a> ・ <a href="./story-atlas.html">Creation Package 100</a> ・ <a href="./product-atlas.html">Business Opportunity Package 110</a> ・ <a href="./mgmt-atlas.html">Five tube bag 250</a> ・ <a href="./ind-atlas.html">Industrial Package 240</a> ・ <a href="./ai-resources.html">Resource Library 320</a> ・ <a href="./all-atlas.html">Full list 5,320</a></div>';
+  if(!any && words.length>1 && !state._or){
+    state._or=true; render(); state._or=false; return;
+  }
+  document.getElementById('shown').textContent=`Show ${shown} / ${words.length?DB.length:total}`+(words.length?' (full-text search hit in the database)':'')+(state._or?' (any word matches)':'');
+  document.getElementById('count').textContent=total;
+  syncAll();
+}
+function escape(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+let DLN=0;
+/* Global variable values: variables with the same name are shared across cards and across reorganizations */
+let VALS={};
+try{VALS=JSON.parse(localStorage.getItem('pa_vars')||'{}')||{};}catch(e){VALS={};}
+const VKEY='pa_vars';
+function saveVals(){try{localStorage.setItem(VKEY,JSON.stringify(VALS));}catch(e){}}
+/* Generate preview: filled values ​​are highlighted with <mark>, unfilled values ​​are retained as [variables] */
+function paint(tpl,vals){
+  return escape(tpl).replace(/\{\{([^{}]+)\}\}/g,(m,k)=>{
+    const v=(vals[k]||'').trim();
+    return v?`<mark title="${k}">${escape(v)}</mark>`:`<span class="ph">【${escape(k)}】</span>`;
+  });
+}
+/* AI */
+function buildPlain(card){
+  const tpl=card.querySelector('.p').dataset.tpl;
+  return tpl.replace(TOK,(m,k)=>{const v=(VALS[k]||'').trim();return v||`【${k}】`;});
+}
+/* */
+function syncCard(card){
+  const p=card.querySelector('.p'); if(!p) return;
+  p.innerHTML=paint(p.dataset.tpl,VALS);
+  const vs=varsOf(p.dataset.tpl);
+  const f=vs.filter(k=>(VALS[k]||'').trim()).length;
+  const c=card.querySelector('.vcount'); if(c) c.textContent=f+'/'+vs.length;
+  card.classList.toggle('vfull', vs.length>0 && f===vs.length);
+}
+/* */
+function syncAll(skip){
+  document.querySelectorAll('.itm').forEach(card=>{
+    card.querySelectorAll('.vin').forEach(i=>{ if(i!==skip) i.value=VALS[i.dataset.k]||''; });
+    card.querySelectorAll('.vopt').forEach(b=>{
+      const arr=(VALS[b.dataset.k]||'').split(/[、,，]/).map(s=>s.trim()).filter(Boolean);
+      b.classList.toggle('on', arr.includes(b.dataset.v));
+    });
+    syncCard(card);
+  });
+  const n=Object.values(VALS).filter(v=>String(v).trim()).length;
+  const st=document.getElementById('vstat'); if(st) st.textContent='Filled variables '+n;
+}
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1400);}
+
+document.getElementById('q').addEventListener('input',e=>{
+  const v=e.target.value.trim(); state.q=v; state.lim={};
+  if(v){
+    state.mode='all'; state.group='all'; state.ddc='all'; state.lv='all'; state.star=false;
+    document.querySelectorAll('.chip[data-mode]').forEach(x=>x.classList.toggle('on',x.dataset.mode==='all'));
+    document.querySelectorAll('.chip[data-group]').forEach(x=>x.classList.toggle('on',x.dataset.group==='all'));
+    document.querySelectorAll('.chip[data-ddc]').forEach(x=>x.classList.toggle('on',x.dataset.ddc==='all'));
+    document.querySelectorAll('.chip[data-lv]').forEach(x=>x.classList.toggle('on',x.dataset.lv==='all'));
+  }
+  render();
+});
+/* MODES chips */
+const modeBox=document.getElementById('modeChips');
+if(modeBox){
+  MODES.forEach(m=>{
+    const b=document.createElement('button');
+    b.className='chip'; b.dataset.mode=m.n; b.textContent=m.n;
+    modeBox.appendChild(b);
+  });
+}
+document.querySelectorAll('.chip[data-mode]').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.chip[data-mode]').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    state.mode=b.dataset.mode;state.lim={};render();
+  });
+});
+document.querySelectorAll('.chip[data-group]').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.chip[data-group]').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    state.group=b.dataset.group;state.lim={};render();
+  });
+});
+/* */
+document.querySelectorAll('.chip[data-lv]').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.chip[data-lv]').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on'); state.lv=b.dataset.lv; state.lim={}; render();
+  });
+});
+/* */
+const sortSel=document.getElementById('sortSel'), limSel=document.getElementById('limSel');
+if(sortSel){ sortSel.value=state.sort; sortSel.addEventListener('change',()=>{state.sort=sortSel.value;try{localStorage.setItem('pa_sort',state.sort);}catch(e){}render();}); }
+if(limSel){ limSel.addEventListener('change',()=>{state.mlim=parseInt(limSel.value,10)||10;state.lim={};render();}); }
+const starBtn=document.getElementById('starOnly');
+if(starBtn) starBtn.addEventListener('click',()=>{
+  state.star=!state.star; starBtn.classList.toggle('on',state.star);
+  starBtn.textContent=(state.star?'★':'☆')+' Only view favorites'; state.lim={}; render();
+});
+/* Popular searches */
+document.querySelectorAll('.hot').forEach(b=>{
+  b.addEventListener('click',()=>{
+    const inp=document.getElementById('q'); inp.value=b.dataset.q;
+    state.q=b.dataset.q; state.lim={}; render(); window.scrollTo({top:0,behavior:'smooth'});
+  });
+});
+/* */
+function dl(filename,text,mime){
+  const blob=new Blob([text],{type:(mime||'text/plain')+';charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob); a.download=filename;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+  toast('Exported '+filename);
+}
+function curRows(){ return (window.__cur||[]).map(r=>{
+  const x=MODES.find(m=>m.n===r.m); const tpl=x?x.f(r.T):'';
+  const filled=tpl.replace(TOK,(mm,k)=>{const v=(VALS[k]||'').trim();return v||`【${k}】`;});
+  return {...r,full:filled};
+}); }
+document.getElementById('expTxt').addEventListener('click',()=>{
+  const rows=curRows();
+  if(!rows.length) return toast('No results yet');
+  const txt=`AI command index｜Current filter results ${rows.length} strip\nFilter:${state.q?('Search "'+state.q+'";'):''}${state.mode!=='all'?('type '+state.mode+';'):''}${state.lv!=='all'?('Difficulty '+LV[state.lv]+';'):''}${state.ddc!=='all'?('DDC '+state.ddc+'00；'):''}\n\n`+
+    rows.map((r,i)=>`【${i+1}】${r.T}｜${r.m}（DDC ${r.ddc}）\n${r.full}`).join('\n\n———\n\n');
+  dl('AI command index_'+rows.length+'bar.txt',txt);
+});
+document.getElementById('expMd').addEventListener('click',()=>{
+  const rows=curRows();
+  if(!rows.length) return toast('No results yet');
+  const dt=new Date().toISOString().slice(0,10);
+  const md=`# AI instruction index (${rows.length} strip)\n\n> Date of remittance ${dt}　Source: Prompt Atlas\n\n`+
+    rows.map((r,i)=>`## ${i+1}. ${r.T}｜${r.m}\n\n- DDC：${r.ddc}\n- Difficulty:${LV[r.l]}\n\n\`\`\`text\n${r.full}\n\`\`\`\n`).join('\n');
+  dl('AI command index_'+rows.length+'bar.md',md,'text/markdown');
+});
+document.getElementById('expJson').addEventListener('click',()=>{
+  const rows=curRows();
+  if(!rows.length) return toast('No results yet');
+  dl('AI command index_'+rows.length+'bar.json',JSON.stringify({generated:new Date().toISOString(),count:rows.length,items:rows},null,2),'application/json');
+});
+document.querySelectorAll('.vchip').forEach(b=>{
+  b.classList.toggle('on', b.dataset.view===state.view);
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.vchip').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    state.view=b.dataset.view;
+    try{localStorage.setItem('pa_view',state.view);}catch(e){}
+    render();
+  });
+});
+/* DDC */
+const DCLS={'0':'000 General Information Science','1':'100 Philosophy and Psychology','2':'200 Religion','3':'300 Social Sciences',
+  '4':'400 Language','5':'500 Natural Science','6':'600 Applied Science and Technology','7':'700 Arts and Leisure',
+  '8':'800 Literature','9':'900 History, Geography and Tourism'};
+document.querySelectorAll('.chip[data-ddc]').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.chip[data-ddc]').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    state.ddc=b.dataset.ddc;state.lim={};render();
+  });
+});
+/* DDC */
+function buildDdcTable(){
+  const body=document.getElementById('ddcBody');
+  if(body.dataset.built) return;
+  let html='';
+  Object.keys(DCLS).forEach(k=>{
+    const list=TOPICS.map((T,i)=>({T,d:DDC[i]||''})).filter(x=>x.d.charAt(0)===k);
+    if(!list.length) return;
+    html+=`<div class="dclass"><h3>${DCLS[k]}(${list.length} topics / ${list.length*MODES.length} items)</h3><div class="dlist">`+
+      list.map(x=>`<a data-topic="${escape(x.T)}"><em>${x.d}</em>${escape(x.T)}</a>`).join('')+`</div></div>`;
+  });
+  body.innerHTML=html; body.dataset.built='1';
+}
+document.getElementById('ddcTbl').addEventListener('click',()=>{buildDdcTable();document.getElementById('ddcMask').classList.add('on');});
+document.getElementById('ddcClose').addEventListener('click',()=>document.getElementById('ddcMask').classList.remove('on'));
+document.getElementById('ddcMask').addEventListener('click',e=>{
+  if(e.target.id==='ddcMask'){e.currentTarget.classList.remove('on');return;}
+  const a=e.target.closest('.dlist a');
+  if(!a) return;
+  const t=a.dataset.topic;
+  document.querySelectorAll('.chip[data-ddc]').forEach(x=>x.classList.toggle('on',x.dataset.ddc==='all'));
+  state.ddc='all'; state.group='all'; state.mode='all';
+  document.querySelectorAll('.chip[data-mode]').forEach(x=>x.classList.toggle('on',x.dataset.mode==='all'));
+  document.querySelectorAll('.chip[data-group]').forEach(x=>x.classList.toggle('on',x.dataset.group==='all'));
+  document.getElementById('q').value=t; state.q=t; state.lim={};
+  document.getElementById('ddcMask').classList.remove('on');
+  render(); window.scrollTo({top:0,behavior:'smooth'});
+});
+wrap.addEventListener('input',e=>{
+  const i=e.target.closest('.vin');
+  if(!i) return;
+  VALS[i.dataset.k]=i.value;
+  saveVals(); syncAll(i);
+});
+wrap.addEventListener('click',async e=>{
+  const sb=e.target.closest('.starbtn');
+  if(sb){
+    const k=sb.dataset.st;
+    if(STARS.has(k)){STARS.delete(k);sb.classList.remove('on');}
+    else{STARS.add(k);sb.classList.add('on');}
+    saveStars();
+    if(state.star) render();
+    return;
+  }
+  const tg=e.target.closest('.ltog');
+  if(tg){
+    const root=tg.closest('.itm');
+    const d=root.querySelector('.ldetail, .tdet');
+    if(d){ const open=d.hidden; d.hidden=!open; tg.textContent=open?'Collapse':'Expand'; }
+    return;
+  }
+  const opt=e.target.closest('.vopt');
+  if(opt){
+    const k=opt.dataset.k, v=opt.dataset.v;
+    const input=opt.closest('.vfield').querySelector('.vin');
+    let arr=(input.value||'').split(/[、,，]/).map(s=>s.trim()).filter(Boolean);
+    const i=arr.indexOf(v);
+    if(i>=0) arr.splice(i,1); else arr.push(v);
+    input.value=arr.join('、');
+    VALS[k]=input.value; saveVals(); syncAll();
+    return;
+  }
+  const mini=e.target.closest('.vmini');
+  if(mini){
+    const card=mini.closest('.itm');
+    const vs=varsOf(card.querySelector('.p').dataset.tpl);
+    if(mini.classList.contains('vex')){
+      vs.forEach(k=>{ if(!(VALS[k]||'').trim() && (VOPT[k]||[]).length) VALS[k]=VOPT[k][0]; });
+      toast('The example has been filled in, you can modify it yourself');
+    }else{
+      vs.forEach(k=>{ delete VALS[k]; });
+      toast('This card variable has been cleared');
+    }
+    saveVals(); syncAll();
+    return;
+  }
+  const p=e.target.closest('.p');
+  if(p && !e.target.closest('.btn')){p.classList.toggle('open');return;}
+  const btn=e.target.closest('.btn');
+  if(!btn) return;
+  const text=buildPlain(btn.closest('.itm'));
+  try{await navigator.clipboard.writeText(text);}catch(err){
+    const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();
+  }
+  btn.textContent='Copied';btn.classList.add('done');
+  const t=document.getElementById('toast');t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1400);
+  setTimeout(()=>{btn.textContent='Copy the complete instruction';btn.classList.remove('done');},1600);
+});
+function copyText(text,okMsg){
+  const done=()=>toast(okMsg||'Copied');
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done).catch(()=>{
+      const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+      document.execCommand('copy');ta.remove();done();
+    });
+  }else{
+    const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+    document.execCommand('copy');ta.remove();done();
+  }
+}
+
+/* */
+document.getElementById('exAll').addEventListener('click',e=>{
+  const b=e.currentTarget;
+  const open=!b.classList.contains('on');
+  document.querySelectorAll('.p').forEach(p=>p.classList.toggle('open',open));
+  b.classList.toggle('on',open);
+  b.textContent=open?'Collapse all':'Expand all';
+});
+document.getElementById('cpAll').addEventListener('click',()=>{
+  const cards=[...document.querySelectorAll('.itm')];
+  const txt='AI theme command library · '+cards.length+' items on this page\n\n'+cards.map((c,i)=>{
+    const h=c.querySelector('h3').textContent.trim();
+    return `【${i+1}】${h}\n${buildPlain(c)}`;
+  }).join('\n\n────────\n\n');
+  copyText(txt,''+cards.length+' complete instructions have been copied');
+});
+document.getElementById('clrAll').addEventListener('click',()=>{
+  VALS={};saveVals();syncAll();toast('All variables have been cleared');
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='/' && document.activeElement.tagName!=='INPUT' && document.activeElement.tagName!=='TEXTAREA'){
+    e.preventDefault();document.getElementById('q').focus();
+  }
+});
+
+/* ── Header / Megamenu / Sidebar ── */
+const mega=document.getElementById('mega'), megaBtn=document.getElementById('megaBtn');
+function closeMega(){mega.classList.remove('on');megaBtn.classList.remove('on');megaBtn.setAttribute('aria-expanded','false');megaBtn.textContent='Whole site classification ▾';}
+megaBtn.addEventListener('click',e=>{
+  e.stopPropagation();
+  const on=mega.classList.toggle('on');
+  megaBtn.classList.toggle('on',on);
+  megaBtn.setAttribute('aria-expanded',on?'true':'false');
+  megaBtn.textContent=on?'Site-wide classification ▴':'Whole site classification ▾';
+});
+document.addEventListener('click',e=>{
+  if(!e.target.closest('#mega') && !e.target.closest('#megaBtn')) closeMega();
+});
+document.querySelectorAll('.mitem').forEach(b=>{
+  b.addEventListener('click',()=>{
+    const chip=document.querySelector('.chip[data-'+b.dataset.jump+'="'+b.dataset.v+'"]');
+    if(chip) chip.click();
+    closeMega();
+    document.getElementById('sections').scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
+const sideEl=document.getElementById('side');
+document.getElementById('burger').addEventListener('click',e=>{e.stopPropagation();sideEl.classList.toggle('open');});
+document.addEventListener('click',e=>{
+  if(window.innerWidth<=960 && sideEl.classList.contains('open')
+     && !e.target.closest('#side') && !e.target.closest('#burger')) sideEl.classList.remove('open');
+});
+const megaMoreBtn=document.getElementById('megaMore');
+if(megaMoreBtn) megaMoreBtn.addEventListener('click',()=>{
+  closeMega();
+  if(window.innerWidth<=960) sideEl.classList.add('open');
+  const box=document.getElementById('modeChips');
+  if(box) box.scrollIntoView({behavior:'smooth',block:'center'});
+});
+function jumpChip(attr,val,scroll){
+  const c=document.querySelector('.chip[data-'+attr+'="'+val+'"]');
+  if(c) c.click();
+  if(scroll) window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('[data-fddc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();jumpChip('ddc',a.dataset.fddc,true);}));
+document.querySelectorAll('[data-fmode]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();jumpChip('mode',a.dataset.fmode,true);}));
+document.querySelectorAll('[data-fview]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();jumpChip('view',a.dataset.fview,true);}));
+document.getElementById('fTbl').addEventListener('click',e=>{e.preventDefault();document.getElementById('ddcTbl').click();});
+
+/* Support external link parameters: #ddc=6 / #group=Marketing and Growth / #mode=Problem Diagnosis */
+function applyHash(){
+  const h=decodeURIComponent(location.hash.replace(/^#/,''));
+  if(!h) return;
+  const i=h.indexOf('=');
+  if(i<0) return;
+  const k=h.slice(0,i), v=h.slice(i+1);
+  if(k==='ddc'||k==='group'||k==='mode'){
+    ['ddc','group','mode'].forEach(kk=>{
+      if(kk!==k){const a=document.querySelector('.chip[data-'+kk+'="all"]'); if(a) a.click();}
+    });
+    const c=document.querySelector('.chip[data-'+k+'="'+v+'"]');
+    if(c) c.click();
+  }
+}
+applyHash();
+window.__paHash=applyHash;
+/* ?q= Deep link and URL synchronization */
+const uq=new URLSearchParams(location.search).get('q');
+if(uq){const inp=document.getElementById('q');inp.value=uq;state.q=uq;}
+/* Back to top */
+const toTop=document.createElement('button');
+toTop.id='toTop'; toTop.type='button'; toTop.textContent='↑'; toTop.title='Back to top';
+document.body.appendChild(toTop);
+toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+window.addEventListener('scroll',()=>{toTop.classList.toggle('on',window.scrollY>600);},{passive:true});
+/* Keyboard: / focus search, Esc to clear/close, g to open collection */
+document.addEventListener('keydown',e=>{
+  const tag=(e.target.tagName||'').toLowerCase();
+  if(tag==='input'||tag==='textarea'||tag==='select'){
+    if(e.key==='Escape'){
+      e.target.blur();
+      if(e.target.id==='q'){e.target.value='';state.q='';state.lim={};render();}
+    }
+    return;
+  }
+  if(e.key==='/'){e.preventDefault();document.getElementById('q').focus();}
+  if(e.key==='Escape'){closeMega();document.getElementById('ddcMask').classList.remove('on');}
+  if(e.key==='g'||e.key==='G'){ if(starBtn) starBtn.click(); }
+});
+
+render();
+</script>
+<div class="site-index-link" style="text-align:center;padding:18px 0;font-size:14px"><a href="../all-pages.html">Full site index</a></div>
+
+
+</body>
+</html>

@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/atlas-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/icons/atlas-16.png">
+<link rel="alternate icon" href="../assets/icons/atlas.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/atlas-180.png">
+<meta name="theme-color" content="#2D1B69">
+<title>infucoco｜Story command library 100 items</title>
+<meta name="description" content="There are 100 creative instructions in the package: novels, scripts, storyboards, character settings and world views, with theme and style parameters, which can be used directly when writing long series or short film scripts.">
+<meta name="author" content="infucoco">
+<link rel="canonical" href="https://infucoco.com/en/ai-prompt-atlas/story-atlas.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="infucoco The whimsical world of cultural and creative digital">
+<meta property="og:title" content="Story command library 100 items｜infucoco AI command library">
+<meta property="og:description" content="There are 100 creative instructions in the package: novels, scripts, storyboards, character settings and world views, with theme and style parameters, which can be used directly when writing long series or short film scripts.">
+<meta property="og:url" content="https://infucoco.com/ai-prompt-atlas/story-atlas">
+<meta property="og:image" content="https://infucoco.com/en/assets/img/og/og-home-hero-shot-en-1200x630-02.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Story command library 100 items｜infucoco AI command library">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Story command library 100 items｜infucoco AI command library">
+<meta name="twitter:description" content="There are 100 creative instructions in the package: novels, scripts, storyboards, character settings and world views, with theme and style parameters, which can be used directly when writing long series or short film scripts.">
+<meta name="twitter:image" content="https://infucoco.com/en/assets/img/og/og-home-hero-shot-en-1200x630-02.png">
+
+<meta name="author" content="infucoco">
+
+<meta name="author" content="infucoco">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@600;700;900&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f7f5f9;--panel:#fff;--panel2:#f1edf7;--line:#e6e0ee;--line2:#d3c9e2;
+  --txt:#191325;--txt2:#504463;--txt3:#8779a0;
+  --acc:#7c3aed;--acc2:#c026d3;--code:#faf7fe;--code-t:#3f3157;
+  --fill:#efe4ff;--fill-t:#5b1fb8;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --sans:'Noto Sans SC',-apple-system,'Microsoft JhengHei','PingFang TC',sans-serif;
+  --serif:'Noto Serif SC','Songti TC',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:var(--sans);line-height:1.7;
+  background-image:radial-gradient(820px 440px at 8% -8%,rgba(124,58,237,.10),transparent 60%),radial-gradient(700px 400px at 92% 0%,rgba(192,38,211,.08),transparent 60%);
+  background-attachment:fixed;}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px}
+.mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#fff;font-family:var(--mono);font-size:12px;
+  background:linear-gradient(135deg,#7c3aed,#c026d3)}
+.nm{font-family:var(--serif);font-weight:900;font-size:16px}
+.nm em{font-style:normal;color:var(--acc)}
+.sub{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.5px}
+#q{flex:1;min-width:190px;padding:9px 13px;border-radius:9px;border:1px solid var(--line);background:var(--panel);color:var(--txt);font-family:var(--sans);font-size:13px;outline:none}
+#q:focus{border-color:rgba(124,58,237,.5);box-shadow:0 0 0 3px rgba(124,58,237,.1)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+.hero{background:linear-gradient(160deg,#fff,#f4effc);border:1px solid var(--line);border-radius:16px;padding:26px 24px;margin-bottom:16px}
+.hero h1{font-family:var(--serif);font-size:clamp(22px,3vw,32px);font-weight:900;line-height:1.32;margin-bottom:8px}
+.hero h1 span{background:linear-gradient(100deg,#7c3aed,#c026d3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:13px;color:var(--txt2);max-width:700px}
+.hero .hint{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.hero .hint span{font-size:11.5px;color:var(--acc);background:rgba(124,58,237,.08);border:1px solid rgba(124,58,237,.2);border-radius:6px;padding:3px 8px}
+.filters{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-bottom:18px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:var(--panel);position:sticky;top:58px;z-index:40}
+.chip{font-size:12px;padding:4px 10px;border-radius:7px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);transition:.15s;white-space:nowrap}
+.chip:hover{border-color:var(--line2);color:var(--txt)}
+.chip.on{background:rgba(124,58,237,.11);border-color:rgba(124,58,237,.45);color:var(--acc)}
+.lbl{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.4px}
+.spacer{flex:1}
+.count{font-family:var(--mono);font-size:11px;color:var(--txt3)}
+.sec{margin-bottom:34px}
+.ddc{font-family:var(--mono);font-size:9.5px;font-weight:500;color:var(--acc);background:rgba(124,58,237,.09);
+  border:1px solid rgba(124,58,237,.24);border-radius:4px;padding:2px 5px;flex-shrink:0;white-space:nowrap;margin-top:1px}
+.sechd{display:flex;align-items:baseline;gap:10px;padding-bottom:9px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.sechd h2{font-family:var(--serif);font-size:18px;font-weight:700}
+.sechd span{font-size:11.5px;color:var(--txt3)}
+.sechd b{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--txt3);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(370px,1fr));gap:13px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:9px;transition:border-color .18s,box-shadow .18s}
+.card:hover{border-color:rgba(124,58,237,.3);box-shadow:0 14px 32px -22px rgba(25,19,37,.32)}
+.card h3{font-size:14px;font-weight:700;display:flex;align-items:flex-start;gap:7px}
+.card h3 b{font-weight:700;flex:1}
+.lv{font-family:var(--mono);font-size:9px;padding:2px 5px;border-radius:5px;margin-top:2px;flex-shrink:0}
+.lv1{color:#0b8a63;background:rgba(11,138,99,.1);border:1px solid rgba(11,138,99,.28)}
+.lv2{color:#7c3aed;background:rgba(124,58,237,.1);border:1px solid rgba(124,58,237,.26)}
+.lv3{color:#b3186b;background:rgba(179,24,107,.09);border:1px solid rgba(179,24,107,.24)}
+.d{font-size:12.5px;color:var(--txt2);line-height:1.6}
+.vars{border:1px dashed var(--line2);border-radius:9px;padding:9px 10px;background:#fcfaff;display:flex;flex-direction:column;gap:7px}
+.vhd{font-family:var(--mono);font-size:9.5px;color:var(--txt3);letter-spacing:1.2px;display:flex;align-items:center;gap:6px}
+.vhd b{color:var(--acc);font-weight:500}
+.vrow{display:flex;align-items:flex-start;gap:7px}
+.vrow label{flex:none;min-width:74px;max-width:92px;font-size:11px;color:var(--txt2);font-family:var(--mono);background:var(--panel2);border:1px solid var(--line);border-radius:5px;padding:3px 5px;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:help}
+.vrow input,.vrow textarea{flex:1;min-width:0;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;font-family:var(--sans);font-size:11.5px;color:var(--txt);outline:none}
+.vrow input:focus,.vrow textarea:focus{border-color:rgba(124,58,237,.5);box-shadow:0 0 0 3px rgba(124,58,237,.09)}
+.vrow textarea{resize:vertical;min-height:42px;line-height:1.55}
+.vfield{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.vchips{display:flex;flex-wrap:wrap;gap:4px}
+.vo{font-size:10px;padding:1px 7px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);line-height:1.6;flex:none}
+.vo:hover{border-color:rgba(124,58,237,.5);color:var(--acc)}
+.vo.on{background:rgba(124,58,237,.12);border-color:var(--acc);color:var(--acc);font-weight:600}
+.vo.on:after{content:" ✓";font-size:9px}
+.p{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:10px;font-family:var(--mono);font-size:11.5px;line-height:1.75;color:var(--code-t);white-space:pre-wrap;word-break:break-word;max-height:170px;overflow:auto}
+.p mark{background:var(--fill);color:var(--fill-t);border-radius:3px;padding:0 2px;font-weight:500}
+.p .ph{background:#fff3d6;color:#8a5a00;border-radius:3px;padding:0 2px;border:1px dashed #e0b463}
+.ft{display:flex;gap:6px;align-items:center;margin-top:auto}
+.ft .tag{font-size:10px;color:var(--txt3);background:var(--panel2);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-family:var(--mono)}
+.btn{margin-left:auto;font-size:11px;padding:5px 12px;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);white-space:nowrap}
+.btn:hover{border-color:rgba(124,58,237,.45);color:var(--acc)}
+.btn.main{background:linear-gradient(135deg,#7c3aed,#c026d3);color:#fff;border:none;font-weight:700}
+.btn.main:hover{color:#fff;filter:brightness(1.06)}
+.btn.done{background:#f3ecff;color:var(--acc);border:1px solid rgba(124,58,237,.45)}
+.empty{padding:60px 20px;text-align:center;color:var(--txt3);font-size:13px}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);background:#191325;color:#fff;font-size:12.5px;font-weight:700;padding:8px 16px;border-radius:8px;opacity:0;pointer-events:none;transition:.22s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+footer{text-align:center;padding:24px;font-size:11px;color:var(--txt3);font-family:var(--mono)}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.bar{padding:10px 14px}.wrap{padding:16px 14px 60px}.filters{top:54px;overflow-x:auto}.vrow label{min-width:62px}}
+.xnav{border-bottom:1px solid var(--line);background:#fff}
+.xnav .in{max-width:1240px;margin:0 auto;padding:7px 20px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.xnav .lb{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.2px;margin-right:2px}
+.xnav a{font-size:12px;padding:3px 10px;border-radius:7px;border:1px solid var(--line);color:var(--txt2);text-decoration:none;background:#fff}
+.xnav a:hover{border-color:rgba(124,58,237,.5);color:var(--acc)}
+.xnav a.on{background:rgba(124,58,237,.1);border-color:rgba(124,58,237,.4);color:var(--acc);font-weight:700}
+</style>
+
+<style id="premium-ui">
+/* ===== ・・ v5.1===== */
+:root{
+  --bg:#efece4;--paper:#fbf9f3;--paper2:#f4f0e7;--paper3:#eeeade;
+  --panel:#fbf9f3;--panel2:#f2eee5;--line:#e2ddd1;--line2:#cdc7b9;
+  --txt:#16171a;--txt2:#23252a;--txt3:#33353b;
+  --acc:#1f2b3d;--acc2:#a0784a;
+  --shadow:0 1px 2px rgba(22,23,26,.05),0 10px 28px rgba(22,23,26,.05);
+  --sans:'Noto Sans SC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;
+  --serif:'Noto Serif SC','Songti TC',serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg)!important;
+  background-image:linear-gradient(180deg,#f2efe7 0%,#ebe7de 100%)!important;background-attachment:fixed!important;
+  color:var(--txt);font-family:var(--sans);line-height:1.72;letter-spacing:.005em;
+  -webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+::selection{background:#dde2ea;color:#16171a}
+a{color:var(--acc)}
+/* ---------- ---------- */
+header{background:rgba(251,249,243,.92)!important;backdrop-filter:blur(18px) saturate(140%);
+  border-bottom:1px solid var(--line)!important;box-shadow:none!important}
+.mark{background:var(--txt)!important;background-image:none!important;border-radius:9px!important;
+  font-weight:600;letter-spacing:.06em;box-shadow:none!important}
+.nm{font-family:var(--serif);font-weight:700!important;letter-spacing:.01em;color:var(--txt)}
+.nm em{color:var(--acc2)!important;font-style:normal;font-weight:700}
+.sub{font-family:var(--mono);font-size:9.5px!important;letter-spacing:.16em;color:var(--txt3)!important;text-transform:uppercase}
+.stat{color:var(--txt3)!important;font-size:10.5px!important;letter-spacing:.04em}
+.stat b{color:var(--txt)!important;font-weight:600}
+/* ---------- ---------- */
+.wrap{padding:22px 20px 64px}
+.hero{background:var(--paper)!important;background-image:none!important;border:1px solid var(--line)!important;
+  border-radius:18px!important;padding:26px 28px!important;box-shadow:var(--shadow)}
+.hero h1{font-family:var(--serif);font-size:clamp(22px,2.5vw,30px)!important;font-weight:700!important;
+  line-height:1.34;letter-spacing:-.01em;margin-bottom:10px}
+.hero h1 span{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--acc2)!important;font-weight:700}
+.hero p{font-size:13px!important;line-height:1.85;color:var(--txt2)!important;max-width:900px}
+h1,h2,h3,h4,h5,.nm,.hero h1,.det h4,.bx h3,.modal h3,.sechd{font-weight:700!important;letter-spacing:-.005em}
+/* ---------- ---------- */
+.tabs{background:#e7e3d8!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  padding:5px!important;gap:3px!important;box-shadow:inset 0 1px 2px rgba(22,23,26,.04)!important;backdrop-filter:blur(12px)}
+.tab{background:#f7f3ea!important;border:1px solid transparent!important;color:var(--txt2)!important;
+  border-radius:10px!important;padding:6px 12px!important;font-weight:500!important;letter-spacing:.01em;
+  transition:background .16s,color .16s,box-shadow .16s!important}
+.tab:hover{background:#fdfbf5!important;color:var(--txt)!important}
+.tab.on{background:#fffdf8!important;border-color:var(--line)!important;color:var(--txt)!important;font-weight:600!important;
+  box-shadow:0 1px 2px rgba(22,23,26,.07),0 2px 6px rgba(22,23,26,.04)!important}
+.tab.on i{color:var(--acc2)!important}
+.tab i{font-size:9.5px!important;color:var(--txt3)!important;letter-spacing:.03em}
+.tab .caret{opacity:.55!important;font-size:0!important;width:5px;height:5px;margin-left:7px;display:inline-block;
+  border-right:1.4px solid #3a3c42;border-bottom:1.4px solid #3a3c42;transform:rotate(45deg) translateY(-2px)}
+.tab:hover .caret{border-color:var(--txt)!important}
+/* ---------- chips ---------- */
+.subtabs{background:#f2eee4!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 10px!important;margin:2px 0 10px!important}
+.fchip{background:#fdfbf6!important;border:1px solid var(--line)!important;color:var(--txt2)!important;
+  border-radius:999px!important;font-weight:500!important;font-size:12px!important;padding:5px 13px!important;
+  transition:background .14s,color .14s,border-color .14s!important}
+.fchip:hover{background:#fff!important;border-color:var(--line2)!important;color:var(--txt)!important}
+.fchip.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important;font-weight:600!important}
+.fchip.on b{color:rgba(255,255,255,.62)!important}
+.fchip b{color:var(--txt3)!important;font-weight:500!important;font-size:10.5px!important;margin-left:5px}
+/* ---------- ---------- */
+.tools{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 12px!important;margin:0 0 8px!important;color:var(--txt3)!important;font-size:11.5px!important;
+  gap:10px!important;box-shadow:0 1px 2px rgba(22,23,26,.03)}
+.tools button,.tools a{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important;padding:5px 11px!important}
+.tools button:hover,.tools a:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.tools button.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.filters{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 12px!important;margin:0 0 8px!important;color:var(--txt3)!important;font-size:11.5px!important;gap:8px!important}
+.filters select,.fsel,.vset input,.vset select{background:#fdfbf6!important;border:1px solid var(--line)!important;
+  border-radius:8px!important;color:var(--txt)!important;font-weight:500!important;font-size:11.5px!important}
+.filters button{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important;padding:5px 10px!important}
+.filters button:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.filters button.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.filters button.on i{color:rgba(255,255,255,.62)!important}
+.vset{margin:0 0 10px!important;flex-wrap:wrap!important;background:var(--paper)!important;
+  border:1px solid var(--line)!important;border-radius:12px!important;color:var(--txt2)!important;padding:9px 14px!important}
+.vset b{color:var(--txt)!important;font-size:10.5px!important;letter-spacing:.12em;text-transform:uppercase;font-weight:600!important}
+.vset label{color:var(--txt3)!important;font-size:11px!important}
+.vset .hint{color:var(--txt3)!important;font-size:10.5px!important}
+/* ---------- ---------- */
+.list{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:var(--shadow);overflow:hidden}
+.ghead{background:#f3efe6!important;border-bottom:1px solid var(--line2)!important;color:var(--txt3)!important;
+  font-size:9.5px!important;letter-spacing:.14em!important;text-transform:uppercase;padding:10px 16px!important;font-weight:600!important}
+.grp{background:#f6f2e9!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important;
+  color:var(--txt)!important;font-weight:600!important;font-size:12px!important;letter-spacing:.02em;padding:8px 16px!important}
+.grp b{color:var(--txt3)!important;font-weight:500!important;letter-spacing:.06em}
+.row{background:#fdfbf6!important;border-bottom:1px solid #eae5d9!important;border-left:0!important;
+  padding:9px 16px!important;font-size:13px!important;border-radius:0!important;transition:background .14s!important}
+.row:hover{background:#f7f3ea!important}
+.row.open{background:#fffdf8!important;box-shadow:inset 2px 0 0 var(--acc)!important}
+.row.cur{background:#f7f3ea!important;outline:1px solid var(--line2)!important;outline-offset:-1px!important}
+.row .no{color:#33353b!important;font-size:10px!important;letter-spacing:.04em}
+.row .tt{font-weight:600!important;color:var(--txt)!important;letter-spacing:.005em}
+.row .tt em{font-weight:400!important;color:var(--txt3)!important;font-size:12px!important}
+.row .ct{color:var(--txt3)!important;font-size:11.5px!important}
+.row .dd{color:var(--txt2)!important;font-size:10px!important;letter-spacing:.06em}
+.row .pn{color:#33353b!important;font-size:10px!important}
+.row .lv{color:var(--txt3)!important;font-size:10px!important;letter-spacing:.06em;border:1px solid var(--line)!important;
+  border-radius:5px;padding:0 5px;justify-self:center;background:#f4f0e6}
+.row .no .st{color:#c2beb2!important}
+.row .no .st.on{color:var(--acc2)!important}
+.row .tt .tgx{background:#efe9dc!important;color:#2b2d33!important;border:0!important;border-radius:5px!important;
+  font-weight:500!important;font-size:9px!important;padding:1px 5px!important;letter-spacing:.03em}
+.row .tt .tgx:hover{background:var(--txt)!important;color:#fff!important}
+.row .tt .lb{background:#f4ede2!important;color:#6b4a24!important;opacity:1!important;font-size:9px!important;
+  border-radius:4px!important;letter-spacing:.04em;padding:1px 5px!important}
+/* ---------- ---------- */
+.det{background:#f6f2e9!important;border-bottom:1px solid #eae5d9!important;padding:14px 18px 20px 72px!important}
+.det .meta{color:var(--txt3)!important;font-size:10.5px!important;letter-spacing:.06em}
+.det .dh{color:var(--acc2)!important;font-size:10px!important;letter-spacing:.16em!important;text-transform:uppercase;font-weight:600}
+.det .dh span{color:var(--txt3)!important;letter-spacing:.02em;text-transform:none}
+.det .box,.det .pre{background:#fdfbf5!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  color:#33353b!important;font-size:12px!important;line-height:1.95!important;padding:16px 18px!important}
+.det .box.raw{background:#f3efe6!important}
+.det .smp{background:#f8f5ed!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  color:#3a3c42!important;font-size:12px!important;line-height:1.95!important;padding:16px 18px!important}
+.det .pc{background:#fdfbf5!important;border:1px solid var(--line)!important;border-radius:9px!important;
+  color:var(--txt2)!important;font-size:11px!important;padding:5px 10px!important}
+.det .pc b{color:var(--txt)!important;font-weight:600!important;letter-spacing:.04em}
+.det .pc i{color:var(--txt3)!important;font-size:10.5px!important}
+.det .acts button,.det .acts a{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important}
+.det .acts button:hover,.det .acts a:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.score>b{color:var(--txt)!important;font-size:15px!important;font-weight:600!important}
+.score i{color:var(--txt3)!important}
+.score .bad{color:#a4443c!important}
+/* ---------- ---------- */
+button{background:#f5f1e8!important;border:1px solid var(--line)!important;color:var(--txt)!important;
+  border-radius:9px!important;font-weight:500!important;letter-spacing:.01em;transition:background .14s,border-color .14s!important}
+button:hover{background:#fdfbf6!important;border-color:var(--line2)!important}
+button.pri,.cbar button.pri,.modal .ma button.pri{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important;font-weight:600!important}
+button.pri:hover{background:#000!important}
+button.on,.pv button.on,.chk.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.pv button{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:999px!important;
+  color:var(--txt3)!important;font-weight:500!important;font-size:11.5px!important}
+.pv button.on{background:var(--txt)!important;color:#fff!important;font-weight:600!important}
+.chk{background:#fdfbf6!important;border:1px solid var(--line2)!important;border-radius:4px!important}
+.chk.on{background:var(--acc)!important;border-color:var(--acc)!important}
+/* ---------- ---------- */
+input,select,textarea,.vin,.vfield{background:#fdfbf6!important;border:1px solid var(--line2)!important;
+  border-radius:9px!important;color:var(--txt)!important;font-size:13px!important}
+input::placeholder,textarea::placeholder{color:#3a3c42!important}
+input:focus,select:focus,textarea:focus,.vin:focus{background:#fff!important;border-color:var(--acc)!important;
+  box-shadow:0 0 0 3px rgba(31,43,61,.08)!important;outline:none!important}
+#q{border-radius:10px!important;font-size:13px!important;padding:10px 14px!important;background:#f6f2e9!important}
+#q:focus{background:#fffdf8!important}
+/* ---------- ---------- */
+.tag,.tgx,.badge{background:#efe9dc!important;color:#2b2d33!important;border:0!important;border-radius:5px!important;
+  font-weight:500!important;letter-spacing:.03em}
+.ddc{background:#f4f0e6!important;color:var(--txt3)!important;border:1px solid var(--line)!important;
+  border-radius:5px!important;font-weight:500!important;letter-spacing:.08em;font-size:9.5px!important}
+.lv{background:#f4f0e6!important;color:var(--txt2)!important;border:1px solid var(--line)!important;border-radius:5px!important;font-weight:500!important}
+/* ---------- ---------- */
+.card,.pe,.rc,[class*="card"],[class*="item"],[class*="tile"],[class*="cl-"],.vcl,.litem,.trow{
+  background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 1px 2px rgba(22,23,26,.04)!important;transition:box-shadow .18s,border-color .18s!important}
+.card:hover,.pe:hover,.rc:hover,[class*="card"]:hover{box-shadow:0 8px 24px rgba(22,23,26,.08)!important;border-color:var(--line2)!important}
+.card h3,.pe b,[class*="card"] h3{font-weight:600!important;letter-spacing:-.005em}
+.card{padding:18px!important}
+/* ---------- ---------- */
+.tabdd{background:#fdfbf6!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  box-shadow:0 16px 40px rgba(22,23,26,.14)!important;padding:7px!important}
+.tabdd button{background:transparent!important;color:var(--txt2)!important;font-weight:500!important;border-radius:8px!important}
+.tabdd button:hover{background:#f3efe6!important;color:var(--txt)!important}
+.tabdd button b{color:var(--txt3)!important;font-weight:500!important}
+/* ---------- ---------- */
+.sechd{display:flex!important;align-items:baseline!important;gap:12px!important;margin:28px 0 12px!important;
+  padding:8px 14px!important;background:#f3efe6!important;border:1px solid var(--line)!important;border-radius:10px!important;background-image:none!important}
+.sechd h2{font-size:15px!important;font-weight:600!important;letter-spacing:.01em!important;color:var(--txt)!important}
+.sechd span{font-size:11.5px!important;color:var(--txt3)!important;letter-spacing:.02em}
+.sechd b{margin-left:auto!important;font-family:var(--mono)!important;font-size:10.5px!important;color:var(--txt3)!important;font-weight:500!important;letter-spacing:.08em}
+/* ---------- ---------- */
+.grid{align-items:start!important}
+.cbar{background:rgba(251,249,243,.96)!important;border-top:1px solid var(--line)!important;
+  box-shadow:0 -6px 24px rgba(22,23,26,.08)!important;backdrop-filter:blur(16px)}
+.cbar b{color:var(--txt)!important}
+.modal{background:rgba(22,23,26,.38)!important;backdrop-filter:blur(3px)}
+.modal .bx{background:var(--paper)!important;border-radius:18px!important;box-shadow:0 32px 80px rgba(22,23,26,.22)!important}
+.modal .ob{background:#f4f0e7!important;border:1px solid var(--line)!important;border-radius:12px!important;color:#33353b!important}
+.modal .sub2{color:var(--txt3)!important}
+.empty{color:var(--txt2)!important}
+.more button{background:#f5f1e8!important;border:1px solid var(--line2)!important;color:var(--txt)!important;font-weight:500!important}
+footer.paft,.pah-ft,footer{background:#f4f0e7!important;border-top:1px solid var(--line)!important;
+  color:var(--txt3)!important;letter-spacing:.12em!important}
+#toast{background:var(--txt)!important;border-radius:10px!important;font-size:12.5px!important;letter-spacing:.02em}
+/* ---------- ---------- */
+.pah-nav{background:#f7f3ea!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.pah-in a:not(.on),.pah-in .pah-btn:not(.on){background:#fdfbf6!important;border:1px solid var(--line)!important;
+  color:var(--txt2)!important;border-radius:8px!important;font-weight:500!important;padding:5px 10px!important}
+.pah-in a:not(.on):hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fff!important}
+.pah-in a.on,.pah-in .pah-btn.on{background:var(--txt)!important;border:1px solid var(--txt)!important;color:#fff!important;font-weight:600!important}
+.pah-mega,.pnav{background:#fbf9f3!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 18px 44px rgba(22,23,26,.14)!important}
+.mega-t,.pnav a:not(.on){background:transparent!important;border:0!important;color:var(--txt2)!important}
+.mega-t:hover,.pnav a:not(.on):hover{background:#f3efe6!important;color:var(--txt)!important}
+/* ---------- ---------- */
+.side,.sidebar,aside{background:transparent!important}
+.side{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;padding:12px!important}
+.side .chip,.tb{background:transparent!important;border:0!important;border-radius:7px!important;color:var(--txt2)!important;
+  font-weight:500!important;font-size:11.5px!important;padding:5px 9px!important;line-height:1.6!important}
+.side .chip:hover,.tb:hover{background:#f3efe6!important;color:var(--txt)!important}
+.side .chip.on,.tb.on,.chip.on,.vchip.on{background:var(--txt)!important;border:0!important;color:#fff!important;font-weight:600!important}
+.chip,.vchip{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;font-weight:500!important}
+@media(max-width:760px){
+  .hero{padding:18px 16px!important;border-radius:14px!important}
+  .row{padding:10px 12px!important;font-size:12.5px!important}
+  .det{padding:12px 12px 18px 12px!important}
+  .det .box,.det .smp{padding:12px 12px!important;font-size:11.5px!important}
+  .sechd{margin:20px 0 10px!important}
+}
+
+/* ===== v5.2 ===== */
+.row .ct,.row .dd,.row .pn,.row .no,.row .lv,.row .tt em,.row .no .st.on,
+.det .meta,.det .dh span,.det .pc i,.det .pc,.score i,.grp b,.sechd span,.sechd b,
+.tab i,.tab .caret,.fchip b,.tabdd button b,.vset label,.vset .hint,.vset b,
+.tools,.tools>span:last-child,.filters,.tools span,.stat,.sub,.hero p,
+.tag,.tgx,.ddc,.badge,.lv,.empty,.empty a,.pah-lb,.pah-bot,.pah-fc p,.pah-mg h4,
+.modal .sub2,.more button,.pv button,.pv button.on,.filters button i,.det .acts a,
+.card p,.card span,.card li,.pe p,.pe span,.rc p,.rc span{color:#23252a!important;font-weight:700!important}
+.row .tt em,.det .pc i,.fchip b,.tab i,.sechd b,.pah-bot,.sub,.stat{font-weight:600!important}
+.ddc,.lv,.badge,.tgx,.tag{font-weight:700!important;color:#2b2d33!important}
+
+/* ===== v5.3 ===== */
+.card,.pe,.rc,[class*="card"],[class*="item"],[class*="tile"],[class*="cl-"],.vcl,.litem,.trow{
+  background:#f1f7fd!important;border:1px solid #d5e2f0!important}
+.card:hover,.pe:hover,.rc:hover,[class*="card"]:hover{background:#f8fbff!important;border-color:#c2d3e6!important}
+button,.tools button,.tools a,.filters button,.det .acts button,.det .acts a,.more button,#fClear,.pv button{
+  background:#e9eff8!important;border:1px solid #d2deee!important;color:#1b2a3d!important}
+button:hover,.tools button:hover,.tools a:hover,.filters button:hover,.det .acts button:hover,.det .acts a:hover,.pv button:hover{
+  background:#f4f8fd!important;border-color:#bccde2!important}
+button.pri,.cbar button.pri,.modal .ma button.pri,button.on,.pv button.on,.chk.on{
+  background:#1f2b3d!important;border-color:#1f2b3d!important;color:#fff!important}
+.tabs{background:#e2ece5!important;border:1px solid #cddfd4!important}
+.tab{background:#eef6f0!important;border:1px solid #d8e9de!important;color:#2b3a33!important}
+.tab:hover{background:#f7fcf9!important;border-color:#c3dccd!important;color:#1f3a2c!important}
+.tab.on{background:#1f3a2c!important;border-color:#1f3a2c!important;color:#fff!important;box-shadow:0 2px 8px rgba(31,58,44,.18)!important}
+.tab.on i,.tab.on .caret{color:rgba(255,255,255,.8)!important;border-color:#fff!important}
+.tab i{color:#3d5a4b!important}
+.tag,.tgx,.badge{background:#fbe6d2!important;color:#6b4423!important;border:1px solid #f0cfb0!important}
+.ddc{background:#fbe6d2!important;color:#6b4423!important;border:1px solid #f0cfb0!important}
+.lv{background:#fdf1e3!important;color:#6b4423!important;border:1px solid #f2d8c1!important}
+.row .tt .lb{background:#f7e0c9!important;color:#5f3a1a!important}
+.fchip{background:#fdf3d8!important;border:1px solid #ecdbae!important;color:#463f28!important}
+.fchip:hover{background:#fffdf3!important;border-color:#e3d09a!important;color:#332f22!important}
+.fchip.on{background:#1f2b3d!important;border-color:#1f2b3d!important;color:#fff!important}
+.fchip b{color:#77694a!important}
+.fchip.on b{color:rgba(255,255,255,.7)!important}
+.subtabs{background:#f2f0e2!important;border-color:#e6e1cd!important}
+.det .pc{background:#f3f7fc!important;border:1px solid #dce5f1!important}
+.det .box,.det .smp{background:#f8fafc!important;border:1px solid #e2e9f2!important}
+.chip,.vchip{background:#e9eff8!important;border:1px solid #d2deee!important}
+.side .chip.on,.tb.on,.chip.on,.vchip.on{background:#1f2b3d!important;color:#fff!important;border:1px solid #1f2b3d!important}
+</style>
+  
+<link rel="stylesheet" href="./infu-atlas.css?v=67">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "CollectionPage",
+ "name": "Story command library 100 items｜infucoco AI command library",
+ "headline": "Story command library 100 items｜infucoco AI command library",
+ "description": "There are 100 creative instructions in the package: novels, scripts, storyboards, character settings and world views, with theme and style parameters, which can be used directly when writing long series or short film scripts.",
+ "url": "https://infucoco.com/ai-prompt-atlas/story-atlas",
+ "inLanguage": "en",
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "infucoco AI command library",
+  "url": "https://infucoco.com/ai-prompt-atlas/",
+  "inLanguage": "en",
+  "publisher": {
+   "@type": "Organization",
+   "name": "infucoco",
+   "url": "https://infucoco.com/"
+  }
+ },
+ "breadcrumb": {
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "front page",
+    "item": "https://infucoco.com/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "AI instruction library",
+    "item": "https://infucoco.com/ai-prompt-atlas/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Story command library 100 items｜infucoco AI command library",
+    "item": "https://infucoco.com/ai-prompt-atlas/story-atlas"
+   }
+  ]
+ }
+}
+</script>
+<!-- LANGPAIR:S -->
+<link rel="alternate" hreflang="zh-Hant" href="https://infucoco.com/ai-prompt-atlas/story-atlas.html">
+<link rel="alternate" hreflang="en" href="https://infucoco.com/en/ai-prompt-atlas/story-atlas.html">
+<link rel="alternate" hreflang="x-default" href="https://infucoco.com/ai-prompt-atlas/story-atlas.html">
+<!-- LANGPAIR:E -->
+<style id='lx-switch-css'>.lx-switch{display:inline-flex;align-items:center;align-self:center;flex:0 0 auto;order:9999;height:1.9em;margin-left:10px;padding-left:10px;border-left:1px solid rgba(128,128,128,.42);color:inherit;opacity:.82;font-family:inherit;font-size:12.8px;font-weight:inherit;letter-spacing:.1em;line-height:1;text-decoration:none;white-space:nowrap}.lx-switch:hover,.lx-switch:focus-visible{opacity:1}@media(max-width:640px){.lx-switch{margin-left:6px;padding-left:6px;font-size:12px}}</style>
+</head>
+<body>
+
+
+
+
+
+
+<header>
+<!-- LANGSW:S --><a class="lx-switch" href="../../ai-prompt-atlas/story-atlas.html" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換為中文" title="切換為中文">中文</a><!-- LANGSW:E -->
+
+
+
+  <div class="bar">
+    <div class="logo">
+      <div class="mark">Aa</div>
+      <div>
+        <div class="nm">Novels・Movies<em>Create command package</em></div>
+        <div class="sub">STORY ATLAS · 100 KITS</div>
+      </div>
+    </div>
+    <input id="q" type="search" placeholder="Search for commands, techniques or keywords…">
+    <span class="count" id="count">100</span>
+  </div>
+
+
+</header>
+<div class="xnav"><div class="in">
+  <span class="lb">PROMPT ATLAS</span>
+  <a href="./ai-prompt-atlas.html">Command Collection 1300</a>
+  <a href="./ai-prompts.html">Theme library 1000</a>
+  <a href="./story-atlas.html" class="on">Creation Pack 100</a>
+  <a href="./ai-resources.html">Resource Library 320</a>
+</div></div>
+
+<div class="wrap">
+  <img class="atlas-hero-banner" src="../assets/webp/hero-atlas-story-infucoco.webp" alt="infucoco｜Story Instructions" width="2048" height="620" loading="eager" decoding="async">
+  <div class="hero hero-clean hero-atlas-story">
+    <h1 class="hero-title">magical instructions</h1>
+    <p>100 sets of instructions for writing novels and films. Each variable has a drop-down menu to choose from, or you can type it yourself; complete instructions are generated instantly after selection, and can be copied and pasted into any AI conversation with one click.</p>
+    <div class="hint"><span>① Pull down to select variables</span><span>② Preview and fill in immediately</span><span>③ Copy the complete command</span></div>
+  </div>
+
+  <div class="filters">
+    <span class="lbl">category</span>
+    <button class="chip on" data-cat="all">all</button>
+    <button class="chip" data-cat="story">concept</button>
+    <button class="chip" data-cat="char">figure</button>
+    <button class="chip" data-cat="world">world view</button>
+    <button class="chip" data-cat="struct">structure</button>
+    <button class="chip" data-cat="scene">scene</button>
+    <button class="chip" data-cat="dialog">dialogue</button>
+    <button class="chip" data-cat="genre">type</button>
+    <button class="chip" data-cat="adapt">adaptation</button>
+    <button class="chip" data-cat="prod">proposal</button>
+    <button class="chip" data-cat="fix">diagnosis</button>
+    <span class="spacer"></span>
+    <span class="count" id="shown">100 / 100</span>
+  </div>
+
+  <div id="list"></div>
+</div>
+
+<footer>STORY ATLAS · 100 KITS · Novel / Movie / TV Series</footer>
+<div id="toast">Complete instructions copied</div>
+
+<script>
+var CATS=[
+ {id:'story',n:'story concept',d:'A premise that can be photographed and written grows from one sentence',ddc:'808.3'},
+ {id:'char',n:'character design',d:'Motives, Arcs, Relationships, and Voices',ddc:'808.3'},
+ {id:'world',n:'World view setting',d:'Rules, Power, Routine and Vision',ddc:'808.3'},
+ {id:'struct',n:'structure and plot',d:'Acts, Beats, Sequence and Rhythm',ddc:'808.3'},
+ {id:'scene',n:'Scenes and storyboards',d:'Goals, Conflicts, Shots and Scheduling',ddc:'791.43'},
+ {id:'dialog',n:'dialogue and language',d:'Subtext, sense of language and deletions',ddc:'808.3'},
+ {id:'genre',n:'type formula',d:'Various types of conventions and variations',ddc:'791.43'},
+ {id:'adapt',n:'Adaptation and cross-media',d:'Novels, scripts, short films, IP',ddc:'791.43'},
+ {id:'prod',n:'Proposal and production',d:'Format, Budget, Pitch and Feasibility',ddc:'791.43'},
+ {id:'fix',n:'Diagnose and modify',d:'Find out what’s really bad about the script',ddc:'808.3'}
+];
+
+var VAR={
+ Protagonist: ['male office worker', 'female entrepreneurs', 'high school student', 'retired teacher', 'Interpol', 'single mother', 'unemployed engineer', 'freelance photographer', 'Delivery boy', 'Returning youth', 'taxi driver'],
+ Role: ['introverted librarian', 'grumpy boss', 'silent driver', 'optimistic nurse', 'conceited lawyer', 'aphasic boy', 'actuary', 'street performer'],
+ Character A:['Controlling brother','frustrated pianist','pragmatic accounting','idealistic reporter','The eldest daughter who left home'],
+ Character B:['dependent sister','a pragmatic companion','Ambitious colleagues','silent father','Returning home'],
+ Villain: ['leaders within the system', 'A self-righteous prosecutor', 'Protagonist’s old friend', 'business heir', 'religious leaders', 'out of control father', 'calm doctor'],
+ Society:['Class is determined by genes','Memories can be bought and sold','Age must obey quota','Religion rules everything'],
+ World: ['modern city','Taipei in the near future','Imaginary Kingdom','Post-apocalyptic wasteland','Republic of China period','Ancient costume martial arts','deep sea colony','Closed village in the mountains'],
+ World view: ['Memories are tradable', 'Dreams can be recorded', 'Class is determined by genes', 'The dead can return briefly', 'Time can be borrowed'],
+ Ability:['Read other people’s memories','Foresee ten seconds later','make lies come true','Control temperature','Memories of hearing objects'],
+ Story:['A delivery boy picked up a suitcase on a rainy night','A mother receives a voice message from her daughter ten years after she disappeared','A boy who can’t lie is chosen as a negotiator'],
+ One sentence: ['(Write your story in one sentence)','Start with the protagonist’s desire','start with conflict','Start with a promise of results'],
+ gai-nian:['(Write down the core concept in one sentence)','High concept (can be understood in one sentence)','Type mix','Original world view'],
+ qing-jing:['Late night supermarket','one hour before wedding','Elevator without power','dinner table after funeral','Police box on typhoon night'],
+ chang-jing:['Stairwell in old apartment','hospital corridor','bus stop in the rain','Backstage at the company’s annual meeting','kitchen with only one light'],
+ earthdian:['tai-bei','tai-zhong','Kaohsiung','Hongkong','Shanghai','Tokyo','fictional city','nameless town'],
+ shi-jian:['contemporary','1990s','near future','Early years of the Republic of China','No clear date'],
+ nian-dai:['1990s','2000s','near future','1980s'],
+ an-jian:['Disappearance in the secret room','continuous anonymous letters','fire ten years ago','an unknown corpse','Deleted surveillance screen'],
+ zhen-xiang:['The murderer is the person closest to him','The deceased actually volunteered','It’s all insurance fraud','Witnesses lied'],
+ mu-biao:['Find missing sister','Take back the occupied house','prove one’s innocence','Stop a demolition','Send my father’s ashes back to my hometown'],
+ zu-ai:['The system is unwilling to admit mistakes','Family hides the truth','There are only three days left','no one believes him','Visa and money are not enough'],
+ dai-jia:['lose job','Losing your child’s trust','own freedom','a human life','Break up with the family'],
+ chong-tu:['Father and son antagonism','Colleague competition','class gap','conflict of values','Old accounts are not settled'],
+ qing-xu:['repressed anger','Unspeakable longing','shame','relieved','Dependence mixed with hatred'],
+ zhu-ti:['Does forgiveness mean forgetting?','Can classes be crossed?','the price of truth','meaning of home','freedom and responsibility'],
+ he-xin-yi-xiang:['an empty birdcage','the recurring sea','broken clock','Four seasons on the same street','no letter sent'],
+ guan-xi:['father and son','sisters','couple','teachers and students','manynian-hao-you','boss and subordinate','childhood sweethearts'],
+ lei-xing:['Suspense','science fiction','love','fear','action','comedy','literature and art','fantasy','crime','family'],
+ lei-xingA:['Suspense','science fiction','love','fear','action','comedy','literature and art'],
+ lei-xingB:['family','workplace','highway','court','xiao-yuan','disaster','fantasy'],
+ shi-chang:['Chinese theater chain','international film festival','Streaming Platform','short film competition','xiao-yuan-fang-ying'],
+ ping-tai:['Netflix','Disney+','public viewing','YouTube','theater chain','international film festival'],
+ pian-fu:['10 minute short film','90 fen-zhong-zhang-pian','6 episode miniseries','120 minutes feature film'],
+ yu-suan:['Low cost (less than 3 million)','Medium cost (30 million)','High cost (over 100 million)'],
+ jie-ju-qi-dai:['The protagonist is forgiven','The protagonist leaves alone','The truth is revealed but no one believes it','The two never met again'],
+ gu-shi-da-gang:['(Attach your synopsis or three-act summary)','three act structure','four-section structure','hero’s journey'],
+ she-ding:['(Paste the world view settings)','modern city','Imaginary world','historical background','near future'],
+ dui-bai:['(Add dialogue)','Spoken naturally','Elegant and concise','with dialect accent'],
+ pian-duan:['(paste snippet)','opening','turning point','climax','ending'],
+ ju-ben:['(Attach script scenes)','Short film 10 minutes','Feature film 90 minutes','ying-ji 45 fen-zhong'],
+ yuan-zuo:['(Paste the original content or abstract)','Original','Adapted novel','Adaptation of real events'],
+ jue-se-qing-dan:['(List roles and relationships)','Protagonist + Antagonist','threesome','group portrait'],
+ ren-wu:['(List characters and brief description)','main character','opponent','tutor','supporting role'],
+ su-cai:['(Paste the material)','Interview record','news reports','existing draft'],
+ xiang-fa:['(Write down your initial thoughts)','Start with a screen','start with a question','Start with a character']
+};
+var LONG={'Synopsis':1,'settings':1,'dialogue':1,'fragment':1,'script':1,'original':1,'role list':1,'figure':1,'material':1};
+
+var DB=[
+/* ===== ===== */
+{c:'story',t:'Logline generator',d:'Explain the protagonist, goal, resistance, and cost in one sentence.',g:'logline, one sentence, proposal',l:1,p:'Help me write 5 versions of logline. \n\nMaterials: Protagonist {Protagonist}/Goal {Goal}/Resistance {Obstruction}/Cost {Cost}/Type {Type}\n\nEach version must contain within 40 words: who, what you want, what is blocked, and what will happen if you fail. \nThe five versions focus on: suspense, emotion, conflict, counter-intuitiveness, and market sense. \nFinally indicate which version is most suitable for the proposal and explain what it hooks into.'},
+{c:'story',t:'High concept stress testing',d:'Can this idea hold up to 90 minutes?',g:'high concept, testing, feasibility',l:2,p:'My story idea is: {one sentence}\n\nPlease test it strictly:\n1. Can it be understood within 30 seconds and make people want to ask "What next?"\n2. Does it have "inevitable conflict" - it can continue to generate drama without coincidence\n3. How many different scenes can it generate? (Less than 5 is a warning sign)\n4. What is the first question the audience will ask, and can the story answer it\n5. Which three existing works is this idea most similar to, and how can I avoid duplication\n6. If it is made into a 10-minute short film, which core should be retained\n7. Which element needs to be modified to make it stronger'},
+{c:'story',t:'Theme mix and match experiment',d:'Two genres collide to find a seam that no one has done.',g:'Mix and match, type, innovation',l:2,p:'Please use "{Type A}" + "{Type B}" to help me generate 8 story directions. \n\nRequirements:\n1. One sentence premise for each direction, including the protagonist’s situation and core conflict\n2. Mark what it mainly inherits from A and what B\n3. Point out the most likely failure (two tones fighting)\n4. Which one is most suitable for low-cost production\n5. Which one is most suitable for serialization\n6. Help me choose the best three and explain the reasons'},
+{c:'story',t:'topic mining',d:'Think clearly about what you are talking about first, and then how to say it.',g:'theme, meaning, depth',l:2,p:'My story is roughly: {Story Outline}\n\nPlease help me find the theme:\n1. What is the story talking about on the surface and what question is being asked at the bottom\n2. Use a "claim sentence" to write the theme (not a noun, but a judgment)\n3. What is the antitheme (the opposite position that the story must take seriously)\n4. Which character represents the thesis and which represents the antithesis\n5. How should the ending "answer" rather than "preach"\n6. Three ways of writing that would make the topic preachy, I want to avoid\n7. If the topic is too vague, which scene should be filled in?'},
+{c:'story',t:'Thirty movie titles',d:'The title of the film needs to be sellable and memorable.',g:'film title, naming, marketing',l:1,p:'Help me come up with 30 titles for this story. \n\nStory: {Story}\nType: {Type}\nCore image: {Core image}\n\nDivided into five groups of 6 each:\n1. Single image (one object, one action)\n2. Character orientation (name, identity, title)\n3. Time and place\n4. Suspense (incomplete, blank)\n5. Irony (creating tension with the content)\n\nAfter each name are marked: suitable market (Chinese/international), possible misunderstandings. Finally, choose three and describe them.'},
+{c:'story',t:'Opening scene design',d:'The first minute is about establishing the world, characters, and problems.',g:'opening, act one, hook',l:2,p:'Please come up with 5 ways to open "{Story}". \n\nExplanation of each opening:\n1. What is the first scene (specifically to the shot)\n2. What does it establish in 30 seconds (world/character/crisis)\n3. The first question the audience will have\n4. How it echoes the ending\n5. Cost and shooting difficulty\n\nFinally recommend one and explain why it is more suitable for the story than the other four.'},
+{c:'story',t:'Final design in advance',d:'Decide on the last moment first, and then work backwards through the entire film.',g:'ending, reverse projection, design',l:3,p:'I wanted to establish the ending first and then work back on the structure. \n\nStory: {Story}\nProtagonist: {Protagonist}\nI look forward to him in the end: {Ending Expectations}\n\nPlease give three ending plans:\n1. Satisfaction type (expectations are fulfilled, but at a cost)\n2. Reversal type (redefining all previous events)\n3. Open type (returning the problem to the audience)\n\nFor each plan, write: the scene of the last scene, the protagonist’s last action, and the audience’s emotions when they leave. Then explain what foreshadowing is needed before each plan.'},
+{c:'story',t:'series universe potential',d:'Can we grow a second and third part?',g:'series, IP, universe',l:2,p:'Please evaluate "{story}" for its serialization potential. \n\nWorld view: {World view}\nProtagonist: {Protagonist}\n\nAnalysis:\n1. Is this world "expandable" (with new areas, new camps, new rules)\n2. The most suitable series form (sequel/prequel/side story/new protagonist in the same universe)\n3. Three sequel hooks that can be grown directly\n4. Which settings will limit expansion (used once and then gone)\n5. What should be retained in the first episode and cannot be told at once\n6. Risks of serialization: audience fatigue, cost inflation'},
+{c:'story',t:'Positioning of similar works',d:'Know who you stand next to.',g:'positioning, competitive products, market',l:2,p:'My work: {one sentence}\nPlease help me locate it. \n\nPlease list 5 comparable released works and analyze:\n1. The core selling point and target audience of each film\n2. The most similar and most different aspects of my work to it\n3. Why the audience came to watch my film from that film\n4. How should I deal with the three points where I may be criticized for being "like so-and-so"\n5. The most suitable release/publishing positioning (schedule, platform, readership)\n6. A comparative sentence that can be used for publicity (don’t belittle the other person)'},
+{c:'story',t:'Ten minute short film premise',d:'A short film is not a smaller version of a feature film.',g:'short film, premise, distillation',l:1,p:'I want to make "{concept}" into a 10-minute short film. \n\nPlease help me reset the premise:\n1. Only one conflict, one twist, and one outcome can be kept\n2. The protagonist must be in trouble at the beginning\n3. Several characters are needed (the fewer, the better)\n4. Several scenes are needed (the fewer, the better)\n5. Write the "hook-flip-aftermath" of the short film in one sentence\n6. Which feature film elements must be cut and why\n7. Where should the ending of the short film version end?'},
+
+/* ===== ===== */
+{c:'char',t:'Protagonist 3D file',d:'Physiology, society and psychology are all indispensable.',g:'characters, files, three-dimensional',l:1,p:'Please help me create a protagonist profile. \n\nSetting: {Protagonist}\nBackground: {Story}\n\nOutput in three levels:\n1. Physical: Appearance, habitual movements, physical limitations, speaking voice\n2. Social: Family, class, work, friends, enemies, daily expenses\n3. Psychological: Core fears, core desires, self-perception, things you don’t want to admit\n\nFinal addition:\n- His most common mantra\n- Things he will never do\n- A little trick that only he can do\n- What should the audience misunderstand him when they first meet him?'},
+{c:'char',t:'Want and Need',d:'What he wants, and what he really needs.',g:'motivation, arc, need',l:2,p:'Protagonist: {Protagonist}/Situation: {Story}\n\nPlease help me clarify:\n1. Want (external target, one sentence, can be photographed)\n2. Need (internal gap, he does not know)\n3. The specific moment of conflict between the two (he must choose one)\n4. His "lie" - believing in something wrong\n5. What events can break this lie\n6. In the end, does he get Want or Need, and at what cost\n7. If the two are actually the same, what would the story be missing?'},
+{c:'char',t:'Character arc design',d:'From belief to doubt, to a new balance.',g:'arc, transformation, growth',l:3,p:'Please design a complete arc for "{character}". \n\nStarting state: {Situation}\n\nOutput five nodes:\n1. Initial belief (how he sees the world)\n2. The first crack (what shakes him)\n3. The fall or resistance in the middle (what wrong choices he made)\n4. The lowest point (what he lost, what he saw)\n5. The new balance (what he changed and what he did not change)\n\nEach node is given a specific event that can be filmed. Final check: Does this arc echo the theme "{theme}".'},
+{c:'char',t:'Villain motivation construction',d:'The villain needs to be the protagonist in his own story.',g:'villain, motivation, opposition',l:2,p:'Villain: {Villain}/What he holds back the protagonist: {Goal}\n\nPlease construct:\n1. His core belief (a statement he truly believes)\n2. What trauma or experience does this belief come from\n3. Why his methods are reasonable "in his opinion"\n4. The line he will never cross\n5. His mirror relationship with the protagonist (how they are similar)\n6. What the audience might sympathize with about him\n7. Three details that made him change from a "bad guy" to a "human being"\n8. What should be the reason for his failure, not because of his stupidity?'},
+{c:'char',t:'Supporting role function check',d:'Every supporting character must have a reason for existing.',g:'supporting role, function, streamlined',l:2,p:'My character list: {Character List}\n\nPlease check each supporting character one by one:\n1. What plot does he promote\n2. Which side of the protagonist does he reveal\n3. What thematic function does he assume\n4. What will be missing in the story if he is deleted (if the answer is "no difference", it is recommended to merge or delete)\n5. Does he have his own desires (not just serving the protagonist)\n6. Suggest which two characters should be merged to simplify\n\nFinally, a simplified character list will be given again.'},
+{c:'char',t:'Personal relationship network',d:'There should be tension in the relationship, not just a title.',g:'relationship, group portrait, tension',l:2,p:'Roles and relationships: {role list}\n\nPlease draw the relationship network and analyze:\n1. The "surface relationship" and the "real relationship" of each relationship\n2. The core conflict of each relationship (one sentence)\n3. Which three relationships are the most interesting and worthy of development\n4. Which relationships are just functional and can be simplified\n5. Who holds whose secret\n6. If a secret is revealed, who will lose the most\n7. Which relationship line is recommended to add to create pressure'},
+{c:'char',t:'character voice fingerprint',d:'Close your eyes and see who is speaking.',g:'dialogue,sound,identification',l:3,p:'Please design a "voice fingerprint" for the following characters: {Character List}\n\nEach one includes:\n1. Sentence length habits (short sentences/long sentences/interrupted)\n2. Common words and forbidden words\n3. How he handles emotions (direct/transferred/silent)\n4. What perspective does he use when talking about himself\n5. A line that only he can say\n\nFinally, write a multi-person dialogue, cover up the names, and test whether I can tell who is talking.'},
+{c:'char',t:'Trauma and Deficiency',d:'The wound determines where he will make mistakes.',g:'trauma, defect, psychology',l:3,p:'Character: {Character}/His Past: {Story}\n\nPlease design:\n1. A specific traumatic event (time, place, how old he was at the time)\n2. The wrong conclusion he learned from it (survival strategy)\n3. How this strategy harmed him as an adult\n4. What situations would trigger him (specific sensory cues)\n5. His defense mechanisms (denial, projection, control, ingratiation...)\n6. Which scene in the story will force him to face\n7. Will he overcome, accept, or be destroyed by it in the end\n\nAvoid the accumulation of psychological terms and write it as a performable behavior.'},
+{c:'char',t:'Group scene configuration',d:'Everyone has to have his own battlefield.',g:'group portrait,multi-line,configuration',l:3,p:'I want to write a group portrait story, the scene is "{situation}". \n\nPlease design:\n1. The independent goals of each character (conflicting with each other)\n2. Theme variations of each line (different answers to the same question)\n3. Who must collide with whom and why\n4. Intersection point design (which scenes allow multiple lines to occur at the same time)\n5. Principles of role allocation (how to prevent someone from being marginalized)\n6. Who is the "glue" character\n7. How to tie multiple lines into the same picture at the end'},
+{c:'char',t:'Biographical timeline',d:'Before writing, you need to know how he grew up like this.',g:'biography, timeline, background',l:2,p:'Please create a biography timeline for "{Character}" from 0 to the beginning of the story. \n\nStory year: {time}\n\nOutput:\n1. A node every 5 years, marked with age and key events\n2. Three turning points that "shaped his character"\n3. What he has lost and what he has gained\n4. Changes in his relationship with his family\n5. Which period of time does he miss the most now\n6. The memory he wants to delete the most\n\nFinally, write a paragraph of "Why is he who he is now" in 200 words.'},
+
+/* ===== ===== */
+{c:'world',t:'World Rulebook',d:'If the rules are clearly written, the story will not cheat.',g:'worldview, rules, setting',l:2,p:'My world is: {World}\n\nPlease help me write a rulebook:\n1. The three biggest differences between this world and reality\n2. The "cost" and "restriction" of each difference (cannot only be beneficial)\n3. Who can use it, how to obtain it, how to lose it\n4. What will happen if the rules are violated\n5. Exceptions to the rules and reasons for exceptions\n6. Three iron laws that must not be broken in the story\n7. The most likely place to contradict yourself in the current setting'},
+{c:'world',t:'social structure and power',d:'Who has power, who doesn’t, and why.',g:'society, power, class',l:2,p:'world: {world}. Core setting: {Society}\n\nPlease design the social structure:\n1. Source of power (bloodline, wealth, force, knowledge, belief, technology)\n2. Class division and proportion\n3. The daily dilemma of the bottom (specifically what to eat and where to live)\n4. The upward path and its cost\n5. Mechanism to maintain order (law, surveillance, religion, customs)\n6. The biggest injustice at present\n7. Which group of people are most likely to resist, and why haven’t they resisted yet\n8. Where does the protagonist stand, and what does it allow him to see and not see?'},
+{c:'world',t:'List of daily details',d:'The persuasiveness of a worldview is hidden in breakfast.',g:'Details, sense of life, setting',l:1,p:'world: {world}. Core setting: {World view}\n\nPlease give me 40 daily details. \n\nGroup:\n- What to eat and how to eat (5)\n- Where to live and how to live (5)\n- How to work and commute (5)\n- How to fall in love and get married (5)\n- How to treat illness and die (5)\n- How to entertain and celebrate (5)\n- Language and taboos (5)\n- Money and Transaction (5)\n\nEvery detail must be "photographed" and marked with what it reveals about this society.'},
+{c:'world',t:'Geography and movement',d:'Space determines how the story goes.',g:'geography, space, movement',l:2,p:'The story takes place at: {location}. Type: {Type}\n\nPlease design geography:\n1. List of main locations (5–8) and their respective functions\n2. Distances and modes of transportation between them\n3. The movement route of the protagonist (how it changes with the plot)\n4. Which location is a safe zone and which is a dangerous zone\n5. The vertical relationship of space (who is high and who is low)\n6. A key line of sight that "can only be seen from here"\n7. Which location should be destroyed or changed in the ending'},
+{c:'world',t:'Capability Cost Design',d:'Without the ability to pay, there is no play.',g:'ability, cost, balance',l:3,p:'Special abilities in the world: {Ability}\n\nPlease design a cost system:\n1. The price paid immediately when using it (physical strength, pain, memory, time)\n2. The long-term accumulated cost\n3. How society views the user (worship, fear, isolation)\n4. The upper limit and failure conditions of the ability\n5. Different results when different people use the same ability\n6. The most cruel way of use\n7. How far the protagonist is willing to pay, and the time he refuses\n\nAvoid the ineffective price of "just being tired".'},
+{c:'world',t:'historical chronology',d:'The problems of the present are all accounts of the past.',g:'history, chronology, background',l:2,p:'world: {world}. Core setting: {World view}\n\nPlease establish a three-hundred-year history that affects the present. \n\nOutput:\n1. One era every 50 years\n2. Three wars or disasters that changed the situation\n3. A history that has been tampered with by the official, and the truth\n4. How the current political structure has grown from the past\n5. The position of the protagonist’s family/camp in history\n6. An event that "the older generation remembers, but the younger generation does not know"\n7. At the beginning of the story, which period of history is about to be revealed'},
+{c:'world',t:'culture and language',d:'Language is the bones of the world.',g:'culture, language, customs',l:3,p:'world: {world}. Please design culture and language. \n\n1. Five unique words (with meaning and usage context)\n2. Three taboos and consequences of violation\n3. Greeting and farewell rituals\n4. Attitudes towards death, sex, and class\n5. Three proverbs (reflecting values)\n6. Addressing system (who can call whom by name)\n7. The most common mistake for an outsider\n8. How do these cultures affect the choice of the protagonist'},
+{c:'world',t:'Factions and Conflict',d:'The story has depth only when multiple parties compete. ',g:'camp, conflict, politics',l:2,p:'world: {world}. Theme: {Theme}\n\nPlease design 3–5 factions. \n\nEach camp is given:\n- Name and symbol\n- Core appeal (one sentence)\n- Means and bottom line\n- Resources and weaknesses\n- Leader and his selfishness\n- Relationship with other camps\n\nFinally:\n1. Current balance of power\n2. What events will tip the balance\n3. Which two parties the protagonist is caught between\n4. Which camp is actually right (even if the protagonist opposes it)'},
+{c:'world',t:'visual tone',d:'Art is not decoration, it is narrative.',g:'vision, art, color',l:2,p:'Story: {story}. Type: {Type}\n\nPlease design the visual tone:\n1. Three main colors and what they represent\n2. Light strategy (hard light/soft light/natural light, changes according to the plot)\n3. Materials and textures (metal, wood, water, dust)\n4. Lens proportions and composition tendencies\n5. Visual differences between different camps/locations\n6. Visual changes of the protagonist (opening vs. ending)\n7. A recurring visual motif\n8. Refer to the playlist and "what to refer to"'},
+{c:'world',t:'Worldview vulnerability check',d:'Readers ask more questions than you think.',g:'vulnerability, check, logic',l:3,p:'My world settings are as follows: {Settings}\n\nPlease find the loopholes:\n1. Ten questions that readers will definitely ask, do I have answers\n2. Which settings exist for "plot convenience"\n3. Do resources, population, and economy make sense\n4. Does ability/technology make other conflicts meaningless\n5. Which rules are contradictory in different chapters\n6. Do culture and geography support each other\n7. The three settings that should be enhanced most, and how to enhance them'},
+
+/* ===== ===== */
+{c:'struct',t:'three act skeleton',d:'The proportion of presentation, confrontation and solution must be right.',g:'three acts, skeleton, proportion',l:1,p:'Story: {story}. Type: {Type}\n\nPlease create a three-act structure. \n\n1. The first act (about 25%): daily life, disturbance, decision to enter\n2. The second act (about 50%): upgrade, midpoint reversal, lowest point\n3. The third act (about 25%): counterattack, final confrontation, new daily life\n\nEach act gives:\n- The state of the protagonist at the beginning and end\n- Three key events\n- The turning point at the end of the act (irreversible decision)\n- The audience’s expectations and questions at this time\n\nFinal check: whether the second act is long enough and whether there is a risk of weakness in the middle.'},
+{c:'struct',t:'fifteen beat structure',d:'Save the Cat’s beat sheet, suitable for commercial genres.',g:'beat sheet, beat, business',l:2,p:'Use a 15-beat structure to break down "{story}" and give each beat: name, event, page position, and protagonist status. \n\n1 Opening scene/2 Theme statement/3 Setting up/4 Catalyst/5 Argument/6 Entering the second act/7 B story/8 Fun and games/9 Midpoint/10 Bad guys approaching/11 All loses/12 Dark night of the soul/13 Entering the third act/14 Ending/15 Final scene\n\nRequirements: The midpoint must be a "fake victory" or "fake failure"; 11th Shoot to lose the most important thing. Finally, indicate which beats are currently empty.'},
+{c:'struct',t:'Twelve stages of the hero’s journey',d:'Mythological structure, suitable for growth and adventure.',g:'hero’s journey, myth, growth',l:2,p:'Disassemble it with the hero’s journey"{story}」：\n\n1 Ordinary world/2 Adventure call/3 Refusal of the call/4 Meeting the mentor/5 Crossing the threshold/6 Trials, allies, enemies/7 Approaching the core/8 Suffering/9 Rewards/10 The road back/11 Resurrection/12 Returning with the elixir\n\nEach stage gives: specific events, inner changes of the protagonist, and symbols.\nFinal check: Are stages 8 and 11 heavy enough, otherwise the story will deflate. '},
+{c:'struct',t:'eight sequence method',d:'Paragraph thinking is applicable to both television and feature films.',g:'sequence, paragraph, rhythm',l:3,p:'Use the eight-sequence method to plan "{story}" ({length}). \n\nEach sequence gives: the purpose, the main event, the "small climax" at the end, and the protagonist’s new dilemma. \n\nSequences 1–2 (Act 1)/3–6 (Act 2)/7–8 (Act 3)\n\nRequirements:\n1. Each sequence has its own problem and solution\n2. Make the situation a little worse at the end of each sequence\n3. Mark which sequence takes on the thematic twist\n4. Indicate which sequence is currently the weakest and what needs to be fixed'},
+{c:'struct',t:'turning point design',d:'At every turn, change direction, not degree.',g:'turning,plot twist,upgrade',l:3,p:'Story: {story}. Protagonist: {Protagonist}\n\nPlease design key turns:\n1. First turning (entering the second act): the moment when the protagonist has no choice\n2. Mid-point turning: passive to active, or the truth reverses\n3. Second turning (entering the third act): everything is lost\n4. Final turning: the price of victory\n\nEach turning explains: what he believed before, what he believed after, and how the audience’s expectations were broken. \nFinally check if there is a "false turn" (it just gets busier, the direction remains the same).'},
+{c:'struct',t:'Branch braiding',d:'Branch plots should reflect the main plot, not distract from it.',g:'Branch line, sub-line, theme',l:3,p:'Main line: {story}. The branch line I want to add: {idea}\n\nPlease analyze:\n1. The thematic relationship between each branch line and the main line (isomorphism, contrast, irony)\n2. The timing of the appearance and ending of the branch line\n3. Whether the branch line will take away the tension of the main line\n4. Changes in the relationship between the branch line characters and the protagonist\n5. Which branch lines can be merged and which must be independent\n6. Branch lines and reasons for deletion are recommended\n7. How does the branch line return to the main line at the climax?'},
+{c:'struct',t:'rhythm curve',d:'The tension should have its ups and downs and not be full all the way.',g:'rhythm, tension, curve',l:2,p:'Please draw a tension curve for "{story}". \n\nUse 0-10 to mark the tension of each main scene, output:\n1. Scene list and tension value\n2. Curve shape description (several peaks, several valleys)\n3. More than three consecutive places with the same value (warning of flat rhythm)\n4. Is the climax the highest point\n5. Where "breathing scenes" (emotional buffering) are needed\n6. Where can be compressed and where should be stretched\n7. Suggested adjusted new curve'},
+{c:'struct',t:'suspense and foreshadowing',d:'The foreshadowing must be fair, and the reveal must be cheerful.',g:'suspense, foreshadowing, reveal',l:3,p:'Story: {story}. Core mystery: {Case}\n\nPlease design:\n1. Three clues: one bright, one dark, and one misleading\n2. The timing and form of each clue appearing\n3. Should the audience know before the protagonist, at the same time, or later\n4. Reveal the design of the scene (how to make the audience go back and watch it again)\n5. Which foreshadowings are too obvious and which are too obscure\n6. A detail that is "discovered only after the second viewing"\n7. Checklist to avoid cheating revelations'},
+{c:'struct',t:'Chapter scene outline',d:'From skeleton to constructible list. ',g:'outline, chapters, scenes',l:2,p:'Please break "{story}" into chapters/scene outlines ({length}). \n\nFormat: Number | Location | Time | Characters | Purpose | Conflict | Result | Number of words or duration\n\nRequirements:\n1. Each scene must have "entry purpose" and "exit change"\n2. Mark the point of view character (novel) or main shot (movie)\n3. Mark the scenes that can be combined\n4. Mark the nodes where information is revealed\n5. Check the rhythm every three games\n6. Finally, count the total number of games, total number of words/duration, and determine whether it is reasonable.'},
+{c:'struct',t:'ten minute short film structure',d:'The short film lives by a twist.',g:'short film, structure, refinement',l:1,p:'Write "{concept}" into a 10-minute short film structure. \n\n1. 0–1 points: Hook (directly enter the conflict)\n2. 1–3 points: Establish the character and situation (use actions without explanation)\n3. 3–6 points: Upgrade, the first surprise occurs\n4. 6–8 points: Turning point (information or position reversal)\n5. 8–9.5 points: Choice and price\n6. 9.5–10 Points: Aftermath (one scene)\n\nRequirements: There is only one main scene and within two characters; the last frame must make people want to watch the previous scene again.'},
+
+/* ===== ===== */
+{c:'scene',t:'Scenario goal conflict turning point',d:'Something changes every scene.',g:'scene, conflict, change',l:1,p:'One of my scenes is: {scene}. \n\nPlease use "Goal-Conflict-Turn" to check and rewrite:\n1. Who wants what in this scene (specific, present)\n2. Who or what is blocking him\n3. How has the situation changed at the end of the scene\n4. If there is no change, should this scene be deleted or merged\n5. Is it entered too early and exited too late\n6. Rewriting suggestions: Make the conflict appear earlier and the transition more painful\n7. Give me a version of 300 Word scene demonstration'},
+{c:'scene',t:'Storyboard',d:'From text to shot list.',g:'Storyboard, storyboard, lens',l:2,p:'Please write this scene into a storyboard script: \n\n{Fragment}\n\nTable fields: shot number | scene | angle | camera movement | screen content | lines/sound effects | duration\n\nRequirements: \n1. What shot to use in the opening to establish space\n2. What scene to use for key emotions (close-up/over-the-shoulder/over-the-shoulder shot)\n3. The camera movement must be motivated, not meaningless push and pull\n4. Mark the shots that can be deleted (save costs)\n5. Total duration estimate\n6. Which shot is the "point" of the entire scene'},
+{c:'scene',t:'Lens language selection',d:'Scenery and angle are attitudes.',g:'lens, scene, perspective',l:2,p:'The mood of this scene is: {mood}. Character relationship: {relationship}. \n\nPlease explain what lens language to use:\n1. Scenery selection (distant shots create loneliness/close-ups amplify emotions)\n2. Camera height (head-on, top-down, looking up) and power relationship\n3. Focal length (wide-angle deformation vs telephoto compression)\n4. Movement (hand-held, slide, fixed)\n5. Composition (centered, thirds, blank direction)\n6. Two "unconventional" choices and their effects\n7. Shot plan for a whole scene (6–8 shots)'},
+{c:'scene',t:'mise-en-scène',d:'How people move in space determines how the play will proceed.',g:'Scheduling, positioning, space',l:3,p:'scene: {scene}. Characters: {Character List}. Conflict: {Conflict}\n\nPlease design the mise-en-scène:\n1. Everyone’s starting position and reason\n2. Who controls the space (height, entrance and exit, light)\n3. How the positioning changes with the conflict\n4. An action that “crosses the boundary” (who invades whose space)\n5. How the props are used (not decoration)\n6. Comparison between the ending composition and the opening\n7. Draw a floor plan with words'},
+{c:'scene',t:'Montage design',d:'Time compression relies on juxtaposition.',g:'montage, editing, time',l:2,p:'I need a montage to express: {idea}\n\nPlease design:\n1. Use several shots and total duration\n2. Content of each shot (specific)\n3. Logic between shots (cause and effect, contrast, progression, repetition)\n4. Music and sound processing\n5. Difference in state between beginning and end (must change)\n6. A shot that "breaks the rhythm" (avoid monotony)\n7. If there is no music, how can the picture itself convince people'},
+{c:'scene',t:'Action scene choreography',d:'Actions must have goals, obstacles and spatial logic.',g:'action, fighting, choreography',l:3,p:'Action scene location: {scene}. Characters: {Character List}. Goal: {Goal}\n\nPlease arrange:\n1. Scene space and available objects\n2. The goals of both parties (not "win", but what to get specifically)\n3. Five action beats (who has the upper hand, how to flip)\n4. How terrain and props are involved\n5. How the protagonist’s weakness is exploited in the action\n6. Where to place a "quiet moment"\n7. The physical state and emotion at the end\n8. Safety and shooting feasibility reminders'},
+{c:'scene',t:'emotional beat sheet',d:'There can’t be only one emotion in a scene.',g:'mood,beat,performance',l:2,p:'This scene: {scene}. I want the audience to feel: {Emotion}\n\nPlease break down the emotional beats:\n1. An emotional transition point every 15-30 seconds\n2. Mark the character’s current "surface emotion" and "real emotion"\n3. Which beat is "depression" and which is "outbreak"\n4. Actor’s available action prompts (don’t write "He is sad")\n5. Allocation of lines and silence\n6. The gap between the ending emotion and the opening emotion'},
+{c:'scene',t:'Transition design',d:'Transition is not a transition, but a collision of meanings.',g:'transition, editing, meaning',l:2,p:'Scene A: {Scene}/Scene B: {Situation}\n\nPlease design 5 transitions:\n1. Action matching (A’s action is connected to B’s action)\n2. Sound bridge (A’s voice continues to B)\n3. Graphic matching (shape, color, composition echo)\n4. Concept contrast (A’s result becomes B’s irony)\n5. Time jumps (using an object to mark the passage of time)\n\nEach one explains what meaning it creates for the audience, and finally recommends the one that best fits the story.'},
+{c:'scene',t:'Space and art design',d:'The environment tells the story of the characters.',g:'art, space, furnishings',l:2,p:'Role: {role}. Space type: {situation}\n\nPlease design the space:\n1. What each of the three spaces reveals about him\n2. What is on the wall, what is on the table, and what is in the trash can\n3. Where does the light come from\n4. Which object is "something he can’t live without"\n5. How tidy the space is and why\n6. Space comparison with another character\n7. How should the space change with the plot (changes in details)'},
+{c:'scene',t:'Sound and picture counterpoint',d:'It is safe if the sound is consistent with the picture, but the opposite is interesting.',g:'sound, soundtrack, counterpoint',l:3,p:'This scene: {scene}. Mood of the picture: {Emotion}\n\nPlease design the sound:\n1. Three layers of ambient sound (far, medium, near)\n2. Which sounds should be amplified and which ones should be removed\n3. The timing and reasons for the entry and exit of music\n4. The choice of sound and picture synchronization vs sound and picture counterpoint\n5. A sound that "only the audience can hear, not the characters"\n6. The use of silence\n7. The sound processing at the end (continuation or break)'},
+
+/* ===== ===== */
+{c:'dialog',t:'dialogue subtext',d:'What the characters don’t say is the point.',g:'subtext, dialogue, tension',l:2,p:'The apparent purpose of the scene: {situation}. Real purpose: {Conflict}\n\nPlease write a dialogue:\n1. The characters talk about A, but they are actually talking about B\n2. Do not express emotions and needs directly\n3. Use actions and objects to change the topic\n4. "Answer the question" at least three times\n5. The last sentence lets the subtext surface (but does not reveal it)\n6. Note: What is the true meaning of each line?'},
+{c:'dialog',t:'Differences in character sense of speech',d:'Three people should talk like three people.',g:'sense of language, role, identification',l:2,p:'Role list: {Character list}\n\nPlease write a dialogue between three people (topic: {Topic}), and make sure:\n1. Each person’s sentence length is different\n2. Each person has his own catchphrase or speaking habits\n3. Different focus on the same thing\n4. Some people will interrupt and some people will be silent\n5. You can also tell who is speaking by covering up the name\n\nAfter writing, there is an analysis: What are the language characteristics of each person.'},
+{c:'dialog',t:'quarrel scene',d:'The quarrel is not about loudness, but about who hurts more.',g:'conflict, quarrel, emotion',l:2,p:'Character A: {Character A}/Character B: {Character B}/Relationship: {Relationship}/Fuse point: {Conflict}\n\nPlease write about a quarrel:\n1. It starts with a small matter and gradually escalates\n2. Both parties are arguing that "they are right", but what they really want is to be understood\n3. "Returning old scores" at least once\n4. A brief show of weakness, and then immediately taking it back\n5. A really hurtful word (targeting the other person’s weakest point)\n6. The ending is not reconciliation, but exhaustion\n7. Note: What has changed in the relationship after this quarrel?'},
+{c:'dialog',t:'Confession and breakup',d:'Emotional scenes should be concrete, not abstract.',g:'Emotion, confession, breakup',l:2,p:'Situation: The turning point of {relationship} (confession/breakup/retention). Roles: {Role A} and {Role B}. Location: {Scene}\n\nPlease write this scene:\n1. Don’t start with "I love you"\n2. Use a concrete memory instead of an abstract confession\n3. One of the people never responds positively\n4. Have a physical action to carry the emotion (hand something, turn around, put it away)\n5. A sentence that is half said\n6. End with an action rather than a line\n7. Give me two versions: one spoken, one never said'},
+{c:'dialog',t:'Hiding expository dialogue',d:'The worldview cannot be explained by characters to each other.',g:'exposition, explanation, technique',l:3,p:'The information I need to convey: {Settings}\n\nPlease design 5 "traceless" ways of conveying:\n1. Speaking in passing during a dispute\n2. Explaining to strangers (with reasons)\n3. Through misunderstanding and correction\n4. Through systems or documents (announcements, bills, news)\n5. Through questions from a person who does not understand\nGive a sample dialogue for each, and mark what information it hides. Finally, indicate which one best suits the tone of my story.'},
+{c:'dialog',t:'monologue design',d:'A monologue must have an audience so that it does not turn into a reading.',g:'monologue, narration, interior',l:2,p:'Role: {role}. His situation at the moment: {Situation}\n\nPlease write three monologues:\nA. Speaking to yourself (self-persuasion)\nB. Speaking to people who are not present (conversational monologue)\nC. Speaking to the audience (breaking the fourth wall)\n\nRequirements:\n1. Speaking, with pauses, and self-correction\n2. Do not summarize the principles of life\n3. Each paragraph should be within 120 words\n4. The last sentence should leave an unanswered question\n5. Where in the story is the markup appropriate?'},
+{c:'dialog',t:'Comedy beats',d:'The laughter relies on foreshadowing and rhythm, not adjectives.',g:'Comedy, rhythm, laughter',l:2,p:'Situation:{context}. Role:{Role}\n\nPlease write a comedy dialogue:\n1. Establish a normal expectation\n2. Use three beats to set the stage, and flip it on the fourth beat.\n3. At least a "silent reaction" is funnier than the lines\n4. The more serious the character is, the funnier it is\n5. Don’t use the adjective “funny”\n6. Give me two versions: the cold version and the exaggerated version\n7. Mark the sentence in which the funny point is located.},
+{c:'dialog',t:'Dialect and era language',d:'The language should match the characters and the era.',g:'Dialect, era, sense of language',l:3,p:'Character Background: {Character}. Story time: {year}. \n\nPlease:\n1. Give the characteristics of his wording (5 specific vocabulary or grammar)\n2. Words that people of that era could not speak (to avoid time travel)\n3. Three sentences that only he can speak\n4. Language switching for different objects (to elders/to friends/to officials)\n5. Suggestions on the proportion of dialects used (to prevent the audience from not understanding)\n6. Things that need to be added or rewritten'},
+{c:'dialog',t:'dialogue deleted',d:'Cut out half of it and the play is usually better.',g:'delete, refine, revise',l:1,p:'Please delete the following dialogue:\n\n{Dialogue}\n\nRules:\n1. Delete all greetings, politeness, repetitions\n2. Delete information that the character already knows\n3. Delete lines that explain emotions\n4. Break long sentences into short sentences or actions\n5. Delete anything that can be replaced with gestures or looks\n6. Goal: Delete at least 40% Word count\n\nOutput: abridged version + reasons for each deletion. Finally, tell me if the scene will be clearer after deletion.'},
+{c:'dialog',t:'silence and pause',d:'The moment you don’t say anything, it’s the loudest.',g:'silence, pause, rhythm',l:2,p:'This scene: {situation}. The emotional high points are in the middle and later parts of the conversation. \n\nPlease design silence:\n1. After which sentence should there be a pause (how many seconds)\n2. What is the character doing during the pause (cannot just stand)\n3. Who breaks the silence first and in what way\n4. A moment of "no answer when you should answer"\n5. Should you end with silence or a sentence\n6. Give tips for actors and directors (do not write "solemn atmosphere")'},
+
+/* ===== ===== */
+{c:'genre',t:'chain of suspense clues',d:'Be fair in your leads and honest in your misleading.',g:'suspense, clues, reasoning',l:3,p:'Case: {case}. Truth: {truth}. \n\nPlease design a clue chain:\n1. Five true clues, what each points to\n2. Three misleading clues, how to mislead "honestly"\n3. The timing and method of each clue appearing\n4. Which step of the detective’s reasoning is wrong\n5. Key points that readers can solve by themselves\n6. Three things that need to be explained back when the reveal\n7. Check: Are there any cheating clues that "the reader cannot know"'},
+{c:'genre',t:'Horror atmosphere stacked',d:'Terror comes from expectation, not blood. ',g:'horror, atmosphere, suspense',l:3,p:'scene: {scene}. Source of fear: {Type}\n\nPlease design the atmosphere:\n1. Establish "normal" in the first 3 minutes to let the audience relax\n2. The first abnormality (tiny, explainable)\n3. The second abnormality (unexplainable, but does not appear)\n4. The first appearance (click to the end)\n5. The use of sound and silence\n6. The pressure of space (line of sight, exits, light)\n7. The scariest moment: nothing happened\n8. Ending: leaving an unsolved detail'},
+{c:'genre',t:'romance movie beats',d:'Encounter, approach, misunderstanding, reunion.',g:'love, beat, emotion',l:2,p:'Character A: {Character A}/Character B: {Character B}/Obstruction: {Obstruction}\n\nPlease arrange the love rhythm:\n1. Encounter (imperfect, friction)\n2. Forced to live together\n3. The first real understanding\n4. Approach (a specific intimate moment)\n5. Misunderstanding or external obstacles\n6. Separation (each returns to their original life)\n7. Reunion (one of them takes the initiative and pays the price)\n8. Ending (not necessarily together)\n\nGive a specific scene for each shot and mark the emotional temperature (1–10).'},
+{c:'genre',t:'action movie rhythm',d:'Action movies are about goals, not about fighting.',g:'action, rhythm, scene',l:2,p:'Story:{story}. Protagonist goal:{Target}\n\nPlease arrange the rhythm of the action:\n1. Opening action (showing abilities and the world)\n2. First failure (lack of ability)\n3. Upgrade (enemies are stronger)\n4. The big scene at the midpoint (largest scale)\n5. Lowest point (loss of allies or weapons)\n6. Final showdown (use what you learned)\n7. Closing (cost and new balance)\n\nMark each game: location, opponent, target, duration, budget level. '},
+{c:'genre',t:'Science fiction concept is self-consistent',d:'A change, push it to the end.',g:'science fiction, setting, logic',l:3,p:'Core science fiction setting:{world view}\n\nPlease check and expand:\n1. How this technology/phenomenon works (three rules)\n2. How it changes the economy, labor, family, law\n3. Who benefits and who is eliminated\n4. What new professions and crimes did it create?\n5. What society will look like twenty years from now\n6. The most common logical loopholes (energy, scale, ethics)\n7. A consequence that "no one thought about but will inevitably happen"\n8. Which person and day should the story focus on?},
+{c:'genre',t:'fantasy rule design',d:'Magic has a cost, and the world has weight.',g:'fantasy, magic, rules',l:2,p:'world: {world}. Ability system: {Ability}\n\nPlease design:\n1. Source of power and how to obtain it\n2. Cost of use (body, time, memory, morality)\n3. Upper limit and taboo\n4. Who is prohibited from using it and why\n5. The relationship between power and politics\n6. Application in daily life\n7. A scene where "rules are pushed to the limit"\n8. What’s special about the protagonist (not inherently stronger)'},
+{c:'genre',t:'Biopic reality and drama',d:'Adapting real people and true stories must be worthy of people and good-looking.',g:'biography, real person, adaptation',l:3,p:'Character: {Character}. True events: {story}. What I want to emphasize: {Topic}\n\nPlease deal with:\n1. What must be loyal to the facts (cannot be changed)\n2. What can be compressed, merged, fictionalized (and labeled)\n3. How to choose the timeline\n4. How to concentrate the conflict on a few characters\n5. Sensitive points of family members and parties involved\n6. At what moment in life should the ending stop\n7. What should be explained in the end subtitles\n8. Legal and reputation risk reminder'},
+{c:'genre',t:'comedy premise design',d:'Comedy comes from "wrong people in the wrong place."',g:'comedy,premise,design',l:2,p:'I want a comedy about "{ideas}". \n\nPlease give me 8 premises:\n1. Each sentence: who, what you are forced to do, why you can’t quit\n2. Mark the comedy type (situation/body/dialogue/black)\n3. The biggest source of laughter (class dislocation, gender dislocation, failure of common sense)\n4. Emotional core (comedy must also be sincere)\n5. Which one is easiest to shoot and which one is the most difficult\n6. Recommend three and explain the reasons'},
+{c:'genre',t:'Disaster movie scale',d:'Disaster is the background and humanity is the foreground.',g:'disaster, scale, group portrait',l:3,p:'Disaster type: {type}. Location: {location}. Protagonist: {Protagonist}\n\nPlease design:\n1. The scientific/logical basis of the disaster\n2. Timeline (premonition, outbreak, peak, aftermath)\n3. Perspectives from three different spaces (high-rise, ground, underground)\n4. Specific goals of the protagonist (find family/escape/rescue people)\n5. Three illusions of "thinking it is safe"\n6. Sacrifice and choice\n7. Correspondence between scale and budget (which should be hinted at rather than shown)\n8. Ending: reconstruction or desolation'},
+{c:'genre',t:'Leave blank space for literary films',d:'No explanation, let the audience arrive on their own.',g:'Literature and art, blank space, atmosphere',l:3,p:'Story: {story}. Core emotion: {Emotion}\n\nPlease design blank space:\n1. What information is deliberately not disclosed (character’s past, relationship reason)\n2. What alternative explanation is used (objects, habits, space)\n3. A scene where "nothing happened" but is extremely important\n4. The placement of the long lens\n5. The ratio of dialogue to silence\n6. How to stop the ending unfinished\n7. What questions should the audience leave the scene with?'},
+
+/* ===== ===== */
+{c:'adapt',t:'Novel to script',d:'From inner drama to outer action.',g:'adaptation, novel, screenplay',l:3,p:'Novel content: {Original work}\n\nPlease adapt the scene into a script:\n1. Convert the inner description of the novel into filmable actions\n2. Which dialogues to keep and which to delete\n3. Compress time and characters\n4. Find the "movie moments" (visualized climax)\n5. How much narration should be used and where\n6. Which plots must be combined\n7. Give a sample script of 3 scenes (including scene titles and action descriptions)'},
+{c:'adapt',t:'Script adapted into novel',d:'Return from the picture to the text and add your heart.',g:'adaptation, screenplay, novel',l:2,p:'Script: {Script}\n\nPlease rewrite it as a novel paragraph:\n1. Choose the point of view character (whose eyes)\n2. Fill in the sensory details that are not in the script\n3. Write the action as psychological\n4. Add tone and pauses to the dialogue\n5. Keep the rhythm of the script, don’t drag it out\n6. An 800-word demonstration\n7. Explain what is most likely to be lost in adaptation'},
+{c:'adapt',t:'Feature film converted into short film',d:'Chop it down until there is only one thing left.',g:'short film,adaptation,simplification',l:2,p:'Feature film story: {Story}\n\nPlease change it to a 12-minute short film:\n1. Keep only one conflict\n2. Delete all subplots and secondary characters\n3. Which scene to start with (no need to start from the beginning)\n4. What to replace the first half of the exposition\n5. Place the turning point at the first minute\n6. How to arrive at the end early\n7. List the deleted plots and reasons'},
+{c:'adapt',t:'short film extended film',d:'The short film is the seed, not the blueprint.',g:'expansion, feature film, development',l:3,p:'Short film concept: {Concept}\n\nPlease expand to a 90-minute feature film:\n1. Which part of the short film is the real "core of the film"\n2. What characters and subplots need to be added\n3. Where does the conflict in the second act come from\n4. Which act should the end of the short film be in the feature film\n5. To what extent does the worldview need to be expanded\n6. Risk: stretching the short film will become a watering-down\n7. Give a three-act outline'},
+{c:'adapt',t:'IP Adaptation Assessment',d:'Is this IP worth buying/changing?',g:'IP, evaluation, authorization',l:3,p:'Original work: {Original work}\nType: {Type}/Want to change to: {Length}\n\nPlease evaluate:\n1. What is the core charm of the original work (which cannot be lost)\n2. What do fans of the original work care about most\n3. Difficulties after changing to video (length, structure, vision)\n4. Elements that need to be retained/discarded/added\n5. Is the target audience a fan of the original work or a new audience\n6. What should you pay attention to when licensing and adapting permissions\n7. Similar cases of success and failure\n8. Suggested adaptation strategies'},
+{c:'adapt',t:'Adaptation of real people and true events',d:'Find a balance between reality and drama.',g:'true story,adaptation,ethics',l:3,p:'True events: {story}. Party: {role}\n\nPlease plan:\n1. Timeline and key facts\n2. Boundaries of dramatization\n3. Whose authorization and consent is required\n4. Reputation risks involving real people\n5. Which plots must be verified\n6. How to deal with the feelings of those who are still alive\n7. Ending explanation and disclaimer\n8. Suggested narrative perspective'},
+{c:'adapt',t:'Game comic adaptation',d:'The problem of converting interactive media into linear narrative.',g:'games, comics, adaptations',l:3,p:'Original: {original}. Media characteristics: {Type}\n\nPlease analyze:\n1. The paragraphs of the original work that are most suitable for adaptation (not all)\n2. How the protagonist changes from a "player" to a "character"\n3. How worldview information is displayed rather than explained\n4. Adaptation strategy for action scenes\n5. The balance between fans' expectations and the understanding of new audiences\n6. What iconic elements must appear\n7. Suggested adaptation form (movie/series/animation)'},
+{c:'adapt',t:'Stage play turned into movie',d:'Open up space but retain tension.',g:'stage play, movie, adaptation',l:2,p:'Stage Play: {Original Work}. Main scene: {scene}\n\nPlease adapt:\n1. How to open a single scene (adding locations without losing tension)\n2. How to adjust the density of dialogue\n3. The conversion of performance scale from theater to camera\n4. Which "theatrical" moments to retain\n5. How to use the freedom of time and space\n6. Which monologues to delete\n7. Adaptation demonstration of one scene'},
+{c:'adapt',t:'cross-cultural adaptation',d:'Changing a culture requires changing a set of logic.',g:'cross-cultural, localization, adaptation',l:3,p:'Original Culture: {Location}. Target Culture: {Market}. Core of the story: {Story}\n\nPlease deal with:\n1. Which values ​​need to be adjusted (family, personal, authority)\n2. Which plots do not hold true in the target culture\n3. Switching of language and humor\n4. Sensitive points of religion and customs\n5. Adjustment of casting and geographical setting\n6. Which universal emotions should be retained\n7. Places that may cause controversy'},
+{c:'adapt',t:'Serialized segmentation',d:'Can the material of a movie be turned into three seasons?',g:'series, episode, segment',l:3,p:'Material: {Story}. Want to make it: {length}\n\nPlease divide it into:\n1. The core conflict of each season/episode\n2. The ratio of main plot to unit drama\n3. The suspense at the end of each season\n4. How the character arc develops across seasons\n5. What material should be left for later\n6. Budget and shooting schedule considerations\n7. How to open the first episode of the first season'},
+
+/* ===== ===== */
+{c:'prod',t:'Script Format Specification',d:'The format is wrong and professional readers will lose points at first glance. ',g:'Format, script, specification',l:1,p:'Please teach me how to write a script under the "{market}" standard. \n\n1. Page settings (font, border, line spacing)\n2. Scene title writing (internal and external scenes, location, time)\n3. Specifications for action description (tense, length, use of capitalization)\n4. Typesetting of character names and dialogue\n5. Annotation of narration, phone calls, and voice-over\n6. Timing of transitions\n7. One page is equal to several minutes\n8. Give me a page example'},
+{c:'prod',t:'Budget level corresponding writing method',d:'The same story can be shot with three kinds of money.',g:'budget, production, scale',l:3,p:'Story: {Story}\n\nPlease give three budget versions:\nA. Low cost (fewer scenes, fewer actors, less special effects)\nB. Medium cost\nC. High cost\n\nInstructions for each version:\n1. How many major scenes are needed\n2. Number and level of actors\n3. Handling of action/special effects scenes\n4. Which scenes must be rewritten\n5. Visual alternatives\n6. Which version best suits the story'},
+{c:'prod',t:'Pitch Deck Architecture',d:'Within ten pages, it makes people want to invest.',g:'pitch, proposal, fundraising',l:2,p:'Project: {story}. Target: {Market}\n\nPlease plan a 10-page pitch deck:\n1. Logline\n2. Genre and target audience\n3. Story summary (one sentence in each of three acts)\n4. Character introduction (protagonist, villain, key supporting role)\n5. Visual style and references\n6. Director’s explanation (why me)\n7. Market and comparable works\n8. Budget and use of funds\n9. Schedule and team\n10. Contact and next steps\n\nGive a title and 3 key points for each page, and mark the page that is most likely to be shot.'},
+{c:'prod',t:'Thirty seconds oral proposal',d:'I met the donor in the elevator, can you finish the story?',g:'pitch, oral, proposal',l:1,p:'Project: {Story}\n\nPlease write three versions of a 30-second oral proposal:\nA. To investors (market and return)\nB. To director/actor (role and challenge)\nC. To audience (emotion and hook)\n\nEach version is within 100 words, structure:\n1. One sentence hook\n2. Three sentences of story\n3. "Why now" \n\nFinally, "If the other person only remembers one sentence, which sentence do I want him to remember?"'},
+{c:'prod',t:'Director’s explanation',d:'Explain why you had to take this photo.',g:'direct, elaborate, create',l:3,p:'Project: {story}. Topic: {Topic}\n\nPlease help me write a director’s statement:\n1. My personal connection to this story\n2. The core issues I want to explore\n3. Visual and sound strategies\n4. Performance direction\n5. References to the work and specific elements that I borrowed from\n6. Why am I the one telling this story\n7. What do I hope the audience will take away with them\n\nTone: sincere, specific, and not grandiose. Within 800 words.'},
+{c:'prod',t:'Description of casting requirements',d:'Write clearly what you want so that you don’t waste each other’s time.',g:'casting,casting,role',l:1,p:'Role: {role}. \n\nPlease write down your casting requirements:\n1. Appearance description (specific but not offensive)\n2. Temperament and energy\n3. Required acting abilities (comedy rhythm, action, dialect, singing)\n4. Celebrity requirements (famousness vs. suitability)\n5. Chemistry requirements (with which role)\n6. What type you do not want\n7. Audition clip suggestions (given two scenes)'},
+{c:'prod',t:'Filming feasibility check',d:'It can be written, but it cannot be photographed, it is all in vain.',g:'feasibility, production, risk',l:3,p:'Script scene list: {clip}\n\nPlease check:\n1. The difficulty of shooting each scene (location, permission, weather, time)\n2. The needs of children, animals, extras\n3. The proportion of special effects and post-production\n4. The ratio of night scenes to outdoor scenes\n5. High-risk action scenes\n6. Alternative shooting methods (save money but not lose the effect)\n7. Three scenes recommended for adjustment and the reasons'},
+{c:'prod',t:'Venue and Resource List',d:'Preparation in advance determines not to panic on site.',g:'Venue, resources, front-end',l:1,p:'Script: {Story}. Shooting scale: {length}\n\nPlease list:\n1. Scene list and usage days\n2. Furnishings and props required for each scene\n3. Special equipment (stabilizer, lighting, radio)\n4. Staffing\n5. Transportation and accommodation requirements\n6. Permits and insurance\n7. Weather filing\n8. Suggested daily shooting sequence'},
+{c:'prod',t:'Film festival and platform positioning',d:'Think about where you want to go before you know how to cut.',g:'film festival, platform, distribution',l:2,p:'Work: {Story}. Type: {type}. Duration: {length}\n\nPlease analyze:\n1. Suitable film festival level and type (competition/observation/market exhibition)\n2. Content preferences of each platform\n3. Premiere strategy (which film festival comes first)\n4. Materials that need to be prepared (stills, trailers, words from the director)\n5. Registration time and fees\n6. Conflict between online and film festivals\n7. What is the filing process if you are not selected?'},
+{c:'prod',t:'Development schedule planning',d:'How long does each step take between now and the start of filming?',g:'schedule, development, management',l:2,p:'Project: {story}. Current stage: {idea}. Goal: {length}\n\nPlease plan:\n1. Deliverables at each stage (treatment, first draft, revised draft)\n2. Time required for each stage\n3. Who needs to participate and when to intervene\n4. Node when funds are available\n5. Lead period (scenery scouting, casting, reading)\n6. Risk buffer\n7. Links and countermeasures that are most likely to be delayed'},
+
+/* ===== ===== */
+{c:'fix',t:'Script Coverage',d:'Use a professional reading format and make it clear.',g:'coverage, evaluation, manuscript reading',l:2,p:'Please evaluate the following script using industry coverage format:\n\n{Script}\n\nOutput:\n1. Logline (what you understand)\n2. One sentence review\n3. Strengths (3 points, specific)\n4. Weaknesses (3 points, specific)\n5. Structure evaluation (acts, pacing, transitions)\n6. Character evaluation (motivations, arcs, believability)\n7. Dialogue evaluation\n8. Market potential\n9. Rating (recommended/considered/not recommended) and reasons\n10. Three most important points to fix'},
+{c:'fix',t:'Diagnosis of mid-section weakness',d:'Why can’t I hold up the second act?',g:'act 2, weakness, pace',l:3,p:'My second act: {Story Outline}\n\nPlease diagnose:\n1. Does the protagonist have a clear goal in the middle part\n2. Is it just "events keep happening" without advancement\n3. Is there a real flip at the midpoint\n4. Does the villain exert pressure in the middle part\n5. Does the branch line distract from the main line tension\n6. Is there a repetitive scene function\n7. Three specific repair plans'},
+{c:'fix',t:'Troubleshooting for unreasonable motives',d:'If the audience doesn’t believe it, the play falls apart.',g:'motivation, credibility, logic',l:2,p:'Plot: {Character} did "{Idea}". \n\nPlease check:\n1. Why he did it now instead of earlier or later\n2. Did he have other more reasonable choices\n3. Does his character support this decision\n4. What does the audience need to know to believe it\n5. The cost of this decision to him\n6. If motivation is insufficient, which scene should be added\n7. Give three alternative ways to deal with it\n\n'},
+{c:'fix',t:'The outcome does not meet the diagnosis',d:'It’s not a matter of sadness or joy, it’s not a matter of fulfillment.',g:'ending, satisfaction, expectation',l:3,p:'My ending: {Ending expectations}. Previous layout: {Story outline}\n\nPlease diagnose:\n1. What the audience expected (genre convention)\n2. What was fulfilled and what was not fulfilled in the ending\n3. Is the protagonist’s choice determined by his arc\n4. Is the villain’s failure reasonable\n5. Is there a "deus ex machina"\n6. Is the emotion reaching a climax\n7. Three modification directions and their respective costs'},
+{c:'fix',t:'Diagnosis of slow pace',d:'Where to cut and where it just feels slow.',g:'rhythm, editing, length',l:2,p:'Please diagnose the rhythm of the following paragraphs:\n\n{fragment}\n\n1. Mark paragraphs with repeated information\n2. Mark scenes that "enter too early and exit too late"\n3. Mark adjacent scenes that can be merged\n4. Mark scenes that lack conflict\n5. Mark paragraphs that are overly expository\n6. Recommended total length to be deleted\n7. Give the order of scenes after deletion'},
+{c:'fix',t:'Logic vulnerability troubleshooting',d:'What the audience will catch is usually the most basic.',g:'logic, loopholes, plot',l:3,p:'Story: {Story Outline}\n\nPlease find the logical loopholes:\n1. Why the character didn’t call the police/don’t ask for help/didn’t explain it directly\n2. Does the timeline match up\n3. Is the information obtained reasonably\n4. Do abilities and resources appear suddenly\n5. Why didn’t the villain take action earlier\n6. Are there too many coincidences\n7. Give a "one sentence fix" method for each loophole.'},
+{c:'fix',t:'Subject out of focus diagnosis',d:'I talked a lot, but I didn’t know what I was talking about.',g:'subject,focus,cut',l:3,p:'Story: {Story Synopsis}. The theme I thought was: {theme}\n\nPlease diagnose:\n1. What the story is actually about (inferring from the plot)\n2. Which lines are telling different things\n3. Which scene best represents the theme\n4. What content deviates from the theme and should be deleted or changed\n5. Does the protagonist’s final choice answer the theme\n6. Does the ending give a stance\n7. List of suggestions to keep and delete'},
+{c:'fix',t:'Dialogue Untrustworthy Diagnosis',d:'It’s not like what people say, the audience will have fun.',g:'dialogue, credibility, revision',l:2,p:'Please diagnose the following dialogue:\n\n{Dialogue}\n\n1. Highlight lines that "explain the plot"\n2. Highlight information that "characters know but don’t have to say"\n3. Highlight places where "every sentence is too complete"\n4. Highlight emotional adjectives (he said angrily)\n5. Highlight passages where everyone talks too much the same way\n6. Give a rewritten version\n7. Explain what was changed and why it is more believable'},
+{c:'fix',t:'feedback analysis',d:'The questions the audience talks about are usually not the real questions.',g:'feedback, testing, analysis',l:2,p:'Feedback I received:\n\n{Material}\n\nPlease help me analyze:\n1. Divide the opinions into "factual observations", "personal preferences" and "misunderstandings"\n2. Find problems (signals) that have been repeated more than three times\n3. Find conflicting opinions and how to judge\n4. Which are symptoms and which are causes\n5. Which suggestions should I ignore\n6. Three issues that should be prioritized\n7. Which type of audience needs to be verified'},
+{c:'fix',t:'Revision priority',d:'Change only one thing at a time.',g:'Revision, priority, process',l:1,p:'Questions about my script: {Ideas}\n\nPlease arrange the order of revision:\n1. Should I revise the structure first or the dialogue first (explain the reason)\n2. Divide into three rounds: structure wheel, scene wheel, language wheel\n3. Specific tasks and completion standards for each round\n4. Who to read after each round\n5. Which issues can be ignored for the time being\n6. How to avoid changing A to bad B\n7. Give a list of specific actions for this week'}
+];
+
+var LV={1:'getting Started',2:'Advanced',3:'expert'};
+var state={q:'',cat:'all'};
+var VALS={};
+
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+function varNames(p){
+  var out=[], re=/\{([^{}]+)\}/g, m;
+  while((m=re.exec(p))){ if(out.indexOf(m[1])<0) out.push(m[1]); }
+  return out;
+}
+
+function buildHTML(p,vals){
+  return esc(p).replace(/\{([^{}]+)\}/g,function(m,k){
+    var v=vals&&vals[k];
+    if(v) return '<mark>'+esc(v)+'</mark>';
+    return '<span class="ph">{'+esc(k)+'}</span>';
+  });
+}
+function buildPlain(p,vals){
+  return p.replace(/\{([^{}]+)\}/g,function(m,k){
+    var v=vals&&vals[k];
+    return v? v : '【'+k+'】';
+  });
+}
+
+var DLN=0;
+function fieldHTML(idx,k,cur){
+  DLN++; var listId='dl'+DLN;
+  if(LONG[k] || !VAR[k]){
+    return '<textarea data-k="'+esc(k)+'" rows="2" placeholder="Type '+esc(k)+'…">'+esc(cur||'')+'</textarea>';
+  }
+  var sel=String(cur||'').split(/[、,，]/).map(function(s){return s.trim();});
+  var chips=VAR[k].map(function(o){
+    return '<button type="button" class="vo'+(sel.indexOf(o)>=0?' on':'')+'" data-k="'+esc(k)+'" data-v="'+esc(o)+'">'+esc(o)+'</button>';
+  }).join('');
+  return '<div class="vfield"><div class="vchips">'+chips+'</div>'+
+    '<input type="text" data-k="'+esc(k)+'" placeholder="" autocomplete="off" value="'+esc(cur||'')+'"></div>';
+}
+
+function render(){
+  var q=state.q.toLowerCase();
+  var wrap=document.getElementById('list');
+  wrap.innerHTML='';
+  var total=0, gi=0;
+  CATS.forEach(function(cat){
+    if(!q && state.cat!=='all' && state.cat!==cat.id) return;
+    var items=[];
+    DB.forEach(function(x,i){
+      if(x.c!==cat.id) return;
+      if(q){
+        var ws=q.split(/\s+/).filter(Boolean);
+        var vh=varNames(x.p).map(function(k){return k+' '+(VAR[k]?VAR[k].join(' '):'');}).join(' ');
+        var hay=(x.t+' '+x.d+' '+x.p+' '+x.g+' '+(cat.n||'')+' '+(cat.d||'')+' '+(cat.ddc||'')+' '+vh).toLowerCase();
+        if(!ws.every(function(w){return hay.indexOf(w)>=0;})) return;
+      }
+      items.push({x:x,i:i});
+    });
+    if(!items.length) return;
+    total+=items.length; gi++;
+    var sec=document.createElement('section');
+    sec.className='sec';
+    var hd=document.createElement('div');
+    hd.className='sechd';
+    hd.innerHTML='<h2>'+String(gi).padStart(2,'0')+' '+cat.n+'</h2><span>'+cat.d+'</span><b>'+items.length+' group</b>';
+    sec.appendChild(hd);
+    var grid=document.createElement('div');
+    grid.className='grid';
+    items.forEach(function(it){
+      var x=it.x, idx=it.i, names=varNames(x.p), vals=VALS[idx]||{};
+      var card=document.createElement('article');
+      card.className='card';
+      card.dataset.idx=idx;
+      var vh='';
+      if(names.length){
+        vh='<div class="vars"><div class="vhd">Parameters · Drop-down menu or self-fill <b>'+names.length+'</b></div>'+
+          names.map(function(k){
+            return '<div class="vrow"><label title="'+esc(k)+'">'+esc(k)+'</label>'+fieldHTML(idx,k,vals[k])+'</div>';
+          }).join('')+'</div>';
+      }
+      card.innerHTML='<h3><span class="ddc" title="DDC Dewey Decimal Classification">'+cat.ddc+'</span><b>'+esc(x.t)+'</b><span class="lv lv'+x.l+'">'+LV[x.l]+'</span></h3>'+
+        '<div class="d">'+esc(x.d)+'</div>'+
+        '<div class="p">'+buildHTML(x.p,vals)+'</div>'+vh+
+        '<div class="ft"><span class="tag">#'+x.g.split(',')[0]+'</span><button class="btn main" data-copy="'+idx+'">Copy complete command</button></div>';
+      grid.appendChild(card);
+    });
+    sec.appendChild(grid);
+    wrap.appendChild(sec);
+  });
+  if(!total) wrap.innerHTML='<div class="empty">There is no command matching "'+esc(state.q||'')+'". The search has covered all entries in the database: title, description, full text of prompt words, tags, categories, DDC, variables and options. <br><br>Change the keyword, or search in other databases:<br><a href="./index.html">Theme library 3,000</a> ・ <a href="./ai-prompt-atlas.html">Instructions 1,300</a> ・ <a href="./story-atlas.html">Creation Package 100</a> ・ <a href="./product-atlas.html">Business Opportunity Package 110</a> ・ <a href="./mgmt-atlas.html">Five tube bag 250</a> ・ <a href="./ai-resources.html">Resource Library 320</a></div>';
+  document.getElementById('shown').textContent=total+' / 100';
+  document.getElementById('count').textContent=total;
+}
+
+document.getElementById('q').addEventListener('input',function(e){
+  var v=e.target.value.trim(); state.q=v;
+  if(v){
+    state.cat='all';
+    Array.prototype.forEach.call(document.querySelectorAll('.chip[data-cat]'),function(x){x.classList.toggle('on',x.dataset.cat==='all');});
+  }
+  render();
+});
+Array.prototype.forEach.call(document.querySelectorAll('.chip[data-cat]'),function(b){
+  b.addEventListener('click',function(){
+    Array.prototype.forEach.call(document.querySelectorAll('.chip[data-cat]'),function(x){x.classList.remove('on');});
+    b.classList.add('on'); state.cat=b.dataset.cat; render();
+  });
+});
+
+var listEl=document.getElementById('list');
+listEl.addEventListener('input',function(e){
+  var t=e.target;
+  if(!t.dataset || !t.dataset.k) return;
+  var card=t.closest('.card'), idx=card.dataset.idx, k=t.dataset.k;
+  VALS[idx]=VALS[idx]||{};
+  VALS[idx][k]=t.value.trim();
+  card.querySelector('.p').innerHTML=buildHTML(DB[idx].p, VALS[idx]);
+});
+
+function copyText(str,done){
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(str).then(done,function(){fb();done();});
+  }else{ fb(); done(); }
+  function fb(){
+    var ta=document.createElement('textarea');
+    ta.value=str; ta.style.position='fixed'; ta.style.top='0'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{document.execCommand('copy');}catch(err){}
+    ta.remove();
+  }
+}
+
+listEl.addEventListener('click',function(e){
+  var vo=e.target.closest('.vo');
+  if(vo){
+    var card0=vo.closest('.card'), idx0=card0.dataset.idx, k0=vo.dataset.k, v0=vo.dataset.v;
+    var inp0=vo.closest('.vfield').querySelector('[data-k]');
+    var arr=String(inp0.value||'').split(/[、,，]/).map(function(s){return s.trim();}).filter(Boolean);
+    var pos=arr.indexOf(v0);
+    if(pos>=0) arr.splice(pos,1); else arr.push(v0);
+    inp0.value=arr.join('、');
+    VALS[idx0]=VALS[idx0]||{}; VALS[idx0][k0]=inp0.value;
+    vo.classList.toggle('on', pos<0);
+    card0.querySelector('.p').innerHTML=buildHTML(DB[idx0].p, VALS[idx0]);
+    return;
+  }
+  var btn=e.target.closest('[data-copy]');
+  if(!btn) return;
+  var idx=btn.dataset.copy;
+  copyText(buildPlain(DB[idx].p, VALS[idx]||{}),function(){
+    btn.textContent='Copied ✓'; btn.classList.add('done');
+    var t=document.getElementById('toast'); t.classList.add('on');
+    setTimeout(function(){t.classList.remove('on');},1500);
+    setTimeout(function(){btn.textContent='Copy complete instruction';btn.classList.remove('done');},1800);
+  });
+});
+
+render();
+</script>
+@
+<script>window.PA_CHROME={page:'story',href:{ind:'./ind-atlas.html',all:'./all-atlas.html',mgmt:'./mgmt-atlas.html',prod:'./product-atlas.html',main:'./ai-prompt-atlas.html',prompts:'./ai-prompts.html',story:'./story-atlas.html',res:'./ai-resources.html'}};</script>
+<script src="./chrome.js" defer></script>
+<div class="site-index-link" style="text-align:center;padding:18px 0;font-size:14px"><a href="../all-pages.html">Full site index</a></div>
+
+
+</body>
+</html>

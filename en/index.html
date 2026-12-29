@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/home-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/home-16.png">
+<link rel="alternate icon" href="assets/icons/home.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/home-180.png">
+<meta name="theme-color" content="#E36B00">
+<title>infucoco Digital Fantasy World | Games/Tools/AI Command Library</title>
+<meta name="description" content="infucoco is a creative digital fantasy world: bedtime stories, healing verses, seven mini-games, text tools, plus 100 themes × 30 task types, 5,320 AI commands, and it can be completed on one page.">
+<meta name="author" content="infucoco">
+<link rel="canonical" href="https://infucoco.com/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="infucoco The whimsical world of cultural and creative digital">
+<meta property="og:title" content="infucoco Digital Fantasy World | Games/Tools/AI Command Library">
+<meta property="og:description" content="infucoco is a creative digital fantasy world: bedtime stories, healing verses, seven mini-games, text tools, plus 100 themes × 30 task types, 5,320 AI commands, and it can be completed on one page.">
+<meta property="og:url" content="https://infucoco.com/en/">
+<meta property="og:image" content="https://infucoco.com/en/assets/img/og/og-home-hero-shot-en-1200x630-02.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="infucoco Digital Fantasy World | Games/Tools/AI Command Library">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="infucoco Digital Fantasy World | Games/Tools/AI Command Library">
+<meta name="twitter:description" content="infucoco is a creative digital fantasy world: bedtime stories, healing verses, seven mini-games, text tools, plus 100 themes × 30 task types, 5,320 AI commands, and it can be completed on one page.">
+<meta name="twitter:image" content="https://infucoco.com/en/assets/img/og/og-home-hero-shot-en-1200x630-02.png">
+
+<meta name="author" content="infucoco">
+
+<meta name="author" content="infucoco">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="author" content="infucoco">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"infucoco The whimsical world of cultural and creative digital","url":"https://infucoco.com/","description":"Integrated entrance to stories, golden sayings, healing games, tool treasure box and AI command library."}</script>
+<link rel="stylesheet" href="css/main.css">
+<style>
+/* ============================================================
+ infucoco V2 — 
+ × × 
+ Noto Sans TC
+ ============================================================ */
+body.v2{
+  --paper:#FBF7EE;--paper2:#F4EDDF;--card:#FFFDF8;
+  --ink:#1B1813;--soft:#6E6757;
+  --orange:#E36B00;--purple:#7A5CC8;--mint:#3E9B6F;
+  --navy:#101A2E;--navy2:#16233B;--atlas:#3552CC;--teal:#12A08A;
+  --line:rgba(27,24,19,.12);
+  --rad:24px;
+  background:var(--paper);
+  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  color:var(--ink);
+}
+.v2-wrap{max-width:1240px;margin:0 auto;padding:0 24px;position:relative;z-index:2}
+.v2-sec{padding:88px 0;position:relative}
+#atlas,#world{scroll-margin-top:84px}
+#sisters{scroll-margin-top:84px}
+.v2-sec:nth-of-type(even){background:var(--paper2)}
+
+/* */
+.v2-head{margin-bottom:36px}
+.v2-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);margin-bottom:12px}
+.v2-eyebrow i{display:inline-block;width:26px;height:2px;background:currentColor;border-radius:2px;font-style:normal}
+.v2-head h2{font-size:clamp(1.9rem,4.6vw,3.4rem);font-weight:900;line-height:1.15;letter-spacing:-.02em}
+.v2-head h2 em{font-style:normal;color:var(--orange)}
+.v2-head p{color:var(--soft);max-width:640px;margin-top:12px;font-size:.98rem}
+.v2-head.center{text-align:center}
+.v2-head.center p{margin-left:auto;margin-right:auto}
+
+/* ---------- HERO infucoco ---------- */
+.v2-hero{position:relative;min-height:calc(100vh - 72px);min-height:calc(100svh - 72px);display:flex;align-items:flex-start;justify-content:center;overflow:hidden;background:#0C0B0A}
+.v2-hero__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.v2-hero__still{position:absolute;inset:0;background:url('assets/webp/infucoco_night_redapple_house_stand.webp') center/cover no-repeat;z-index:1;transition:opacity 1.4s ease}
+.v2-hero__still.fade{opacity:0}
+.v2-hero::after{content:"";position:absolute;inset:0;z-index:2;background:
+  radial-gradient(900px 520px at 20% 12%,rgba(227,107,0,.22),transparent 62%),
+  radial-gradient(820px 520px at 88% 72%,rgba(53,82,204,.3),transparent 64%),
+  linear-gradient(180deg,rgba(12,11,10,.52) 0%,rgba(12,11,10,.3) 46%,rgba(12,11,10,.9) 100%)}
+.v2-hero__inner{position:relative;z-index:3;width:100%;max-width:1240px;margin:0 auto;padding:46px 24px 0;text-align:center;color:#fff}
+.v2-hero h1{font-family:"Fredoka","Noto Sans TC",system-ui,sans-serif;font-size:clamp(1.9rem,5vw,3.5rem);font-weight:700;line-height:1;letter-spacing:.01em;margin:0;text-shadow:0 8px 30px rgba(0,0,0,.7)}
+.v2-hero h1 .v2-rip{display:inline-block;animation:v2Rip 2.6s ease-in-out infinite}
+.v2-hero h1 .v2-rip:nth-child(1){animation-delay:0s}
+.v2-hero h1 .v2-rip:nth-child(2){animation-delay:.08s}
+.v2-hero h1 .v2-rip:nth-child(3){animation-delay:.16s}
+.v2-hero h1 .v2-rip:nth-child(4){animation-delay:.24s}
+.v2-hero h1 .v2-rip:nth-child(5){animation-delay:.32s}
+.v2-hero h1 .v2-rip:nth-child(6){animation-delay:.4s}
+.v2-hero h1 .v2-rip:nth-child(7){animation-delay:.48s}
+.v2-hero h1 .v2-rip:nth-child(8){animation-delay:.56s}
+@keyframes v2Rip{0%,100%{transform:translateY(0)}45%{transform:translateY(-8px)}}
+.v2-scroll{position:absolute;left:50%;bottom:38px;z-index:3;width:13px;height:13px;margin-left:-7px;border-right:2px solid rgba(255,255,255,.75);border-bottom:2px solid rgba(255,255,255,.75);transform:rotate(45deg);animation:v2Arrow 1.9s ease-in-out infinite}
+@keyframes v2Arrow{0%,100%{transform:translateY(0) rotate(45deg);opacity:.45}50%{transform:translateY(9px) rotate(45deg);opacity:1}}
+
+/* ---------- HERO ---------- */
+.v2-hero__ctas{margin:0 0 22px}
+.v2-hero__ctas .v2-btn{box-shadow:0 14px 34px rgba(0,0,0,.34)}
+.v2-hero__ctas .v2-btn--solid:hover{transform:translateY(-3px)}
+@media(max-width:560px){
+  .v2-hero__ctas{gap:8px;margin:0 0 16px}
+  .v2-hero__ctas .v2-btn{padding:12px 18px;font-size:.86rem}
+}
+
+/* ---------- INTRO Hero ---------- */
+.v2-intro{position:relative;z-index:6;margin-top:56px}
+.v2-intro__card{max-width:none;width:100%;margin:0;background:linear-gradient(158deg,#FFFCF6 0%,#FDF1E3 40%,#FAEDF2 68%,#F1ECFB 100%);border:1px solid rgba(27,24,19,.09);border-radius:32px;box-shadow:0 28px 70px rgba(27,24,19,.14);padding:34px 40px 28px;text-align:center}
+.v2-pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
+.v2-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 15px;border-radius:999px;background:var(--paper2);border:1px solid var(--line);font-size:.74rem;font-weight:800;color:var(--soft);letter-spacing:.04em}
+.v2-pill b{background:linear-gradient(100deg,#E36B00,#C2539A 55%,#3552CC);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:900}
+.v2-intro h2{font-size:clamp(1.5rem,3.5vw,2.4rem);font-weight:900;line-height:1.32;letter-spacing:-.01em}
+.v2-intro h2 em{font-style:normal;color:var(--orange)}
+.v2-intro__p{max-width:660px;margin:14px auto 24px;color:var(--soft);font-size:.95rem;line-height:1.85}
+
+/* */
+.v2-search{max-width:640px;margin:0 auto 14px;display:flex;align-items:center;gap:8px;background:#F6F0E3;border-radius:999px;padding:7px 8px 7px 20px;border:1px solid rgba(27,24,19,.1);box-shadow:inset 0 1px 0 #fff}
+.v2-search input{flex:1;min-width:0;border:0;outline:none;background:transparent;font-size:.95rem;color:#1B1813;font-family:inherit;padding:9px 0}
+.v2-search input::placeholder{color:#9A9286}
+.v2-search button{flex:0 0 auto;border:0;cursor:pointer;border-radius:999px;padding:12px 24px;font-weight:900;font-size:.9rem;color:#fff;font-family:inherit;background:linear-gradient(120deg,#E36B00,#C2539A 55%,#3552CC);box-shadow:0 8px 20px rgba(194,83,154,.28);transition:.2s;white-space:nowrap}
+.v2-search button:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.v2-hots{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 auto;max-width:700px}
+.v2-hots span{font-size:.74rem;color:var(--soft);letter-spacing:.14em;text-transform:uppercase;align-self:center}
+.v2-hots a{font-size:.8rem;padding:5px 13px;border-radius:999px;border:1px solid var(--line);color:var(--ink);background:#fff;transition:.2s}
+.v2-hots a:hover{background:#1B1813;color:#fff;border-color:#1B1813}
+
+/* */
+.v2-ctas{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:24px 0 26px}
+.v2-btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;font-weight:900;font-size:.92rem;transition:.22s;border:1px solid transparent;font-family:inherit;cursor:pointer}
+.v2-btn--brand{background:linear-gradient(100deg,#E36B00,#C2539A 52%,#3552CC);color:#fff;box-shadow:0 12px 28px rgba(120,60,150,.26)}
+.v2-btn--brand:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.v2-btn--solid{background:linear-gradient(100deg,#FFD6AE 0%,#FFB7C8 44%,#D6C6F5 100%);color:#4A2433;box-shadow:0 12px 30px rgba(0,0,0,.24)}
+.v2-btn--solid:hover{transform:translateY(-3px) rotate(-1deg)}
+.v2-btn--outline{background:#fff;border-color:rgba(27,24,19,.16);color:var(--ink)}
+.v2-btn--outline:hover{background:#1B1813;color:#fff;border-color:#1B1813;transform:translateY(-2px)}
+.v2-btn--glass{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.36);color:#fff;backdrop-filter:blur(8px)}
+.v2-btn--glass:hover{background:#fff;color:#1B1813}
+.v2-btn--ink{background:#1B1813;color:#fff}
+.v2-btn--ink:hover{transform:translateY(-2px);background:#000}
+
+/* */
+.v2-stats{display:grid;grid-template-columns:repeat(4,1fr);margin:0;border-top:1px solid var(--line);padding-top:20px}
+.v2-stats div{padding:2px 6px;text-align:center;border-right:1px solid var(--line)}
+.v2-stats div:last-child{border-right:0}
+.v2-stats b{display:block;font-family:"Fredoka",system-ui,sans-serif;font-size:1.5rem;font-weight:700;line-height:1.25;color:var(--ink)}
+.v2-stats b i{font-style:normal;background:linear-gradient(100deg,#E36B00,#C2539A 58%,#3552CC);-webkit-background-clip:text;background-clip:text;color:transparent}
+.v2-stats span{font-size:.72rem;color:var(--soft);letter-spacing:.08em}
+@media(max-width:720px){
+  .v2-intro{margin-top:32px}
+  .v2-intro__card{max-width:none;padding:26px 18px 22px;border-radius:24px}
+  .v2-stats{grid-template-columns:repeat(2,1fr);gap:10px 0}
+  .v2-stats div:nth-child(2){border-right:0}
+  .v2-stats div:nth-child(3),.v2-stats div:nth-child(4){padding-top:12px}
+}
+
+/* ---------- ---------- */
+.v2-dual{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.v2-engine{position:relative;border-radius:var(--rad);padding:34px 30px;overflow:hidden;color:#fff;box-shadow:0 22px 56px rgba(27,24,19,.16)}
+.v2-engine--warm{background:linear-gradient(150deg,#E36B00 0%,#C2539A 46%,#7A5CC8 100%)}
+.v2-engine--cool{background:linear-gradient(150deg,#101A2E 0%,#1D2F5C 50%,#2C4AA8 100%)}
+.v2-engine::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;border:1px solid rgba(255,255,255,.18);right:-70px;top:-90px}
+.v2-engine__k{font-family:"Fredoka",system-ui,sans-serif;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;opacity:.8;margin-bottom:8px}
+.v2-engine h3{font-size:1.65rem;font-weight:900;margin-bottom:8px}
+.v2-engine p{font-size:.9rem;color:rgba(255,255,255,.86);line-height:1.75;margin-bottom:18px;max-width:420px}
+.v2-engine__links{display:flex;flex-wrap:wrap;gap:8px}
+.v2-engine__links a{padding:8px 15px;border-radius:999px;font-size:.82rem;font-weight:700;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);color:#fff;transition:.2s}
+.v2-engine__links a:hover{background:#fff;color:#1B1813;transform:translateY(-2px)}
+.v2-engine__foot{margin-top:20px;font-size:.78rem;color:rgba(255,255,255,.68)}
+.v2-bridge{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:22px;font-size:.8rem;color:var(--soft);text-align:center;flex-wrap:wrap}
+.v2-bridge b{font-weight:900;color:var(--orange)}
+@media(max-width:860px){.v2-dual{grid-template-columns:1fr}}
+
+/* ---------- AI ---------- */
+.v2-atlas{background:linear-gradient(180deg,#0C1526 0%,#101A2E 40%,#0B1322 100%);color:#fff;padding:92px 0;position:relative;overflow:hidden}
+.v2-atlas::after{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#E36B00,#C2539A 34%,#3552CC 68%,#12A08A)}
+.v2-atlas::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(680px 380px at 12% 0%,rgba(53,82,204,.38),transparent 62%),
+  radial-gradient(620px 380px at 92% 22%,rgba(18,160,138,.24),transparent 64%);pointer-events:none}
+.v2-atlas .v2-eyebrow{color:#7FD8C8}
+.v2-atlas .v2-head h2{color:#fff}
+.v2-atlas .v2-head h2 em{color:#FFB347}
+.v2-atlas .v2-head p{color:rgba(255,255,255,.72)}
+.v2-atlas__bar{display:flex;align-items:center;gap:18px;flex-wrap:wrap;justify-content:space-between;margin-bottom:26px;padding:14px 18px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);border-radius:16px;backdrop-filter:blur(8px)}
+.v2-atlas__bar p{font-size:.82rem;color:rgba(255,255,255,.66);margin:0}
+.v2-atlas__bar b{color:#fff}
+.v2-db{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.v2-db a{position:relative;display:flex;flex-direction:column;gap:6px;padding:22px 22px 20px;border-radius:18px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);color:#fff;transition:.25s;overflow:hidden}
+.v2-db a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:linear-gradient(90deg,#FFB347,#8FB4FF,#7FD8C8);transition:.3s}
+.v2-db a:hover{background:rgba(255,255,255,.1);transform:translateY(-4px);border-color:rgba(255,255,255,.26)}
+.v2-db a:hover::after{width:100%}
+.v2-db__n{font-family:"Fredoka",system-ui,sans-serif;font-size:1.6rem;font-weight:700;line-height:1.1;background:linear-gradient(100deg,#FFD08A,#9FC0FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.v2-db__t{font-weight:900;font-size:1rem}
+.v2-db__d{font-size:.8rem;color:rgba(255,255,255,.62);line-height:1.6}
+.v2-db__tag{position:absolute;right:14px;top:14px;font-family:"Fredoka",system-ui,sans-serif;font-size:.64rem;letter-spacing:.1em;color:rgba(255,255,255,.42)}
+.v2-db a.is-wide{grid-column:span 2}
+@media(max-width:960px){.v2-db{grid-template-columns:repeat(2,1fr)}.v2-db a.is-wide{grid-column:span 2}}
+@media(max-width:560px){.v2-db{grid-template-columns:1fr}.v2-db a.is-wide{grid-column:span 1}}
+
+.v2-filters{margin-top:34px;display:grid;gap:18px}
+.v2-frow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.v2-frow>span{font-family:"Fredoka",system-ui,sans-serif;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.45);flex:0 0 108px}
+.v2-chip{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:rgba(255,255,255,.86);font-size:.82rem;font-weight:500;transition:.2s}
+.v2-chip em{font-style:normal;font-family:"Fredoka",system-ui,sans-serif;font-size:.68rem;color:#7FD8C8;letter-spacing:.06em}
+.v2-chip:hover{background:#fff;color:#101A2E;border-color:#fff}
+.v2-chip:hover em{color:#3552CC}
+
+/* */
+.v2-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.v2-flow div{padding:22px;border-radius:18px;background:rgba(255,255,255,.05);border:1px dashed rgba(255,255,255,.18)}
+.v2-flow b{display:inline-flex;width:30px;height:30px;border-radius:50%;align-items:center;justify-content:center;font-family:"Fredoka",system-ui,sans-serif;font-size:.85rem;background:linear-gradient(135deg,#3552CC,#12A08A);color:#fff;margin-bottom:10px}
+.v2-flow h4{font-size:1rem;font-weight:900;margin-bottom:4px}
+.v2-flow p{font-size:.82rem;color:rgba(255,255,255,.66);line-height:1.7}
+@media(max-width:760px){.v2-flow{grid-template-columns:1fr}}
+
+/* ---------- Bento ---------- */
+.v2-bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:236px;gap:16px}
+.v2-bento a{position:relative;overflow:hidden;border-radius:var(--rad);background:var(--card);border:1px solid var(--line);box-shadow:0 18px 44px rgba(27,24,19,.13);transition:.3s}
+.v2-bento a:hover{transform:translateY(-6px) rotate(-.5deg);box-shadow:0 28px 64px rgba(27,24,19,.2)}
+.v2-bento img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:.6s}
+.v2-bento a:hover img{transform:scale(1.07)}
+.v2-bento .ovl{position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,24,19,0) 42%,rgba(27,24,19,.78));display:flex;flex-direction:column;justify-content:flex-end;padding:20px;color:#fff}
+.v2-bento .tag{font-size:.7rem;font-weight:900;letter-spacing:.12em;color:#FFD08A;margin-bottom:5px}
+.v2-bento h3{font-size:1.22rem;font-weight:900;line-height:1.3}
+.v2-bento p{font-size:.82rem;color:rgba(255,255,255,.86);margin-top:2px}
+.v2-bento .big{grid-column:span 2;grid-row:span 2}
+.v2-bento .w2{grid-column:span 2}
+@media(max-width:900px){.v2-bento{grid-template-columns:repeat(2,1fr)}.v2-bento .big{grid-column:span 2}}
+@media(max-width:560px){.v2-bento{grid-template-columns:1fr;grid-auto-rows:220px}.v2-bento .big,.v2-bento .w2{grid-column:span 1}}
+
+/* ---------- ---------- */
+.v2-flips{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.v2-story{position:relative;display:block;height:342px;border-radius:var(--rad);overflow:hidden;box-shadow:0 18px 44px rgba(27,24,19,.16)}
+.v2-story img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.v2-story:hover img{transform:scale(1.06)}
+.v2-story::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(27,24,19,.04) 30%,rgba(27,24,19,.58) 64%,rgba(27,24,19,.93) 100%);transition:.3s}
+.v2-story:hover::after{background:linear-gradient(180deg,rgba(27,24,19,.03) 18%,rgba(27,24,19,.66) 56%,rgba(27,24,19,.96) 100%)}
+.v2-story__body{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px 22px 24px;color:#fff}
+.v2-story__tag{display:block;font-size:.7rem;font-weight:900;letter-spacing:.14em;color:#FFD08A;margin-bottom:5px}
+.v2-story h3{font-size:1.18rem;font-weight:900;line-height:1.35}
+.v2-story p{font-size:.86rem;color:rgba(255,255,255,.9);line-height:1.7;margin-top:6px;max-height:0;opacity:0;overflow:hidden;transition:.35s}
+.v2-story .go{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:900;color:#1B1813;background:#FFD08A;border-radius:999px;opacity:0;transform:translateY(8px);transition:.35s;height:0;padding:0 16px;overflow:hidden}
+.v2-story:hover p,.v2-story:focus-visible p{max-height:120px;opacity:1}
+.v2-story:hover .go,.v2-story:focus-visible .go{opacity:1;transform:none;height:auto;padding:7px 16px;margin-top:12px}
+@media(max-width:860px){
+  .v2-flips{grid-template-columns:1fr}
+  .v2-story{height:auto;background:#1B1813}
+  .v2-story img{position:relative;height:210px}
+  .v2-story::after{display:none}
+  .v2-story__body{position:relative;padding:18px 20px 20px}
+  .v2-story p{max-height:none;opacity:1}
+  .v2-story .go{opacity:1;transform:none;height:auto;padding:7px 16px;margin-top:12px}
+}
+
+/* ---------- ---------- */
+.v2-games{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.v2-games a{display:block;border-radius:var(--rad);overflow:hidden;border:1px solid var(--line);background:var(--card);transition:.25s;box-shadow:0 16px 40px rgba(27,24,19,.12)}
+.v2-games a:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 26px 56px rgba(27,24,19,.2)}
+.v2-games .thumb{height:168px;background-size:cover;background-position:center;display:flex;align-items:flex-start;padding:12px}
+.v2-games .cat{background:rgba(27,24,19,.72);color:#fff;padding:4px 12px;border-radius:999px;font-size:.72rem;font-weight:900}
+.v2-games .info{padding:16px 18px 20px}
+.v2-games h4{font-size:1.04rem;font-weight:900}
+.v2-games p{font-size:.84rem;color:var(--soft);margin-top:4px;line-height:1.65}
+@media(max-width:860px){.v2-games{grid-template-columns:1fr}}
+.v2-more{text-align:center;margin-top:30px}
+
+/* ---------- CTA ---------- */
+.v2-join{background:linear-gradient(120deg,#E36B00 0%,#C2539A 42%,#5F3FA8 100%);color:#fff;border-radius:32px;padding:52px 44px;display:grid;grid-template-columns:1.35fr 1fr;gap:30px;align-items:center;box-shadow:0 28px 70px rgba(95,63,168,.28);position:relative;overflow:hidden}
+.v2-join::before{content:"";position:absolute;right:-60px;bottom:-90px;width:300px;height:300px;border-radius:50%;border:1px solid rgba(255,255,255,.22)}
+.v2-join h2{font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:900;line-height:1.25;margin-bottom:10px}
+.v2-join p{color:rgba(255,255,255,.9);font-size:.94rem;line-height:1.8;max-width:520px}
+.v2-join__btns{display:flex;flex-direction:column;gap:10px;align-items:stretch;max-width:280px;margin-left:auto}
+.v2-join__btns .v2-btn{justify-content:center}
+@media(max-width:860px){.v2-join{grid-template-columns:1fr;padding:38px 26px;text-align:center}.v2-join__btns{justify-content:center;margin:0 auto}}
+
+/* */
+.v2-rv{animation:v2In .65s cubic-bezier(.2,.8,.2,1) both}
+@keyframes v2In{from{transform:translateY(14px)}to{transform:none}}
+.v2-d1{animation-delay:.08s}.v2-d2{animation-delay:.16s}.v2-d3{animation-delay:.24s}
+@media(prefers-reduced-motion:reduce){.v2-rv{animation:none}.v2-hero h1 .v2-rip{animation:none}}
+
+/* ---------- ---------- */
+.v2-sisters{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.v2-sisters a{position:relative;display:flex;flex-direction:column;padding:0;border-radius:18px;background:linear-gradient(180deg,#EFEDF5 0%,#E4E1EC 100%);border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 2px 4px rgba(27,24,19,.06),0 10px 20px -8px rgba(27,24,19,.16),0 22px 44px -18px rgba(76,52,140,.28);transition:.25s;overflow:hidden;color:var(--ink)}
+.v2-sisters .shot{display:block;width:100%;height:150px;object-fit:cover;background:#EDE6D8;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.v2-sisters a:hover .shot{transform:scale(1.05)}
+.v2-sisters .dm-tag{position:absolute;top:9px;right:9px;z-index:2;font-family:"Fredoka",system-ui,sans-serif;font-size:.62rem;font-weight:600;letter-spacing:.04em;color:#fff;background:rgba(12,11,10,.52);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:3px 8px;line-height:1.2;pointer-events:none}
+.v2-sisters .sb{display:flex;flex-direction:column;gap:4px;padding:13px 16px 14px;flex:1 1 auto;background:transparent}
+.v2-sisters a:hover{transform:translateY(-7px) rotate(-.4deg);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 3px 6px rgba(27,24,19,.07),0 18px 32px -10px rgba(27,24,19,.2),0 34px 60px -22px rgba(76,52,140,.34);border-color:rgba(227,107,0,.35)}
+.v2-sisters a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,#E36B00,#C2539A 55%,#3552CC);transition:.32s}
+.v2-sisters a:hover::after{width:100%}
+.v2-sisters .ico{font-size:1.32rem;line-height:1.1;margin-bottom:2px}
+.v2-sisters h3{font-size:.86rem;font-weight:900;line-height:1.45;letter-spacing:0}
+.v2-sisters p{font-size:.79rem;color:var(--soft);line-height:1.62;flex:1 1 auto;margin:0}
+.v2-sisters .dm{font-family:"Fredoka",system-ui,sans-serif;font-size:.7rem;letter-spacing:.05em;color:var(--orange);word-break:break-all;margin-top:4px}
+.v2-sisters a.is-hub{background:linear-gradient(180deg,#EFEDF5 0%,#E4E1EC 100%);border-color:rgba(20,18,16,.14);color:#141210}
+.v2-sisters a.is-hub h3{color:#141210}
+.v2-sisters a.is-hub p{color:rgba(20,18,16,.72)}
+.v2-sisters a.is-hub .dm{color:#B04A00}
+@media(max-width:1024px){.v2-sisters{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.v2-sisters{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:460px){.v2-sisters{grid-template-columns:1fr}}
+
+/* */
+.v2-footlinks{display:flex;flex-wrap:wrap;gap:6px 14px}
+.v2-footlinks a{font-size:.82rem}
+</style>
+<!-- LANGPAIR:S -->
+<link rel="alternate" hreflang="zh-Hant" href="https://infucoco.com/">
+<link rel="alternate" hreflang="en" href="https://infucoco.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://infucoco.com/">
+<!-- LANGPAIR:E -->
+<style id='lx-switch-css'>.lx-switch{display:inline-flex;align-items:center;align-self:center;flex:0 0 auto;order:9999;height:1.9em;margin-left:10px;padding-left:10px;border-left:1px solid rgba(128,128,128,.42);color:inherit;opacity:.82;font-family:inherit;font-size:12.8px;font-weight:inherit;letter-spacing:.1em;line-height:1;text-decoration:none;white-space:nowrap}.lx-switch:hover,.lx-switch:focus-visible{opacity:1}@media(max-width:640px){.lx-switch{margin-left:6px;padding-left:6px;font-size:12px}}</style>
+</head>
+<body class="v2">
+
+
+
+
+
+
+<a data-lang-switch href="index.html" hreflang="zh-Hant" aria-label="中文" style="position:fixed;top:auto;bottom:96px;right:16px;z-index:9999;display:inline-block;padding:6px 12px;border-radius:999px;background:#22303f;color:#fff;font:600 14px/1 system-ui,'Noto Sans TC',sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.18)">中文</a>
+
+<header class="site-header"><div class="header-inner">
+<a href="https://infucoco.com/" class="logo" aria-label="infucoco Home Page"><span class="rip">i</span><span class="rip">n</span><span class="rip">f</span><span class="rip">u</span><span class="rip">c</span><span class="rip">o</span><span class="rip">c</span><span class="rip">o</span><small>Cultural &amp; creative digital</small></a>
+<nav class="nav-links">
+  <a href="./index.html" class="active">front page</a>
+  <span class="nav-dd"><button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">AI instruction library<span class="nav-dd-arrow">▾</span></button><div class="nav-dd-panel"><a href="ai-prompt-atlas/index.html"><span class="mm-icon">⌘</span>Instruction library homepage</a><a href="ai-prompt-atlas/ai-prompt-atlas.html"><span class="mm-icon">📚</span>Command Collection 1,300</a><a href="ai-prompt-atlas/ai-prompts.html"><span class="mm-icon">🧩</span>Theme command library 3,000</a><a href="ai-prompt-atlas/story-atlas.html"><span class="mm-icon">✍️</span>Creation command pack 100</a><a href="ai-prompt-atlas/product-atlas.html"><span class="mm-icon">🛍️</span>Opportunity Product Package 110</a><a href="ai-prompt-atlas/mgmt-atlas.html"><span class="mm-icon">📊</span>Management Five Pipe Package 250</a><a href="ai-prompt-atlas/ind-atlas.html"><span class="mm-icon">🏭</span>Industrial Professional Package 240</a><a href="ai-prompt-atlas/all-atlas.html"><span class="mm-icon">🗂️</span>All instructions 4,642</a><a href="ai-prompt-atlas/ai-resources.html"><span class="mm-icon">🔗</span>AI Resource Library 320</a></div></span>
+  <a href="infucoco-iconlib/index.html">tool</a>
+  <a href="stickers.html">digital goods</a>
+  <span class="nav-dd"><button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">infu treasure box<span class="nav-dd-arrow">▾</span></button><div class="nav-dd-panel"><a href="quotes.html"><span class="mm-icon">✨</span></a><a href="quiz.html"><span class="mm-icon">🧘</span>spiritual healing</a><a href="stories.html"><span class="mm-icon">📖</span>story</a></div></span>
+  <a href="game-hub/index.html">game</a><a href="#sisters">sister station</a><a href="member.html">member</a><a href="about.html">about</a>
+</nav>
+<!-- LANGSW:S --><a class="lx-switch" href="../" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換為中文" title="切換為中文">中文</a><!-- LANGSW:E -->
+
+
+
+
+</div></header>
+
+<!-- ============ HERO ============ -->
+<section class="v2-hero">
+  <video class="v2-hero__video" src="assets/video/hero.mp4" autoplay muted loop playsinline preload="auto" poster="assets/webp/infucoco_night_redapple_house_stand.webp" aria-hidden="true"></video>
+  <div class="v2-hero__still" aria-hidden="true"></div>
+  <div class="v2-hero__inner">
+    <div class="v2-ctas v2-hero__ctas v2-rv">
+      <a class="v2-btn v2-btn--solid" href="game-hub/index.html">game chase chase</a>
+      <a class="v2-btn v2-btn--solid" href="ai-prompt-atlas/index.html">Magical AI commands</a>
+    </div>
+    <h1><span class="v2-rip">i</span><span class="v2-rip">n</span><span class="v2-rip">f</span><span class="v2-rip">u</span><span class="v2-rip">c</span><span class="v2-rip">o</span><span class="v2-rip">c</span><span class="v2-rip">o</span></h1>
+  </div>
+  <span class="v2-scroll" aria-hidden="true"></span>
+</section>
+
+<!-- ============ ============ -->
+<section class="v2-sec" id="world">
+  <div class="v2-wrap">
+    <div class="v2-head v2-rv">
+      <span class="v2-eyebrow"><i></i>Imaginary World</span>
+      <h2>walk into<em>fantasy world</em></h2>
+      <p>Each one is a corner to hide in.</p>
+    </div>
+    <div class="v2-bento">
+      <a class="big v2-rv" href="star-blanket.html"><img src="assets/webp/infucoco_rooftop_city_cloud_moon.webp" alt="Girl lies on the grass and points to the beluga whale flying in the sky"><div class="ovl"><span class="tag">Afternoon, above the clouds</span><h3>We are all in a fantasy world</h3><p>There are whales in the sky, and there are people in the grass who are willing to look up.</p></div></a>
+      <a class="v2-rv v2-d1" href="puppy-cuddle.html"><img src="assets/media/infucoco_window_dog_cuddle_moon.webp" alt="Girl holding puppy in front of the window at night, with a bright moon outside the window" loading="eager" decoding="async"><div class="ovl"><span class="tag">night window</span><h3>puppy snuggle</h3><p>Lean on it today</p></div></a>
+      <a class="v2-rv v2-d2" href="hide-and-seek.html"><img src="assets/webp/infucoco_park_bench_mailbox_toy.webp" alt="Girl in costume raising her hands at the door" loading="eager" decoding="async"><div class="ovl"><span class="tag">hide and seek</span><h3>Have you hid?</h3><p>Everything you find is what you want to be found.</p></div></a>
+      <a class="w2 v2-rv v2-d3" href="welcome-home.html"><img src="assets/media/infucoco_entrance_squat_pet_mat.webp" alt="Girl and cat sitting on the crescent moon, floating over the village at night" loading="eager" decoding="async"><div class="ovl"><span class="tag">crescent moon</span><h3>First words after returning home</h3><p>Follow the moonlight and you can find your way home</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ============ -->
+<section class="v2-sec" id="sisters">
+  <div class="v2-wrap">
+    <div class="v2-head v2-rv">
+      <span class="v2-eyebrow"><i></i>Sister Sites</span>
+      <h2>sister station</h2>
+      <p>Other rooms under the same roof: numerology, real estate, antiques, music, stationery, manicure, agriculture, gems, agarwood, pet space, you can check them all one by one.</p>
+    </div>
+    <div class="v2-sisters">
+      <a class="is-self v2-rv" href="https://infucoco.com/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/infucoco.webp" alt="infucoco Cultural and Creative Digital (this site)" loading="lazy" decoding="async"><span class="dm-tag">infucoco.com</span><div class="sb"><h3>🍎 infucoco Digital Fantasy World | Games/Tools/AI Command Library</h3><p>Where you are. The whimsical world of a 3D clay girl: quotes, stories, games and tools.</p></div></a>
+      <a class="v2-rv v2-d1" href="https://liposow.com/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/liposow.webp" alt="Nong Xiangzhi LipoSow" loading="lazy" decoding="async"><span class="dm-tag">liposow.com</span><div class="sb"><h3>🌾 Nong Xiangzhi LipoSow｜Agriculture and UAV Knowledge Base</h3><p>Agriculture and drone knowledge base, new technologies growing in the fields.</p></div></a>
+      <a class="v2-rv v2-d2" href="https://zootecture.com/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/zootecture.webp" alt="ZooTecture" loading="lazy" decoding="async"><span class="dm-tag">zootecture.com</span><div class="sb"><h3>🏠 ZooTecture｜Pet space design and behaviour science</h3><p>Popular science on pet space design and behavior, a functional house where humans and fur babies live together.</p></div></a>
+      <a class="v2-rv v2-d3" href="https://nailput.com/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/nailput.webp" alt="NailPut" loading="lazy" decoding="async"><span class="dm-tag">nailput.com</span><div class="sb"><h3>💅 NailPut Nail Art Knowledge and Buying Guide｜The Most Complete Nail Art Knowledge Base</h3><p>Nail art knowledge and purchasing guide, the most complete nail art knowledge base.</p></div></a>
+      
+      <a class="v2-rv v2-d1" href="https://petlogic.org/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/petlogic.webp" alt="PetLogic Maomao Logic" loading="lazy" decoding="async"><span class="dm-tag">petlogic.org</span><div class="sb"><h3>🐾PetLogic｜Scientifically raising pets, starting from understanding fur babies</h3><p>Raising pets scientifically starts with understanding the behavior of fur babies.</p></div></a>
+      <a class="v2-rv v2-d2" href="https://oudzoo.com/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/oudzoo.webp" alt="Oudzoo Agarwood Encyclopedia" loading="lazy" decoding="async"><span class="dm-tag">oudzoo.com</span><div class="sb"><h3>🪵 Oudzoo Agarwood Knowledge Encyclopedia | The most mysterious smell | The most expensive wood</h3><p>The most mysterious taste, the most expensive wood, the production area and grade can be understood at once.</p></div></a>
+      <a class="v2-rv v2-d3" href="https://fufuloo.com/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/fufuloo.webp" alt="Fufulu" loading="lazy" decoding="async"><span class="dm-tag">fufuloo.com</span><div class="sb"><h3>💍 fufuloo Fufuloo｜Teach you how to understand wealth and purchase, appraise and maintain valuable assets</h3><p>Understand gems and jade: a vernacular encyclopedia for purchase, appraisal, and care.</p></div></a>
+      <a class="v2-rv" href="https://penlulu.com/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/penlulu.webp" alt="Penlulu" loading="lazy" decoding="async"><span class="dm-tag">penlulu.com</span><div class="sb"><h3>🖋️ The whimsical world of Penlulu, a stationery lover + the life story of fountain pens | The vernacular illustrated guide that knows the most about fountain pens and stationery</h3><p>A map of the life of fountain pens and the purchase of stationery, the vernacular illustrated guide that best understands stationery.</p></div></a>
+      <a class="v2-rv v2-d1" href="https://erhuhu.com/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/erhuhu.webp" alt="Erhuhu" loading="lazy" decoding="async"><span class="dm-tag">erhuhu.com</span><div class="sb"><h3>🎻 Erhuhu | Chinese music knowledge encyclopedia and daily current affairs column</h3><p>An encyclopedia of Chinese music knowledge and a daily current affairs column. The musical instruments also have their own backgrounds.</p></div></a>
+      <a class="v2-rv v2-d2" href="https://audizoo.com/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/audizoo.webp" alt="" loading="lazy" decoding="async"><span class="dm-tag">audizoo.com</span><div class="sb"><h3>🎵 audizoo Music Zoo｜Six interactive stations for learning music through games</h3><p>Six interactive stations for learning music through games, where you start playing with your ears first.</p></div></a>
+      <a class="v2-rv v2-d1" href="https://audizoo.com/en/zeng-hou-yi-bells/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/bells.webp" alt="Zeng Hou Yi Chime Bell" loading="lazy" decoding="async"><span class="dm-tag">audizoo.com</span><div class="sb"><h3>🎼 Zeng Hou Yi’s chimes｜Let’s play with the twelve rhythms from 2500 years ago</h3><p>The sounding principle and rhythmic structure of the Warring States chimes are accompanied by a keyboard control, which can directly knock out the pentatonic scale.</p></div></a>
+      <a class="v2-rv v2-d3" href="https://10return.com/en/chinese-classic-library/index.html" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/cls.webp" alt="Read Ten Chapters｜Wanbu Classic Library" loading="lazy" decoding="async"><span class="dm-tag">10return.com</span><div class="sb"><h3>📚 Ten Chapters | Wanbu Classic Library</h3><p>A collection of ten collections of epics on Yi, Confucianism, Taoism and Buddhism, about medical arts, about 13,000 classical documents, free full-text search.</p></div></a>
+      <a class="v2-rv" href="https://10return.com/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/10return.webp" alt="Read Ten Times Star Spirit Universe" loading="lazy" decoding="async"><span class="dm-tag">10return.com</span><div class="sb"><h3>🔮Ten Chapters of Reading のXingling Universe｜Horoscope/Tarot Divination/Book of Changes/Human Chart</h3><p>A complete guide to horoscopes, tarot readings, human horoscopes and zodiac signs.</p></div></a>
+      <a class="v2-rv v2-d1" href="https://331.today/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/331today.webp" alt="331 Gallery" loading="lazy" decoding="async"><span class="dm-tag">331.today</span><div class="sb"><h3>🏺331 Gallery</h3><p>The collection of ceramic antiques and utensils puts the year and kiln mouth into plain English.</p></div></a>
+      <a class="v2-rv v2-d2" href="https://9return.com/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/9return-com.webp" alt="Nine chapters of real estate" loading="lazy" decoding="async"><span class="dm-tag">9return.com</span><div class="sb"><h3>🏙️ Nine chapters of real estate｜From a piece of land to a room</h3><p>From a piece of land to a house: aging, land development, architectural history and real estate calculations.</p></div></a>
+      <a class="v2-rv v2-d3" href="https://9turn.com/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/9turn.webp" alt="Nine Chapters Brocade" loading="lazy" decoding="async"><span class="dm-tag">9turn.com</span><div class="sb"><h3>💎 9turn Hard Asset Investment Collection Platform</h3><p>Hard asset investment collection platform: Only when you understand it can you start.</p></div></a>
+      <a class="v2-rv" href="https://331.fyi/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/331fyi.webp" alt="fyi knowledge notes" loading="lazy" decoding="async"><span class="dm-tag">331.fyi</span><div class="sb"><h3>📝 fyi knowledge notes</h3><p>Common knowledge and popular science notes that you can check at your fingertips, short, accurate, and can be taken away.</p></div></a>
+      <a class="v2-rv v2-d1" href="https://eatscrew.com/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/eatscrew.webp" alt="Eatscrew eat screws" loading="lazy" decoding="async"><span class="dm-tag">eatscrew.com</span><div class="sb"><h3>🔩 Eatscrew Eat screws | Precision Encyclopedia</h3><p>Precision manufacturing and process encyclopedia puts tolerances in human language.</p></div></a>
+                  <a class="v2-rv" href="https://penlulu.com/en/pen-km/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/penlulu-penkm.webp" alt="From stationery control to pen control" loading="lazy" decoding="async"><span class="dm-tag">Penlulu Stationery Controller’s Fantasy World Pen Life Map_20261227pen-km</span><div class="sb"><h3>✒️ From stationery lover to pen lover</h3><p>From your first entry-level pen to a collector’s pen, a complete introduction to the world of pens.</p></div></a>
+      <a class="v2-rv" href="https://liposow.com/en/tech" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/lipo-tech.webp" alt="Drone technology ｜ Nong Xiangzhi LipoSow" loading="lazy" decoding="async"><span class="dm-tag">liposow.com/tech</span><div class="sb"><h3>🚁 Drone technology ｜ Nong Xiangzhi LipoSow</h3><p>Technical foundation of agricultural drones: aircraft model, sensing, AI and automatic flight.</p></div></a>
+      <a class="v2-rv" href="https://9return.com/en/architecture-atlas/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/arch-atlas.webp" alt="World Architecture History · Architecture Atlas | 100 professional articles · 60 major functions" loading="lazy" decoding="async"><span class="dm-tag">Nine Returns_9Return_20261227architecture-atlas</span><div class="sb"><h3>🏛️ World Architecture History · Architecture Atlas｜100 professional articles · 60 major functions</h3><p>From the pyramids to contemporary skyscrapers, 100 professional articles and interactive galleries on the history of architecture.</p></div></a>
+      <a class="v2-rv" href="https://infucoco.com/en/ai-prompt-atlas/ai-prompt-atlas" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/atlas-guide.webp" alt="infucoco｜AI command library tour｜How to use the eight databases" loading="lazy" decoding="async"><span class="dm-tag">infucoco_Digital Fantasy World_20261227ai-prompt-atlas</span><div class="sb"><h3>⌘ infucoco｜AI command library tour｜How to use the eight databases</h3><p>How to use the eight command databases: A navigation map guides you to find the commands you want.</p></div></a>
+      <a class="v2-rv" href="https://infucoco.com/en/game-hub/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/game-hub.webp" alt="infucoco｜Game chase chase" loading="lazy" decoding="async"><span class="dm-tag">infucoco_Digital Fantasy World_20261227game-hub</span><div class="sb"><h3>🎮 infucoco｜Game chasing chase</h3><p>Entrance to seven mini-games: just click in to play, no registration required.</p></div></a>
+<a class="is-hub v2-rv" href="https://9return.com.tw/en/" target="_blank" rel="noopener"><img class="shot" src="assets/sisters/9return-com-tw.webp" alt="Xin Matrix ∞ Xin Media" loading="lazy" decoding="async"><span class="dm-tag">9return.com.tw</span><div class="sb"><h3>🧭Xin Matrix ∞ Xin Media｜Cross-industry vertical content site × SEO/AEO/GEO digital marketing integration platform</h3><p>Cross-industry vertical content site × SEO/AEO/GEO digital marketing integration platform, map of the entire family.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ============ -->
+<section class="v2-sec">
+  <div class="v2-wrap">
+    <div class="v2-head v2-rv">
+      <span class="v2-eyebrow"><i></i>Bedtime</span>
+      <h2>before going to bed<em>three stories</em></h2>
+      <p>Hover the cursor on the card and the story will tell one more sentence.</p>
+    </div>
+    <div class="v2-flips">
+      <a class="v2-story v2-rv" href="fable-star-seed.html">
+        <img src="assets/webp/infucoco_hourglass_sprout_crowd_sit.webp" alt="Seedlings grow in the hourglass, people sit and wait" loading="eager" decoding="async">
+        <div class="v2-story__body"><span class="v2-story__tag">About waiting</span><h3>Plant the seeds of the stars</h3><p>The most precious growth happens in patient waiting.</p><span class="go">Read full text →</span></div>
+      </a>
+      <a class="v2-story v2-rv v2-d1" href="fable-fireworks.html">
+        <img src="assets/webp/infucoco_stage_spotlight_crowd_dusk.webp" alt="Crowd under the spotlight on the stage at dusk" loading="eager" decoding="async">
+        <div class="v2-story__body"><span class="v2-story__tag">About blessing</span><h3>Applaud for other people’s fireworks</h3><p>To truly cheer for others is to light a candle for yourself.</p><span class="go">Read full text →</span></div>
+      </a>
+      <a class="v2-story v2-rv v2-d2" href="fable-cosmic-cafe.html">
+        <img src="assets/webp/infucoco_afterwork_coffee_sidewalk.webp" alt="A cup of coffee on the sidewalk after get off work" loading="eager" decoding="async">
+        <div class="v2-story__body"><span class="v2-story__tag">About rest</span><h3>Stardust Cafe</h3><p>Allowing yourself to rest is to recharge for the future.</p><span class="go">Read full text →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTRO ============ -->
+<section class="v2-intro">
+  <div class="v2-wrap">
+    <div class="v2-intro__card v2-rv">
+      <div class="v2-pills">
+        <span class="v2-pill"><b>V2 integrated version</b></span>
+        <span class="v2-pill">Creative Fantasy × PROMPT ATLAS</span>
+        <span class="v2-pill">5,320 instructions are online</span>
+      </div>
+      <h2>A world to hide in,<br>One that can be found and copied<em>command library</em></h2>
+      <p class="v2-intro__p">Stories, sayings, healing games and tool treasure chests now have an extra layer of brain: an AI command library of 100 themes × 30 task types, cataloged according to the DDC Dewey classification, and you can copy and use it after filling in the variables.</p>
+
+      <form class="v2-search" action="ai-prompt-atlas/index.html" method="get" role="search">
+        <input type="search" name="q" id="v2q" placeholder="What instructions are you looking for? Examples: Brand positioning, SEO, briefings, risk assessments…" autocomplete="off" aria-label="Search AI commands">
+        <button type="submit">Search 5,320 items</button>
+      </form>
+      <div class="v2-hots">
+        <span>Popular</span>
+        <a href="ai-prompt-atlas/index.html?q=%E5%93%81%E7%89%8C%E5%AE%9A%E4%BD%8D">Brand positioning</a>
+        <a href="ai-prompt-atlas/index.html?q=seo">SEO</a>
+        <a href="ai-prompt-atlas/index.html?q=%E7%B0%A1%E5%A0%B1">briefing</a>
+        <a href="ai-prompt-atlas/index.html?q=%E9%A0%90%E7%AE%97">Budget</a>
+        <a href="ai-prompt-atlas/index.html?q=%E8%87%AA%E5%8B%95%E5%8C%96">automation</a>
+        <a href="ai-prompt-atlas/index.html?q=%E9%A2%A8%E9%9A%AA">risk</a>
+        <a href="ai-prompt-atlas/index.html?q=%E6%95%99%E8%82%B2%E8%A8%93%E7%B7%B4">Education and training</a>
+      </div>
+
+      <div class="v2-ctas">
+        <a class="v2-btn v2-btn--brand" href="#atlas">Enter the AI ​​command library</a>
+        <a class="v2-btn v2-btn--outline" href="#world">Enter the world of fantasy</a>
+        <a class="v2-btn v2-btn--outline" href="game-hub/index.html"></a>
+        <a class="v2-btn v2-btn--outline" href="infucoco-iconlib/index.html">Tool treasure chest</a>
+      </div>
+
+      <div class="v2-stats">
+        <div><b><i>5,320</i></b><span>instructions</span></div>
+        <div><b><i>100</i></b><span>topics</span></div>
+        <div><b><i>30</i></b><span>task type</span></div>
+        <div><b><i>10</i></b><span>DDC categories</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ============ -->
+<section class="v2-sec" id="dual">
+  <div class="v2-wrap">
+    <div class="v2-head v2-rv">
+      <span class="v2-eyebrow"><i></i>Two Engines</span>
+      <h2>aside<em>Heal</em>, one side<em>work</em></h2>
+      <p>V2 connects two worlds that originally existed separately: the soft content universe and the precise command universe. One roof, two breaths.</p>
+    </div>
+    <div class="v2-dual">
+      <div class="v2-engine v2-engine--warm v2-rv">
+        <div class="v2-engine__k">Soft Side</div>
+        <h3>Cultural and creative universe</h3>
+        <p>Use it when you are tired. Stories, quotes, spiritual quizzes, healing games, as well as stickers and illustrations that can be taken away.</p>
+        <div class="v2-engine__links">
+          <a href="stories.html"></a><a href="quotes.html">Spiritual Quotes</a><a href="quiz.html">spiritual healing</a><a href="game-hub/index.html"></a><a href="stickers.html">digital goods</a><a href="infucoco-iconlib/index.html">Tool treasure chest</a>
+        </div>
+        <div class="v2-engine__foot">Entrance: Story → One sentence → A corner where you can hide for five minutes.</div>
+      </div>
+      <div class="v2-engine v2-engine--cool v2-rv v2-d1">
+        <div class="v2-engine__k">Sharp Side</div>
+        <h3>command universe</h3>
+        <p>Use it when you need to hand something over. From getting started to risk assessment, 30 task types are prepared at once, and you can copy them directly after filling in the variables.</p>
+        <div class="v2-engine__links">
+          <a href="ai-prompt-atlas/index.html">Instruction library homepage</a><a href="ai-prompt-atlas/ai-prompts.html">Topics 3,000</a><a href="ai-prompt-atlas/ai-prompt-atlas.html">Encyclopedia 1,300</a><a href="ai-prompt-atlas/story-atlas.html">Creation 100</a><a href="ai-prompt-atlas/product-atlas.html">Business Opportunities 110</a><a href="ai-prompt-atlas/mgmt-atlas.html">Five pipes 250</a><a href="ai-prompt-atlas/ai-resources.html">Resource Library 320</a>
+        </div>
+        <div class="v2-engine__foot">Entrance: Find a command → change your information → produce a deliverable job.</div>
+      </div>
+    </div>
+    <div class="v2-bridge v2-rv"><b>V2 integration point</b><span>｜</span><span>The same brand, the same set of visuals, and the same movement line: content is directed to the tool, and the tool reads back the content.</span></div>
+  </div>
+</section>
+
+<!-- ============ AI ============ -->
+<section class="v2-atlas" id="atlas">
+  <div class="v2-wrap">
+    <div class="v2-head v2-rv">
+      <span class="v2-eyebrow"><i></i>Prompt Atlas</span>
+      <h2>AI instruction library <em>PROMPT ATLAS</em></h2>
+      <p>Treat prompt words as infrastructure: unified cataloging, unified variables, and unified output format. All marked with DDC Dewey Decimal Classification, indexable, transferable, and traceable.</p>
+    </div>
+
+    <div class="v2-atlas__bar v2-rv">
+      <p>Whole site <b>5,320</b> Commands: 6 theme libraries plus 1 resource library, plus community production package <b>322</b> Articles are collected in pages, and all can be viewed in cards, lists, and tables.</p>
+      <a class="v2-btn v2-btn--solid" href="ai-prompt-atlas/index.html">Open the command library homepage →</a>
+    </div>
+
+    <div class="v2-db">
+      <a class="v2-rv" href="ai-prompt-atlas/ai-prompts.html"><span class="v2-db__tag">CORE</span><span class="v2-db__n">3,000</span><span class="v2-db__t">Theme command library</span><span class="v2-db__d">100 topics × 30 task types, most people can start here.</span></a>
+      <a class="v2-rv v2-d1" href="ai-prompt-atlas/ai-prompt-atlas.html"><span class="v2-db__tag">ATLAS</span><span class="v2-db__n">1,300</span><span class="v2-db__t">AI command collection</span><span class="v2-db__d">Cross-domain general instructions, writing, analysis, and decision-making can be completed in one go.</span></a>
+      <a class="v2-rv v2-d2" href="ai-prompt-atlas/ai-resources.html"><span class="v2-db__tag">TOOLS</span><span class="v2-db__n">320</span><span class="v2-db__t">AI resource library</span><span class="v2-db__d">With models, data sets, tools and reviews, selection no longer depends on feeling.</span></a>
+      <a class="v2-rv" href="ai-prompt-atlas/story-atlas.html"><span class="v2-db__tag">STORY</span><span class="v2-db__n">100</span><span class="v2-db__t">Create command package</span><span class="v2-db__d">For novels, movies, storyboards and character settings, the skeleton must be established before writing.</span></a>
+      <a class="v2-rv v2-d1" href="ai-prompt-atlas/product-atlas.html"><span class="v2-db__tag">BIZ</span><span class="v2-db__n">110</span><span class="v2-db__t">Business opportunity product package</span><span class="v2-db__d">Product selection, positioning, shelving and copywriting are all done right on the e-commerce site.</span></a>
+      <a class="v2-rv v2-d2" href="ai-prompt-atlas/mgmt-atlas.html"><span class="v2-db__tag">MGMT</span><span class="v2-db__n">250</span><span class="v2-db__t">Management five-tube package</span><span class="v2-db__d">There are fifty management instructions for each of the five departments: production, sales, people, development, and wealth.</span></a>
+      <a class="v2-rv" href="ai-prompt-atlas/ind-atlas.html"><span class="v2-db__tag">IND</span><span class="v2-db__n">240</span><span class="v2-db__t">Industrial professional package</span><span class="v2-db__d">Vertical industry know-how, put the jargon into instructions.</span></a>
+      <a class="v2-rv v2-d1" href="ai-prompt-atlas/all-atlas.html#tab=soc"><span class="v2-db__tag">SOC</span><span class="v2-db__n">322</span><span class="v2-db__t">Community production package</span><span class="v2-db__d">Posts, scripts, graphics, and schedules are all published once in a day’s community.</span></a>
+      <a class="v2-rv v2-d2 is-wide" href="ai-prompt-atlas/all-atlas.html"><span class="v2-db__tag">ALL</span><span class="v2-db__n">4,642</span><span class="v2-db__t">Master list of all instructions</span><span class="v2-db__d">If you want to see the whole picture, start here: you can switch between card, list, and table views, and you can also export TXT/MD/JSON.</span></a>
+    </div>
+
+    <div class="v2-filters v2-rv">
+      <div class="v2-frow">
+        <span>DDC ten categories</span>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=0"><em>000</em>General category・Information science</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=1"><em>100</em>philosophy and psychology</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=3"><em>300</em>Social Sciences</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=4"><em>400</em>language</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=5"><em>500</em>natural science</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=6"><em>600</em>Technology application</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=7"><em>700</em></a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=8"><em>800</em>literature</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#ddc=9"><em>900</em>Historical and geographical tourism</a>
+      </div>
+      <div class="v2-frow">
+        <span>task type</span>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E5%85%A5%E9%96%80%E6%8C%87%E5%8D%97">Getting Started Guide</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90">In-depth analysis</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E6%AF%94%E8%BC%83%E9%81%B8%E5%9E%8B">Compare options</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E5%95%8F%E9%A1%8C%E8%A8%BA%E6%96%B7">Problem diagnosis</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E5%9F%B7%E8%A1%8C%E6%B8%85%E5%96%AE">Execution Checklist</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E8%85%B3%E6%9C%AC%E6%92%B0%E5%AF%AB"></a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0">risk assessment</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E5%84%AA%E5%8C%96%E5%BB%BA%E8%AD%B0">Optimization suggestions</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html#mode=%E8%B6%A8%E5%8B%A2%E9%A0%90%E6%B8%AC">Trend forecast</a>
+        <a class="v2-chip" href="ai-prompt-atlas/index.html">+ 21 other types</a>
+      </div>
+    </div>
+
+    <div class="v2-flow v2-rv">
+      <div><b>1</b><h4>try to find</h4><p>Search with keywords, or directly click on DDC categories and task types to narrow down the scope first.</p></div>
+      <div><b>2</b><h4>fill</h4><p>Each command has a variable capsule, which can be replaced with your brand, product, and number. You can select multiple options.</p></div>
+      <div><b>3</b><h4>pay</h4><p>Copy the complete command with one click and paste it into any model to run it; you can export TXT/MD/JSON if you need to archive it.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ============ -->
+<section class="v2-sec">
+  <div class="v2-wrap">
+    <div class="v2-head v2-rv">
+      <span class="v2-eyebrow"><i></i>Play</span>
+      <h2>Play first<em>These models</em></h2>
+      <p>Just move your fingers and your brain can take a break.</p>
+    </div>
+    <div class="v2-games">
+      <a class="v2-rv" href="play.html"><div class="thumb" style="background-image:url('assets/webp/game_g01.webp')"><span class="cat">reaction</span></div><div class="info"><h4>catch the rainbow balloon</h4><p>The rainbow slowly rises, reaching out to catch the whole ball of spring.</p></div></a>
+      <a class="v2-rv v2-d1" href="play.html"><div class="thumb" style="background-image:url('assets/webp/game_g04.webp')"><span class="cat">reaction</span></div><div class="info"><h4>Catching glowing fireflies</h4><p>Turning off the lights gently at night, I held the fireflies in my hands.</p></div></a>
+      <a class="v2-rv v2-d2" href="play.html"><div class="thumb" style="background-image:url('assets/webp/game_g07.webp')"><span class="cat">reaction</span></div><div class="info"><h4>Bubble clicking contest</h4><p>Bubbles one by one, when you touch them, you will laugh out loud.</p></div></a>
+    </div>
+    <div class="v2-more"><a class="v2-btn v2-btn--ink" href="game-hub/index.html">See more healing games →</a></div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="v2-sec">
+  <div class="v2-wrap">
+    <div class="v2-join v2-rv">
+      <div>
+        <h2>Like the rhythm here?<br>Keep both worlds in your pocket.</h2>
+        <p>By becoming a member, you can collect commands, synchronize your favorite stories, and receive notifications of new command packs and stickers being released as soon as possible.</p>
+      </div>
+      <div class="v2-join__btns">
+        <a class="v2-btn v2-btn--solid" href="member.html">Become a member</a>
+        <a class="v2-btn v2-btn--glass" href="https://line.me/ti/p/331.today" target="_blank" rel="noopener">LINE Contact</a>
+        <a class="v2-btn v2-btn--glass" href="about.html">About infucoco</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer"><div class="footer-inner">
+<div class="footer-col"><h4 style="font-size:1.2rem">infucoco The whimsical world of cultural and creative digital</h4><p>Soft content, precise tools.</p></div>
+<div class="footer-col"><details class="footer-drop"><summary>Heal</summary><ul><li><a href="quotes.html">Spiritual Quotes</a></li><li><a href="stories.html"></a></li><li><a href="quiz.html">spiritual healing</a></li><li><a href="game-hub/index.html"></a></li></ul></details></div>
+<div class="footer-col"><details class="footer-drop"><summary>AI instruction library</summary><ul><li><a href="ai-prompt-atlas/index.html">Instruction library homepage</a></li><li><a href="ai-prompt-atlas/ai-prompts.html">Theme command library 3,000</a></li><li><a href="ai-prompt-atlas/ai-prompt-atlas.html">Command Collection 1,300</a></li><li><a href="ai-prompt-atlas/all-atlas.html">All instructions 4,642</a></li><li><a href="ai-prompt-atlas/ai-resources.html">AI Resource Library 320</a></li></ul></details></div>
+<div class="footer-col"><details class="footer-drop"><summary>Sitemap</summary><ul><li><a href="infucoco-iconlib/index.html">Tool treasure chest</a></li><li><a href="stickers.html">digital goods</a></li><li><a href="#sisters">sister station</a></li><li><a href="member.html">member</a></li><li><a href="about.html">about</a></li><li><a href="sitemap.html">full map</a></li></ul></details></div>
+</div><div class="footer-credit">Planning × Design × Development × Internet Marketing: Shu Anjing Studi-O　<a href="tel:0968222201">0968-222201</a>　<a href="https://line.me/ti/p/331.today" target="_blank" rel="noopener">LINE</a></div><div class="footer-bottom" style="padding-top:10px"><p style="margin:0 0 6px">For you who are tired, an infu world: stories × golden sentences × games × spiritual healing × digital products × AI command library.</p><p style="margin:0">✉️ infucoco@gmail.com</p><p style="margin-top:6px">© 2026 infucoco The whimsical world of cultural and creative digital</p></div><div class="footer-notice"><br>Disclaimer: The quotes, stories and spiritual tests on this website are for leisure reference only and do not constitute medical or psychological consultation advice. If you feel unwell, please seek professional assistance. The contents of the AI ​​command library are examples of prompt words. Please check the accuracy of the data by yourself before use.</div></footer>
+
+<div class="float-actions" id="float-nav"><div class="nav-list"><a href="https://infucoco.com/">front page</a><a href="https://infucoco.com/ai-prompt-atlas/">AI instruction library</a><a href="https://infucoco.com/infucoco-iconlib/index.html">tool</a><a href="https://infucoco.com/game-hub/index.html">game</a><a href="https://infucoco.com/quotes.html"></a><a href="https://infucoco.com/quiz.html">spiritual healing</a><a href="https://infucoco.com/stories.html">story</a><a href="https://infucoco.com/gallery.html">infu treasure box</a><a href="https://infucoco.com/stickers.html">digital goods</a><a href="https://infucoco.com/member.html">member</a><a href="https://infucoco.com/about.html">about</a></div><div class="fab-bar"><a href="https://infucoco.com/" class="home" title="Return to home page">🏠</a><button class="back" onclick="history.back()" title="Go back to previous page">←</button><a href="https://line.me/ti/p/331.today" class="line-btn" target="_blank" rel="noopener" title="LINE Contact">LINE</a><button class="menu" onclick="document.getElementById('float-nav').classList.toggle('open')" aria-label="Menu"></button></div></div>
+
+<script>
+(function(){
+  /* Hero */
+  var v=document.querySelector('.v2-hero__video'),s=document.querySelector('.v2-hero__still');
+  if(v&&s){
+    var fade=function(){s.classList.add('fade');};
+    v.addEventListener('playing',fade,{once:true});
+    v.addEventListener('canplay',function(){setTimeout(fade,600);},{once:true});
+    setTimeout(fade,3500);
+  }
+  /* */
+  var f=document.querySelector('.v2-search');
+  if(f){f.addEventListener('submit',function(e){
+    var i=document.getElementById('v2q');
+    if(!i||!i.value.trim()){e.preventDefault();if(i)i.focus();}
+  });}
+})();
+</script>
+<script src="js/infucoco-app.js" defer></script>
+<div class="site-index-link" style="text-align:center;padding:18px 0;font-size:14px"><a href="all-pages.html">Full site index</a></div>
+
+
+</body>
+</html>
+
+
+
+
+
+

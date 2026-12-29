@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/atlas-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/icons/atlas-16.png">
+<link rel="alternate icon" href="../assets/icons/atlas.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/atlas-180.png">
+<meta name="theme-color" content="#2D1B69">
+<title>infucoco｜Business management instruction library 250 items</title>
+<meta name="description" content="250 items in the five-management package: instruction templates for the five major management functions of production, marketing, human resources, R&D, and finance, covering meetings, performance, budgeting, and process improvement.">
+<meta name="author" content="infucoco">
+<link rel="canonical" href="https://infucoco.com/en/ai-prompt-atlas/mgmt-atlas.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="infucoco The whimsical world of cultural and creative digital">
+<meta property="og:title" content="250 operation and management instruction libraries｜infucoco AI instruction library">
+<meta property="og:description" content="250 items in the five-management package: instruction templates for the five major management functions of production, marketing, human resources, R&D, and finance, covering meetings, performance, budgeting, and process improvement.">
+<meta property="og:url" content="https://infucoco.com/ai-prompt-atlas/mgmt-atlas">
+<meta property="og:image" content="https://infucoco.com/en/assets/img/og/og-home-hero-shot-en-1200x630-02.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="250 operation and management instruction libraries｜infucoco AI instruction library">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="250 operation and management instruction libraries｜infucoco AI instruction library">
+<meta name="twitter:description" content="250 items in the five-management package: instruction templates for the five major management functions of production, marketing, human resources, R&D, and finance, covering meetings, performance, budgeting, and process improvement.">
+<meta name="twitter:image" content="https://infucoco.com/en/assets/img/og/og-home-hero-shot-en-1200x630-02.png">
+
+<meta name="author" content="infucoco">
+
+<meta name="author" content="infucoco">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@600;700;900&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f7f5f9;--panel:#fff;--panel2:#f1edf7;--line:#e6e0ee;--line2:#d3c9e2;
+  --txt:#191325;--txt2:#504463;--txt3:#8779a0;
+  --acc:#7c3aed;--acc2:#c026d3;--code:#faf7fe;--code-t:#3f3157;
+  --fill:#efe4ff;--fill-t:#5b1fb8;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --sans:'Noto Sans SC',-apple-system,'Microsoft JhengHei','PingFang TC',sans-serif;
+  --serif:'Noto Serif SC','Songti TC',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:var(--sans);line-height:1.7;
+  background-image:radial-gradient(820px 440px at 8% -8%,rgba(124,58,237,.10),transparent 60%),radial-gradient(700px 400px at 92% 0%,rgba(192,38,211,.08),transparent 60%);
+  background-attachment:fixed;}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px}
+.mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#fff;font-family:var(--mono);font-size:12px;
+  background:linear-gradient(135deg,#7c3aed,#c026d3)}
+.nm{font-family:var(--serif);font-weight:900;font-size:16px}
+.nm em{font-style:normal;color:var(--acc)}
+.sub{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.5px}
+#q{flex:1;min-width:190px;padding:9px 13px;border-radius:9px;border:1px solid var(--line);background:var(--panel);color:var(--txt);font-family:var(--sans);font-size:13px;outline:none}
+#q:focus{border-color:rgba(124,58,237,.5);box-shadow:0 0 0 3px rgba(124,58,237,.1)}
+.wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+.hero{background:linear-gradient(160deg,#fff,#f4effc);border:1px solid var(--line);border-radius:16px;padding:26px 24px;margin-bottom:16px}
+.hero h1{font-family:var(--serif);font-size:clamp(22px,3vw,32px);font-weight:900;line-height:1.32;margin-bottom:8px}
+.hero h1 span{background:linear-gradient(100deg,#7c3aed,#c026d3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:13px;color:var(--txt2);max-width:700px}
+.hero .hint{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.hero .hint span{font-size:11.5px;color:var(--acc);background:rgba(124,58,237,.08);border:1px solid rgba(124,58,237,.2);border-radius:6px;padding:3px 8px}
+.filters{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-bottom:18px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:var(--panel);position:sticky;top:58px;z-index:40}
+.chip{font-size:12px;padding:4px 10px;border-radius:7px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);transition:.15s;white-space:nowrap}
+.chip:hover{border-color:var(--line2);color:var(--txt)}
+.chip.on{background:rgba(124,58,237,.11);border-color:rgba(124,58,237,.45);color:var(--acc)}
+.lbl{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.4px}
+.spacer{flex:1}
+.count{font-family:var(--mono);font-size:11px;color:var(--txt3)}
+.sec{margin-bottom:34px}
+.ddc{font-family:var(--mono);font-size:9.5px;font-weight:500;color:var(--acc);background:rgba(124,58,237,.09);
+  border:1px solid rgba(124,58,237,.24);border-radius:4px;padding:2px 5px;flex-shrink:0;white-space:nowrap;margin-top:1px}
+.sechd{display:flex;align-items:baseline;gap:10px;padding-bottom:9px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.sechd h2{font-family:var(--serif);font-size:18px;font-weight:700}
+.sechd span{font-size:11.5px;color:var(--txt3)}
+.sechd b{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--txt3);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(370px,1fr));gap:13px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px;display:flex;flex-direction:column;gap:9px;transition:border-color .18s,box-shadow .18s}
+.card:hover{border-color:rgba(124,58,237,.3);box-shadow:0 14px 32px -22px rgba(25,19,37,.32)}
+.card h3{font-size:14px;font-weight:700;display:flex;align-items:flex-start;gap:7px}
+.card h3 b{font-weight:700;flex:1}
+.lv{font-family:var(--mono);font-size:9px;padding:2px 5px;border-radius:5px;margin-top:2px;flex-shrink:0}
+.lv1{color:#0b8a63;background:rgba(11,138,99,.1);border:1px solid rgba(11,138,99,.28)}
+.lv2{color:#7c3aed;background:rgba(124,58,237,.1);border:1px solid rgba(124,58,237,.26)}
+.lv3{color:#b3186b;background:rgba(179,24,107,.09);border:1px solid rgba(179,24,107,.24)}
+.d{font-size:12.5px;color:var(--txt2);line-height:1.6}
+.vars{border:1px dashed var(--line2);border-radius:9px;padding:9px 10px;background:#fcfaff;display:flex;flex-direction:column;gap:7px}
+.vhd{font-family:var(--mono);font-size:9.5px;color:var(--txt3);letter-spacing:1.2px;display:flex;align-items:center;gap:6px}
+.vhd b{color:var(--acc);font-weight:500}
+.vrow{display:flex;align-items:flex-start;gap:7px}
+.vrow label{flex:none;min-width:74px;max-width:92px;font-size:11px;color:var(--txt2);font-family:var(--mono);background:var(--panel2);border:1px solid var(--line);border-radius:5px;padding:3px 5px;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:help}
+.vrow input,.vrow textarea{flex:1;min-width:0;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;font-family:var(--sans);font-size:11.5px;color:var(--txt);outline:none}
+.vrow input:focus,.vrow textarea:focus{border-color:rgba(124,58,237,.5);box-shadow:0 0 0 3px rgba(124,58,237,.09)}
+.vrow textarea{resize:vertical;min-height:42px;line-height:1.55}
+.vfield{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.vchips{display:flex;flex-wrap:wrap;gap:4px}
+.vo{font-size:10px;padding:1px 7px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);line-height:1.6;flex:none}
+.vo:hover{border-color:rgba(124,58,237,.5);color:var(--acc)}
+.vo.on{background:rgba(124,58,237,.12);border-color:var(--acc);color:var(--acc);font-weight:600}
+.vo.on:after{content:" ✓";font-size:9px}
+.p{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:10px;font-family:var(--mono);font-size:11.5px;line-height:1.75;color:var(--code-t);white-space:pre-wrap;word-break:break-word;max-height:170px;overflow:auto}
+.p mark{background:var(--fill);color:var(--fill-t);border-radius:3px;padding:0 2px;font-weight:500}
+.p .ph{background:#fff3d6;color:#8a5a00;border-radius:3px;padding:0 2px;border:1px dashed #e0b463}
+.ft{display:flex;gap:6px;align-items:center;margin-top:auto}
+.ft .tag{font-size:10px;color:var(--txt3);background:var(--panel2);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-family:var(--mono)}
+.btn{margin-left:auto;font-size:11px;padding:5px 12px;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);white-space:nowrap}
+.btn:hover{border-color:rgba(124,58,237,.45);color:var(--acc)}
+.btn.main{background:linear-gradient(135deg,#7c3aed,#c026d3);color:#fff;border:none;font-weight:700}
+.btn.main:hover{color:#fff;filter:brightness(1.06)}
+.btn.done{background:#f3ecff;color:var(--acc);border:1px solid rgba(124,58,237,.45)}
+.empty{padding:60px 20px;text-align:center;color:var(--txt3);font-size:13px}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);background:#191325;color:#fff;font-size:12.5px;font-weight:700;padding:8px 16px;border-radius:8px;opacity:0;pointer-events:none;transition:.22s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+footer{text-align:center;padding:24px;font-size:11px;color:var(--txt3);font-family:var(--mono)}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.bar{padding:10px 14px}.wrap{padding:16px 14px 60px}.filters{top:54px;overflow-x:auto}.vrow label{min-width:62px}}
+.xnav{border-bottom:1px solid var(--line);background:#fff}
+.xnav .in{max-width:1240px;margin:0 auto;padding:7px 20px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.xnav .lb{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.2px;margin-right:2px}
+.xnav a{font-size:12px;padding:3px 10px;border-radius:7px;border:1px solid var(--line);color:var(--txt2);text-decoration:none;background:#fff}
+.xnav a:hover{border-color:rgba(124,58,237,.5);color:var(--acc)}
+.xnav a.on{background:rgba(124,58,237,.1);border-color:rgba(124,58,237,.4);color:var(--acc);font-weight:700}
+</style>
+
+<style id="premium-ui">
+/* ===== ・・ v5.1===== */
+:root{
+  --bg:#efece4;--paper:#fbf9f3;--paper2:#f4f0e7;--paper3:#eeeade;
+  --panel:#fbf9f3;--panel2:#f2eee5;--line:#e2ddd1;--line2:#cdc7b9;
+  --txt:#16171a;--txt2:#23252a;--txt3:#33353b;
+  --acc:#1f2b3d;--acc2:#a0784a;
+  --shadow:0 1px 2px rgba(22,23,26,.05),0 10px 28px rgba(22,23,26,.05);
+  --sans:'Noto Sans SC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;
+  --serif:'Noto Serif SC','Songti TC',serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg)!important;
+  background-image:linear-gradient(180deg,#f2efe7 0%,#ebe7de 100%)!important;background-attachment:fixed!important;
+  color:var(--txt);font-family:var(--sans);line-height:1.72;letter-spacing:.005em;
+  -webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+::selection{background:#dde2ea;color:#16171a}
+a{color:var(--acc)}
+/* ---------- ---------- */
+header{background:rgba(251,249,243,.92)!important;backdrop-filter:blur(18px) saturate(140%);
+  border-bottom:1px solid var(--line)!important;box-shadow:none!important}
+.mark{background:var(--txt)!important;background-image:none!important;border-radius:9px!important;
+  font-weight:600;letter-spacing:.06em;box-shadow:none!important}
+.nm{font-family:var(--serif);font-weight:700!important;letter-spacing:.01em;color:var(--txt)}
+.nm em{color:var(--acc2)!important;font-style:normal;font-weight:700}
+.sub{font-family:var(--mono);font-size:9.5px!important;letter-spacing:.16em;color:var(--txt3)!important;text-transform:uppercase}
+.stat{color:var(--txt3)!important;font-size:10.5px!important;letter-spacing:.04em}
+.stat b{color:var(--txt)!important;font-weight:600}
+/* ---------- ---------- */
+.wrap{padding:22px 20px 64px}
+.hero{background:var(--paper)!important;background-image:none!important;border:1px solid var(--line)!important;
+  border-radius:18px!important;padding:26px 28px!important;box-shadow:var(--shadow)}
+.hero h1{font-family:var(--serif);font-size:clamp(22px,2.5vw,30px)!important;font-weight:700!important;
+  line-height:1.34;letter-spacing:-.01em;margin-bottom:10px}
+.hero h1 span{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--acc2)!important;font-weight:700}
+.hero p{font-size:13px!important;line-height:1.85;color:var(--txt2)!important;max-width:900px}
+h1,h2,h3,h4,h5,.nm,.hero h1,.det h4,.bx h3,.modal h3,.sechd{font-weight:700!important;letter-spacing:-.005em}
+/* ---------- ---------- */
+.tabs{background:#e7e3d8!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  padding:5px!important;gap:3px!important;box-shadow:inset 0 1px 2px rgba(22,23,26,.04)!important;backdrop-filter:blur(12px)}
+.tab{background:#f7f3ea!important;border:1px solid transparent!important;color:var(--txt2)!important;
+  border-radius:10px!important;padding:6px 12px!important;font-weight:500!important;letter-spacing:.01em;
+  transition:background .16s,color .16s,box-shadow .16s!important}
+.tab:hover{background:#fdfbf5!important;color:var(--txt)!important}
+.tab.on{background:#fffdf8!important;border-color:var(--line)!important;color:var(--txt)!important;font-weight:600!important;
+  box-shadow:0 1px 2px rgba(22,23,26,.07),0 2px 6px rgba(22,23,26,.04)!important}
+.tab.on i{color:var(--acc2)!important}
+.tab i{font-size:9.5px!important;color:var(--txt3)!important;letter-spacing:.03em}
+.tab .caret{opacity:.55!important;font-size:0!important;width:5px;height:5px;margin-left:7px;display:inline-block;
+  border-right:1.4px solid #3a3c42;border-bottom:1.4px solid #3a3c42;transform:rotate(45deg) translateY(-2px)}
+.tab:hover .caret{border-color:var(--txt)!important}
+/* ---------- chips ---------- */
+.subtabs{background:#f2eee4!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 10px!important;margin:2px 0 10px!important}
+.fchip{background:#fdfbf6!important;border:1px solid var(--line)!important;color:var(--txt2)!important;
+  border-radius:999px!important;font-weight:500!important;font-size:12px!important;padding:5px 13px!important;
+  transition:background .14s,color .14s,border-color .14s!important}
+.fchip:hover{background:#fff!important;border-color:var(--line2)!important;color:var(--txt)!important}
+.fchip.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important;font-weight:600!important}
+.fchip.on b{color:rgba(255,255,255,.62)!important}
+.fchip b{color:var(--txt3)!important;font-weight:500!important;font-size:10.5px!important;margin-left:5px}
+/* ---------- ---------- */
+.tools{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 12px!important;margin:0 0 8px!important;color:var(--txt3)!important;font-size:11.5px!important;
+  gap:10px!important;box-shadow:0 1px 2px rgba(22,23,26,.03)}
+.tools button,.tools a{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important;padding:5px 11px!important}
+.tools button:hover,.tools a:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.tools button.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.filters{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 12px!important;margin:0 0 8px!important;color:var(--txt3)!important;font-size:11.5px!important;gap:8px!important}
+.filters select,.fsel,.vset input,.vset select{background:#fdfbf6!important;border:1px solid var(--line)!important;
+  border-radius:8px!important;color:var(--txt)!important;font-weight:500!important;font-size:11.5px!important}
+.filters button{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important;padding:5px 10px!important}
+.filters button:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.filters button.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.filters button.on i{color:rgba(255,255,255,.62)!important}
+.vset{margin:0 0 10px!important;flex-wrap:wrap!important;background:var(--paper)!important;
+  border:1px solid var(--line)!important;border-radius:12px!important;color:var(--txt2)!important;padding:9px 14px!important}
+.vset b{color:var(--txt)!important;font-size:10.5px!important;letter-spacing:.12em;text-transform:uppercase;font-weight:600!important}
+.vset label{color:var(--txt3)!important;font-size:11px!important}
+.vset .hint{color:var(--txt3)!important;font-size:10.5px!important}
+/* ---------- ---------- */
+.list{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:var(--shadow);overflow:hidden}
+.ghead{background:#f3efe6!important;border-bottom:1px solid var(--line2)!important;color:var(--txt3)!important;
+  font-size:9.5px!important;letter-spacing:.14em!important;text-transform:uppercase;padding:10px 16px!important;font-weight:600!important}
+.grp{background:#f6f2e9!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important;
+  color:var(--txt)!important;font-weight:600!important;font-size:12px!important;letter-spacing:.02em;padding:8px 16px!important}
+.grp b{color:var(--txt3)!important;font-weight:500!important;letter-spacing:.06em}
+.row{background:#fdfbf6!important;border-bottom:1px solid #eae5d9!important;border-left:0!important;
+  padding:9px 16px!important;font-size:13px!important;border-radius:0!important;transition:background .14s!important}
+.row:hover{background:#f7f3ea!important}
+.row.open{background:#fffdf8!important;box-shadow:inset 2px 0 0 var(--acc)!important}
+.row.cur{background:#f7f3ea!important;outline:1px solid var(--line2)!important;outline-offset:-1px!important}
+.row .no{color:#33353b!important;font-size:10px!important;letter-spacing:.04em}
+.row .tt{font-weight:600!important;color:var(--txt)!important;letter-spacing:.005em}
+.row .tt em{font-weight:400!important;color:var(--txt3)!important;font-size:12px!important}
+.row .ct{color:var(--txt3)!important;font-size:11.5px!important}
+.row .dd{color:var(--txt2)!important;font-size:10px!important;letter-spacing:.06em}
+.row .pn{color:#33353b!important;font-size:10px!important}
+.row .lv{color:var(--txt3)!important;font-size:10px!important;letter-spacing:.06em;border:1px solid var(--line)!important;
+  border-radius:5px;padding:0 5px;justify-self:center;background:#f4f0e6}
+.row .no .st{color:#c2beb2!important}
+.row .no .st.on{color:var(--acc2)!important}
+.row .tt .tgx{background:#efe9dc!important;color:#2b2d33!important;border:0!important;border-radius:5px!important;
+  font-weight:500!important;font-size:9px!important;padding:1px 5px!important;letter-spacing:.03em}
+.row .tt .tgx:hover{background:var(--txt)!important;color:#fff!important}
+.row .tt .lb{background:#f4ede2!important;color:#6b4a24!important;opacity:1!important;font-size:9px!important;
+  border-radius:4px!important;letter-spacing:.04em;padding:1px 5px!important}
+/* ---------- ---------- */
+.det{background:#f6f2e9!important;border-bottom:1px solid #eae5d9!important;padding:14px 18px 20px 72px!important}
+.det .meta{color:var(--txt3)!important;font-size:10.5px!important;letter-spacing:.06em}
+.det .dh{color:var(--acc2)!important;font-size:10px!important;letter-spacing:.16em!important;text-transform:uppercase;font-weight:600}
+.det .dh span{color:var(--txt3)!important;letter-spacing:.02em;text-transform:none}
+.det .box,.det .pre{background:#fdfbf5!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  color:#33353b!important;font-size:12px!important;line-height:1.95!important;padding:16px 18px!important}
+.det .box.raw{background:#f3efe6!important}
+.det .smp{background:#f8f5ed!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  color:#3a3c42!important;font-size:12px!important;line-height:1.95!important;padding:16px 18px!important}
+.det .pc{background:#fdfbf5!important;border:1px solid var(--line)!important;border-radius:9px!important;
+  color:var(--txt2)!important;font-size:11px!important;padding:5px 10px!important}
+.det .pc b{color:var(--txt)!important;font-weight:600!important;letter-spacing:.04em}
+.det .pc i{color:var(--txt3)!important;font-size:10.5px!important}
+.det .acts button,.det .acts a{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important}
+.det .acts button:hover,.det .acts a:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.score>b{color:var(--txt)!important;font-size:15px!important;font-weight:600!important}
+.score i{color:var(--txt3)!important}
+.score .bad{color:#a4443c!important}
+/* ---------- ---------- */
+button{background:#f5f1e8!important;border:1px solid var(--line)!important;color:var(--txt)!important;
+  border-radius:9px!important;font-weight:500!important;letter-spacing:.01em;transition:background .14s,border-color .14s!important}
+button:hover{background:#fdfbf6!important;border-color:var(--line2)!important}
+button.pri,.cbar button.pri,.modal .ma button.pri{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important;font-weight:600!important}
+button.pri:hover{background:#000!important}
+button.on,.pv button.on,.chk.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.pv button{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:999px!important;
+  color:var(--txt3)!important;font-weight:500!important;font-size:11.5px!important}
+.pv button.on{background:var(--txt)!important;color:#fff!important;font-weight:600!important}
+.chk{background:#fdfbf6!important;border:1px solid var(--line2)!important;border-radius:4px!important}
+.chk.on{background:var(--acc)!important;border-color:var(--acc)!important}
+/* ---------- ---------- */
+input,select,textarea,.vin,.vfield{background:#fdfbf6!important;border:1px solid var(--line2)!important;
+  border-radius:9px!important;color:var(--txt)!important;font-size:13px!important}
+input::placeholder,textarea::placeholder{color:#3a3c42!important}
+input:focus,select:focus,textarea:focus,.vin:focus{background:#fff!important;border-color:var(--acc)!important;
+  box-shadow:0 0 0 3px rgba(31,43,61,.08)!important;outline:none!important}
+#q{border-radius:10px!important;font-size:13px!important;padding:10px 14px!important;background:#f6f2e9!important}
+#q:focus{background:#fffdf8!important}
+/* ---------- ---------- */
+.tag,.tgx,.badge{background:#efe9dc!important;color:#2b2d33!important;border:0!important;border-radius:5px!important;
+  font-weight:500!important;letter-spacing:.03em}
+.ddc{background:#f4f0e6!important;color:var(--txt3)!important;border:1px solid var(--line)!important;
+  border-radius:5px!important;font-weight:500!important;letter-spacing:.08em;font-size:9.5px!important}
+.lv{background:#f4f0e6!important;color:var(--txt2)!important;border:1px solid var(--line)!important;border-radius:5px!important;font-weight:500!important}
+/* ---------- ---------- */
+.card,.pe,.rc,[class*="card"],[class*="item"],[class*="tile"],[class*="cl-"],.vcl,.litem,.trow{
+  background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 1px 2px rgba(22,23,26,.04)!important;transition:box-shadow .18s,border-color .18s!important}
+.card:hover,.pe:hover,.rc:hover,[class*="card"]:hover{box-shadow:0 8px 24px rgba(22,23,26,.08)!important;border-color:var(--line2)!important}
+.card h3,.pe b,[class*="card"] h3{font-weight:600!important;letter-spacing:-.005em}
+.card{padding:18px!important}
+/* ---------- ---------- */
+.tabdd{background:#fdfbf6!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  box-shadow:0 16px 40px rgba(22,23,26,.14)!important;padding:7px!important}
+.tabdd button{background:transparent!important;color:var(--txt2)!important;font-weight:500!important;border-radius:8px!important}
+.tabdd button:hover{background:#f3efe6!important;color:var(--txt)!important}
+.tabdd button b{color:var(--txt3)!important;font-weight:500!important}
+/* ---------- ---------- */
+.sechd{display:flex!important;align-items:baseline!important;gap:12px!important;margin:28px 0 12px!important;
+  padding:8px 14px!important;background:#f3efe6!important;border:1px solid var(--line)!important;border-radius:10px!important;background-image:none!important}
+.sechd h2{font-size:15px!important;font-weight:600!important;letter-spacing:.01em!important;color:var(--txt)!important}
+.sechd span{font-size:11.5px!important;color:var(--txt3)!important;letter-spacing:.02em}
+.sechd b{margin-left:auto!important;font-family:var(--mono)!important;font-size:10.5px!important;color:var(--txt3)!important;font-weight:500!important;letter-spacing:.08em}
+/* ---------- ---------- */
+.grid{align-items:start!important}
+.cbar{background:rgba(251,249,243,.96)!important;border-top:1px solid var(--line)!important;
+  box-shadow:0 -6px 24px rgba(22,23,26,.08)!important;backdrop-filter:blur(16px)}
+.cbar b{color:var(--txt)!important}
+.modal{background:rgba(22,23,26,.38)!important;backdrop-filter:blur(3px)}
+.modal .bx{background:var(--paper)!important;border-radius:18px!important;box-shadow:0 32px 80px rgba(22,23,26,.22)!important}
+.modal .ob{background:#f4f0e7!important;border:1px solid var(--line)!important;border-radius:12px!important;color:#33353b!important}
+.modal .sub2{color:var(--txt3)!important}
+.empty{color:var(--txt2)!important}
+.more button{background:#f5f1e8!important;border:1px solid var(--line2)!important;color:var(--txt)!important;font-weight:500!important}
+footer.paft,.pah-ft,footer{background:#f4f0e7!important;border-top:1px solid var(--line)!important;
+  color:var(--txt3)!important;letter-spacing:.12em!important}
+#toast{background:var(--txt)!important;border-radius:10px!important;font-size:12.5px!important;letter-spacing:.02em}
+/* ---------- ---------- */
+.pah-nav{background:#f7f3ea!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.pah-in a:not(.on),.pah-in .pah-btn:not(.on){background:#fdfbf6!important;border:1px solid var(--line)!important;
+  color:var(--txt2)!important;border-radius:8px!important;font-weight:500!important;padding:5px 10px!important}
+.pah-in a:not(.on):hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fff!important}
+.pah-in a.on,.pah-in .pah-btn.on{background:var(--txt)!important;border:1px solid var(--txt)!important;color:#fff!important;font-weight:600!important}
+.pah-mega,.pnav{background:#fbf9f3!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 18px 44px rgba(22,23,26,.14)!important}
+.mega-t,.pnav a:not(.on){background:transparent!important;border:0!important;color:var(--txt2)!important}
+.mega-t:hover,.pnav a:not(.on):hover{background:#f3efe6!important;color:var(--txt)!important}
+/* ---------- ---------- */
+.side,.sidebar,aside{background:transparent!important}
+.side{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;padding:12px!important}
+.side .chip,.tb{background:transparent!important;border:0!important;border-radius:7px!important;color:var(--txt2)!important;
+  font-weight:500!important;font-size:11.5px!important;padding:5px 9px!important;line-height:1.6!important}
+.side .chip:hover,.tb:hover{background:#f3efe6!important;color:var(--txt)!important}
+.side .chip.on,.tb.on,.chip.on,.vchip.on{background:var(--txt)!important;border:0!important;color:#fff!important;font-weight:600!important}
+.chip,.vchip{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;font-weight:500!important}
+@media(max-width:760px){
+  .hero{padding:18px 16px!important;border-radius:14px!important}
+  .row{padding:10px 12px!important;font-size:12.5px!important}
+  .det{padding:12px 12px 18px 12px!important}
+  .det .box,.det .smp{padding:12px 12px!important;font-size:11.5px!important}
+  .sechd{margin:20px 0 10px!important}
+}
+
+/* ===== v5.2 ===== */
+.row .ct,.row .dd,.row .pn,.row .no,.row .lv,.row .tt em,.row .no .st.on,
+.det .meta,.det .dh span,.det .pc i,.det .pc,.score i,.grp b,.sechd span,.sechd b,
+.tab i,.tab .caret,.fchip b,.tabdd button b,.vset label,.vset .hint,.vset b,
+.tools,.tools>span:last-child,.filters,.tools span,.stat,.sub,.hero p,
+.tag,.tgx,.ddc,.badge,.lv,.empty,.empty a,.pah-lb,.pah-bot,.pah-fc p,.pah-mg h4,
+.modal .sub2,.more button,.pv button,.pv button.on,.filters button i,.det .acts a,
+.card p,.card span,.card li,.pe p,.pe span,.rc p,.rc span{color:#23252a!important;font-weight:700!important}
+.row .tt em,.det .pc i,.fchip b,.tab i,.sechd b,.pah-bot,.sub,.stat{font-weight:600!important}
+.ddc,.lv,.badge,.tgx,.tag{font-weight:700!important;color:#2b2d33!important}
+
+/* ===== v5.3 ===== */
+.card,.pe,.rc,[class*="card"],[class*="item"],[class*="tile"],[class*="cl-"],.vcl,.litem,.trow{
+  background:#f1f7fd!important;border:1px solid #d5e2f0!important}
+.card:hover,.pe:hover,.rc:hover,[class*="card"]:hover{background:#f8fbff!important;border-color:#c2d3e6!important}
+button,.tools button,.tools a,.filters button,.det .acts button,.det .acts a,.more button,#fClear,.pv button{
+  background:#e9eff8!important;border:1px solid #d2deee!important;color:#1b2a3d!important}
+button:hover,.tools button:hover,.tools a:hover,.filters button:hover,.det .acts button:hover,.det .acts a:hover,.pv button:hover{
+  background:#f4f8fd!important;border-color:#bccde2!important}
+button.pri,.cbar button.pri,.modal .ma button.pri,button.on,.pv button.on,.chk.on{
+  background:#1f2b3d!important;border-color:#1f2b3d!important;color:#fff!important}
+.tabs{background:#e2ece5!important;border:1px solid #cddfd4!important}
+.tab{background:#eef6f0!important;border:1px solid #d8e9de!important;color:#2b3a33!important}
+.tab:hover{background:#f7fcf9!important;border-color:#c3dccd!important;color:#1f3a2c!important}
+.tab.on{background:#1f3a2c!important;border-color:#1f3a2c!important;color:#fff!important;box-shadow:0 2px 8px rgba(31,58,44,.18)!important}
+.tab.on i,.tab.on .caret{color:rgba(255,255,255,.8)!important;border-color:#fff!important}
+.tab i{color:#3d5a4b!important}
+.tag,.tgx,.badge{background:#fbe6d2!important;color:#6b4423!important;border:1px solid #f0cfb0!important}
+.ddc{background:#fbe6d2!important;color:#6b4423!important;border:1px solid #f0cfb0!important}
+.lv{background:#fdf1e3!important;color:#6b4423!important;border:1px solid #f2d8c1!important}
+.row .tt .lb{background:#f7e0c9!important;color:#5f3a1a!important}
+.fchip{background:#fdf3d8!important;border:1px solid #ecdbae!important;color:#463f28!important}
+.fchip:hover{background:#fffdf3!important;border-color:#e3d09a!important;color:#332f22!important}
+.fchip.on{background:#1f2b3d!important;border-color:#1f2b3d!important;color:#fff!important}
+.fchip b{color:#77694a!important}
+.fchip.on b{color:rgba(255,255,255,.7)!important}
+.subtabs{background:#f2f0e2!important;border-color:#e6e1cd!important}
+.det .pc{background:#f3f7fc!important;border:1px solid #dce5f1!important}
+.det .box,.det .smp{background:#f8fafc!important;border:1px solid #e2e9f2!important}
+.chip,.vchip{background:#e9eff8!important;border:1px solid #d2deee!important}
+.side .chip.on,.tb.on,.chip.on,.vchip.on{background:#1f2b3d!important;color:#fff!important;border:1px solid #1f2b3d!important}
+</style>
+  
+<link rel="stylesheet" href="./infu-atlas.css?v=67">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "CollectionPage",
+ "name": "250 operation and management instruction libraries｜infucoco AI instruction library",
+ "headline": "250 operation and management instruction libraries｜infucoco AI instruction library",
+ "description": "250 items in the five-management package: instruction templates for the five major management functions of production, marketing, human resources, R&D, and finance, covering meetings, performance, budgeting, and process improvement.",
+ "url": "https://infucoco.com/ai-prompt-atlas/mgmt-atlas",
+ "inLanguage": "en",
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "infucoco AI command library",
+  "url": "https://infucoco.com/ai-prompt-atlas/",
+  "inLanguage": "en",
+  "publisher": {
+   "@type": "Organization",
+   "name": "infucoco",
+   "url": "https://infucoco.com/"
+  }
+ },
+ "breadcrumb": {
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "front page",
+    "item": "https://infucoco.com/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "AI instruction library",
+    "item": "https://infucoco.com/ai-prompt-atlas/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "250 operation and management instruction libraries｜infucoco AI instruction library",
+    "item": "https://infucoco.com/ai-prompt-atlas/mgmt-atlas"
+   }
+  ]
+ }
+}
+</script>
+<!-- LANGPAIR:S -->
+<link rel="alternate" hreflang="zh-Hant" href="https://infucoco.com/ai-prompt-atlas/mgmt-atlas.html">
+<link rel="alternate" hreflang="en" href="https://infucoco.com/en/ai-prompt-atlas/mgmt-atlas.html">
+<link rel="alternate" hreflang="x-default" href="https://infucoco.com/ai-prompt-atlas/mgmt-atlas.html">
+<!-- LANGPAIR:E -->
+<style id='lx-switch-css'>.lx-switch{display:inline-flex;align-items:center;align-self:center;flex:0 0 auto;order:9999;height:1.9em;margin-left:10px;padding-left:10px;border-left:1px solid rgba(128,128,128,.42);color:inherit;opacity:.82;font-family:inherit;font-size:12.8px;font-weight:inherit;letter-spacing:.1em;line-height:1;text-decoration:none;white-space:nowrap}.lx-switch:hover,.lx-switch:focus-visible{opacity:1}@media(max-width:640px){.lx-switch{margin-left:6px;padding-left:6px;font-size:12px}}</style>
+</head>
+<body>
+
+
+
+
+
+
+<header>
+<!-- LANGSW:S --><a class="lx-switch" href="../../ai-prompt-atlas/mgmt-atlas.html" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換為中文" title="切換為中文">中文</a><!-- LANGSW:E -->
+
+
+
+  <div class="bar">
+    <div class="logo">
+      <div class="mark">Aa</div>
+      <div>
+        <div class="nm">Management five tubes<em>command package</em></div>
+        <div class="sub">MGMT ATLAS </div>
+      </div>
+    </div>
+    <input id="q" type="search" placeholder="Search management topics, processes, metrics…">
+    <span class="count" id="count">250</span>
+  </div>
+
+
+</header>
+<div class="xnav"><div class="in">
+  <span class="lb">PROMPT ATLAS</span>
+  <a href="./ai-prompt-atlas.html">Command Collection 1300</a>
+  <a href="./ai-prompts.html">Theme library 1000</a>
+  <a href="./story-atlas.html">Creation Pack 100</a>
+      <a href="./product-atlas.html">Business Opportunity Package 110</a>
+      <a href="./mgmt-atlas.html" class="on">Five tube bag 250</a>
+  <a href="./ai-resources.html">Resource Library 320</a>
+</div></div>
+
+<div class="wrap">
+  <img class="atlas-hero-banner" src="../assets/webp/hero-atlas-mgmt-infucoco.webp" alt="infucoco｜Operation and Management" width="2048" height="620" loading="eager" decoding="async">
+  <div class="hero hero-clean hero-atlas-mgmt">
+    <h1 class="hero-title">magical instructions</h1>
+    <p>110 sets of business opportunities and digital product instructions: market scanning, product selection, verification, pricing, creation, listing, copywriting, delivery and expansion. Each variable can be multiple-selected, and complete instructions will be generated immediately after selection, which can be copied and pasted into the AI ​​with one click.</p>
+    <div class="hint"><span>① Pull down to select variables</span><span>② Preview and fill in immediately</span><span>③ Copy the complete command</span></div>
+  </div>
+
+  <div class="filters">
+    <span class="lbl">category</span>
+    <button class="chip on" data-cat="all">all</button>
+    <button class="chip" data-cat="prod">Production management</button>
+    <button class="chip" data-cat="mkt">Marketing management</button>
+    <button class="chip" data-cat="hr">human Resources</button>
+    <button class="chip" data-cat="rd">research and development</button>
+    <button class="chip" data-cat="fin">financial management</button>
+    <span class="count" id="shown">250 / 250</span>
+  </div>
+
+  <div id="list"></div>
+</div>
+
+<footer>MANAGEMENT ATLAS · 250 KITS · Production / sales / people / development / wealth 50 each</footer>
+<div id="toast">Complete instructions copied</div>
+
+<script>
+var CATS=[
+ {id:'prod',n:'Production management',d:'Capacity, scheduling, quality, cost',ddc:'658.5'},
+ {id:'mkt',n:'Marketing management',d:'Segmentation, pricing, access, conversion',ddc:'658.8'},
+ {id:'hr',n:'human Resources',d:'Recruitment, assessment, training, and talent retention',ddc:'658.3'},
+ {id:'rd',n:'research and development',d:'Technology, products, validation, commercialization',ddc:'658.57'},
+ {id:'fin',n:'financial management',d:'budget, cash, taxes, investments',ddc:'658.15'}
+];
+
+var VAR={
+ Enterprise:['new creation','Small and medium enterprises','large enterprise','group','Non-profit','Foreign branch'],
+ Industry:['manufacturing','retail','FOOD','science and technology','finance','medical','educate','logistics','build','Serve'],
+ Department:['Production','marketing','Human resources','R&D','finance','information','Quality Assurance','business'],
+ Scale:['1-10 people','11-50 people','51-200 people','200-1000 people','More than 1000 people'],
+ Rank:['Junior supervisor','mid-level executive','senior executive','Project leader','consultant'],
+ Period:['one season','half a year','one year','three years'],
+ Indicators: ['revenue','gross profit','cost','Capacity','Yield','Delivery date','Inventory turns','Price per customer','conversion rate','Retention rate','turnover rate','per capita output value'],
+ Market:['Taiwan','Southeast Asia','Japan','Europe and America','worldwide'],
+ Customer group:['Enterprise customers','general consumer','dealer','government agencies','internal staff'],
+ Products:['physical goods','digital goods','Serve','Subscription','project'],
+ Budget:['Within 100,000','100,000-500,000','500,000-2 million','2-10 million','More than 10 million'],
+ Manpower:['1 person','2-5 people','6-20 people','More than 20 people'],
+ Current situation:['Not started yet','On trial basis','Already online','growth stagnation','decline'],
+ Goal:['Reduce cost','Improve efficiency','Increase revenue','Improve quality','Reduce risk','building system'],
+ Process: ['Take orders','purchase','Production','Quality inspection','Ship','After-sales','recruit','train','Assessment','Budget'],
+ Data:['no data','Paper records','Excel','System reports','Instant dashboard'],
+ Risk:['cash flow','lack of work','regulations','supply chain','Information security','quality'],
+ System:['Excel','ERP','CRM','MES','POS','HR system','No system'],
+ Culture:['family business','Xinchuangping','Clear hierarchy','remote mixing','shift scene'],
+ Regulations:['labor law','food safety','Environmental friendly','Personal information','tax','occupational safety']
+};
+var LONG={};
+
+var DB=[
+/* ===== ===== */
+{c:'prod',t:'Capacity inventory',d:'First know how much you can do, and then talk about taking orders.',g:'Capacity, load, inventory',l:1,p:'Please help me take stock of the production capacity and load of "{Industry}". \nScale: {Scale}/Current Situation: {Current Situation}/Data: {Data}\n1. Use the three-layer algorithm of "Equipment Hours × Yield × Manpower" to calculate the effective production capacity\n2. List three sites that are currently over 90% loaded\n3. How much are the production capacity gaps and idle\n4. Cost comparison of three methods of replenishing capacity (overtime, outsourcing, additional shifts)\n5. Conclusion in one sentence: How many orders can we take now without collapse?'},
+{c:'prod',t:'Schedule optimization',d:'Only when the schedule is smooth can the delivery date be kept.',g:'Scheduling, delivery, priority',l:2,p:'Please help me rearrange the production schedule of "{process}". \nScale: {Scale}/Target: {Target}/Period: {Period}\n1. Five restrictions to be followed by scheduling (line change, manpower, material, delivery, warehouse capacity)\n2. Use the two-stage arrangement of "delivery priority + least line change" to sort out the order\n3. Which three work orders should be advanced and which two can be postponed\n4. Processing rules when inserting orders\n5. Which fields should be placed in the schedule so that they will not be changed on site'},
+{c:'prod',t:'Bottleneck analysis',d:'Theory of Constraints: Find that one station.',g:'Bottleneck, TOC, efficiency',l:2,p:'Please use the limit theory to analyze the bottleneck of "{process}". \nIndustry: {Industry}/Data: {Data}/Goal: {Goal}\n1. Determine where the bottleneck is based on the accumulation position of work in progress\n2. Comparison of the utilization rate of the front and rear sites of the bottleneck station\n3. How to target this bottleneck in the five focusing steps\n4. Estimation of the downtime loss of the bottleneck station\n5. How much output can be increased in three months (algorithm attached)'},
+{c:'prod',t:'Standard working hours established',d:'Without labor hours, there is no standard cost.',g:'working hours,standard,IE',l:2,p:'Please help me create standard working hours for "{Process}". \nScale: {Scale}/Current Situation: {Current Situation}/Manpower: {Manpower}\n1. How to measure time using stopwatch and predetermined action time method\n2. How to determine the number of observations, evaluations and tolerances\n3. The columns that a standard working timesheet must have\n4. How often it needs to be re-measured and what situations need to be changed\n5. How to link standard working hours and piecework bonuses so that they will not be resisted'},
+{c:'prod',t:'SOP writing',d:'It is written for newcomers to understand, not for auditors.',g:'SOP, documents, training',l:1,p:'Please help me write the SOP for "{Process}". \nDepartment: {Department}/Scale: {Scale}/Culture: {Culture}\n1. The applicable scope and non-applicability of this SOP\n2. Step-by-step text (each step: action, judgment, exception handling)\n3. Charts and forms that need to be attached\n4. Version, revision and training record fields\n5. The three easiest things to write down and no one follows them and their solutions'},
+{c:'prod',t:'Equipment maintenance plan',d:'One shutdown is worth three months of maintenance fees.',g:'Maintenance, TPM, shutdown',l:2,p:'Please help me arrange an equipment maintenance plan for "{Industry}". \nScale: {Scale}/Budget: {Budget}/Current Situation: {Current Situation}\n1. Equipment list classification (critical, important, general)\n2. Daily, weekly, monthly and annual maintenance items and responsible persons\n3. Boundary between preventive maintenance and post-maintenance\n4. How to set the minimum quantity of equipment inventory\n5. Maintenance record sheet and KPI (MTBF, MTTR)'},
+{c:'prod',t:'OEE calculation and improvement',d:'Three things: productivity, performance, and yield.',g:'OEE, operationalize, improve',l:2,p:'Please help me calculate and improve OEE for "{Industry}". \nData: {data}/Indicator: {Indicator}/Goal: {Goal}\n1. Calculation formulas and data sources of the three aspects of OEE\n2. Classification and recording methods of the six major losses\n3. The most important loss and reason for improvement at present\n4. Estimated difference before and after improvement\n5. How to design the daily report for on-site viewing so that people can read it'},
+{c:'prod',t:'8D problem solving',d:'Complaints are not an apology, but finding the root cause.',g:'8D,root cause,customer complaint',l:3,p:'Please use 8D to handle exceptions in "{process}". \nIndustry: {Industry}/Current situation: {Current situation}/Data: {Data}\n1. D1-D2: Team and problem description (quantification)\n2. D3: Temporary countermeasures and risks\n3. D4: Five questions and fishbone diagram to find root causes\n4. D5-D6: Permanent countermeasures and verification methods\n5. D7-D8: Prevention of recurrence and horizontal expansion'},
+{c:'prod',t:'Quality cost analysis',d:'A dollar of prevention is worth ten dollars of failure.',g:'Cost of quality, COQ, investment',l:2,p:'Please analyze the quality cost structure of "{Industry}". \nScale: {Scale}/Data: {Data}/Goal: {Goal}\n1. Four types of projects: prevention, identification, internal failure, and external failure\n2. Proportions and rationality judgments of various amounts\n3. Which type of investment is insufficient and which type of waste\n4. Suggested proportion of transfer budget\n5. Estimation and assumptions of the amount that can be saved in one year'},
+{c:'prod',t:'Incoming material inspection specifications',d:'Regardless of the source, you will be compensated for everything later.',g:'IQC, sampling, inspection',l:2,p:'Please help me order the incoming material inspection specifications for "{Industry}". \nProcess: {Process}/Risk: {Risk}/Scale: {Scale}\n1. Three-level inspection methods based on material criticality\n2. How to choose a sampling plan (AQL)\n3. Inspection items, tools and judgment standards\n4. Handling of non-conforming products and supplier feedback\n5. Inspection records and traceability fields'},
+{c:'prod',t:'SPC process control',d:'Use trend charts to replace post-event quarrels. ',g:'SPC, control chart, CpK',l:3,p:'Please help me create an SPC for "{process}". \nData: {data}/Indicator: {Indicator}/Industry: {Industry}\n1. Which control chart should be used and the reasons\n2. How to calculate the control limit and how often it is updated\n3. Eight abnormality determination rules\n4. Processing process when out of control\n5. Determine whether to adjust the machine or modify the process based on CpK'},
+{c:'prod',t:'5S promotion plan',d:'It looks neat, but you can actually find things.',g:'5S, on-site, discipline',l:1,p:'Please help me plan the 5S promotion of "{Industry}". \nScale: {Scale}/Culture: {Culture}/Current Situation: {Current Situation}\n1. Observable standards at each stage of the Five S\n2. Red card operations and photography comparison practices\n3. Regional responsibilities and audit frequency\n4. Three-month milestones and rating scale\n5. How to avoid turning into a house cleaning'},
+{c:'prod',t:'Inventory of seven major wastes',d:'Only by seeing waste can there be room for improvement.',g:'lean, waste, improve',l:2,p:'Please take stock of the seven major wastes of "{Process}". \nIndustry: {Industry}/Current Situation: {Current Situation}/Data: {Data}\n1. The specific appearance of each waste in this process\n2. Use time and money to quantify three of them\n3. Prioritize elimination and expected benefits\n4. Who is responsible and how often to review\n5. Three small improvements that can be made within a month'},
+{c:'prod',t:'Value stream mapping',d:'Draw the process out and the bottlenecks will speak for themselves.',g:'VSM, process, delivery time',l:3,p:'Please help me draw a value stream map of "{Process}". \nScale: {Scale}/Product: {Product}/Period: {Period}\n1. Data to be collected (cycle time, line change, operation, in-process)\n2. Nodes and information flow of the current situation diagram\n3. Algorithm of value-added time and total lead time\n4. Three improvement points for the future diagram\n5. Import sequence and expected delivery time reduction'},
+{c:'prod',t:'Shortened line changeover time',d:'SMED: Change the inside line change into the outside line change.',g:'SMED, line change, flexibility',l:2,p:'Please use SMED to improve the line changeover time of "{process}". \nIndustry: {Industry}/Current Situation: {Current Situation}/Goal: {Goal}\n1. Full video recording broken down into internal and external line changeover actions\n2. Five actions that can be converted into external line changeovers\n3. Improvement suggestions for fixtures and standardization\n4. Target time and stage goals\n5. Impact on minimum batch size after shortened line changeover'},
+{c:'prod',t:'Kanban pull production',d:'Only when the back station pulls the front station, the inventory can be reduced.',g:'Kanban, pull, inventory',l:3,p:'Please design a kanban pull production for "{Product}". \nScale: {Scale}/Process: {Process}/Current Situation: {Current Situation}\n1. Which stations are suitable for pull type and which are not?\n2. Kanban quantity calculation formula and parameters\n3. Types of kanbans (production, picking, signals)\n4. Rules for exceptions (lack of kanbans, urgent orders)\n5. Import steps and inventory decline expectations'},
+{c:'prod',t:'Inventory ABC Analysis',d:'Eighty percent of the amount is in the two finished products.',g:'ABC, inventory, classification',l:1,p:'Please help me do an inventory ABC analysis of "{Industry}". \nData: {data}/Scale: {Scale}/Target: {Target}\n1. Sort by annual consumption amount to cut A, B, C\n2. Differences in management strategies at each level\n3. How to manage category C so as not to spend too much manpower\n4. List of items that need to be adjusted and reasons\n5. Estimated inventory amount that can be reduced in three months'},
+{c:'prod',t:'Safety stock settings',d:'Don’t just leave it for a month based on your feelings.',g:'safety stock, service levels, replenishment',l:2,p:'Please help me set up the safety stock for "{Industry}". \nData: {data}/Process: {Process}/Risk: {Risk}\n1. Data requirements for demand fluctuations and replenishment lead time\n2. Formula for calculating safety stock based on service levels\n3. Recommended values ​​for commonly used items\n4. Adjustments for seasonality and promotional periods\n5. How often to review and what indicators are used to determine whether it is too high or too low'},
+{c:'prod',t:'Procurement price comparison process',d:'Cheapness is not the only thing, the total cost is.',g:'Procurement, price comparison, cost',l:1,p:'Please help me design the procurement price comparison process for "{Industry}". \nScale: {Scale}/Budget: {Budget}/Regulations: {Regulations}\n1. The amount threshold and number of companies that need to be compared\n2. The fields to be included in the price comparison table (unit price, freight, payment, warranty)\n3. The algorithm of the total holding cost\n4. The exception approval process for a single supplier\n5. Checkpoints to prevent bid rigging and bid-binding'},
+{c:'prod',t:'Supplier evaluation',d:'If you don’t comment normally, it will be too late if something goes wrong.',g:'supplier,evaluation,risk',l:2,p:'Please help me establish a supplier evaluation system for "{Industry}". \nScale: {Scale}/Risk: {Risk}/Process: {Process}\n1. Assessment aspects and weights (quality, delivery, price, service, ESG)\n2. Rating table and grade definition\n3. Assessment frequency and data sources\n4. Coaching and elimination rules for unqualified suppliers\n5. Setting principles for the second supplier policy'},
+{c:'prod',t:'Delivery tracking mechanism',d:'When customers ask questions, you have to be able to answer them.',g:'Delivery, tracking, information',l:1,p:'Please help me create a delivery tracking mechanism for "{Industry}". \nProcess: {Process}/System: {System}/Current Situation: {Current Situation}\n1. Calculation basis of delivery commitment\n2. Three nodes to be pursued every day\n3. Lag warning threshold and notification level\n4. Communication template for customers (normal, delayed, remedial)\n5. What reports should be used for business to check by themselves'},
+{c:'prod',t:'Material shortage warning',d:'One screw is missing and the entire line stops.',g:'shortage of materials, early warning, materials',l:2,p:'Please design a material shortage early warning system for "{Industry}". \nSystem: {System}/Data: {Data}/Risk: {Risk}\n1. Determination conditions for material shortage risks (inventory, in transit, demand)\n2. Thresholds for three-level warnings (yellow, orange, red)\n3. Daily review list and responsible person\n4. Activation conditions for alternative materials and emergency procurement\n5. Statistics on reasons for material shortages and improvement directions at the end of the month'},
+{c:'prod',t:'Outsourcing evaluation',d:'It’s not cost-effective to do it yourself, and outsourcing isn’t necessarily cheap either.',g:'Submission, self-control, comparison',l:2,p:'Please evaluate whether the "{Process}" of "{Product}" should be made in-house or outsourced. \nScale: {Scale}/Budget: {Budget}/Risk: {Risk}\n1. The complete cost of in-house production (equipment, manpower, management, depreciation)\n2. The complete cost of outsourcing (unit price, freight, inventory, communication)\n3. Quality and delivery risk comparison\n4. Judgment of whether core capabilities will be outsourced\n5. Proposed plan and conditions for looking back three years later'},
+{c:'prod',t:'production costing',d:'If you can’t calculate the cost accurately, you don’t know if you’ve made a profit.',g:'cost, apportionment, accounting',l:2,p:'Please help me create production costing for "{product}". \nIndustry: {Industry}/Data: {Data}/Scale: {Scale}\n1. Principles of attribution of direct materials, direct labor, and manufacturing overhead\n2. How to choose the basis for allocating manufacturing overhead\n3. Example of unit cost calculation table\n4. Analysis of the difference between actual and standard costs\n5. The three most common miscalculations'},
+{c:'prod',t:'Work order management',d:'The work order is the ID card on site.',g:'work order, process, traceability',l:2,p:'Please help me design the work order management process for "{Industry}". \nProcess: {Process}/System: {System}/Scale: {Scale}\n1. Status design of work orders from opening to closing\n2. Required fields and barcoding suggestions\n3. Correspondence of material picking, material return, and work reporting\n4. How to handle exceptions and rework\n5. Five management questions that can be answered by work order data'},
+{c:'prod',t:'Mold management',d:'Once the mold is broken, the entire batch will be delayed.',g:'Mold, maintenance, life',l:2,p:'Please help me establish a mold management system for "{Industry}". \nScale: {Scale}/Current Situation: {Current Situation}/Data: {Data}\n1. Mold number, history and storage specifications\n2. Number of uses and lifespan management\n3. Maintenance and repair classification\n4. Assessment of the impact of mold abnormalities on production\n5. Judgment whether to build it yourself or outsource it'},
+{c:'prod',t:'Energy consumption analysis',d:'When the electricity bill goes up, we find out where the leakage is.',g:'energy, energy saving, cost',l:2,p:'Please help me analyze the energy consumption of "{Industry}". \nScale: {Scale}/Data: {Data}/Target: {Target}\n1. Main energy-consuming equipment and proportion\n2. Energy consumption indicators per unit product\n3. Judgment method of abnormal consumption\n4. Three low-investment energy-saving measures and payback period\n5. Verification method of energy-saving effectiveness'},
+{c:'prod',t:'Process carbon emissions inventory',d:'The customer wants numbers and cannot fill them in casually.',g:'Carbon emissions, ESG, inventory',l:3,p:'Please help me check the carbon emissions of the manufacturing process of "{Industry}". \nScale: {Scale}/Data: {Data}/Regulations: {Regulations}\n1. Inventory boundary and emission source inventory\n2. Collection method of activity data\n3. Source selection of emission coefficient\n4. Calculation table and uncertainty explanation\n5. Three numbers often required in customer questionnaires'},
+{c:'prod',t:'Automated assessment',d:'Ask first if it’s worth it, then which one to buy.',g:'automation, investment, recycling',l:3,p:'Please evaluate your investment in automation for {process}. \nIndustry: {Industry}/Budget: {Budget}/Manpower: {Manpower}\n1. Current process breakdown and manpower allocation\n2. Automable links and technical options\n3. Investment amount, manpower savings and payback period\n4. Flexibility loss and impact of line changes\n5. Suggestions for phased introduction'},
+{c:'prod',t:'On-site route planning',d:'The less you move, the faster you do it.',g:'movement, layout, efficiency',l:2,p:'Please help me improve the on-site flow of "{Industry}". \nScale: {Scale}/Process: {Process}/Current Situation: {Current Situation}\n1. Current moving line diagram and transportation distance estimation\n2. Three types of problem points: crossing, turning around, and detouring\n3. Reasons for selection based on process or product layout\n4. Man-hours and space that can be saved after adjustment\n5. Practice of not stopping the line during construction'},
+{c:'prod',t:'Production line scheduling',d:'If people make mistakes, the production capacity will be reduced by half.',g:'Scheduling, Manpower, Production Capacity',l:2,p:'Please help me arrange the production line schedule for "{Industry}". \nManpower: {Manpower}/Scale: {Scale}/Regulations: {Regulations}\n1. Manpower requirements and skill restrictions at each station\n2. Comparison of four shifts, two shifts, three shifts, and normal days\n3. Columns and fairness rules in the schedule\n4. Substitute mechanism for leave and absence\n5. Review of overtime hours and legal upper limits'},
+{c:'prod',t:'Overtime control',d:'Overtime pay is the result, not the cause.',g:'overtime, cost, management',l:2,p:'Please analyze the overtime problem in "{Industry}" and propose countermeasures. \nScale: {Scale}/Data: {Data}/Budget: {Budget}\n1. Distribution of overtime hours (department, time period, reason)\n2. Three types of reasons: insufficient production capacity, improper scheduling, manpower gap\n3. Countermeasures and cost comparison for each reason\n4. Overtime budget and approval level\n5. Ratio of reduction in three months and verification indicators'},
+{c:'prod',t:'Exception handling process',d:'Abnormalities are not the norm, but there must be standards.',g:'Exception, notification, line suspension',l:1,p:'Please help me design the exception handling process for "{Industry}". \nProcess: {Process}/Risk: {Risk}/Scale: {Scale}\n1. Abnormal classification (can be handled by oneself, needs to be reported, needs to be shut down)\n2. Notification objects and time limit\n3. On-site temporary storage and isolation practices\n4. Processing record fields and follow-up tracking\n5. Indicators to be looked at for monthly exception statistics'},
+{c:'prod',t:'Customer complaint feedback process',d:'Customer complaints are the most expensive free consultants.',g:'Customer complaints, improvements, closed loop',l:2,p:'Please establish a mechanism for "{Industry}" customer complaints to be fed back to the manufacturing process. \nCustomer group: {Customer group}/Current situation: {Current situation}/Data: {Data}\n1. Customer complaint classification and corresponding process links\n2. Responsibility matrix from customer complaints to countermeasures\n3. Countermeasure effectiveness verification method\n4. Target number of customer complaints within three months\n5. How to make the site willing to read customer complaint orders'},
+{c:'prod',t:'first article inspection',d:'If you do the first thing right, you won’t get everything wrong later.',g:'First article, inspection, line change',l:1,p:'Please help me order the first article inspection system for "{Industry}". \nProcess: {Process}/Scale: {Scale}/Current Situation: {Current Situation}\n1. When the first article inspection is required (line change, material change, shift change)\n2. Inspection items and judgment standards\n3. Who inspects and who reviews\n4. Record and retention period\n5. Consequences and foolproofing of mass production without first article'},
+{c:'prod',t:'Traceability system',d:'When an accident occurs, you must be able to circle the area within two hours.',g:'Traceability, batch number, recall',l:3,p:'Please design a product traceability system for "{Industry}". \nIndustry: {Industry}/System: {System}/Regulations: {Regulations}\n1. Selection of traceability granularity (batch, serial number, box)\n2. Four nodes that need to be recorded\n3. The path from finished products to raw materials\n4. Scripts and time limits for recall drills\n5. Trade-offs between costs and benefits'},
+{c:'prod',t:'Warehousing location planning',d:'Ten minutes spent looking for materials equals ten more items.',g:'warehousing, storage location, picking',l:2,p:'Please help me plan the warehousing location for "{Industry}". \nScale: {Scale}/Data: {Data}/Current Situation: {Current Situation}\n1. Partition according to turnover rate and volume\n2. Storage coding rules\n3. Picking movement and location of commonly used items\n4. First-in, first-out implementation method\n5. Storage utilization and shortage warning'},
+{c:'prod',t:'Inventory work',d:'The accounts do not match and all reports are not credible. ',g:'Inventory, accounts, differences',l:1,p:'Please help me plan the inventory of "{Industry}". \nScale: {Scale}/System: {System}/Current Situation: {Current Situation}\n1. Combination of full plate, rotating plate, and draw plate\n2. Preparation list before inventory\n3. Inventory list design and blind inventory practice\n4. Analysis of reasons for differences and allowable values\n5. Handling of inventory differences and attribution of responsibilities'},
+{c:'prod',t:'Sluggish material handling',d:'The inventory sitting around is burning money every day.',g:'sluggish, inventory, cleanup',l:2,p:'Please help me deal with the sluggish data of "{Industry}". \nData: {data}/Scale: {Scale}/Target: {Target}\n1. Judgment conditions for sluggishness (number of days, no changes, no orders)\n2. Classified processing: reuse, resale, scrap, return to supplier\n3. Account processing for each processing method\n4. Estimation of recoverable amount\n5. Purchase requisition control to prevent recurrence'},
+{c:'prod',t:'Outsourcing quality control',d:'What is outsourced is the process, not the responsibility.',g:'Outsourcing, quality control, auditing',l:2,p:'Please design an outsourcing quality control mechanism for "{Industry}". \nScale: {Scale}/Risk: {Risk}/Process: {Process}\n1. Audit items and frequency of outsourced factories\n2. Incoming inspection and inspection exemption conditions\n3. Handling and penalties for abnormal outsourcing plants\n4. Control of technical documents\n5. Judgment criteria for coaching and elimination'},
+{c:'prod',t:'New product trial production',d:'If trial production doesn’t go well, mass production will definitely explode.',g:'Trial production, NPI, verification',l:3,p:'Please help me plan the trial production of "{product}". \nIndustry: {Industry}/Scale: {Scale}/Period: {Period}\n1. Goals of the trial production stage (EVT, DVT, PVT)\n2. Documents to be produced at each stage\n3. Convergence standards for yield and problem list\n4. Checklist for mass production release\n5. Three common trial production traps'},
+{c:'prod',t:'Process capability analysis',d:'The CpK is less than 1.33, so don’t rush into mass production.',g:'CpK, ability, variation',l:3,p:'Please analyze the process capabilities of "{process}". \nData: {data}/Indicator: {Indicator}/Industry: {Industry}\n1. Data collection and normality testing\n2. The relationship between Cp, CpK and specifications\n3. Dismantling the source of variation (machine, human, material, method)\n4. Three actions to improve CpK\n5. Explanation method to customers'},
+{c:'prod',t:'Error-proofing design',d:'The best check is if you make a mistake and cannot continue.',g:'Poka-yoke, Poka-yoke, quality',l:2,p:'Please design error-proofing mechanisms for "{Process}". \nProcess: {Process}/Risk: {Risk}/Scale: {Scale}\n1. List the three actions that are most likely to be done wrong\n2. The error-proofing level of each action (warning, stop, unable to proceed)\n3. Low-cost foolproofing practices for fixtures or systems\n4. Verification methods for error-proofing failure\n5. Possibility and countermeasures for employees to bypass foolproofing instead'},
+{c:'prod',t:'Production line education and training',d:'If the training is not in place, the yield will pay for your tuition.',g:'training,OJT,skills',l:1,p:'Please plan the training for "{Industry}" production line personnel. \nManpower: {Manpower}/Scale: {Scale}/Current Situation: {Current Situation}\n1. 7-day training schedule for new employees\n2. Skill certification and assessment methods\n3. Multi-skilled worker training sequence\n4. Training records and tracking\n5. Measuring indicators of training effectiveness'},
+{c:'prod',t:'Occupational safety inspection',d:'One occupational disaster is worth ten years of profit.',g:'Occupational safety, inspections, regulations',l:2,p:'Please help me design an occupational safety inspection for "{Industry}". \nScale: {Scale}/Regulations: {Regulations}/Risk: {Risk}\n1. Inspection routes and frequency\n2. List of inspection items (machines, chemicals, fire protection, human factors)\n3. Deficiency classification and improvement time limit\n4. Records and supervisor review\n5. Annual drills and education and training requirements'},
+{c:'prod',t:'Equipment failure analysis',d:'It’s not difficult to fix it, but it’s difficult to stop it from being broken again.',g:'Failure, MTBF, root cause',l:2,p:'Please analyze the repeated equipment failure of "{Industry}". \nData: {data}/Current situation: {Current situation}/Budget: {Budget}\n1. Required fields for fault records\n2. Use fault tree to find common root causes\n3. Five most bad parts and replacement cycle\n4. Cost-effectiveness of improvement measures\n5. Practice of establishing maintenance knowledge base'},
+{c:'prod',t:'Production daily design',d:'No one reads the daily newspaper because it cannot answer questions.',g:'daily report, indicators, visualization',l:1,p:'Please help me design the production daily report for "{Industry}". \nIndicator: {Indicator}/Data: {Data}/Scale: {Scale}\n1. Five must-see indicators and calculation methods\n2. Abnormal marking method\n3. One-page layout\n4. How to use this table in the morning meeting\n5. The lowest cost method of automation'},
+{c:'prod',t:'Production and Marketing Coordination Meeting',d:'The war between business and factories is resolved by rules.',g:'Production and marketing, meeting, coordination',l:2,p:'Please design a production and sales coordination meeting for "{Industry}". \nScale: {Scale}/Product: {Product}/Period: {Period}\n1. Attendees and roles\n2. Agenda and time allocation (15-minute version, 60-minute version)\n3. Information that needs to be provided in advance\n4. Decision-making rules (who has the final decision)\n5. Meeting minutes and tracking mechanism'},
+{c:'prod',t:'Multi-skilled worker matrix',d:'The more people will stand, the freer the scheduling will be.',g:'Multi-skilled worker, skills, scheduling',l:1,p:'Please help me build a multi-skilled worker matrix for "{Industry}". \nManpower: {Manpower}/Process: {Process}/Scale: {Scale}\n1. Definition and grading of skill items\n2. How to draw the matrix table\n3. Training priority (according to bottleneck station)\n4. Certification and reward mechanism\n5. How to use this table when scheduling'},
+{c:'prod',t:'annual production plan',d:'First there is the annual rhythm, then there is the monthly calmness.',g:'annual, plan, budget',l:3,p:'Please help me compile the annual production plan for "{Industry}". \nScale: {Scale}/Budget: {Budget}/Goal: {Goal}\n1. Annual demand forecast and seasonality\n2. Monthly comparison table of production capacity and load\n3. Capital expenditure and manpower planning\n4. Linkage of inventory and cash flow\n5. Adjustment mechanism for quarterly review'},
+{c:'mkt',t:'Market segmentation',d:'Only when you can cut it out can you punch it in.',g:'STP, segmentation, positioning',l:1,p:'Please help me make the market segmentation of "{Industry}". \nMarket: {Market}/Customer Group: {Customer Group}/Product: {Product}\n1. Use three variables to cut out 4-6 segments\n2. The scale, demand and willingness to pay for each segment\n3. Which segments have been filled\n4. The segment that I have the best chance of winning and the reason\n5. One sentence to describe the customers in that segment'},
+{c:'mkt',t:'Target customer group selection',d:'Choose one and abandon the others.',g:'Target customer group, focus, choice',l:1,p:'Please help me select the target customer group for "{Industry}". \nMarket: {Market}/Budget: {Budget}/Product: {Product}\n1. Attractiveness scores of three candidate customer groups\n2. Match with my capabilities and resources\n3. Entry barriers and acquisition costs\n4. Who to give up in the selected customer group\n5. Definition of target customer group in one sentence'},
+{c:'mkt',t:'positioning proposition',d:'Explain in one sentence why I chose you.',g:'positioning, proposition, difference',l:2,p:'Please help me write a positioning proposition for "{product}". \nCustomer group: {Customer group}/Market: {Market}/Current situation: {Current situation}\n1. Competitive product positioning map (two axes)\n2. Three possible positioning angles\n3. Evidence support for each angle\n4. Selected positioning sentence (including target, difference, evidence)\n5. Internal one-sentence version and external three-sentence version'},
+{c:'mkt',t:'brand architecture',d:'The more brands there are, the thinner the resources.',g:'brand, architecture, naming',l:3,p:'Please help me plan the brand structure of "{Enterprise}". \nScale: {Scale}/Product: {Product}/Market: {Market}\n1. Inventory of existing brands and product lines\n2. Comparison of three architectures: single brand, endorsed brand, and multi-brand\n3. Suggested architecture and reasons\n4. Naming logic and identification rules\n5. Migration sequence and cost'},
+{c:'mkt',t:'product portfolio planning',d:'There are those who lead the way and those who make money.',g:'product mix, gross profit, structure',l:2,p:'Please help me plan the product portfolio of "{Industry}". \nProduct: {Product}/Customer group: {Customer group}/Target: {Target}\n1. Four quadrants of existing products (gross profit × sales volume)\n2. Configuration of diversion products, profit products, and image products\n3. Items that should be eliminated and supplemented\n4. Ladder design of price bands\n5. Combination sales methods'},
+{c:'mkt',t:'New product launch plan',d:'Going public is not about publishing a document, it is a battle.',g:'Listing, GTM, Rhythm',l:3,p:'Please help me write a launch plan for "{product}". \nMarket: {market}/Customer group: {Customer group}/Budget: {Budget}\n1. Work list for 8 weeks, 4 weeks, and 1 week before listing\n2. First wave of information and three selling points\n3. Channel and media configuration\n4. First month goals and monitoring indicators\n5. Stop loss conditions in case of failure'},
+{c:'mkt',t:'price strategy',d:'Pricing is a strategy, not a cost calculation.',g:'pricing, price, value',l:2,p:'Please help me book the price of "{product}". \nCustomer group: {Customer group}/Market: {Market}/Current situation: {Current situation}\n1. Three algorithms: cost-oriented, competition-oriented, and value-oriented\n2. Estimation of the price the customer group is willing to pay\n3. Experimental design of three price bands\n4. Whether pricing and positioning are consistent\n5. Timing and statement of price adjustment'},
+{c:'mkt',t:'promotional design',d:'Discounts should be based on purpose, not habits.',g:'promotion, discount, event',l:1,p:'Please help me design a promotion for {product}. \nCustomer group: {Customer group}/Budget: {Budget}/Target: {Target}\n1. Corresponding techniques for promotional purposes (clearing inventory, attracting new customers, picking up customers)\n2. Cost comparison of the three mechanisms\n3. The psychological threshold of discount depth\n4. Design to avoid damaging the price image\n5. Effectiveness measurement and stop loss'},
+{c:'mkt',t:'Path layout',d:'If you choose the wrong channel, good products will not be sold.',g:'access, layout, commission',l:2,p:'Please help me plan the path for "{product}". \nMarket: {market}/Customer group: {Customer group}/Budget: {Budget}\n1. Customer group overlap and commission for each channel\n2. Suggestions for a combination of self-owned, platform, entity, and distribution\n3. Division of roles for each channel\n4. Price and conflict management\n5. First-year investment and expected output'},
+{c:'mkt',t:'Dealer management',d:'Provide resources but also provide rules.',g:'Distribution, contract, coaching',l:2,p:'Please help me establish a dealer management system for "{Industry}". \nMarket: {Market}/Scale: {Scale}/Product: {Product}\n1. Dealer classification and conditions\n2. Purchase price, returns and promotions allocation\n3. Performance goals and reward ladder\n4. Regional and channel conflict rules\n5. Conditions for terminating cooperation and inventory handling'},
+{c:'mkt',t:'E-commerce platform selection',d:'Look at where the people are first, and then look at the commission.',g:'E-commerce, platform, store opening',l:1,p:'Please help me choose the e-commerce platform for "{product}". \nMarket: {market}/Customer group: {Customer group}/Budget: {Budget}\n1. Traffic, commission, and customer group characteristics of each platform\n2. Comparison of store opening costs and marketing tools\n3. Necessity of building your own official website\n4. Suggested platform combination and sequence\n5. Verification indicators within three months'},
+{c:'mkt',t:'Official website conversion optimization',d:'Traffic is not expensive, conversion is expensive.',g:'CRO, official website, conversion',l:2,p:'Please help me optimize the conversion rate of the "{product}" official website. \nProduct: {product}/Customer group: {Customer group}/Data: {Data}\n1. Current churn at each stage of the funnel\n2. Three questions to answer on the first screen\n3. List of trust elements\n4. Five items that can be changed immediately\n5. Testing method and expected improvement'},
+{c:'mkt',t:'Advertising budget allocation',d:'Calculate the affordable cost first, and then talk about exposure.',g:'advertising, budget, ROAS',l:2,p:'Please help me allocate the advertising budget for {product}. \nBudget: {Budget}/Target: {Target}/Market: {Market}\n1. The upper limit of the affordable customer acquisition cost (CAC)\n2. The expected CPA and volume of each channel\n3. Budget allocation and test retention ratio\n4. The rules of stop loss and overweight\n5. Three numbers to review every week'},
+{c:'mkt',t:'keyword strategy',d:'Only when you buy the right words can you buy people.',g:'SEO, keyword, search',l:2,p:'Please help me with the keyword strategy for "{industry}". \nMarket: {market}/Customer group: {Customer group}/Product: {Product}\n1. Intent classification (question, comparison, purchase, brand)\n2. Number of keywords and competition in each category\n3. 10 words to attack first\n4. Correspondence between content and landing page\n5. Three-month ranking target'},
+{c:'mkt',t:'Community content calendar',d:'Posting without rhythm means not posting at all.',g:'community, content, calendar',l:1,p:'Please help me arrange a month’s community content for "{Industry}". \nCustomer group: {Customer group}/Product: {Product}/Market: {Market}\n1. Three pillars of content (professional, daily life, interaction)\n2. Weekly posting rhythm and format\n3. List of 30 post topics\n4. Three judgments for selecting popular topics\n5. Performance indicators and adjustment methods'},
+{c:'mkt',t:'KOL cooperation evaluation',d:'Look at interactions, not tracking numbers.',g:'KOL, cooperation, evaluation',l:2,p:'Please help me evaluate KOL cooperation for "{product}". \nProduct: {Product}/Budget: {Budget}/Customer group: {Customer group}\n1. Filter conditions (audience overlap, interaction rate, content quality)\n2. Three forms of cooperation and quotation range\n3. Benefit estimation and reasonable upper limit\n4. Terms to be written in the contract\n5. Performance measurement and secondary use'},
+{c:'mkt',t:'Reputation and review management',d:'One star can stop a hundred guests.',g:'Word of mouth, reviews, customer service',l:1,p:'Please help me establish a comment management mechanism for "{Industry}". \nCustomer group: {Customer group}/Product: {Product}/Current situation: {Current situation}\n1. List of platforms that need to be monitored\n2. Negative rating and response time limit\n3. Response template (facts, commitment, remediation)\n4. Compliance practices to guide positive reviews\n5. Extract product improvement points from reviews'},
+{c:'mkt',t:'Membership system design',d:'Membership is not a gathering point, but a relationship.',g:'membership, grading, retention',l:2,p:'Please help me design a membership system for "{Industry}". \nCustomer group: {Customer group}/Product: {Product}/Target: {Target}\n1. Member grading and upgrade conditions\n2. Rights and costs at all levels\n3. Points or feedback design\n4. Awakening mechanism for sleeping members\n5. What to collect member information'},
+{c:'mkt',t:'Customer journey map',d:'Every touch point makes people run away.',g:'journey, touchpoint, experience',l:2,p:'Please help me draw the customer journey for "{product}". \nCustomer group: {Customer group}/Market: {Market}/Current situation: {Current situation}\n1. Five stages and tasks at each stage\n2. Touch points and emotions at each stage\n3. Three nodes most likely to be lost\n4. Improvement actions at each node\n5. Indicators for measuring experience'},
+{c:'mkt',t:'Funnel analysis',d:'Only when you see the leak can you repair it.',g:'funnel, conversion, data',l:2,p:'Please help me analyze the marketing funnel for {product}. \nData: {data}/Customer group: {Customer group}/Target: {Target}\n1. Definition of each layer of the funnel and existing figures\n2. Conversion rate of each layer compared with peers\n3. Biggest leakage points and possible reasons\n4. Three improvement experiments\n5. Expected improvement and verification method'},
+{c:'mkt',t:'Lost customer recovery',d:'Keeping one is five times cheaper than getting a new one.',g:'loss, recovery, retention',l:2,p:'Please help me design churn recovery for "{product}". \nCustomer group: {Customer group}/Data: {Data}/Product: {Product}\n1. Definition and classification of churn\n2. Early warning signs before churn\n3. Three-stage recovery techniques and incentives\n4. Customer characteristics that should not be recovered\n5. Tracking of recovery success rate and cost'},
+{c:'mkt',t:'cross selling design',d:'People who buy A, why not buy B.',g:'Cross-selling, tying, customer orders',l:2,p:'Please help me design a cross-sell for "{Industry}". \nProduct: {product}/Customer group: {Customer group}/Data: {Data}\n1. Find related combinations from purchase records\n2. Three natural tie-in opportunities\n3. Combination pricing and rhetoric\n4. Which interface should the recommendation appear\n5. Performance indicators and avoidance of disgust'},
+{c:'mkt',t:'Increase in unit price',d:'For the same customers, sell more.',g:'Price per customer, AOV, structure',l:1,p:'Please help me increase the unit price of "{product}". \nCustomer group: {Customer group}/Price: {Budget}/Data: {Data}\n1. Breakdown of the current unit price structure\n2. Four improvement levers (additional purchase, upgrade, combination, freight threshold)\n3. Expected effects of each lever\n4. Prioritization and experimental design\n5. Things not to do (hurt conversion)'},
+{c:'mkt',t:'Marketing Automation',d:'It should be automatic, not relying on memory.',g:'automation, EDM, process',l:2,p:'Please help me plan marketing automation for "{Industry}". \nSystem: {System}/Customer Group: {Customer Group}/Current Situation: {Current Situation}\n1. Five situations that should be automated\n2. Trigger conditions and messages for each situation\n3. List grouping and label design\n4. Tool selection and cost\n5. Performance tracking and optimization rhythm'},
+{c:'mkt',t:'CRM label design',d:'If the labels are messy, the list will be useless.',g:'CRM, tag, list',l:2,p:'Please help me design the CRM label for "{Industry}". \nCustomer group: {Customer group}/System: {System}/Product: {Product}\n1. Three layers of tags (behavior, attribute, value)\n2. How to obtain each tag\n3. Naming rules and maintenance responsibilities\n4. Common grouping examples\n5. Cleanup mechanism for expired tags'},
+{c:'mkt',t:'business language design',d:'It’s not about memorizing lines, it’s about designing dialogue.',g:'Business, speech, objection',l:2,p:'Please help me write the business language of "{product}". \nCustomer group: {Customer group}/Product: {Product}/Market: {Market}\n1. Value proposition in the opening 30 seconds\n2. Five questions for demand exploration\n3. Structure of product description (questions, solutions, evidence)\n4. Responses to five common objections\n5. Closing of the deal and the next step'},
+{c:'mkt',t:'Proposal Briefing Structure',d:'Customers only remember three things.',g:'proposal, briefing, persuasion',l:2,p:'Please help me create a customer proposal presentation structure for "{Product}". \nCustomer group: {Customer group}/Product: {Product}/Budget: {Budget}\n1. Trust to be established at the beginning\n2. Statement of problem and opportunity\n3. Solution and differentiation\n4. Benefit, cost and schedule\n5. Next step and decision request'},
+{c:'mkt',t:'Quotation strategy',d:'The quote speaks for itself.',g:'quotation, plan, negotiation',l:2,p:'Please help me design a quotation strategy for "{product}". \nCustomer group: {Customer group}/Budget: {Budget}/Current situation: {Current situation}\n1. Three quotation structures (item, package, subscription)\n2. Anchoring and comparison design\n3. Discount giving method and exchange conditions\n4. Required fields in the quotation\n5. Three responses when being bargained for'},
+{c:'mkt',t:'Exhibition Marketing',d:'There was no appointment before the exhibition, and there was no one at the exhibition.',g:'Exhibition, List, B2B',l:2,p:'Please help me plan the exhibition marketing for "{Industry}". \nMarket: {Market}/Budget: {Budget}/Customer Group: {Customer Group}\n1. Invitation rhythm four weeks before the exhibition\n2. Booth movement and display focus\n3. On-site speaking skills and list collection field\n4. 72-hour follow-up after the exhibition\n5. Performance calculation (cost of each valid list)'},
+{c:'mkt',t:'Cross-industry cooperation',d:'Find the right partner and exchange customer groups.',g:'Different industries, cooperation, traffic',l:2,p:'Please help me find cross-industry cooperation opportunities in "{Industry}". \nCustomer group: {Customer group}/Product: {Product}/Market: {Market}\n1. Three types of partners with overlapping customer groups but non-competition\n2. Four forms of cooperation and profit sharing methods\n3. What to write in a proposal letter\n4. Estimation of cooperation benefits\n5. Failure risk and exit conditions'},
+{c:'mkt',t:'Public relations crisis management',d:'The first 24 hours decide everything.',g:'crisis, public relations, statement',l:3,p:'Please help me prepare for the public relations crisis management of "{Industry}". \nRisk: {Risk}/Customer Group: {Customer Group}/Market: {Market}\n1. The three most likely crisis scenarios\n2. Actions 1 hour, 6 hours, and 24 hours after the incident\n3. Three-paragraph structure of the statement\n4. Internal communication and external caliber\n5. Rebuilding trust during the recovery period'},
+{c:'mkt',t:'Content SEO planning',d:'Solve the problem first, then sell something.',g:'SEO, content, traffic',l:2,p:'Please help me plan content SEO for "{Industry}". \nMarket: {market}/Customer group: {Customer group}/Product: {Product}\n1. Theme cluster (pillar and cluster)\n2. 20 writeable titles and intentions\n3. The structure and internal links of each article\n4. Update and maintenance rhythm\n5. Six-month traffic target'},
+{c:'mkt',t:'Video script',d:'If you don’t catch it in the first three seconds, the rest will be in vain.',g:'Video, script, short video',l:2,p:'Please help me write the video script for "{product}". \nCustomer group: {Customer group}/Product: {Product}/Market: {Market}\n1. Hook design in the first three seconds (three versions)\n2. Structure of 30 seconds and 60 seconds\n3. Storyboard and subtitle focus\n4. Call to action\n5. Five extendable series of questions'},
+{c:'mkt',t:'Landing page copywriting',d:'After finishing the page, someone placed an order.',g:'Landing page, copywriting, conversion',l:2,p:'Please help me write the landing page copy for "{product}". \nCustomer group: {Customer group}/Product: {Product}/Price: {Budget}\n1. Main label and sub-label (three versions)\n2. Pain points, solutions, evidence, plans\n3. Price and risk reversal\n4. Objection handling block\n5. Action button text'},
+{c:'mkt',t:'A/B test design',d:'Measure one variable, not a whole set of variables.',g:'A/B, experiment, data',l:3,p:'Please help me design an A/B test for {product}. \nData: {data}/Customer group: {Customer group}/Goal: {Target}\n1. The hypothesis to be tested this time\n2. Sample size and experimental period\n3. Control variables and observation indicators\n4. Rules for interpretation of results\n5. Common misuse of statistics'},
+{c:'mkt',t:'Marketing attribution',d:'The last click is not the only credit.',g:'attribution, performance, data',l:3,p:'Please help me create marketing attribution for "{Industry}". \nData: {data}/Budget: {Budget}/Market: {Market}\n1. Currently available touch point data\n2. Differences between the four attribution models\n3. Suggested models and reasons\n4. Report presentation\n5. Alternatives when data is insufficient'},
+{c:'mkt',t:'Brand Identity Specification',d:'Everyone uses their own version, and the brand falls apart.',g:'VI, identification, specification',l:2,p:'Please help me book the brand identity specification for "{Enterprise}". \nProduct: {product}/Customer group: {Customer group}/Market: {Market}\n1. Logo usage rules (minimum size, blank space, prohibited)\n2. Color and font specifications\n3. Layout and image style\n4. List of commonly used material templates\n5. Review process and responsible person'},
+{c:'mkt',t:'packaging design brief',d:'Packaging is both a store clerk and an advertisement.',g:'packaging,design,brief',l:2,p:'Please help me write a packaging design brief for "{product}". \nCustomer group: {Customer group}/Market: {Market}/Price: {Budget}\n1. Competitive environment on the shelf\n2. Three messages to be conveyed within 3 seconds\n3. Required items in regulations\n4. Material and cost restrictions\n5. Acceptance standards and number of proofs'},
+{c:'mkt',t:'Channel display planning',d:'Location determines the chance of being seen.',g:'display, channel, retail',l:2,p:'Please help me plan the channel display of "{product}". \nPassage: {Customer Group}/Product: {Product}/Market: {Market}\n1. Determination of prime location\n2. Display principles (horizontal, vertical, related)\n3. Display diagrams and props requirements\n4. Replenishment and maintenance responsibilities\n5. How to check display effectiveness'},
+{c:'mkt',t:'customer satisfaction survey',d:'Ask the right questions and you will hear the truth.',g:'NPS, satisfaction, survey',l:2,p:'Please help me design a customer satisfaction survey for "{Industry}". \nCustomer group: {Customer group}/Product: {Product}/Current situation: {Current situation}\n1. Question design (within 10 questions)\n2. Combination of NPS and CSAT\n3. Sending timing and channels\n4. How to improve recovery rate\n5. Process from results to improvement actions'},
+{c:'mkt',t:'Competitor tracking',d:'Watch it once a season and don’t worry about it every day.',g:'Competitive products, monitoring, intelligence',l:1,p:'Please help me establish a competitive product tracking mechanism for "{Industry}". \nMarket: {Market}/Product: {Product}/Customer Group: {Customer Group}\n1. Three companies to pursue and reasons\n2. Tracking items (price, new products, channels, volume)\n3. Data sources and frequency\n4. One-page competitive product list\n5. Decision tree to respond when seeing changes'},
+{c:'mkt',t:'price monitoring',d:'When prices loosen, it usually starts with access.',g:'price, monitoring, access',l:2,p:'Please help me create price monitoring for "{product}". \nChannel: {Customer Group}/Market: {Market}/Product: {Product}\n1. Channels and platforms that need to be monitored\n2. Tolerance for the gap between the recommended selling price and the actual selling price\n3. The process of handling broken orders\n4. Rewards and punishments for dealers\n5. Monitoring frequency and tools'},
+{c:'mkt',t:'seasonal planning',d:'Busy to death in the peak season, hungry to death in the off-season.',g:'season, festival, schedule',l:2,p:'Please help me plan seasonal marketing for "{Industry}". \nMarket: {Market}/Product: {Product}/Budget: {Budget}\n1. Annual sales curve and peak season months\n2. Preparation and schedule before peak season\n3. Three practices for off-season\n4. Priority of festival schedule\n5. Matching of inventory and cash'},
+{c:'mkt',t:'new customer acquisition cost',d:'Do the math first and then decide whether to grow up.',g:'CAC, LTV, customer acquisition',l:2,p:'Please help me calculate the new customer acquisition cost for "{product}". \nData: {data}/Budget: {Budget}/Customer group: {Customer group}\n1. Spending of each channel and the number of new customers\n2. The relationship between CAC, customer unit price and repurchase rate\n3. LTV estimation and payback period\n4. Which channels should be increased and which should be stopped\n5. Three ways to reduce CAC'},
+{c:'mkt',t:'Increased repurchase rate',d:'The second time you buy, you are a real customer.',g:'Repurchase, retention, CRM',l:2,p:'Please help me increase the repurchase rate of "{product}". \nCustomer group: {customer group}/product: {product}/data: {data}\n1. Current repurchase cycle and ratio\n2. Three factors affecting repurchase\n3. Three trigger timings and messages\n4. Possibility of subscription or regular distribution\n5. Three-month goal and measurement method'},
+{c:'mkt',t:'Group buying and fission',d:'Let your guests help you find them.',g:'Group buying, fission, recommendation',l:2,p:'Please help me design the group purchasing and recommendation mechanism for "{product}". \nCustomer group: {Customer group}/Price: {Budget}/Product: {Product}\n1. Suitable items and combinations\n2. Group buying ladder and main purchase incentives\n3. Design and fraud prevention of recommendation rewards\n4. Sharing materials and words\n5. Performance tracking and cost cap'},
+{c:'mkt',t:'Overseas market entry',d:'Sell ​​a city first, not a continent.',g:'Overseas, entry, localization',l:3,p:'Please help me evaluate {product}'s entry into {market}. \nProduct: {Product}/Customer group: {Customer group}/Budget: {Budget}\n1. Current demand and competition in this market\n2. Comparison of entry modes (cross-border e-commerce, agency, joint venture)\n3. Regulations, taxation and logistics thresholds\n4. What should be changed for localization\n5. First-year goals and loss stop'},
+{c:'mkt',t:'Agent recruitment',d:'Finding the right agent is better than running for ten years on your own.',g:'agency, recruitment, contract',l:2,p:'Please help me write an agent recruitment plan for "{product}". \nMarket: {Market}/Product: {Product}/Scale: {Scale}\n1. Conditions for an ideal agent\n2. Recruitment channels and talks\n3. Cooperation conditions (region, target, deposit)\n4. Support and training content\n5. Assessment and renewal mechanism'},
+{c:'mkt',t:'Marketing budget allocation',d:'Save your life first, then grow.',g:'budget, allocation, ROI',l:2,p:'Please help me allocate the annual marketing budget for {Business}. \nBudget: {Budget}/Target: {Target}/Market: {Market}\n1. The proportion of the four components of brand, customer acquisition, retention, and experiment\n2. Logic of adjustment according to the goal\n3. Expected output of each item\n4. Trigger conditions for quarterly reallocation\n5. One-page budget table'},
+{c:'mkt',t:'annual marketing plan',d:'Put money, people, and time on the same piece of paper.',g:'annual, plan, integration',l:3,p:'Please help me compile an annual marketing plan for "{Industry}". \nMarket: {Market}/Budget: {Budget}/Target: {Target}\n1. Annual goals are divided into quarterly targets\n2. Four main activities and rhythms\n3. Matching of channels and content\n4. Manpower and outsourcing configuration\n5. Review nodes and adjustment mechanisms'},
+{c:'hr',t:'job description',d:'Only by writing clearly can you find the right person.',g:'JD,position,recruitment',l:1,p:'Please help me write a job description for "{department}". \nEnterprise: {Enterprise}/Scale: {Scale}/Level: {Level}\n1. Job purpose (one sentence)\n2. Five to seven main responsibilities and outputs\n3. Necessary conditions and bonus conditions\n4. Interface with other departments\n5. Performance measurement indicators'},
+{c:'hr',t:'organizational design',d:'Draw the process first, then the organization.',g:'organization, establishment, hierarchy',l:3,p:'Please help me design the organizational structure of "{Enterprise}". \nScale: {Scale}/Industry: {Industry}/Culture: {Culture}\n1. Value process and necessary functions\n2. Comparison of functional types, divisions, and matrices\n3. Recommended structure diagram and management span\n4. Key positions and agency arrangements\n5. Possible adjustment direction after three years'},
+{c:'hr',t:'Manpower inventory',d:'Only when you know you have someone on hand can you know who is missing. \n',g:'manpower, inventory, ability',l:2,p:'Please help me do a manpower inventory of "{Enterprise}". \nScale: {Scale}/Department: {Department}/Current Situation: {Current Situation}\n1. Comparison table of functions and performance of existing manpower\n2. Quantification of workload and manpower gaps\n3. Which tasks can be consolidated or automated\n4. Three types of gaps (number of people, skills, succession)\n5. Two options for filling people in and not filling people in'},
+{c:'hr',t:'Recruitment pipeline planning',d:'If the pipeline is wrong, the resume will be wrong.',g:'recruitment, pipeline, resume',l:1,p:'Please help me plan the recruitment channels for "{department}". \nEnterprise: {Enterprise}/Scale: {Scale}/Budget: {Budget}\n1. Channels suitable for each position (104, LinkedIn, community, recommendation)\n2. Cost and employment rate of each channel\n3. Sorting of selling points of recruitment copy\n4. Design of referral system\n5. Measurement indicators of recruitment funnel'},
+{c:'hr',t:'Interview question bank',d:'Ask about behavior, not about feelings.',g:'interview,question bank,behavior',l:2,p:'Please help me create an interview question bank for "{department}". \nRank: {Rank}/Culture: {Culture}/Scale: {Scale}\n1. Definition of the five core functions\n2. Three behavioral interview questions for each item (STAR)\n3. Design of follow-up questions\n4. Scoring criteria (behavior description on a scale of 1-5)\n5. Questions that should not be asked and regulatory risks'},
+{c:'hr',t:'structured interview',d:'Only the same set of questions can be compared.',g:'interview, structured, scoring',l:2,p:'Please help me design a structured interview process for "{department}". \nRank: {Rank}/Scale: {Scale}/Enterprise: {Enterprise}\n1. Interview levels and purposes of each level\n2. Questions and time allocation for each level\n3. Interviewer division of labor and scoring table\n4. Discussion and decision-making rules\n5. Interviewer training focus'},
+{c:'hr',t:'Appointment decision',d:'It’s better to be lacking than to be wrong.',g:'appointment, decision, risk',l:2,p:'Please help me analyze the employment decision of "{department}". \nRank: {Rank}/Enterprise: {Enterprise}/Current Situation: {Current Situation}\n1. Matching score between candidates and job vacancies\n2. Three risk points and verification methods\n3. List of questions for reference verification\n4. Suggestions on salary and grade placement\n5. Decision: Appointment, reserve or re-recruitment, what are the reasons?'},
+{c:'hr',t:'On-the-job training for new employees',d:'The first 30 days determine whether he will stay.',g:'onboarding, newcomer, training',l:1,p:'Please help me design the new employee orientation training for "{Enterprise}". \nScale: {Scale}/Culture: {Culture}/Department: {Department}\n1. Class schedule for the first day, first week, first month\n2. Three things you must learn (culture, process, tools)\n3. Mentoring system and companionship\n4. 30-day checklist\n5. Common reasons for leaving and prevention'},
+{c:'hr',t:'Probation period assessment',d:'There must be clear passing criteria for three months.',g:'trial, assessment, standard',l:1,p:'Please help me design the probation period assessment for "{department}". \nRank: {Rank}/Scale: {Scale}/Current Situation: {Current Situation}\n1. Four aspects of observation during the probation period\n2. Specific passing and failing standards\n3. Time and method of mid-term feedback\n4. Handling of extension and termination of probation\n5. Sample assessment form'},
+{c:'hr',t:'Education and training map',d:'Training should have paths, not activities.',g:'training,map,function',l:2,p:'Please help me plan the education and training map for "{Enterprise}". \nScale: {Scale}/Department: {Department}/Budget: {Budget}\n1. Curriculum structure stratified by rank and function\n2. Compulsory courses for newcomers, basic level, intermediate level, and advanced level\n3. Ratio of internal training and external training\n4. Annual training hours and budget allocation\n5. Effectiveness evaluation method (four levels)'},
+{c:'hr',t:'OJT system',d:'The best training is in the moment of work.',g:'OJT, teaching, on-site',l:2,p:'Please help me establish the OJT system for "{Enterprise}". \nScale: {Scale}/Department: {Department}/Culture: {Culture}\n1. List of tasks that can be done for OJT\n2. Four steps of teaching (preparation, demonstration, implementation, tracking)\n3. Selection and training of instructors\n4. Learning records and certification\n5. How to avoid "teach and run"'},
+{c:'hr',t:'Internal instructor training',d:'Turn experts into people who can teach.',g:'Lecturer, internal training, inheritance',l:2,p:'Please help me plan the internal lecturer system for "{Enterprise}". \nScale: {Scale}/Budget: {Budget}/Culture: {Culture}\n1. Lecturer selection criteria\n2. Training course content (expression, teaching materials, interaction)\n3. Incentive mechanism (hours, points, promotions)\n4. Teaching material review and update\n5. Lecturer retention and exit'},
+{c:'hr',t:'functional model',d:'Ability must be observable, not just an adjective.',g:'function,model,behavior',l:3,p:'Please help me create a functional model for "{Enterprise}". \nIndustry: {Industry}/Scale: {Scale}/Rank: {Rank}\n1. Three types of functions: core, management, and professional\n2. Four-level behavioral description of each function\n3. Connection with recruitment, training, and assessment\n4. Functional interview practices\n5. Model maintenance and update frequency'},
+{c:'hr',t:'Performance system design',d:'The system should make people willing to do more, not less.',g:'performance, system, assessment',l:3,p:'Please help me design the performance system for "{Enterprise}". \nScale: {Scale}/Culture: {Culture}/Goal: {Goal}\n1. Assessment cycle and process\n2. The proportion of goals and behaviors\n3. The choice between scoring and forced distribution\n4. The linkage between assessment results and rewards\n5. Common system failures and solutions'},
+{c:'hr',t:'KPI and OKR settings',d:'Indicators must be able to be affected.',g:'KPI, OKR, target',l:2,p:'Please help me set the KPIs and OKRs for "{department}". \nEnterprise: {Enterprise}/Target: {Target}/Period: {Period}\n1. Split company goals into departments and individuals\n2. Definition, formula and data source of each indicator\n3. When to use KPIs and OKRs\n4. Indicator traps to avoid (manipulable, lagging)\n5. Review rhythm and adjustment'},
+{c:'hr',t:'performance interview',d:'Interviews are not about scoring, they are about aligning expectations.',g:'Interview, feedback, communication',l:2,p:'Please help me prepare for the performance interview for "{rank}". \nDepartment: {Department}/Culture: {Culture}/Current Situation: {Current Situation}\n1. Information to be prepared before the interview\n2. Opening and setting the tone\n3. Three-section structure of affirmation, specificity, and expectations\n4. Dealing with defenses or emotions\n5. Closing and action agreement'},
+{c:'hr',t:'goal setting',d:'The goal must be difficult and there must be a path.',g:'goals, setting, alignment',l:1,p:'Please help me write the annual goals for "{department}". \nEnterprise: {Enterprise}/Period: {Period}/Goal: {Goal}\n1. Three goals and respective measurement methods\n2. Challenges and basis for the goals\n3. Key actions and milestones\n4. Required resources and assistance\n5. Adjustment rules for mid-term review'},
+{c:'hr',t:'Reward structure design',d:'Fixed to save life, change to motivate.',g:'rewards, salary, structure',l:3,p:'Please help me design a reward structure for {Corporate}. \nScale: {Scale}/Budget: {Budget}/Rank: {Rank}\n1. The ratio of fixed and variable\n2. The composition of salary, allowances, bonuses, and dividends\n3. Differential designs for each grade\n4. Linkage with performance\n5. Cost estimation and salary adjustment space'},
+{c:'hr',t:'Salary adjustment mechanism',d:'Salary increases without rules will only create inequality.',g:'salary increase, budget, rules',l:2,p:'Please help me design the salary adjustment mechanism for "{Enterprise}". \nScale: {Scale}/Budget: {Budget}/Current Situation: {Current Situation}\n1. Budget pool and allocation principle of salary increase\n2. Matrix based on performance and grade\n3. Conditions for special salary increase\n4. Communication method and timing\n5. Salary curve review after salary increase'},
+{c:'hr',t:'bonus design',d:'Bonuses need to be tied to something the company really cares about.',g:'bonus, incentive, linkage',l:2,p:'Please help me design a bonus system for "{department}". \nEnterprise: {Enterprise}/Target: {Target}/Budget: {Budget}\n1. Calculation source of bonus pool\n2. Proportions of individuals, teams, and companies\n3. Indicators and threshold design\n4. Upper limit and lower limit\n5. Payment timing and resignation processing'},
+{c:'hr',t:'Benefit planning',d:'You can also experience it on a small budget.',g:'benefits, budget, employees',l:1,p:'Please help me plan a benefit plan for "{Enterprise}". \nScale: {Scale}/Budget: {Budget}/Culture: {Culture}\n1. Survey on existing benefits and employee awareness\n2. Three cost-effective projects outside of statutory regulations\n3. Design of flexible benefits\n4. Cost and tax treatment\n5. Communication and publicity methods'},
+{c:'hr',t:'employee relations',d:'If you usually have something to say, you will have a way out when something goes wrong.',g:'employee relations, communication, trust',l:2,p:'Please help me establish an employee relations mechanism for "{Enterprise}". \nScale: {Scale}/Culture: {Culture}/Current Situation: {Current Situation}\n1. Regular communication channels (meetings, discussions, mailboxes)\n2. Grievance and confidentiality handling process\n3. Welfare committee or labor-management meeting operations\n4. Signal monitoring of resignation and retention\n5. Communication principles in times of crisis'},
+{c:'hr',t:'Labor dispute settlement',d:'Follow the law first, then talk about love.',g:'labor, disputes, regulations',l:3,p:'Please help me handle the labor dispute situation of "{Enterprise}". \nRegulations: {Regulations}/Scale: {Scale}/Current Situation: {Current Situation}\n1. Types of disputes and applicable laws\n2. Internal investigation and record requirements\n3. Mediation and negotiation practices\n4. Common illegal risks\n5. Post-event system modifications'},
+{c:'hr',t:'Working hours and scheduling',d:'Shift scheduling is illegal and fines are more expensive than overtime pay.',g:'Working hours, scheduling, regulations',l:2,p:'Please help me review the working hours and shifts of "{Business}". \nRegulations: {Regulations}/Scale: {Scale}/Culture: {Culture}\n1. Applicable working hours system (normal, modified, responsibility system)\n2. Compliance check points for schedules\n3. Arrangement of rest days and holidays\n4. Shift intervals and overtime upper limit\n5. Preservation of attendance records'},
+{c:'hr',t:'Overtime management',d:'The overtime application system must also be reasonable.',g:'overtime,application,cost',l:1,p:'Please help me establish an overtime management system for "{Enterprise}". \nScale: {Scale}/Regulations: {Regulations}/Current Situation: {Current Situation}\n1. Application and approval process\n2. Overtime pay calculation and compensatory leave rules\n3. Early warning of abnormal overtime\n4. Root cause analysis of normal overtime\n5. Responsibilities and assessment of supervisors'},
+{c:'hr',t:'Leave system',d:'If the rules are clear, there will be fewer disputes.',g:'Leave, leave, rules',l:1,p:'Please help me organize the leave request system of "{Enterprise}". \nRegulations: {Regulations}/Scale: {Scale}/Current Situation: {Current Situation}\n1. Statutory leave and number of days\n2. Leave design that is better than regulations\n3. Application process and supporting documents\n4. Coordination rules for peak season leave\n5. Handling of unused leave'},
+{c:'hr',t:'Exit interview',d:'People who leave are most willing to tell the truth.',g:'Resignation, interview, improvement',l:1,p:'Please help me design an exit interview for "{Company}". \nScale: {Scale}/Culture: {Culture}/Department: {Department}\n1. Timing and conduct of the interview\n2. Eight must-ask questions\n3. Coding classification of reasons for resignation\n4. Handover and knowledge transfer list\n5. Return (rehire) mechanism'},
+{c:'hr',t:'Talent retention strategy',d:'To retain people, first know what they care about.',g:'Talent retention, motivation, loss',l:2,p:'Please help me design a talent retention strategy for "{Enterprise}". \nScale: {Scale}/Budget: {Budget}/Current Situation: {Current Situation}\n1. Identification criteria for key talents\n2. Three retention incentives (money, growth, relationships)\n3. Countermeasures for high turnover positions\n4. Resignation warning indicators\n5. Retention goals within one year'},
+{c:'hr',t:'succession planning',d:'The day the boss retires, the company cannot stop.',g:'succession, inheritance, plan',l:3,p:'Please help me plan the succession plan for "{Enterprise}". \nScale: {Scale}/Industry: {Industry}/Culture: {Culture}\n1. Succession risk assessment of key positions\n2. Successor selection criteria\n3. Three to five-year training path\n4. Transfer list of knowledge and relationships\n5. Timetable and governance arrangements for handover'},
+{c:'hr',t:'Talent echelon',d:'Every key position must have a backup position.',g:'echelon, preparation, cultivation',l:3,p:'Please help me build a talent team for "{Enterprise}". \nScale: {Scale}/Department: {Department}/Budget: {Budget}\n1. List of key positions and current positioning status\n2. Nine-square inventory\n3. Cultivation plan for high-potential talents\n4. Rotation and project experience arrangements\n5. Mechanism for annual review'},
+{c:'hr',t:'internal rotation',d:'Changing positions gives you a new perspective.',g:'rotation, cultivation, flow',l:2,p:'Please help me design an internal rotation for {Enterprise}. \nScale: {Scale}/Department: {Department}/Culture: {Culture}\n1. Positions and opportunities suitable for rotation\n2. Conditions and supporting facilities for rotation\n3. Handover and learning objectives\n4. Evaluation after rotation\n5. Common rebound and handling'},
+{c:'hr',t:'employee satisfaction survey',d:'Change it if you ask, otherwise no one will fill it out next time.',g:'satisfaction, survey, improvement',l:2,p:'Please help me design an employee satisfaction survey for "{Enterprise}". \nScale: {Scale}/Culture: {Culture}/Current Situation: {Current Situation}\n1. Six aspects and questions\n2. Anonymity and protection mechanism\n3. Result analysis and grouping\n4. Priority of improvement actions\n5. Ways to give feedback to employees'},
+{c:'hr',t:'Increased engagement',d:'Satisfaction does not mean willingness to do more.',g:'engagement, commitment, culture',l:2,p:'Please help me improve employee engagement at {Company}. \nScale: {Scale}/Culture: {Culture}/Current Situation: {Current Situation}\n1. Three drivers of engagement\n2. Current weakest link\n3. Five things managers can do\n4. Measurable change in three months\n5. Verification of correlation with performance'},
+{c:'hr',t:'Corporate culture shaping',d:'Culture is rewarded, not posted on the wall.',g:'culture, values, behavior',l:3,p:'Please help me shape the corporate culture of "{Corporate}". \nScale: {Scale}/Culture: {Culture}/Goal: {Goal}\n1. How to diagnose the current culture\n2. Three values ​​and behavioral indicators to be strengthened\n3. How to support the system (assessment, rewards, recruitment)\n4. Design of rituals and communication\n5. How to know that the culture has really changed'},
+{c:'hr',t:'Values ​​implemented',d:'Abstract words must be turned into judgmentable sentences.',g:'values, behavior, implementation',l:2,p:'Please help me put the values ​​of "{enterprise}" into practice. \nCulture: {Culture}/Scale: {Scale}/Department: {Department}\n1. Three specific behaviors for each value\n2. Negative behaviors and boundaries\n3. How to use recruitment and assessment\n4. Model stories and rewards\n5. Handling of violations'},
+{c:'hr',t:'internal communication',d:'Without transparent information, rumors will grow.',g:'communication, transparency, message',l:1,p:'Please help me plan internal communications for {Corporate}. \nScale: {Scale}/Culture: {Culture}/Current Situation: {Current Situation}\n1. Routine communication channels and frequency\n2. Communication sequence for major changes\n3. Communication responsibilities of supervisors\n4. Two-way feedback mechanism\n5. Principles of speaking out in times of crisis'},
+{c:'hr',t:'Employee Handbook',d:'Write clearly and manage easily.',g:'Manual, regulations, system',l:2,p:'Please help me compile the employee handbook for "{Enterprise}". \nScale: {Scale}/Regulations: {Regulations}/Culture: {Culture}\n1. Chapter structure\n2. Mandatory statutory matters\n3. Reward, punishment and appeal terms\n4. Items that require employee signature\n5. Revision and announcement process'},
+{c:'hr',t:'Revision of personnel regulations',d:'Outdated regulations mean they don’t exist.',g:'regulations,amendment,compliance',l:3,p:'Please help me review and revise the personnel rules of "{Corporate}". \nRegulations: {Regulations}/Scale: {Scale}/Current Situation: {Current Situation}\n1. Outdated provisions of current regulations\n2. Risk points of conflict with the Labor Standards Law\n3. Suggested amendments and reasons\n4. Announcement and consent procedures\n5. Regular review mechanism'},
+{c:'hr',t:'Occupational safety and health training',d:'Training records are the first line of defense in the event of an accident.',g:'occupational safety, training, regulations',l:2,p:'Please help me plan occupational safety and health training for "{Enterprise}". \nRegulations: {Regulations}/Scale: {Scale}/Risk: {Risk}\n1. Statutory training items and hours\n2. Strengthened training based on risks\n3. Lecturers and sources of teaching materials\n4. Record keeping and auditing\n5. Drills and effectiveness evaluations'},
+{c:'hr',t:'sexual equality and grievance',d:'The program must be trustworthy before anyone dares to use it.',g:'sexual equality, appeal, investigation',l:3,p:'Please help me establish a gender equality and grievance mechanism for {Corporate}. \nRegulations: {Regulations}/Scale: {Scale}/Culture: {Culture}\n1. Complaint channel and confidentiality design\n2. Acceptance and investigation time limit\n3. Composition of investigation team\n4. Processing results and relief\n5. Education, training and prevention'},
+{c:'hr',t:'Diversity and inclusion',d:'Different people bring different solutions.',g:'DEI, diversity, inclusion',l:2,p:'Please help me plan diversity and inclusion measures for {Corporate}. \nScale: {Scale}/Culture: {Culture}/Current Situation: {Current Situation}\n1. Diversity status of current composition\n2. Fair review of recruitment and promotion\n3. Specific adjustments to a friendly environment\n4. Unconscious bias training\n5. Metrics and disclosures'},
+{c:'hr',t:'Remote and hybrid management',d:'If you can’t see the people, you have to see the results.',g:'remote, hybrid, management',l:2,p:'Please help me set up remote and hybrid management of "{Enterprise}". \nScale: {Scale}/Culture: {Culture}/Department: {Department}\n1. Judgment of suitability for remote work\n2. Work mode and rules for entering the office\n3. Communication rhythm and tools\n4. Results-oriented assessment method\n5. Practice of loneliness and connection'},
+{c:'hr',t:'Dispatch and outsourced manpower',d:'Flexibility must be used in the right place.',g:'Dispatch, outsourcing, regulations',l:2,p:'Please help me evaluate "{Enterprise}"'s use of dispatch and outsourcing. \nRegulations: {Regulation}/Scale: {Scale}/Department: {Department}\n1. Suitable and unsuitable positions\n2. Legal restrictions and equal pay risks\n3. Cost comparison (self-employed vs dispatched vs outsourced)\n4. Management interface and responsibilities\n5. Processing of regularization and renewal'},
+{c:'hr',t:'Human resources system selection',d:'Decide on the process first, then choose the system.',g:'HRIS, selection, import',l:2,p:'Please help me select the HR system for "{Enterprise}". \nScale: {Scale}/Budget: {Budget}/System: {System}\n1. List of must-have and bonus features\n2. Comparison table of three candidates\n3. Import timetable and data transfer\n4. Cost (authorization, import, maintenance)\n5. Failure risk and response'},
+{c:'hr',t:'Personnel data analysis',d:'Look at people by numbers, not by impressions.',g:'HR analytics, data, indicators',l:3,p:'Please help me create a personnel data analysis for "{Enterprise}". \nData: {data}/Scale: {Scale}/Goal: {Goal}\n1. Five core indicators and formulas\n2. Data sources and quality issues\n3. Monthly HR report design\n4. From data to problem assumptions\n5. One-page summary for management'},
+{c:'hr',t:'Salary Market Survey',d:'If it is lower than the market, it will keep recruiting people.',g:'salary, market, survey',l:2,p:'Please help me conduct a salary market survey for "{department}". \nIndustry: {Industry}/Grade: {Grade}/Scale: {Scale}\n1. Target companies and positions\n2. Data sources and credibility\n3. Market conditions at each grade (P25, P50, P75)\n4. Our current position\n5. Adjustment suggestions and costs'},
+{c:'hr',t:'Grade design',d:'There are stairs, and people can see the way.',g:'grade, rank, promotion',l:3,p:'Please help me design the job grades for "{Enterprise}". \nScale: {Scale}/Industry: {Industry}/Rank: {Rank}\n1. Number and definition of grades\n2. Functional requirements of each grade\n3. Promotion conditions and process\n4. Correspondence to salary band\n5. Dual-track (management/professional) design'},
+{c:'hr',t:'Supervisor training',d:'Being promoted to supervisor does not mean that you will become a supervisor.',g:'supervisor, training, leadership',l:2,p:'Please help me plan supervisor training for {Corporate}. \nScale: {Scale}/Level: {Level}/Budget: {Budget}\n1. Six functions of the new supervisor\n2. 90-day training schedule\n3. Mentor and peer learning\n4. Implementation tasks and feedback\n5. Effectiveness evaluation method'},
+{c:'hr',t:'High potential talents',d:'Resources should be focused on people who will grow up.',g:'High potential, HIPO, cultivation',l:3,p:'Please help me identify and cultivate high-potential talents for "{enterprise}". \nScale: {Scale}/Department: {Department}/Budget: {Budget}\n1. Determination criteria for high potential (ability, willingness, learning ability)\n2. Inventory methods and calibration meetings\n3. Personal development plan\n4. Arrangement of key experiences\n5. Attrition risk and retention'},
+{c:'hr',t:'Labor cost budget',d:'People are the most expensive asset and the most expensive liability.',g:'labor cost, budget, preparation',l:3,p:'Please help me compile the labor cost budget for "{Enterprise}". \nScale: {Scale}/Budget: {Budget}/Target: {Target}\n1. Existing labor cost structure\n2. Next year’s staffing and salary adjustment assumptions\n3. Bonus and labor health insurance pension estimates\n4. Ratio of labor costs to revenue\n5. Control mechanism and flexible plan'},
+{c:'rd',t:'Technology blueprint',d:'First think about what you will depend on for food in three years.',g:'technology, blueprint, strategy',l:3,p:'Please help me draw the technical blueprint of "{industry}". \nEnterprise: {Enterprise}/Period: {Period}/Target: {Target}\n1. Inventory of existing technical capabilities\n2. Key technologies needed for products three years later\n3. Choices of self-build, cooperation, and purchase\n4. Technical milestones and resource requirements\n5. Falling behind risks and catch-up plans'},
+{c:'rd',t:'product roadmap',d:'Prioritize, not the wishing well.',g:'roadmap, priority, planning',l:2,p:'Please help me arrange the product roadmap for "{product}". \nCustomer group: {Customer group}/Period: {Period}/Goal: {Goal}\n1. Demand pool classification (pain points, growth, experience)\n2. Score of value and cost\n3. Scope of three versions\n4. Success indicators for each version\n5. Under what circumstances will it be delayed or cut off'},
+{c:'rd',t:'new product concept',d:'Start from the problem, not the technology.',g:'concept, innovation, need',l:2,p:'Please help me develop new product concepts for "{Industry}". \nCustomer group: {Customer group}/Market: {Market}/Product: {Product}\n1. Three unmet needs\n2. Concept description corresponding to each need\n3. Differences between the concept and existing products\n4. Rough feasibility judgment\n5. Which one should be verified first'},
+{c:'rd',t:'user research',d:'See what they do, don’t just listen to what they say.',g:'research, users, insights',l:2,p:'Please help me plan user research for {product}. \nCustomer group: {Customer group}/Current situation: {Current situation}/Goal: {Goal}\n1. Research questions and hypotheses\n2. Method selection (interview, observation, questionnaire)\n3. Sample size and recruitment conditions\n4. Interview outline and record format\n5. Analysis and output form'},
+{c:'rd',t:'Demand interview',d:'Ask for real work, not a list of features.',g:'interview, demand, mining',l:2,p:'Please help me write a demand interview outline for "{customer group}". \nProduct: {Product}/Market: {Market}/Industry: {Industry}\n1. Warm-up and background questions\n2. Questioning of current practices\n3. Quantification of pain points and costs\n4. Decision-making and procurement process\n5. Closing and next steps'},
+{c:'rd',t:'Technical teardown of competing products',d:'Only if you can break it apart can you catch up.',g:'Competitive products, dismantling, reverse engineering',l:3,p:'Please help me dismantle the technology of competing products in "{Industry}". \nProduct: {Product}/Market: {Market}/Data: {Data}\n1. Observable explicit characteristics\n2. Speculated technical architecture\n3. Cost and performance trade-offs\n4. Patent and regulatory risks\n5. Our differentiated approach'},
+{c:'rd',t:'Patent search',d:'Check first, then develop.',g:'patent,search,FTO',l:3,p:'Please help me plan the patent search for "{Industry}". \nProduct: {Product}/Market: {Market}/Industry: {Industry}\n1. Search keywords and classification numbers\n2. Patent map of major competitors\n3. Possible directions to avoid design\n4. FTO risk assessment\n5. Matters that need to be outsourced'},
+{c:'rd',t:'Patent layout',d:'One idea, many ways of writing.',g:'patent, layout, protection',l:3,p:'Please help me plan the patent layout of "{product}". \nProduct: {Product}/Budget: {Budget}/Market: {Market}\n1. List of core and peripheral technologies\n2. Application countries and order\n3. Matching of inventions, new models, and designs\n4. Budget allocation\n5. Judgment of maintenance and abandonment'},
+{c:'rd',t:'Technical feasibility assessment',d:'Prove it can be done first, and then talk about mass production.',g:'Feasibility, POC, risk',l:2,p:'Please evaluate the technical feasibility of "{product}". \nIndustry: {Industry}/Budget: {Budget}/Period: {Period}\n1. Key technical indicators and thresholds\n2. POC verification projects\n3. Known technical risks\n4. Alternatives\n5. Conclusion: Can be done, takes time, or given up'},
+{c:'rd',t:'Prototyping',d:'Prototypes are meant to answer questions.',g:'prototype, prototype, verification',l:2,p:'Please help me plan a prototype for "{product}". \nProduct: {product}/Customer group: {Customer group}/Budget: {Budget}\n1. Three questions to be answered by this prototype\n2. Choice between low fidelity and high fidelity\n3. Required materials and work hours\n4. Test objects and scripts\n5. Criteria for passing the judgment'},
+{c:'rd',t:'MVP planning',d:'Minimum verifiable, not minimum usable.',g:'MVP, validation, scope',l:2,p:'Please help me plan an MVP for "{product}". \nCustomer group: {Customer group}/Budget: {Budget}/Period: {Period}\n1. Core assumptions to be verified\n2. Which three functions are only performed\n3. Parts that can be replaced manually\n4. Judgment of success and failure\n5. Decision tree for the next step'},
+{c:'rd',t:'Agile development introduction',d:'Rhythm is more important than perfection.',g:'Agile, Scrum, iteration',l:2,p:'Please help me plan agile development for "{Enterprise}". \nScale: {Scale}/Culture: {Culture}/Current Situation: {Current Situation}\n1. Suitable framework (Scrum, Kanban)\n2. Role and meeting design\n3. Iteration length and output definition\n4. Measurement (velocity, cycle time)\n5. Common failures and avoidance methods'},
+{c:'rd',t:'Sprint Planning',d:'In one iteration, only do what can be done.',g:'Sprint, schedule, estimate',l:2,p:'Please help me plan a Sprint. \nProduct: {Product}/Period: {Period}/Manpower: {Manpower}\n1. Backlog prioritization\n2. Estimation points and capacity calculation\n3. Commitment scope and risks\n4. Key points of daily synchronization\n5. Agenda for inspection and review'},
+{c:'rd',t:'Requirements priority',d:'Without sorting, it means you want them all.',g:'Priority, RICE, trade-offs',l:1,p:'Please help me prioritize my needs for "{product}". \nCustomer group: {Customer group}/Target: {Target}/Manpower: {Manpower}\n1. Requirements list and sources\n2. RICE or value/cost score\n3. Three categories: do now, do later, don’t do\n4. Consistency check with strategic goals\n5. Sequence and justification'},
+{c:'rd',t:'Specification writing',d:'Written for engineers to understand.',g:'specifications,PRD,documents',l:2,p:'Please help me write the specifications for "{product}". \nCustomer group: {Customer group}/Product: {Product}/Department: {Department}\n1. Background, goals and non-goals\n2. Usage scenarios and processes\n3. Functional requirements and acceptance conditions\n4. Exceptions and boundary conditions\n5. Online and monitoring requirements'},
+{c:'rd',t:'design review',d:'Pick the bug early and save yourself the trouble.',g:'design review, DR, quality',l:2,p:'Please help me moderate the design review for {product}. \nDepartment: {Department}/Scale: {Scale}/Product: {Product}\n1. Review checklist (function, reliability, cost, manufacturing)\n2. Participants and roles\n3. Problem classification and processing\n4. Recording and tracking\n5. Threshold for passing'},
+{c:'rd',t:'test plan',d:'The places that cannot be measured are the places where customers complain.',g:'test, plan, verify',l:2,p:'Please help me write a test plan for "{product}". \nProduct: {Product}/Risk: {Risk}/Period: {Period}\n1. Test scope and untested items\n2. Function, performance, environment, reliability testing\n3. Sample number and judgment criteria\n4. Test environment and equipment\n5. Defect management and regression'},
+{c:'rd',t:'Verification and Validation',d:'Make it and prove it works.',g:'V&V,validation,regulations',l:3,p:'Please help me plan the verification and validation of "{product}". \nIndustry: {Industry}/Regulations: {Regulations}/Products: {Products}\n1. The difference between verification (compliance with specifications) and validation (use requirements)\n2. Required test items and standards\n3. Sample and statistical requirements\n4. Documents and records\n5. Preparation for regulatory review'},
+{c:'rd',t:'Trial production planning',d:'Mass production problems usually arise during trial production.',g:'Trial production, mass production, ramp-up',l:3,p:'Please help me plan trial production of "{product}". \nIndustry: {Industry}/Scale: {Scale}/Period: {Period}\n1. Trial production batch and batch design\n2. Yield ramping target\n3. Process and fixture verification\n4. Problem list and convergence\n5. Mass production release conditions'},
+{c:'rd',t:'Material selection',d:'Cheap materials are more expensive than customer complaints.',g:'materials, selection, cost',l:2,p:'Please help me evaluate the material selection of "{product}". \nProduct: {Product}/Budget: {Budget}/Regulations: {Regulations}\n1. Material properties corresponding to functional requirements\n2. Comparison table of three candidate materials\n3. Cost, processability, compliance with regulations\n4. Stable supply and substitutability\n5. Suggestions and verification methods'},
+{c:'rd',t:'Supplier Technology Assessment',d:'Technical ability determines whether you can do it.',g:'supplier, technology, assessment',l:2,p:'Please help me evaluate technology vendors for {product}. \nIndustry: {Industry}/Product: {Product}/Budget: {Budget}\n1. Technical capability assessment project\n2. Sample and small batch verification\n3. Production capacity and delivery commitment\n4. Intellectual property and confidentiality\n5. Cooperation and backup strategy'},
+{c:'rd',t:'Outsourcing R&D',d:'What is outsourced is manpower, not responsibility.',g:'outsourcing, research and development, contract',l:3,p:'Please help me plan the outsourced research and development of "{product}". \nProduct: {Product}/Budget: {Budget}/Period: {Period}\n1. What should be outsourced and what should be done in-house\n2. Pricing method (person-month, milestones, results)\n3. Milestones and acceptance criteria\n4. Ownership and confidentiality of intellectual property\n5. Progress control and risks'},
+{c:'rd',t:'Industry-university cooperation',d:'The school has talents and you have problems.',g:'Industry-university, cooperation, subsidies',l:2,p:'Please help me plan industry-university cooperation in "{Industry}". \nEnterprise: {Enterprise}/Budget: {Budget}/Period: {Period}\n1. Suitable topics and school departments\n2. Cooperation model (entrustment, collaboration, internship)\n3. Funding and intellectual property arrangements\n4. Utilization of students and manpower\n5. Results transformation path'},
+{c:'rd',t:'Government subsidy application',d:'Only by being able to write a plan can we obtain resources.',g:'grants, proposals, SBIR',l:3,p:'Please help me prepare the government subsidy application for "{Industry}". \nEnterprise: {Enterprise}/Budget: {Budget}/Industry: {Industry}\n1. Suitable subsidy plan\n2. Plan structure and review focus\n3. Writing method of innovation and effectiveness\n4. Funding arrangement and matching funds\n5. Common reasons for return'},
+{c:'rd',t:'R&D budget preparation',d:'Research and development is not an expense, it is an investment.',g:'R&D, budget, investment',l:3,p:'Please help me compile the R&D budget for "{Enterprise}". \nScale: {Scale}/Budget: {Budget}/Target: {Target}\n1. Revenue proportion compared with peers\n2. Allocation of manpower, materials, equipment, and outsourcing\n3. Project priorities\n4. Milestones and allocation rhythm\n5. Failure stop-loss mechanism'},
+{c:'rd',t:'R&D performance indicators',d:'Just counting the number of patents will lead to useless patents.',g:'KPI, R&D, measurement',l:3,p:'Please help me design R&D performance indicators for "{Enterprise}". \nEnterprise: {Enterprise}/Period: {Period}/Goal: {Goal}\n1. Three types of indicators: output, process, and capability\n2. Formulas and data sources for each item\n3. Short-term and long-term balance\n4. Project and individual level design\n5. Avoided indicator distortions'},
+{c:'rd',t:'knowledge management',d:'People are gone, technology cannot go.',g:'knowledge management,document,inheritance',l:2,p:'Please help me establish knowledge management for "{Enterprise}". \nScale: {Scale}/Department: {Department}/Current Situation: {Current Situation}\n1. List of knowledge that should be left behind\n2. Document standards and templates\n3. Storage and retrieval methods\n4. Incentives for contribution and use\n5. Regular inventory and elimination'},
+{c:'rd',t:'Technical document writing',d:'Only when you can write it down can you truly understand it.',g:'documents, specifications, manuals',l:1,p:'Please help me write the technical documentation for "{product}". \nProduct: {Product}/Customer Group: {Customer Group}/Department: {Department}\n1. Document Type and Reader\n2. Structure and Chapters\n3. Charts and Examples\n4. Version and Change Records\n5. Review and Release Process'},
+{c:'rd',t:'version control',d:'Without a version, there is no turning back.',g:'version, git, management',l:2,p:'Please help me create a version control specification for "{Enterprise}". \nDepartment: {Department}/Scale: {Scale}/System: {System}\n1. Branch strategy\n2. Submission message specifications\n3. Code review\n4. Version numbering and release\n5. Emergency patching process'},
+{c:'rd',t:'Change management',d:'Someone needs to know what has been changed.',g:'change,ECN,process',l:2,p:'Please help me set up change management for {Enterprise}. \nProduct: {Product}/Department: {Department}/Scale: {Scale}\n1. Which changes need to go through the process\n2. Checkpoints for application, evaluation, and approval\n3. Impact analysis (cost, inventory, certification)\n4. Notification and document update\n5. Verification after change'},
+{c:'rd',t:'FMEA failure analysis',d:'Think about how to break it first so that it won’t break.',g:'FMEA, risk, reliability',l:3,p:'Please help me do the FMEA for "{product}". \nProduct: {Product}/Industry: {Industry}/Risk: {Risk}\n1. Failure mode list\n2. Severity, occurrence rate, detection score\n3. RPN sorting and prioritization\n4. Improvement measures and re-scoring\n5. Division of labor with design and process FMEA'},
+{c:'rd',t:'Reliability test',d:'If the customer uses it for three years, you need to test it for three years first.',g:'Reliability, life, testing',l:3,p:'Please help me plan a reliability test for "{product}". \nProduct: {Product}/Market: {Market}/Period: {Period}\n1. Usage environment and stress analysis\n2. Accelerated life model selection\n3. Test items and number of samples\n4. Judgment standards and failure analysis\n5. Calculation of warranty period'},
+{c:'rd',t:'Certification application',d:'Without certification, you can’t get in.',g:'Certification, CE, BSMI',l:3,p:'Please help me plan the certification application for "{product}". \nProduct: {Product}/Market: {Market}/Regulations: {Regulations}\n1. Certification required by the target market\n2. Test items and costs\n3. Time schedule and sample requirements\n4. Common reasons for nonconformity\n5. Maintenance after certification'},
+{c:'rd',t:'technology transfer',d:'Only when you can hand it over is it called technology.',g:'Technology transfer, transfer, mass production',l:3,p:'Please help me plan the technology transfer for "{product}". \nDepartment: {Department}/Scale: {Scale}/Product: {Product}\n1. Scope and interface of transfer\n2. Documents and training kit\n3. Capability confirmation of the recipient\n4. Trial production and acceptance\n5. Follow-up support and responsibilities'},
+{c:'rd',t:'commercialization evaluation',d:'Just because the technology is feasible does not mean that the business is feasible.',g:'commercialization, evaluation, business',l:3,p:'Please help me evaluate the merchandising of {product}. \nProduct: {Product}/Market: {Market}/Budget: {Budget}\n1. Target customer group and price willing to pay\n2. Cost structure and gross profit\n3. Time to market and competition\n4. Required channels and services\n5. Investment recovery and risks'},
+{c:'rd',t:'R&D Cost Estimation',d:'Underestimating R&D will lead to failure.',g:'cost, estimate, research and development',l:2,p:'Please help me estimate the research and development costs of "{product}". \nProduct: {Product}/Period: {Period}/Manpower: {Manpower}\n1. Manpower hours and rates\n2. Materials, equipment, testing costs\n3. Outsourcing and certification costs\n4. Reserve ratio\n5. Cash flow invested in installments'},
+{c:'rd',t:'Technology risk management',d:'Risks must be written down on paper before they can be dealt with.',g:'risk, management, technology',l:3,p:'Please help me with the technical risk management of "{product}". \nProduct: {Product}/Risk: {Risk}/Period: {Period}\n1. Technical risk list\n2. Probability of occurrence and impact assessment\n3. Mitigation measures and filing\n4. Monitoring indicators and review points\n5. Handling when risks become problems'},
+{c:'rd',t:'Information security design',d:'Remediation afterwards is ten times more expensive than planning in advance.',g:'Information security, design, personal information',l:3,p:'Please help me review the security design of {product}. \nProduct: {Product}/Regulations: {Regulations}/System: {System}\n1. Data flow and sensitive data list\n2. Identity verification and permission design\n3. Encryption and transmission protection\n4. Logging and anomaly detection\n5. Regulatory compliance and incident response'},
+{c:'rd',t:'AI import assessment',d:'Ask first what you want to solve, and then which model to use.',g:'AI, import, evaluation',l:3,p:'Please evaluate the feasibility of introducing AI to "{Enterprise}". \nIndustry: {Industry}/Department: {Department}/Budget: {Budget}\n1. Three scenarios that can be improved by AI\n2. Data preparation level\n3. Comparison of self-built, API, and packages\n4. Cost and benefit estimation\n5. Risks (illusion, privacy, regulations) and control'},
+{c:'rd',t:'data governance',d:'Garbage in, garbage out.',g:'data, governance, quality',l:3,p:'Please help me establish data governance for "{Enterprise}". \nData: {data}/Scale: {Scale}/System: {System}\n1. Data asset inventory\n2. Owners and responsibilities\n3. Quality rules and monitoring\n4. Access rights and privacy\n5. Governance organization and system'},
+{c:'rd',t:'Algorithm verification',d:'Whether it is accurate or not depends on the data you have not read.',g:'model, validation, metrics',l:3,p:'Please help me design algorithm verification for "{product}". \nProduct: {Product}/Data: {Data}/Target: {Target}\n1. Selection of evaluation indicators\n2. Segmentation of training, verification, and testing\n3. Deviation and fairness check\n4. Gap between online and offline\n5. Monitoring and retraining mechanism'},
+{c:'rd',t:'user testing',d:'See where people get stuck, that’s where the design needs to be changed.',g:'usability, testing, UX',l:2,p:'Please help me plan user testing for {product}. \nCustomer group: {Customer group}/Product: {Product}/Current situation: {Current situation}\n1. Test task design\n2. Sample size and recruitment\n3. Observation records and oral thinking\n4. Problem severity classification\n5. Correct priority'},
+{c:'rd',t:'iterative optimization',d:'Going online is just the beginning.',g:'iteration, optimization, data',l:2,p:'Please help me plan the iteration after "{product}" is launched. \nData: {data}/Customer group: {Customer group}/Period: {Period}\n1. Three product indicators to be pursued\n2. Collection channels for user feedback\n3. Optimization list every two weeks\n4. Experimentation and verification methods\n5. When should a major revision be made'},
+{c:'rd',t:'R&D talent recruitment',d:'It’s better to hire the right person than three more.',g:'Recruitment, R&D, talent',l:2,p:'Please help me plan the recruitment of R&D talents for "{Enterprise}". \nScale: {Scale}/Budget: {Budget}/Industry: {Industry}\n1. Job vacancies and ability requirements\n2. Design of technical interviews\n3. Works and implementation evaluation\n4. Pipeline and employer brand\n5. Integration after arrival'},
+{c:'rd',t:'R&D organization design',d:'Organizations determine the cost of collaboration.',g:'organization, research and development, collaboration',l:3,p:'Please help me design the R&D organization of "{Enterprise}". \nScale: {Scale}/Product: {Product}/Culture: {Culture}\n1. Comparison of functional, project-based and product-based\n2. Recommended structure and headcount configuration\n3. Cross-department interface\n4. Role of technical director\n5. Evolution after growth'},
+{c:'rd',t:'Cross-department collaboration',d:'The enemy of research and development is not technology, but the interface.',g:'collaboration, interface, process',l:2,p:'Please help me improve collaboration between R&D and other departments at {Enterprise}. \nDepartment: {Department}/Scale: {Scale}/Current Situation: {Current Situation}\n1. The three most frequently conflicting interfaces\n2. Input and output definitions for each interface\n3. Rhythm of meetings and documents\n4. Ownership of decision-making rights\n5. Conflict escalation mechanism'},
+{c:'rd',t:'Innovation workshop',d:'Out of thirty ideas a day, only three are usable.',g:'workshop, innovation, ideas',l:1,p:'Please help me design an innovation workshop for "{Industry}". \nEnterprise: {Enterprise}/Manpower: {Manpower}/Goal: {Goal}\n1. Warm-up and problem definition\n2. Divergent tools (SCAMPER, extreme assumptions)\n3. Convergence and selection\n4. Prototype and presentation\n5. Promotion mechanism after the meeting'},
+{c:'rd',t:'Technology Trend Scan',d:'Watch it once a season and don’t worry about it every day.',g:'trend,scan,technology',l:2,p:'Please help me scan the technology trends of "{Industry}". \nIndustry: {Industry}/Market: {Market}/Period: {Period}\n1. Five technical directions worth pursuing\n2. Respective maturity and adopters\n3. Threats and opportunities to us\n4. The investment observation or investment of resources\n5. Inspection indicators after three months'},
+{c:'rd',t:'R&D annual plan',d:'Arrange technology, manpower, and budget on the same piece of paper.',g:'annual, plan, research and development',l:3,p:'Please help me compile the annual R&D plan for "{Enterprise}". \nScale: {Scale}/Budget: {Budget}/Goal: {Goal}\n1. Annual technical goals and project portfolio\n2. Resource and manpower allocation\n3. Milestones and review points\n4. Connection with business and manufacturing\n5. Risk and filing'},
+{c:'rd',t:'Open source licensing compliance',d:'If you use someone else’s code, you must abide by other people’s rules.',g:'open source, licensing, regulations',l:2,p:'Please help me review the open source license compliance of "{product}". \nProduct: {Product}/System: {System}/Regulations: {Regulations}\n1. List of open source components currently in use\n2. Differences in obligations under various licensing terms (MIT, Apache, GPL)\n3. Authorization types that will contaminate own programs\n4. Risks of commercial and closed-source distribution\n5. How to create authorization lists and declaration documents'},
+{c:'fin',t:'Interpretation of financial statements',d:'The three tables should be read together.',g:'financial reporting, analysis, diagnosis',l:1,p:'Please help me interpret the financial statements of {business}. \nScale: {Scale}/Industry: {Industry}/Data: {Data}\n1. Three key figures of the income statement\n2. Structure and anomalies of the balance sheet\n3. The truth revealed by the cash flow statement\n4. Conflicting signals from the three tables\n5. Three-sentence conclusion and next step'},
+{c:'fin',t:'Even-profit and loss analysis',d:'First, figure out how much you need to sell in a day without losing money.',g:'BEP, fixed cost, variable',l:2,p:'Please help me calculate the profit and loss of "{product}". \nProduct: {Product}/Customer group: {Customer group}/Data: {Data}\n1. Breakdown of fixed costs and variable costs\n2. Unit contribution gross profit\n3. Two-evening point (amount and quantity)\n4. The distance between the current sales volume and the two-evening point\n5. Three improvement directions and effects'},
+{c:'fin',t:'cash flow forecast',d:'There may be profits, but there may also be losses.',g:'cash flow, forecast, turnover',l:2,p:'Please help me create a 13-week cash flow forecast for "{Business}". \nScale: {Scale}/Current Situation: {Current Situation}/Data: {Data}\n1. Source and timing of cash inflows\n2. Fixed and variable expenses\n3. Weekly minimum cash level\n4. Weeks and amounts of gaps\n5. Three remedial options'},
+{c:'fin',t:'Budgeting',d:'A budget is a commitment, not a wish.',g:'budget, preparation, target',l:2,p:'Please help me compile the annual budget for "{Enterprise}". \nScale: {Scale}/Budget: {Budget}/Goal: {Goal}\n1. Preparation process and schedule\n2. Assumptions and basis for revenue budget\n3. Zero base and increment of expense budget\n4. Capital expenditure and cash flow\n5. Review and approval level'},
+{c:'fin',t:'rolling forecast',d:'The annual budget will become outdated and it will take the rolling to keep up.',g:'roll, forecast, adjust',l:3,p:'Please help me create a rolling forecast for {Enterprise}. \nScale: {Scale}/Period: {Period}/Data: {Data}\n1. Forecast period (monthly, quarterly)\n2. Connection between realized and estimated\n3. Assumption update mechanism\n4. Explanation of differences from budget\n5. Summary format for management'},
+{c:'fin',t:'cost structure analysis',d:'Know where your money is going first.',g:'cost, structure, analysis',l:2,p:'Please analyze the cost structure of {Enterprise}. \nIndustry: {Industry}/Scale: {Scale}/Data: {Data}\n1. Proportions of the three major categories of costs\n2. Fixed and variable ratios\n3. Differences from peers\n4. Room for adjustment\n5. Cost reduction priorities'},
+{c:'fin',t:'Gross profit analysis',d:'A drop in gross profit margin is usually a structural problem.',g:'Gross profit, product, structure',l:2,p:'Please analyze the gross profit of "{Enterprise}". \nProduct: {Product}/Data: {Data}/Customer group: {Customer group}\n1. Overall gross profit margin and trend\n2. Gross profit by product, customer, and channel\n3. Items that lower gross profit\n4. Dismantling of the three factors of price, cost, and combination\n5. Actions to increase gross profit'},
+{c:'fin',t:'Don’t profit from the product',d:'What sells the most is not necessarily the most profitable.',g:'profit, product, distribution',l:2,p:'Please calculate the profit for the products of "{Enterprise}". \nProduct: {Product}/Data: {Data}/Scale: {Scale}\n1. Attribution of direct costs\n2. Allocation method of indirect costs\n3. Gross profit and net profit by product\n4. Products that should be overweighted and reviewed\n5. Pricing or cost adjustment suggestions'},
+{c:'fin',t:'Customers don’t profit',d:'Big customers may be big black holes.',g:'customer, profit, cost',l:3,p:'Please count the profits for customers of "{business}". \nCustomer group: {Customer group}/Data: {Data}/Industry: {Industry}\n1. Service cost allocation (orders, customer complaints, billing period)\n2. Gross profit and net profit by customer\n3. Customers with high revenue and low profits\n4. Negotiation and condition adjustment suggestions\n5. Customers who should let go'},
+{c:'fin',t:'Pricing Cost Basis',d:'Only after you calculate the cost can you dare to quote.',g:'pricing, cost, markup',l:2,p:'Please help me create cost basis pricing for {product}. \nProduct: {Product}/Budget: {Budget}/Market: {Market}\n1. Two bases of complete cost and variable cost\n2. Decision of markup ratio\n3. Ladder prices for different order quantities\n4. Bottom line of discount\n5. Judgment of special orders'},
+{c:'fin',t:'Investment Valuation NPV',d:'Cases where recycling is slow should be more stringent.',g:'NPV, IRR, investment',l:3,p:'Please evaluate the investment case for "{Enterprise}". \nBudget: {Budget}/Period: {Period}/Industry: {Industry}\n1. Cash flow estimate (beginning, period, end of period)\n2. Selection of discount rate\n3. NPV, IRR, payback period\n4. Sensitivity analysis (revenue and cost reduced by 20% each)\n5. Suggestion: do it, don’t do it, or do it in stages'},
+{c:'fin',t:'Payback period calculation',d:'For companies that are strapped for cash, payback period is more important than rate of return.',g:'payback period, cash, investment',l:2,p:'Please help me calculate the payback period for the investment in "{Product}". \nBudget: {Budget}/Industry: {Industry}/Current Situation: {Current Situation}\n1. Total investment and timing\n2. Annual net cash inflow\n3. Simple payback period and discounted payback period\n4. The month with the tightest cash flow\n5. Ways to shorten the payback period'},
+{c:'fin',t:'Capital Expenditure Review',d:'Before buying equipment, ask if you can rent it.',g:'capex,audit,equipment',l:2,p:'Please help me create a capital expenditure review for {Business}. \nScale: {Scale}/Budget: {Budget}/Industry: {Industry}\n1. Amount threshold that needs to be submitted for review\n2. Items to be filled in the evaluation form\n3. Comparison of self-made, purchased, and leased\n4. Benefit tracking (post-inspection)\n5. Approval authority'},
+{c:'fin',t:'Financing planning',d:'Think first if you can afford it, then if you can borrow it.',g:'financing, loan, cash',l:3,p:'Please help me plan financing for "{Enterprise}". \nScale: {Scale}/Budget: {Budget}/Current Situation: {Current Situation}\n1. Purpose and amount of funds\n2. Matching of short- and medium-term instruments\n3. Repayment sources and stress testing\n4. Comparison of guarantees and interest rates\n5. List of application documents'},
+{c:'fin',t:'bank transactions',d:'There is a way to travel in normal times, but only in emergencies.',g:'bank, limit, relationship',l:2,p:'Please help me plan banking transactions for "{Business}". \nScale: {Scale}/Budget: {Budget}/Industry: {Industry}\n1. Several banks and division of labor are needed\n2. Types of quotas (working capital, letters of credit, coupons)\n3. Methods of maintaining current transactions (deposits, remittances, salary transfers)\n4. Preparation for financial reports and joint collections\n5. Timing of extensions and interest rate cuts'},
+{c:'fin',t:'cash management',d:'Cash is not profit, but you will die without it.',g:'cash,scheduling,water level',l:2,p:'Please help me set up cash management for "{Business}". \nScale: {Scale}/Data: {Data}/Current Situation: {Current Situation}\n1. Minimum and target cash level\n2. Adjustment of the rhythm of collection and payment\n3. Use of short-term funds\n4. Emergency reserve fund\n5. Weekly review reports'},
+{c:'fin',t:'Accounts receivable management',d:'The account period is for your convenience, not for people to default on their accounts. ',g:'Accounts receivable, aging, collection',l:2,p:'Please help me create accounts receivable management for "{Enterprise}". \nCustomer group: {Customer group}/Data: {Data}/Scale: {Scale}\n1. Aging analysis table\n2. Credit limit and conditions\n3. Collection process and speech techniques\n4. Bad debt provision and processing\n5. Practices to reduce the debt period'},
+{c:'fin',t:'Accounts payable management',d:'If you pay one day late, interest will also be calculated.',g:'payable, account, cash',l:1,p:'Please help me set up accounts payable management for "{Enterprise}". \nScale: {Scale}/Data: {Data}/Industry: {Industry}\n1. Payment terms and cash discounts\n2. Payment schedule and cash flow matching\n3. Is early payment discount worth it\n4. Balance of supplier relationship\n5. Control of payment abnormalities'},
+{c:'fin',t:'Inventory fund management',d:'Inventory is cash turned into bricks.',g:'inventory, turnover, capital',l:2,p:'Please help me analyze the inventory funds of "{Enterprise}". \nData: {Data}/Scale: {Scale}/Industry: {Industry}\n1. Inventory turnover rate and days\n2. Inventory occupied funds\n3. Slow-moving and sluggish funds\n4. Three ways to reduce inventory\n5. Impact on cash flow'},
+{c:'fin',t:'tax planning',d:'Legal tax saving, not tax evasion.',g:'tax, planning, legal',l:3,p:'Please help me plan the tax for "{Corporate}". \nRegulations: {Regulations}/Scale: {Scale}/Industry: {Industry}\n1. Main tax items and filing schedule\n2. Legal tax-saving space\n3. Comparison of tax burdens of organizational types\n4. Precautions for cross-border transactions\n5. Parts that require the assistance of accountants'},
+{c:'fin',t:'Business tax return',d:'If the input is not deducted, it means paying in vain.',g:'Business tax, declaration, input',l:1,p:'Please help me review the business tax return for {Business}. \nScale: {Scale}/Regulations: {Regulations}/Data: {Data}\n1. Declaration cycle and deadline\n2. Collection and verification of input vouchers\n3. Items that are not allowed to be deducted\n4. Common mistakes\n5. Checklist before declaration'},
+{c:'fin',t:'Business tax settlement',d:'If the accounts are well done, there will be fewer tax disputes. ',g:'Business tax, settlement, declaration',l:2,p:'Please help me prepare the business tax settlement for "{Enterprise}". \nScale: {Scale}/Regulations: {Regulations}/Data: {Data}\n1. Settlement declaration process and deadline\n2. Recognition of revenue and costs\n3. Expense limits and excluded items\n4. Handling of undistributed earnings\n5. Choice of document review and audit'},
+{c:'fin',t:'transfer pricing',d:'Transactions with related parties must be well-documented.',g:'transfer pricing, related parties, regulations',l:3,p:'Please help me review the transfer pricing for {Enterprise}. \nScale: {Scale}/Regulations: {Regulations}/Industry: {Industry}\n1. List of related party transactions\n2. Selection of comparable objects\n3. Conventional transaction principles\n4. Document preparation requirements\n5. Risks and adjustments'},
+{c:'fin',t:'financial ratio analysis',d:'Five ratios to identify a company.',g:'ratio, analysis, health',l:2,p:'Please help me do a financial ratio analysis of "{Enterprise}". \nData: {data}/Industry: {Industry}/Scale: {Scale}\n1. Four types of ratios: profitability, efficiency, debt repayment, and structure\n2. Comparison with peers\n3. Three-year trend\n4. Possible reasons for abnormal ratios\n5. Improvement suggestions'},
+{c:'fin',t:'financial warning',d:'The collapse did not happen in a day.',g:'early warning, risk, indicator',l:3,p:'Please help me create a financial alert for {business}. \nData: {Data}/Scale: {Scale}/Risk: {Risk}\n1. Five early warning indicators and thresholds\n2. Blue, yellow and red three-level actions\n3. Monitoring frequency and responsible persons\n4. Review of signals in the past three months\n5. Timing of communication with banks and shareholders'},
+{c:'fin',t:'internal control system',d:'The system protects against people, not bad people.',g:'internal control, system, audit',l:3,p:'Please help me establish an internal control system for "{Enterprise}". \nScale: {Scale}/Industry: {Industry}/Current Situation: {Current Situation}\n1. Key control points of the five cycles\n2. Functional division of labor and approval authority\n3. Separation of incompatible duties\n4. Regular and irregular audits\n5. Deficiency improvement tracking'},
+{c:'fin',t:'Budget variance analysis',d:'Differences need to be explained, not glossed over.',g:'variance, budget, analysis',l:2,p:'Please help me do a budget variance analysis for {Enterprise}. \nData: {data}/Period: {Period}/Department: {Department}\n1. Revenue and expense differences\n2. Dismantling of the three factors of quantity, price, and combination\n3. Controllable and uncontrollable differences\n4. Explanation responsibilities of each department\n5. Suggestions for adjustments in the next period'},
+{c:'fin',t:'Department expense control',d:'Save money in the right places.',g:'expense,control,department',l:1,p:'Please help me create expense control for "{department}". \nDepartment: {Department}/Budget: {Budget}/Scale: {Scale}\n1. Cost classification and budget amount\n2. Monthly variance review\n3. Review and approval process\n4. What can be saved and what should not be saved\n5. Cost efficiency indicators'},
+{c:'fin',t:'Personnel cost analysis',d:'The cost of manpower depends on output.',g:'Personnel cost, per capita, efficiency',l:2,p:'Please help me analyze the personnel costs of "{Enterprise}". \nScale: {Scale}/Data: {Data}/Industry: {Industry}\n1. Personnel cost structure\n2. Personnel cost to revenue ratio\n3. Comparison of per capita output value with peers\n4. Cost of overtime and turnover\n5. Adjustment suggestions'},
+{c:'fin',t:'Exchange rate hedging',d:'Not hedging is also speculation.',g:'exchange rate, hedging, risk',l:3,p:'Please help me plan the exchange rate hedging for "{Enterprise}". \nMarket: {Market}/Scale: {Scale}/Data: {Data}\n1. Foreign currency exposure positions\n2. Natural hedging practices\n3. Application of forward exchanges and options\n4. Hedging ratio and cost\n5. Decision-making process and authorization'},
+{c:'fin',t:'insurance planning',d:'The premium is a cost, and not having insurance is a risk.',g:'insurance, risk, planning',l:2,p:'Please help me plan the insurance for "{business}". \nScale: {Scale}/Industry: {Industry}/Risk: {Risk}\n1. Required and optional insurance items\n2. Choice of insurance amount and deductible\n3. Property insurance, liability insurance, employer liability\n4. Premium and claims records\n5. Time for annual review'},
+{c:'fin',t:'asset Management',d:'If assets are not listed and managed, they will disappear.',g:'assets, inventory, depreciation',l:1,p:'Please help me set up asset management for "{Enterprise}". \nScale: {Scale}/System: {System}/Data: {Data}\n1. Fixed asset classification and numbering\n2. Acquisition, transfer, and scrapping process\n3. Inventory frequency and difference processing\n4. Depreciation and accounting\n5. Handling of idle assets'},
+{c:'fin',t:'Depreciation policy',d:'Depreciation life affects profit and loss.',g:'depreciation, years, policy',l:2,p:'Please help me review the depreciation policy for {Business}. \nScale: {Scale}/Regulations: {Regulations}/Industry: {Industry}\n1. Ages and methods of various types of assets\n2. Differences from tax laws\n3. Impact of age changes\n4. Assessment of impairment\n5. Impact on financial reporting and tax burden'},
+{c:'fin',t:'rent or buy',d:'Cash flow determines the answer.',g:'rent, buy, compare',l:2,p:'Please help me compare leasing and purchasing equipment for "{Industry}". \nBudget: {Budget}/Industry: {Industry}/Current Situation: {Current Situation}\n1. Total cost of purchase (including maintenance, depreciation)\n2. Total cost of leasing (including tax effect)\n3. Cash flow difference\n4. Flexibility and residual value risk\n5. Suggestions and applicable conditions'},
+{c:'fin',t:'Equity planning',d:'Once the equity is in chaos, the company will break up.',g:'equity, structure, planning',l:3,p:'Please help me plan the equity structure of "{Enterprise}". \nScale: {Scale}/Enterprise: {Enterprise}/Goal: {Goal}\n1. Existing shareholders and shareholding structure\n2. Ratio of founding team, investors, and employees\n3. Use of special shares and common shares\n4. Arrangement of control rights\n5. Reserve for future capital increases'},
+{c:'fin',t:'Capital increase plan',d:'Before asking for money, figure out how much it is worth.',g:'capital increase, valuation, equity',l:3,p:'Please help me plan the capital increase of "{Enterprise}". \nScale: {Scale}/Budget: {Budget}/Goal: {Goal}\n1. Funding needs and uses\n2. Valuation methods and ranges\n3. Capital increase amount and equity dilution\n4. Investor conditions (priority, director seats)\n5. Timetable and documents'},
+{c:'fin',t:'M&A evaluation',d:'When you buy a company, you are buying future cash flow.',g:'Mergers and Acquisitions, M&A, Valuation',l:3,p:'Please help me evaluate M&A opportunities in "{Industry}". \nIndustry: {Industry}/Budget: {Budget}/Scale: {Scale}\n1. Purpose of merger and acquisition (customers, technology, production capacity)\n2. Target screening conditions\n3. Valuation method and reasonable multiple\n4. Source of synergy and difficulty of realization\n5. Integration risk and exit'},
+{c:'fin',t:'due diligence',d:'I didn’t find out clearly, but what I bought was a bond.',g:'DD, due diligence, risk',l:3,p:'Please help me plan my due diligence on "{Industry}". \nIndustry: {Industry}/Scale: {Scale}/Budget: {Budget}\n1. Four major areas of finance, legal affairs, taxation, and business\n2. List of information to be requested\n3. Red flag list\n4. Interview objects\n5. Handling of problems found (price adjustment, guarantee)'},
+{c:'fin',t:'Valuation method',d:'Three algorithms, take an interval.',g:'Valuation, DCF, multiples',l:3,p:'Please help me estimate the value of {Business}. \nScale: {Scale}/Industry: {Industry}/Data: {Data}\n1. Asset approach, market approach, income approach\n2. Comparable companies and transactions\n3. Selection and adjustment of multiples\n4. Result intervals of the three methods\n5. Key factors affecting valuation'},
+{c:'fin',t:'Board report',d:'After ten pages, decision-making will be efficient.',g:'board of directors, reporting, governance',l:3,p:'Please help me prepare the board financial report of {Enterprise}. \nScale: {Scale}/Period: {Period}/Data: {Data}\n1. Ten-page structure\n2. Five must-see numbers\n3. Explanation of differences and reasons\n4. Risks and responses\n5. Matters requiring board resolution'},
+{c:'fin',t:'Investor Presentation',d:'Talk about the market, talk about numbers, and talk about the team.',g:'fundraising, pitch, presentation',l:3,p:'Please help me prepare an investor presentation for {Corporate}. \nScale: {Scale}/Budget: {Budget}/Market: {Market}\n1. 12-page structure\n2. Narrative of problem and solution\n3. Business model and unit economics\n4. Financial forecasts and milestones\n5. Amount and use of funds raised'},
+{c:'fin',t:'Financial model construction',d:'The model must be able to change assumptions and not be a dead table.',g:'Model,Excel,Prediction',l:3,p:'Please help me build a financial model for "{Enterprise}". \nScale: {Scale}/Industry: {Industry}/Period: {Period}\n1. Driving factors of the hypothesis page\n2. Linkage of three tables\n3. Scenario switching design\n4. Inspection and verification\n5. Instructions for non-financial personnel'},
+{c:'fin',t:'situational analysis',d:'The best, the worst, the most possible.',g:'situation, analysis, planning',l:2,p:'Please help me do a situational analysis of "{Enterprise}". \nData: {data}/Risk: {Risk}/Period: {Period}\n1. Assumptions of three scenarios\n2. Revenue, costs, and cash of each scenario\n3. Survival period of the worst scenario\n4. Indicators that trigger scenario conversion\n5. Preparatory actions for each scenario'},
+{c:'fin',t:'sensitivity analysis',d:'Which variable is the most deadly.',g:'sensitivity, variable, risk',l:3,p:'Please help me do a sensitivity analysis for "{Enterprise}". \nData: {data}/Industry: {Industry}/Product: {Product}\n1. Five variables that affect profitability\n2. The impact of ±10% of each variable\n3. Tornado chart sorting\n4. The variables that should be monitored\n5. Hedging or adjustment methods'},
+{c:'fin',t:'Funding gap analysis',d:'The gap is not an accident, it can be calculated.',g:'funding gap, cash, planning',l:2,p:'Please help me analyze the funding gap of "{Enterprise}". \nScale: {Scale}/Data: {Data}/Budget: {Budget}\n1. Capital requirements for the next 12 months\n2. Internally generated cash\n3. Amount and timing of the gap\n4. Method of replenishment (profit, financing, shareholders)\n5. Monitoring and adjustment'},
+{c:'fin',t:'Financial system establishment',d:'Institutions precede scale.',g:'system, process, finance',l:3,p:'Please help me establish the financial system of "{Enterprise}". \nScale: {Scale}/Current Situation: {Current Situation}/Industry: {Industry}\n1. Accounting subjects and voucher process\n2. Income and expenditure and approval authority\n3. Monthly settlement and report schedule\n4. Tax declaration rhythm\n5. System and human resources configuration'},
+{c:'fin',t:'Accountant communication',d:'Make it clear first so that the audit can go smoothly.',g:'accountant, audit, financial report',l:2,p:'Please help me prepare for communication with my accountant. \nScale: {Scale}/Data: {Data}/Regulations: {Regulations}\n1. List of information before auditing\n2. Transactions that need to be explained in advance\n3. Processing of adjusting entries\n4. Impact of financial report opinions\n5. Improvement matters reviewed annually'},
+{c:'fin',t:'Preparation for listing',d:'It takes three years of physical fitness to advance to the next level.',g:'listing, IPO, preparation',l:3,p:'Please help me prepare for the listing of "{Enterprise}". \nScale: {Scale}/Industry: {Industry}/Goal: {Goal}\n1. Financial thresholds and conditions\n2. Internal control and governance requirements\n3. Equity and organizational adjustments\n4. Counseling and delivery schedule\n5. Common reasons for return'},
+{c:'fin',t:'ESG financial disclosures',d:'Permanent numbers must also be able to be checked.',g:'ESG, disclosure, sustainability',l:3,p:'Please help me prepare ESG financial disclosures for {Corporate}. \nScale: {Scale}/Industry: {Industry}/Regulations: {Regulations}\n1. Financial-related items that need to be disclosed\n2. Financial impact of climate risks\n3. Data collection and verification\n4. Link to financial reports\n5. Disclosure schedule and responsibilities'},
+{c:'fin',t:'annual financial plan',d:'Put money, goals, and risk on the same piece of paper.',g:'annual, financial, plan',l:3,p:'Please help me prepare the annual financial plan for "{Enterprise}". \nScale: {Scale}/Budget: {Budget}/Goal: {Goal}\n1. Annual financial goals\n2. Budget and cash flow plan\n3. Financing and investment arrangements\n4. Taxation and risk management\n5. Quarterly review mechanism'}
+];
+
+var LV={1:'getting Started',2:'Advanced',3:'expert'};
+var state={q:'',cat:'all'};
+var VALS={};
+
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+function varNames(p){
+  var out=[], re=/\{([^{}]+)\}/g, m;
+  while((m=re.exec(p))){ if(out.indexOf(m[1])<0) out.push(m[1]); }
+  return out;
+}
+
+function buildHTML(p,vals){
+  return esc(p).replace(/\{([^{}]+)\}/g,function(m,k){
+    var v=vals&&vals[k];
+    if(v) return '<mark>'+esc(v)+'</mark>';
+    return '<span class="ph">{'+esc(k)+'}</span>';
+  });
+}
+function buildPlain(p,vals){
+  return p.replace(/\{([^{}]+)\}/g,function(m,k){
+    var v=vals&&vals[k];
+    return v? v : '【'+k+'】';
+  });
+}
+
+var DLN=0;
+function fieldHTML(idx,k,cur){
+  DLN++; var listId='dl'+DLN;
+  if(LONG[k] || !VAR[k]){
+    return '<textarea data-k="'+esc(k)+'" rows="2" placeholder="Type '+esc(k)+'…">'+esc(cur||'')+'</textarea>';
+  }
+  var sel=String(cur||'').split(/[、,，]/).map(function(s){return s.trim();});
+  var chips=VAR[k].map(function(o){
+    return '<button type="button" class="vo'+(sel.indexOf(o)>=0?' on':'')+'" data-k="'+esc(k)+'" data-v="'+esc(o)+'">'+esc(o)+'</button>';
+  }).join('');
+  return '<div class="vfield"><div class="vchips">'+chips+'</div>'+
+    '<input type="text" data-k="'+esc(k)+'" placeholder="" autocomplete="off" value="'+esc(cur||'')+'"></div>';
+}
+
+function render(){
+  var q=state.q.toLowerCase();
+  var wrap=document.getElementById('list');
+  wrap.innerHTML='';
+  var total=0, gi=0;
+  CATS.forEach(function(cat){
+    if(!q && state.cat!=='all' && state.cat!==cat.id) return;
+    var items=[];
+    DB.forEach(function(x,i){
+      if(x.c!==cat.id) return;
+      if(q){
+        var ws=q.split(/\s+/).filter(Boolean);
+        var vh=varNames(x.p).map(function(k){return k+' '+(VAR[k]?VAR[k].join(' '):'');}).join(' ');
+        var hay=(x.t+' '+x.d+' '+x.p+' '+x.g+' '+(cat.n||'')+' '+(cat.d||'')+' '+(cat.ddc||'')+' '+vh).toLowerCase();
+        if(!ws.every(function(w){return hay.indexOf(w)>=0;})) return;
+      }
+      items.push({x:x,i:i});
+    });
+    if(!items.length) return;
+    total+=items.length; gi++;
+    var sec=document.createElement('section');
+    sec.className='sec';
+    var hd=document.createElement('div');
+    hd.className='sechd';
+    hd.innerHTML='<h2>'+String(gi).padStart(2,'0')+' '+cat.n+'</h2><span>'+cat.d+'</span><b>'+items.length+' group</b>';
+    sec.appendChild(hd);
+    var grid=document.createElement('div');
+    grid.className='grid';
+    items.forEach(function(it){
+      var x=it.x, idx=it.i, names=varNames(x.p), vals=VALS[idx]||{};
+      var card=document.createElement('article');
+      card.className='card';
+      card.dataset.idx=idx;
+      var vh='';
+      if(names.length){
+        vh='<div class="vars"><div class="vhd">Parameters · Drop-down menu or self-fill <b>'+names.length+'</b></div>'+
+          names.map(function(k){
+            return '<div class="vrow"><label title="'+esc(k)+'">'+esc(k)+'</label>'+fieldHTML(idx,k,vals[k])+'</div>';
+          }).join('')+'</div>';
+      }
+      card.innerHTML='<h3><span class="ddc" title="DDC Dewey Decimal Classification">'+cat.ddc+'</span><b>'+esc(x.t)+'</b><span class="lv lv'+x.l+'">'+LV[x.l]+'</span></h3>'+
+        '<div class="d">'+esc(x.d)+'</div>'+
+        '<div class="p">'+buildHTML(x.p,vals)+'</div>'+vh+
+        '<div class="ft"><span class="tag">#'+x.g.split(',')[0]+'</span><button class="btn main" data-copy="'+idx+'">Copy complete command</button></div>';
+      grid.appendChild(card);
+    });
+    sec.appendChild(grid);
+    wrap.appendChild(sec);
+  });
+  if(!total) wrap.innerHTML='<div class="empty">There is no command matching "'+esc(state.q||'')+'". The search has covered all entries in the database: title, description, full text of prompt words, tags, categories, DDC, variables and options. <br><br>Change the keyword, or search in other databases:<br><a href="./index.html">Theme library 3,000</a> ・ <a href="./ai-prompt-atlas.html">Instructions 1,300</a> ・ <a href="./story-atlas.html">Creation Package 100</a> ・ <a href="./product-atlas.html">Business Opportunity Package 110</a> ・ <a href="./mgmt-atlas.html">Five tube bag 250</a> ・ <a href="./ai-resources.html">Resource Library 320</a></div>';
+  document.getElementById('shown').textContent=total+' / '+DB.length;
+  document.getElementById('count').textContent=total;
+}
+
+document.getElementById('q').addEventListener('input',function(e){
+  var v=e.target.value.trim(); state.q=v;
+  if(v){
+    state.cat='all';
+    Array.prototype.forEach.call(document.querySelectorAll('.chip[data-cat]'),function(x){x.classList.toggle('on',x.dataset.cat==='all');});
+  }
+  render();
+});
+Array.prototype.forEach.call(document.querySelectorAll('.chip[data-cat]'),function(b){
+  b.addEventListener('click',function(){
+    Array.prototype.forEach.call(document.querySelectorAll('.chip[data-cat]'),function(x){x.classList.remove('on');});
+    b.classList.add('on'); state.cat=b.dataset.cat; render();
+  });
+});
+
+var listEl=document.getElementById('list');
+listEl.addEventListener('input',function(e){
+  var t=e.target;
+  if(!t.dataset || !t.dataset.k) return;
+  var card=t.closest('.card'), idx=card.dataset.idx, k=t.dataset.k;
+  VALS[idx]=VALS[idx]||{};
+  VALS[idx][k]=t.value.trim();
+  card.querySelector('.p').innerHTML=buildHTML(DB[idx].p, VALS[idx]);
+});
+
+function copyText(str,done){
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(str).then(done,function(){fb();done();});
+  }else{ fb(); done(); }
+  function fb(){
+    var ta=document.createElement('textarea');
+    ta.value=str; ta.style.position='fixed'; ta.style.top='0'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{document.execCommand('copy');}catch(err){}
+    ta.remove();
+  }
+}
+
+listEl.addEventListener('click',function(e){
+  var vo=e.target.closest('.vo');
+  if(vo){
+    var card0=vo.closest('.card'), idx0=card0.dataset.idx, k0=vo.dataset.k, v0=vo.dataset.v;
+    var inp0=vo.closest('.vfield').querySelector('[data-k]');
+    var arr=String(inp0.value||'').split(/[、,，]/).map(function(s){return s.trim();}).filter(Boolean);
+    var pos=arr.indexOf(v0);
+    if(pos>=0) arr.splice(pos,1); else arr.push(v0);
+    inp0.value=arr.join('、');
+    VALS[idx0]=VALS[idx0]||{}; VALS[idx0][k0]=inp0.value;
+    vo.classList.toggle('on', pos<0);
+    card0.querySelector('.p').innerHTML=buildHTML(DB[idx0].p, VALS[idx0]);
+    return;
+  }
+  var btn=e.target.closest('[data-copy]');
+  if(!btn) return;
+  var idx=btn.dataset.copy;
+  copyText(buildPlain(DB[idx].p, VALS[idx]||{}),function(){
+    btn.textContent='Copied ✓'; btn.classList.add('done');
+    var t=document.getElementById('toast'); t.classList.add('on');
+    setTimeout(function(){t.classList.remove('on');},1500);
+    setTimeout(function(){btn.textContent='Copy complete instruction';btn.classList.remove('done');},1800);
+  });
+});
+
+render();
+</script>
+@
+<script>window.PA_CHROME={page:'mgmt',href:{ind:'./ind-atlas.html',all:'./all-atlas.html',mgmt:'./mgmt-atlas.html',prod:'./product-atlas.html',main:'./ai-prompt-atlas.html',prompts:'./ai-prompts.html',story:'./story-atlas.html',res:'./ai-resources.html'}};</script>
+<script src="./chrome.js" defer></script>
+<div class="site-index-link" style="text-align:center;padding:18px 0;font-size:14px"><a href="../all-pages.html">Full site index</a></div>
+
+
+</body>
+</html>

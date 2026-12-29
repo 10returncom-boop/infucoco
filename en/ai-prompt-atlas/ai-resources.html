@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/atlas-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/icons/atlas-16.png">
+<link rel="alternate icon" href="../assets/icons/atlas.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/atlas-180.png">
+<meta name="theme-color" content="#2D1B69">
+<title>infucoco｜AI resource library 320 items</title>
+<meta name="description" content="320 items in the AI ​​resource library: a list of models, tools, tutorials and templates, with usage, cost and difficulty of getting started, to help you avoid unnecessary mistakes in the sea of ​​tools.">
+<meta name="author" content="infucoco">
+<link rel="canonical" href="https://infucoco.com/en/ai-prompt-atlas/ai-resources.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="infucoco The whimsical world of cultural and creative digital">
+<meta property="og:title" content="320 AI resource libraries｜infucoco">
+<meta property="og:description" content="320 items in the AI ​​resource library: a list of models, tools, tutorials and templates, with usage, cost and difficulty of getting started, to help you avoid unnecessary mistakes in the sea of ​​tools.">
+<meta property="og:url" content="https://infucoco.com/ai-prompt-atlas/ai-resources">
+<meta property="og:image" content="https://infucoco.com/en/assets/img/og/og-home-hero-shot-en-1200x630-02.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="320 AI resource libraries｜infucoco">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="320 AI resource libraries｜infucoco">
+<meta name="twitter:description" content="320 items in the AI ​​resource library: a list of models, tools, tutorials and templates, with usage, cost and difficulty of getting started, to help you avoid unnecessary mistakes in the sea of ​​tools.">
+<meta name="twitter:image" content="https://infucoco.com/en/assets/img/og/og-home-hero-shot-en-1200x630-02.png">
+
+<meta name="author" content="infucoco">
+
+<meta name="author" content="infucoco">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@600;700;900&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#f6f8f8;--panel:#fff;--panel2:#eef3f2;--line:#e0e9e7;--line2:#c6d8d4;
+  --txt:#10201d;--txt2:#446057;--txt3:#7d948d;
+  --acc:#1f2b3d;--acc2:#3552cc;--code:#f5faf9;--code-t:#2d4a44;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --sans:'Noto Sans SC',-apple-system,'Microsoft JhengHei','PingFang TC',sans-serif;
+  --serif:'Noto Serif SC','Songti TC',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:var(--sans);line-height:1.65;
+  background-image:radial-gradient(820px 440px at 10% -10%,rgba(13,148,120,.10),transparent 60%),radial-gradient(700px 400px at 92% 0%,rgba(160,120,74,.05),transparent 60%);
+  background-attachment:fixed;}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{max-width:1280px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px}
+.mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#fff;font-family:var(--mono);font-size:12px;background:linear-gradient(135deg,#1f2b3d,#3552cc)}
+.nm{font-family:var(--serif);font-weight:900;font-size:16px}
+.nm em{font-style:normal;color:var(--acc)}
+.sub{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.5px}
+#q{flex:1;min-width:200px;padding:9px 13px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--txt);font-family:var(--sans);font-size:13px;outline:none}
+#q:focus{border-color:rgba(13,148,120,.5);box-shadow:0 0 0 3px rgba(31,43,61,.08)}
+.wrap{max-width:1280px;margin:0 auto;padding:22px 20px 70px}
+.hero{background:linear-gradient(160deg,#fff,#eef8f5);border:1px solid var(--line);border-radius:16px;padding:26px 24px;margin-bottom:16px}
+.hero h1{font-family:var(--serif);font-size:clamp(22px,3vw,32px);font-weight:900;line-height:1.32;margin-bottom:8px}
+.hero h1 span{background:linear-gradient(100deg,#1f2b3d,#3552cc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:13px;color:var(--txt2);max-width:720px}
+.stat{display:flex;gap:18px;margin-top:14px;flex-wrap:wrap}
+.stat div{font-family:var(--mono);font-size:11px;color:var(--txt3)}
+.stat b{display:block;font-family:var(--serif);font-size:20px;color:var(--acc);font-weight:900;line-height:1.2}
+.fwrap{position:sticky;top:56px;z-index:40;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:11px;padding:9px 12px;margin-bottom:18px;display:flex;flex-direction:column;gap:8px}
+.frow{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.chip{font-size:12px;padding:4px 10px;border-radius:7px;border:1px solid var(--line);background:#fff;color:var(--txt2);cursor:pointer;font-family:var(--sans);transition:.15s;white-space:nowrap}
+.chip:hover{border-color:var(--line2);color:var(--txt)}
+.chip.on{background:#1f2b3d;border-color:#1f2b3d;color:var(--acc)}
+.lbl{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.4px}
+.spacer{flex:1}
+.count{font-family:var(--mono);font-size:11px;color:var(--txt3)}
+.sec{margin-bottom:32px}
+.ddc{font-family:var(--mono);font-size:9.5px;font-weight:500;color:var(--acc);background:rgba(31,43,61,.05);
+  border:1px solid rgba(13,148,120,.24);border-radius:4px;padding:2px 5px;flex-shrink:0;white-space:nowrap}
+.sechd{display:flex;align-items:baseline;gap:10px;padding-bottom:9px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.sechd h2{font-family:var(--serif);font-size:17.5px;font-weight:700}
+.sechd span{font-size:11.5px;color:var(--txt3)}
+.sechd b{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--txt3);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:11px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:13px 14px;display:flex;flex-direction:column;gap:6px;transition:.16s}
+.card:hover{border-color:rgba(13,148,120,.4);transform:translateY(-2px);box-shadow:0 14px 30px -20px rgba(16,32,29,.35)}
+.card h3{font-size:13.5px;font-weight:700;display:flex;align-items:center;gap:6px}
+.card h3 a{color:var(--txt);text-decoration:none}
+.card h3 a:hover{color:var(--acc)}
+.card .dm{font-family:var(--mono);font-size:10px;color:var(--txt3);margin-left:auto;font-weight:400}
+.card p{font-size:12px;color:var(--txt2);line-height:1.55}
+.tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:2px}
+.tg{font-size:9.5px;font-family:var(--mono);padding:1px 5px;border-radius:4px;background:var(--panel2);border:1px solid var(--line);color:var(--txt2)}
+.tg.free{color:#0b8a63;background:rgba(11,138,99,.09);border-color:rgba(11,138,99,.24)}
+.tg.open{color:#3552cc;background:rgba(160,120,74,.05);border-color:rgba(53,82,204,.22)}
+.tg.zh{color:#9a5a00;background:rgba(154,90,0,.07);border-color:rgba(154,90,0,.2)}
+.tg.paid{color:#8a3f6b;background:rgba(138,63,107,.07);border-color:rgba(138,63,107,.2)}
+.acts{display:flex;gap:8px;margin-top:auto;padding-top:4px}
+.acts a,.acts button{font-size:10.5px;color:var(--txt3);background:none;border:none;cursor:pointer;text-decoration:none;font-family:var(--sans);padding:0}
+.acts a:hover,.acts button:hover{color:var(--acc)}
+.empty{padding:60px 20px;text-align:center;color:var(--txt3);font-size:13px}
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);background:var(--acc);color:#fff;font-size:12.5px;font-weight:700;padding:8px 16px;border-radius:8px;opacity:0;pointer-events:none;transition:.22s;z-index:99}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+footer{text-align:center;padding:24px;font-size:11px;color:var(--txt3);font-family:var(--mono);line-height:1.9}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.bar{padding:10px 14px}.wrap{padding:16px 14px 60px}.fwrap{top:52px}}
+.xnav{border-bottom:1px solid var(--line);background:#fff}
+.xnav .in{max-width:1240px;margin:0 auto;padding:7px 20px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.xnav .lb{font-family:var(--mono);font-size:10px;color:var(--txt3);letter-spacing:1.2px;margin-right:2px}
+.xnav a{font-size:12px;padding:3px 10px;border-radius:7px;border:1px solid var(--line);color:var(--txt2);text-decoration:none;background:#fff}
+.xnav a:hover{border-color:rgba(13,148,120,.5);color:var(--acc)}
+.xnav a.on{background:#1f2b3d;border-color:#1f2b3d;color:var(--acc);font-weight:700}
+</style>
+
+<style id="premium-ui">
+/* ===== ・・ v5.1===== */
+:root{
+  --bg:#efece4;--paper:#fbf9f3;--paper2:#f4f0e7;--paper3:#eeeade;
+  --panel:#fbf9f3;--panel2:#f2eee5;--line:#e2ddd1;--line2:#cdc7b9;
+  --txt:#16171a;--txt2:#23252a;--txt3:#33353b;
+  --acc:#1f2b3d;--acc2:#a0784a;
+  --shadow:0 1px 2px rgba(22,23,26,.05),0 10px 28px rgba(22,23,26,.05);
+  --sans:'Noto Sans SC',-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;
+  --serif:'Noto Serif SC','Songti TC',serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg)!important;
+  background-image:linear-gradient(180deg,#f2efe7 0%,#ebe7de 100%)!important;background-attachment:fixed!important;
+  color:var(--txt);font-family:var(--sans);line-height:1.72;letter-spacing:.005em;
+  -webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+::selection{background:#dde2ea;color:#16171a}
+a{color:var(--acc)}
+/* ---------- ---------- */
+header{background:rgba(251,249,243,.92)!important;backdrop-filter:blur(18px) saturate(140%);
+  border-bottom:1px solid var(--line)!important;box-shadow:none!important}
+.mark{background:var(--txt)!important;background-image:none!important;border-radius:9px!important;
+  font-weight:600;letter-spacing:.06em;box-shadow:none!important}
+.nm{font-family:var(--serif);font-weight:700!important;letter-spacing:.01em;color:var(--txt)}
+.nm em{color:var(--acc2)!important;font-style:normal;font-weight:700}
+.sub{font-family:var(--mono);font-size:9.5px!important;letter-spacing:.16em;color:var(--txt3)!important;text-transform:uppercase}
+.stat{color:var(--txt3)!important;font-size:10.5px!important;letter-spacing:.04em}
+.stat b{color:var(--txt)!important;font-weight:600}
+/* ---------- ---------- */
+.wrap{padding:22px 20px 64px}
+.hero{background:var(--paper)!important;background-image:none!important;border:1px solid var(--line)!important;
+  border-radius:18px!important;padding:26px 28px!important;box-shadow:var(--shadow)}
+.hero h1{font-family:var(--serif);font-size:clamp(22px,2.5vw,30px)!important;font-weight:700!important;
+  line-height:1.34;letter-spacing:-.01em;margin-bottom:10px}
+.hero h1 span{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--acc2)!important;font-weight:700}
+.hero p{font-size:13px!important;line-height:1.85;color:var(--txt2)!important;max-width:900px}
+h1,h2,h3,h4,h5,.nm,.hero h1,.det h4,.bx h3,.modal h3,.sechd{font-weight:700!important;letter-spacing:-.005em}
+/* ---------- ---------- */
+.tabs{background:#e7e3d8!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  padding:5px!important;gap:3px!important;box-shadow:inset 0 1px 2px rgba(22,23,26,.04)!important;backdrop-filter:blur(12px)}
+.tab{background:#f7f3ea!important;border:1px solid transparent!important;color:var(--txt2)!important;
+  border-radius:10px!important;padding:6px 12px!important;font-weight:500!important;letter-spacing:.01em;
+  transition:background .16s,color .16s,box-shadow .16s!important}
+.tab:hover{background:#fdfbf5!important;color:var(--txt)!important}
+.tab.on{background:#fffdf8!important;border-color:var(--line)!important;color:var(--txt)!important;font-weight:600!important;
+  box-shadow:0 1px 2px rgba(22,23,26,.07),0 2px 6px rgba(22,23,26,.04)!important}
+.tab.on i{color:var(--acc2)!important}
+.tab i{font-size:9.5px!important;color:var(--txt3)!important;letter-spacing:.03em}
+.tab .caret{opacity:.55!important;font-size:0!important;width:5px;height:5px;margin-left:7px;display:inline-block;
+  border-right:1.4px solid #3a3c42;border-bottom:1.4px solid #3a3c42;transform:rotate(45deg) translateY(-2px)}
+.tab:hover .caret{border-color:var(--txt)!important}
+/* ---------- chips ---------- */
+.subtabs{background:#f2eee4!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 10px!important;margin:2px 0 10px!important}
+.fchip{background:#fdfbf6!important;border:1px solid var(--line)!important;color:var(--txt2)!important;
+  border-radius:999px!important;font-weight:500!important;font-size:12px!important;padding:5px 13px!important;
+  transition:background .14s,color .14s,border-color .14s!important}
+.fchip:hover{background:#fff!important;border-color:var(--line2)!important;color:var(--txt)!important}
+.fchip.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important;font-weight:600!important}
+.fchip.on b{color:rgba(255,255,255,.62)!important}
+.fchip b{color:var(--txt3)!important;font-weight:500!important;font-size:10.5px!important;margin-left:5px}
+/* ---------- ---------- */
+.tools{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 12px!important;margin:0 0 8px!important;color:var(--txt3)!important;font-size:11.5px!important;
+  gap:10px!important;box-shadow:0 1px 2px rgba(22,23,26,.03)}
+.tools button,.tools a{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important;padding:5px 11px!important}
+.tools button:hover,.tools a:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.tools button.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.filters{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  padding:8px 12px!important;margin:0 0 8px!important;color:var(--txt3)!important;font-size:11.5px!important;gap:8px!important}
+.filters select,.fsel,.vset input,.vset select{background:#fdfbf6!important;border:1px solid var(--line)!important;
+  border-radius:8px!important;color:var(--txt)!important;font-weight:500!important;font-size:11.5px!important}
+.filters button{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important;padding:5px 10px!important}
+.filters button:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.filters button.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.filters button.on i{color:rgba(255,255,255,.62)!important}
+.vset{margin:0 0 10px!important;flex-wrap:wrap!important;background:var(--paper)!important;
+  border:1px solid var(--line)!important;border-radius:12px!important;color:var(--txt2)!important;padding:9px 14px!important}
+.vset b{color:var(--txt)!important;font-size:10.5px!important;letter-spacing:.12em;text-transform:uppercase;font-weight:600!important}
+.vset label{color:var(--txt3)!important;font-size:11px!important}
+.vset .hint{color:var(--txt3)!important;font-size:10.5px!important}
+/* ---------- ---------- */
+.list{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:var(--shadow);overflow:hidden}
+.ghead{background:#f3efe6!important;border-bottom:1px solid var(--line2)!important;color:var(--txt3)!important;
+  font-size:9.5px!important;letter-spacing:.14em!important;text-transform:uppercase;padding:10px 16px!important;font-weight:600!important}
+.grp{background:#f6f2e9!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important;
+  color:var(--txt)!important;font-weight:600!important;font-size:12px!important;letter-spacing:.02em;padding:8px 16px!important}
+.grp b{color:var(--txt3)!important;font-weight:500!important;letter-spacing:.06em}
+.row{background:#fdfbf6!important;border-bottom:1px solid #eae5d9!important;border-left:0!important;
+  padding:9px 16px!important;font-size:13px!important;border-radius:0!important;transition:background .14s!important}
+.row:hover{background:#f7f3ea!important}
+.row.open{background:#fffdf8!important;box-shadow:inset 2px 0 0 var(--acc)!important}
+.row.cur{background:#f7f3ea!important;outline:1px solid var(--line2)!important;outline-offset:-1px!important}
+.row .no{color:#33353b!important;font-size:10px!important;letter-spacing:.04em}
+.row .tt{font-weight:600!important;color:var(--txt)!important;letter-spacing:.005em}
+.row .tt em{font-weight:400!important;color:var(--txt3)!important;font-size:12px!important}
+.row .ct{color:var(--txt3)!important;font-size:11.5px!important}
+.row .dd{color:var(--txt2)!important;font-size:10px!important;letter-spacing:.06em}
+.row .pn{color:#33353b!important;font-size:10px!important}
+.row .lv{color:var(--txt3)!important;font-size:10px!important;letter-spacing:.06em;border:1px solid var(--line)!important;
+  border-radius:5px;padding:0 5px;justify-self:center;background:#f4f0e6}
+.row .no .st{color:#c2beb2!important}
+.row .no .st.on{color:var(--acc2)!important}
+.row .tt .tgx{background:#efe9dc!important;color:#2b2d33!important;border:0!important;border-radius:5px!important;
+  font-weight:500!important;font-size:9px!important;padding:1px 5px!important;letter-spacing:.03em}
+.row .tt .tgx:hover{background:var(--txt)!important;color:#fff!important}
+.row .tt .lb{background:#f4ede2!important;color:#6b4a24!important;opacity:1!important;font-size:9px!important;
+  border-radius:4px!important;letter-spacing:.04em;padding:1px 5px!important}
+/* ---------- ---------- */
+.det{background:#f6f2e9!important;border-bottom:1px solid #eae5d9!important;padding:14px 18px 20px 72px!important}
+.det .meta{color:var(--txt3)!important;font-size:10.5px!important;letter-spacing:.06em}
+.det .dh{color:var(--acc2)!important;font-size:10px!important;letter-spacing:.16em!important;text-transform:uppercase;font-weight:600}
+.det .dh span{color:var(--txt3)!important;letter-spacing:.02em;text-transform:none}
+.det .box,.det .pre{background:#fdfbf5!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  color:#33353b!important;font-size:12px!important;line-height:1.95!important;padding:16px 18px!important}
+.det .box.raw{background:#f3efe6!important}
+.det .smp{background:#f8f5ed!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  color:#3a3c42!important;font-size:12px!important;line-height:1.95!important;padding:16px 18px!important}
+.det .pc{background:#fdfbf5!important;border:1px solid var(--line)!important;border-radius:9px!important;
+  color:var(--txt2)!important;font-size:11px!important;padding:5px 10px!important}
+.det .pc b{color:var(--txt)!important;font-weight:600!important;letter-spacing:.04em}
+.det .pc i{color:var(--txt3)!important;font-size:10.5px!important}
+.det .acts button,.det .acts a{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;
+  color:var(--txt2)!important;font-weight:500!important;font-size:11.5px!important}
+.det .acts button:hover,.det .acts a:hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fdfbf6!important}
+.score>b{color:var(--txt)!important;font-size:15px!important;font-weight:600!important}
+.score i{color:var(--txt3)!important}
+.score .bad{color:#a4443c!important}
+/* ---------- ---------- */
+button{background:#f5f1e8!important;border:1px solid var(--line)!important;color:var(--txt)!important;
+  border-radius:9px!important;font-weight:500!important;letter-spacing:.01em;transition:background .14s,border-color .14s!important}
+button:hover{background:#fdfbf6!important;border-color:var(--line2)!important}
+button.pri,.cbar button.pri,.modal .ma button.pri{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important;font-weight:600!important}
+button.pri:hover{background:#000!important}
+button.on,.pv button.on,.chk.on{background:var(--txt)!important;border-color:var(--txt)!important;color:#fff!important}
+.pv button{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:999px!important;
+  color:var(--txt3)!important;font-weight:500!important;font-size:11.5px!important}
+.pv button.on{background:var(--txt)!important;color:#fff!important;font-weight:600!important}
+.chk{background:#fdfbf6!important;border:1px solid var(--line2)!important;border-radius:4px!important}
+.chk.on{background:var(--acc)!important;border-color:var(--acc)!important}
+/* ---------- ---------- */
+input,select,textarea,.vin,.vfield{background:#fdfbf6!important;border:1px solid var(--line2)!important;
+  border-radius:9px!important;color:var(--txt)!important;font-size:13px!important}
+input::placeholder,textarea::placeholder{color:#3a3c42!important}
+input:focus,select:focus,textarea:focus,.vin:focus{background:#fff!important;border-color:var(--acc)!important;
+  box-shadow:0 0 0 3px rgba(31,43,61,.08)!important;outline:none!important}
+#q{border-radius:10px!important;font-size:13px!important;padding:10px 14px!important;background:#f6f2e9!important}
+#q:focus{background:#fffdf8!important}
+/* ---------- ---------- */
+.tag,.tgx,.badge{background:#efe9dc!important;color:#2b2d33!important;border:0!important;border-radius:5px!important;
+  font-weight:500!important;letter-spacing:.03em}
+.ddc{background:#f4f0e6!important;color:var(--txt3)!important;border:1px solid var(--line)!important;
+  border-radius:5px!important;font-weight:500!important;letter-spacing:.08em;font-size:9.5px!important}
+.lv{background:#f4f0e6!important;color:var(--txt2)!important;border:1px solid var(--line)!important;border-radius:5px!important;font-weight:500!important}
+/* ---------- ---------- */
+.card,.pe,.rc,[class*="card"],[class*="item"],[class*="tile"],[class*="cl-"],.vcl,.litem,.trow{
+  background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 1px 2px rgba(22,23,26,.04)!important;transition:box-shadow .18s,border-color .18s!important}
+.card:hover,.pe:hover,.rc:hover,[class*="card"]:hover{box-shadow:0 8px 24px rgba(22,23,26,.08)!important;border-color:var(--line2)!important}
+.card h3,.pe b,[class*="card"] h3{font-weight:600!important;letter-spacing:-.005em}
+.card{padding:18px!important}
+/* ---------- ---------- */
+.tabdd{background:#fdfbf6!important;border:1px solid var(--line)!important;border-radius:12px!important;
+  box-shadow:0 16px 40px rgba(22,23,26,.14)!important;padding:7px!important}
+.tabdd button{background:transparent!important;color:var(--txt2)!important;font-weight:500!important;border-radius:8px!important}
+.tabdd button:hover{background:#f3efe6!important;color:var(--txt)!important}
+.tabdd button b{color:var(--txt3)!important;font-weight:500!important}
+/* ---------- ---------- */
+.sechd{display:flex!important;align-items:baseline!important;gap:12px!important;margin:28px 0 12px!important;
+  padding:8px 14px!important;background:#f3efe6!important;border:1px solid var(--line)!important;border-radius:10px!important;background-image:none!important}
+.sechd h2{font-size:15px!important;font-weight:600!important;letter-spacing:.01em!important;color:var(--txt)!important}
+.sechd span{font-size:11.5px!important;color:var(--txt3)!important;letter-spacing:.02em}
+.sechd b{margin-left:auto!important;font-family:var(--mono)!important;font-size:10.5px!important;color:var(--txt3)!important;font-weight:500!important;letter-spacing:.08em}
+/* ---------- ---------- */
+.grid{align-items:start!important}
+.cbar{background:rgba(251,249,243,.96)!important;border-top:1px solid var(--line)!important;
+  box-shadow:0 -6px 24px rgba(22,23,26,.08)!important;backdrop-filter:blur(16px)}
+.cbar b{color:var(--txt)!important}
+.modal{background:rgba(22,23,26,.38)!important;backdrop-filter:blur(3px)}
+.modal .bx{background:var(--paper)!important;border-radius:18px!important;box-shadow:0 32px 80px rgba(22,23,26,.22)!important}
+.modal .ob{background:#f4f0e7!important;border:1px solid var(--line)!important;border-radius:12px!important;color:#33353b!important}
+.modal .sub2{color:var(--txt3)!important}
+.empty{color:var(--txt2)!important}
+.more button{background:#f5f1e8!important;border:1px solid var(--line2)!important;color:var(--txt)!important;font-weight:500!important}
+footer.paft,.pah-ft,footer{background:#f4f0e7!important;border-top:1px solid var(--line)!important;
+  color:var(--txt3)!important;letter-spacing:.12em!important}
+#toast{background:var(--txt)!important;border-radius:10px!important;font-size:12.5px!important;letter-spacing:.02em}
+/* ---------- ---------- */
+.pah-nav{background:#f7f3ea!important;border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+.pah-in a:not(.on),.pah-in .pah-btn:not(.on){background:#fdfbf6!important;border:1px solid var(--line)!important;
+  color:var(--txt2)!important;border-radius:8px!important;font-weight:500!important;padding:5px 10px!important}
+.pah-in a:not(.on):hover{border-color:var(--line2)!important;color:var(--txt)!important;background:#fff!important}
+.pah-in a.on,.pah-in .pah-btn.on{background:var(--txt)!important;border:1px solid var(--txt)!important;color:#fff!important;font-weight:600!important}
+.pah-mega,.pnav{background:#fbf9f3!important;border:1px solid var(--line)!important;border-radius:14px!important;
+  box-shadow:0 18px 44px rgba(22,23,26,.14)!important}
+.mega-t,.pnav a:not(.on){background:transparent!important;border:0!important;color:var(--txt2)!important}
+.mega-t:hover,.pnav a:not(.on):hover{background:#f3efe6!important;color:var(--txt)!important}
+/* ---------- ---------- */
+.side,.sidebar,aside{background:transparent!important}
+.side{background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:14px!important;padding:12px!important}
+.side .chip,.tb{background:transparent!important;border:0!important;border-radius:7px!important;color:var(--txt2)!important;
+  font-weight:500!important;font-size:11.5px!important;padding:5px 9px!important;line-height:1.6!important}
+.side .chip:hover,.tb:hover{background:#f3efe6!important;color:var(--txt)!important}
+.side .chip.on,.tb.on,.chip.on,.vchip.on{background:var(--txt)!important;border:0!important;color:#fff!important;font-weight:600!important}
+.chip,.vchip{background:#f5f1e8!important;border:1px solid var(--line)!important;border-radius:8px!important;font-weight:500!important}
+@media(max-width:760px){
+  .hero{padding:18px 16px!important;border-radius:14px!important}
+  .row{padding:10px 12px!important;font-size:12.5px!important}
+  .det{padding:12px 12px 18px 12px!important}
+  .det .box,.det .smp{padding:12px 12px!important;font-size:11.5px!important}
+  .sechd{margin:20px 0 10px!important}
+}
+
+/* ===== v5.2 ===== */
+.row .ct,.row .dd,.row .pn,.row .no,.row .lv,.row .tt em,.row .no .st.on,
+.det .meta,.det .dh span,.det .pc i,.det .pc,.score i,.grp b,.sechd span,.sechd b,
+.tab i,.tab .caret,.fchip b,.tabdd button b,.vset label,.vset .hint,.vset b,
+.tools,.tools>span:last-child,.filters,.tools span,.stat,.sub,.hero p,
+.tag,.tgx,.ddc,.badge,.lv,.empty,.empty a,.pah-lb,.pah-bot,.pah-fc p,.pah-mg h4,
+.modal .sub2,.more button,.pv button,.pv button.on,.filters button i,.det .acts a,
+.card p,.card span,.card li,.pe p,.pe span,.rc p,.rc span{color:#23252a!important;font-weight:700!important}
+.row .tt em,.det .pc i,.fchip b,.tab i,.sechd b,.pah-bot,.sub,.stat{font-weight:600!important}
+.ddc,.lv,.badge,.tgx,.tag{font-weight:700!important;color:#2b2d33!important}
+
+/* ===== v5.3 ===== */
+.card,.pe,.rc,[class*="card"],[class*="item"],[class*="tile"],[class*="cl-"],.vcl,.litem,.trow{
+  background:#f1f7fd!important;border:1px solid #d5e2f0!important}
+.card:hover,.pe:hover,.rc:hover,[class*="card"]:hover{background:#f8fbff!important;border-color:#c2d3e6!important}
+button,.tools button,.tools a,.filters button,.det .acts button,.det .acts a,.more button,#fClear,.pv button{
+  background:#e9eff8!important;border:1px solid #d2deee!important;color:#1b2a3d!important}
+button:hover,.tools button:hover,.tools a:hover,.filters button:hover,.det .acts button:hover,.det .acts a:hover,.pv button:hover{
+  background:#f4f8fd!important;border-color:#bccde2!important}
+button.pri,.cbar button.pri,.modal .ma button.pri,button.on,.pv button.on,.chk.on{
+  background:#1f2b3d!important;border-color:#1f2b3d!important;color:#fff!important}
+.tabs{background:#e2ece5!important;border:1px solid #cddfd4!important}
+.tab{background:#eef6f0!important;border:1px solid #d8e9de!important;color:#2b3a33!important}
+.tab:hover{background:#f7fcf9!important;border-color:#c3dccd!important;color:#1f3a2c!important}
+.tab.on{background:#1f3a2c!important;border-color:#1f3a2c!important;color:#fff!important;box-shadow:0 2px 8px rgba(31,58,44,.18)!important}
+.tab.on i,.tab.on .caret{color:rgba(255,255,255,.8)!important;border-color:#fff!important}
+.tab i{color:#3d5a4b!important}
+.tag,.tgx,.badge{background:#fbe6d2!important;color:#6b4423!important;border:1px solid #f0cfb0!important}
+.ddc{background:#fbe6d2!important;color:#6b4423!important;border:1px solid #f0cfb0!important}
+.lv{background:#fdf1e3!important;color:#6b4423!important;border:1px solid #f2d8c1!important}
+.row .tt .lb{background:#f7e0c9!important;color:#5f3a1a!important}
+.fchip{background:#fdf3d8!important;border:1px solid #ecdbae!important;color:#463f28!important}
+.fchip:hover{background:#fffdf3!important;border-color:#e3d09a!important;color:#332f22!important}
+.fchip.on{background:#1f2b3d!important;border-color:#1f2b3d!important;color:#fff!important}
+.fchip b{color:#77694a!important}
+.fchip.on b{color:rgba(255,255,255,.7)!important}
+.subtabs{background:#f2f0e2!important;border-color:#e6e1cd!important}
+.det .pc{background:#f3f7fc!important;border:1px solid #dce5f1!important}
+.det .box,.det .smp{background:#f8fafc!important;border:1px solid #e2e9f2!important}
+.chip,.vchip{background:#e9eff8!important;border:1px solid #d2deee!important}
+.side .chip.on,.tb.on,.chip.on,.vchip.on{background:#1f2b3d!important;color:#fff!important;border:1px solid #1f2b3d!important}
+</style>
+  
+<link rel="stylesheet" href="./infu-atlas.css?v=67">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "CollectionPage",
+ "name": "320 AI resource libraries｜infucoco",
+ "headline": "320 AI resource libraries｜infucoco",
+ "description": "320 items in the AI ​​resource library: a list of models, tools, tutorials and templates, with usage, cost and difficulty of getting started, to help you avoid unnecessary mistakes in the sea of ​​tools.",
+ "url": "https://infucoco.com/ai-prompt-atlas/ai-resources",
+ "inLanguage": "en",
+ "isPartOf": {
+  "@type": "WebSite",
+  "name": "infucoco AI command library",
+  "url": "https://infucoco.com/ai-prompt-atlas/",
+  "inLanguage": "en",
+  "publisher": {
+   "@type": "Organization",
+   "name": "infucoco",
+   "url": "https://infucoco.com/"
+  }
+ },
+ "breadcrumb": {
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "front page",
+    "item": "https://infucoco.com/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "AI instruction library",
+    "item": "https://infucoco.com/ai-prompt-atlas/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "320 AI resource libraries｜infucoco",
+    "item": "https://infucoco.com/ai-prompt-atlas/ai-resources"
+   }
+  ]
+ }
+}
+</script>
+<!-- LANGPAIR:S -->
+<link rel="alternate" hreflang="zh-Hant" href="https://infucoco.com/ai-prompt-atlas/ai-resources.html">
+<link rel="alternate" hreflang="en" href="https://infucoco.com/en/ai-prompt-atlas/ai-resources.html">
+<link rel="alternate" hreflang="x-default" href="https://infucoco.com/ai-prompt-atlas/ai-resources.html">
+<!-- LANGPAIR:E -->
+<style id='lx-switch-css'>.lx-switch{display:inline-flex;align-items:center;align-self:center;flex:0 0 auto;order:9999;height:1.9em;margin-left:10px;padding-left:10px;border-left:1px solid rgba(128,128,128,.42);color:inherit;opacity:.82;font-family:inherit;font-size:12.8px;font-weight:inherit;letter-spacing:.1em;line-height:1;text-decoration:none;white-space:nowrap}.lx-switch:hover,.lx-switch:focus-visible{opacity:1}@media(max-width:640px){.lx-switch{margin-left:6px;padding-left:6px;font-size:12px}}</style>
+</head>
+<body>
+
+
+
+
+
+
+<header>
+<!-- LANGSW:S --><a class="lx-switch" href="../../ai-prompt-atlas/ai-resources.html" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換為中文" title="切換為中文">中文</a><!-- LANGSW:E -->
+
+
+
+  <div class="bar">
+    <div class="logo">
+      <div class="mark">◈</div>
+      <div>
+        <div class="nm">AI <em>Resource library</em></div>
+        <div class="sub">RESOURCE ATLAS </div>
+      </div>
+    </div>
+    <input id="q" type="search" placeholder="Search for a name, URL or purpose... (example: vector, video, free)">
+    <span class="count" id="count">320</span>
+  </div>
+
+
+</header>
+<div class="xnav"><div class="in">
+  <span class="lb">PROMPT ATLAS</span>
+  <a href="./ai-prompt-atlas.html">Command Collection 1300</a>
+  <a href="./ai-prompts.html">Theme library 1000</a>
+  <a href="./story-atlas.html">Creation Pack 100</a>
+  <a href="./ai-resources.html" class="on">Resource Library 320</a>
+</div></div>
+
+<div class="wrap">
+  <img class="atlas-hero-banner" src="../assets/webp/hero-atlas-resources-infucoco.webp" alt="infucoco｜AI Resource Library" width="2048" height="620" loading="eager" decoding="async">
+  <div class="hero hero-clean hero-atlas-resources">
+    <h1 class="hero-title">magical instructions</h1>
+    <p>Model weight, inference hosting, data set, development framework, Agent, RAG, image, video, voice, program code, paper, course, list, computing power, productivity. Entries like Hugging Face, all on one page.</p>
+    <div class="stat">
+      <div><b id="s1">320</b>resource</div>
+      <div><b id="s2">16</b>category</div>
+      <div><b id="s3">-</b>free</div>
+      <div><b id="s4">-</b>Open source</div>
+    </div>
+  </div>
+
+  <div class="fwrap">
+    <div class="frow" id="catbar">
+      <span class="lbl">category</span>
+      <button class="chip on" data-cat="all">all</button>
+    </div>
+    <div class="frow">
+      <span class="lbl">filter</span>
+      <button class="chip" data-filter="free">Free available</button>
+      <button class="chip" data-filter="open">Open source</button>
+      <button class="chip" data-filter="zh">Chinese interface</button>
+      <span class="spacer"></span>
+      <span class="count" id="shown">320 / 320</span>
+    </div>
+  </div>
+
+  <div id="sections"></div>
+</div>
+
+<footer>
+  RESOURCE ATLAS · 320 ENTRIES<br>
+  The website address is subject to the official main domain name; if the site is revised and becomes invalid, click "Search" on the right side of the card to find the new location immediately.
+</footer>
+<div id="toast">URL copied</div>
+
+<script>
+var CATS=[
+ {id:'chat',n:'Conversation and General Assistant',d:'Your first stop for daily Q&A, writing, and analysis',ddc:'006.3'},
+ {id:'models',n:'Open source models and weights',d:'Download, try and compare model ontology',ddc:'006.3'},
+ {id:'infer',n:'Model hosting and inference',d:'You can run models without raising your own GPU',ddc:'006.3'},
+ {id:'data',n:'data set',d:'Ingredients for training and fine-tuning',ddc:'005.74'},
+ {id:'fw',n:'development framework',d:'Libraries for training, inference, and orchestration',ddc:'005.1'},
+ {id:'agent',n:'Agent and workflow',d:'Let the model do its own work and connect the system in series',ddc:'006.3'},
+ {id:'rag',n:'RAG and vector',d:'Plug-in knowledge base and search',ddc:'005.74'},
+ {id:'image',n:'image generation',d:'Publish, edit, enlarge, and remove images',ddc:'006.6'},
+ {id:'video',n:'Video generation',d:'Vincent Video, Digital Man, Editing',ddc:'777'},
+ {id:'audio',n:'Voice and music',d:'TTS, transcription, composition, noise reduction',ddc:'780'},
+ {id:'code',n:'Program code',d:'Completion, reconstruction, and complete package delivery',ddc:'005.1'},
+ {id:'research',n:'Research and Papers',d:'Search, read, and track cutting edge',ddc:'001.4'},
+ {id:'learn',n:'Learning and Curriculum',d:'Course schedule from entry to practice',ddc:'370'},
+ {id:'eval',n:'Reviews and Lists',d:'Look at objective data before choosing a model',ddc:'006.3'},
+ {id:'infra',n:'Computing power and MLOps',d:'Training, deployment, monitoring, versioning',ddc:'004'},
+ {id:'prod',n:'design and productivity',d:'Presentations, Notes, Charts, Automation',ddc:'650'}
+];
+
+var R=[
+/* chat */
+{n:'ChatGPT',u:'https://chatgpt.com',d:'The most versatile conversational assistant, supporting files, images, voice and custom GPT.',t:'Free, Chinese',c:'chat'},
+{n:'Claude',u:'https://claude.ai',d:'Good at understanding and writing long texts, suitable for long documents, programs and analysis.',t:'Free, Chinese',c:'chat'},
+{n:'Gemini',u:'https://gemini.google.com',d:'Google ecological integration supports ultra-long context and multi-modality.',t:'Free, Chinese',c:'chat'},
+{n:'Microsoft Copilot',u:'https://copilot.microsoft.com',d:'Assistant that combines Bing search with Office.',t:'Free, Chinese',c:'chat'},
+{n:'Perplexity',u:'https://www.perplexity.ai',d:'Search-style Q&A with source citations, suitable for verification. ',t:'Free, Chinese',c:'chat'},
+{n:'Grok',u:'https://grok.com',d:'xAI’s assistant integrates real-time information and social content.',t:'free',c:'chat'},
+{n:'DeepSeek',u:'https://chat.deepseek.com',d:'It has strong reasoning and programming performance, is Chinese-friendly, and has a low price.',t:'Free, Chinese',c:'chat'},
+{n:'Qwen Chat',u:'https://chat.qwen.ai',d:'Ali Tongyi Qianwen, multi-modal and long text.',t:'Free, Chinese',c:'chat'},
+{n:'Kimi',u:'https://www.kimi.com',d:'Dark Side of the Moon, reading and organizing long documents.',t:'Free, Chinese',c:'chat'},
+{n:'bean bag',u:'https://www.doubao.com',d:'ByteDance Assistant, Chinese dialogue, writing and pictures.',t:'Free, Chinese',c:'chat'},
+{n:'Le Chat',u:'https://chat.mistral.ai',d:'Mistral official assistant, European model, fast.',t:'free',c:'chat'},
+{n:'Poe',u:'https://poe.com',d:'One interface aggregates multiple models and custom bots.',t:'free',c:'chat'},
+{n:'Meta AI',u:'https://www.meta.ai',d:'Llama series driver, integrated social platform.',t:'free',c:'chat'},
+{n:'You.com',u:'https://you.com',d:'Switchable multi-model search and research assistant.',t:'free',c:'chat'},
+{n:'Phind',u:'https://www.phind.com',d:'Search and debug Q&A for engineers.',t:'free',c:'chat'},
+{n:'HuggingChat',u:'https://huggingface.co/chat',d:'Open source model trial entrance, model can be changed.',t:'Free, open source',c:'chat'},
+{n:'Pi',u:'https://pi.ai',d:'Inflection’s companion dialogue, with a gentle tone.',t:'free',c:'chat'},
+{n:'Character.AI',u:'https://character.ai',d:'Role playing and personified dialogue.',t:'free',c:'chat'},
+{n:'Wenxinyiyan',u:'https://yiyan.baidu.com',d:'Baidu Chinese Assistant, search and creation.',t:'Free, Chinese',c:'chat'},
+{n:'Tencent Yuanbao',u:'https://yuanbao.tencent.com',d:'Tencent Assistant, WeChat public account content retrieval.',t:'Free, Chinese',c:'chat'},
+
+/* models */
+{n:'Hugging Face',u:'https://huggingface.co',d:'The world’s largest model/dataset/Space community, GitHub for AI.',t:'Free, open source',c:'models'},
+{n:'ModelScope',u:'https://modelscope.cn',d:'Alibaba open source model and data collection community.',t:'Free, open source, Chinese',c:'models'},
+{n:'Llama',u:'https://www.llama.com',d:'Meta open source model series and licensing instructions.',t:'Free, open source',c:'models'},
+{n:'Mistral AI',u:'https://mistral.ai',d:'European open source and commercial models.',t:'Free, open source',c:'models'},
+{n:'Qwen',u:'https://qwen.ai',d:'Ali Tongyi series, complete in sizes and strong in Chinese.',t:'Free, open source, Chinese',c:'models'},
+{n:'DeepSeek',u:'https://www.deepseek.com',d:'Open source inference models and technical reports.',t:'Free, open source, Chinese',c:'models'},
+{n:'Gemma',u:'https://ai.google.dev/gemma',d:'Google’s lightweight open source model can be run locally.',t:'Free, open source',c:'models'},
+{n:'Phi',u:'https://azure.microsoft.com/en-us/products/phi',d:'Microsoft small and efficient model series. ',t:'Free, open source',c:'models'},
+{n:'Falcon',u:'https://falconllm.tii.ae',d:'Arab TII open source model.',t:'Free, open source',c:'models'},
+{n:'Yi',u:'https://www.01.ai',d:'Zero One Thousand Open Source Bilingual Model.',t:'Free, open source, Chinese',c:'models'},
+{n:'GLM / Zhipu',u:'https://www.zhipuai.cn',d:'Tsinghua Department GLM series and API.',t:'Free, open source, Chinese',c:'models'},
+{n:'Baichuan',u:'https://www.baichuan-ai.com',d:'Baichuan Intelligent Chinese Model.',t:'Free, open source, Chinese',c:'models'},
+{n:'Kimi K2',u:'https://moonshot.ai',d:'Dark Side of the Moon open source large model and research.',t:'Free, open source, Chinese',c:'models'},
+{n:'Stable Diffusion',u:'https://stability.ai',d:'Open source image generation model and tool chain.',t:'Free, open source',c:'models'},
+{n:'FLUX',u:'https://blackforestlabs.ai',d:'Black Forest Labs high quality image models.',t:'Free, open source',c:'models'},
+{n:'Whisper',u:'https://github.com/openai/whisper',d:'OpenAI open source speech-to-text model.',t:'Free, open source',c:'models'},
+{n:'llama.cpp',u:'https://github.com/ggml-org/llama.cpp',d:'CPU/low resource inference engine, standard configuration for quantitative models.',t:'Free, open source',c:'models'},
+{n:'Ollama',u:'https://ollama.com',d:'One line of instructions to run open source models natively.',t:'Free, open source',c:'models'},
+{n:'Civitai',u:'https://civitai.com',d:'Image models and LoRA community marketplace.',t:'free',c:'models'},
+{n:'NVIDIA NGC',u:'https://catalog.ngc.nvidia.com',d:'NVIDIA official model and container catalog.',t:'free',c:'models'},
+
+/* infer */
+{n:'OpenRouter',u:'https://openrouter.ai',d:'One API connects hundreds of models for price comparison and backup.',t:'free',c:'infer'},
+{n:'Together AI',u:'https://www.together.ai',d:'Open source model inference and fine-tuning hosting.',t:'free',c:'infer'},
+{n:'Fireworks AI',u:'https://fireworks.ai',d:'Low-latency inference, supporting multiple open source models.',t:'free',c:'infer'},
+{n:'Groq',u:'https://groq.com',d:'LPU hardware, extremely fast inference speed.',t:'free',c:'infer'},
+{n:'Replicate',u:'https://replicate.com',d:'Ready-to-use API for thousands of ready-made models.',t:'free',c:'infer'},
+{n:'DeepInfra',u:'https://deepinfra.com',d:'Open source model inference on a per-usage basis.',t:'free',c:'infer'},
+{n:'Cerebras',u:'https://www.cerebras.ai',d:'Wafer-level chip, high-speed inference.',t:'free',c:'infer'},
+{n:'SambaNova',u:'https://sambanova.ai',d:'Enterprise-level high-speed inference platform.',t:'free',c:'infer'},
+{n:'Anyscale',u:'https://www.anyscale.com',d:'Decentralized reasoning and training in the Ray ecosystem.',t:'free',c:'infer'},
+{n:'Baseten',u:'https://www.baseten.co',d:'Model deployment and autoscaling.',t:'free',c:'infer'},
+{n:'Modal',u:'https://modal.com',d:'Serverless GPU, Python direct deployment.',t:'free',c:'infer'},
+{n:'RunPod',u:'https://www.runpod.io',d:'Affordable GPU rental and serverless.',t:'free',c:'infer'},
+{n:'HF Inference Endpoints',u:'https://huggingface.co/inference-endpoints',d:'Hugging Face deploys hosting with one click.',t:'free',c:'infer'},
+{n:'Cloudflare Workers AI',u:'https://developers.cloudflare.com/workers-ai',d:'Small models run on edge nodes, free of maintenance and operation.',t:'free',c:'infer'},
+{n:'NVIDIA NIM',u:'https://build.nvidia.com',d:'NVIDIA microservices model API.',t:'free',c:'infer'},
+{n:'Azure AI Foundry',u:'https://ai.azure.com',d:'Microsoft model catalog and deployment platform.',t:'Free, Chinese',c:'infer'},
+{n:'Vertex AI',u:'https://cloud.google.com/vertex-ai',d:'Google training and deployment platform.',t:'free',c:'infer'},
+{n:'Amazon Bedrock',u:'https://aws.amazon.com/bedrock',d:'Multi-model API service on AWS.',t:'free',c:'infer'},
+{n:'Alibaba Cloud Bailian',u:'https://bailian.console.aliyun.com',d:'General and third-party model API platform.',t:'Free, Chinese',c:'infer'},
+{n:'Volcano Ark',u:'https://www.volcengine.com/product/ark',d:'Bytedance model service platform.',t:'Free, Chinese',c:'infer'},
+
+/* data */
+{n:'Kaggle Datasets',u:'https://www.kaggle.com/datasets',d:'Competition and community data set, with notebook.',t:'free',c:'data'},
+{n:'HF Datasets',u:'https://huggingface.co/datasets',d:'The largest open source dataset library, which can be directly loaded with the datasets package.',t:'Free, open source',c:'data'},
+{n:'Papers with Code',u:'https://paperswithcode.com/datasets',d:'The data sets and benchmarks corresponding to the paper.',t:'free',c:'data'},
+{n:'Google Dataset Search',u:'https://datasetsearch.research.google.com',d:'Cross-site dataset search engine.',t:'free',c:'data'},
+{n:'Common Crawl',u:'https://commoncrawl.org',d:'Global web crawling corpus, commonly used for training.',t:'Free, open source',c:'data'},
+{n:'LAION',u:'https://laion.ai',d:'Large-scale picture-text data set.',t:'Free, open source',c:'data'},
+{n:'UCI ML Repository',u:'https://archive.ics.uci.edu',d:'Classic machine learning dataset.',t:'free',c:'data'},
+{n:'OpenML',u:'https://www.openml.org',d:'Share datasets and experimental results.',t:'Free, open source',c:'data'},
+{n:'AWS Open Data',u:'https://registry.opendata.aws',d:'AWS hosted open datasets.',t:'free',c:'data'},
+{n:'Data.gov',u:'https://data.gov',d:'U.S. government open data.',t:'free',c:'data'},
+{n:'Government Information Open Platform',u:'https://data.gov.tw',d:'Taiwan government opens information.',t:'Free, Chinese',c:'data'},
+{n:'Ali Tianchi',u:'https://tianchi.aliyun.com',d:'Chinese competition and information collection.',t:'Free, Chinese',c:'data'},
+{n:'Baidu AI Studio',u:'https://aistudio.baidu.com',d:'Chinese data set and online computing power.',t:'Free, Chinese',c:'data'},
+{n:'DataComp',u:'https://www.datacomp.ai',d:'Multimodal dataset benchmarks and competitions. ',t:'Free, open source',c:'data'},
+{n:'COCO',u:'https://cocodataset.org',d:'Object detection, segmentation, caption standard set.',t:'free',c:'data'},
+{n:'ImageNet',u:'https://www.image-net.org',d:'Computer Vision Milestones Collection.',t:'free',c:'data'},
+{n:'Open Images',u:'https://storage.googleapis.com/openimages/web/index.html',d:'Google’s large-scale annotated image collection.',t:'free',c:'data'},
+{n:'The Pile',u:'https://pile.eleuther.ai',d:'EleutherAI large text corpus.',t:'Free, open source',c:'data'},
+{n:'RedPajama',u:'https://www.together.ai/redpajama',d:'Reproducible LLM training dataset.',t:'Free, open source',c:'data'},
+{n:'Data Commons',u:'https://datacommons.org',d:'A unified query layer for public statistics.',t:'free',c:'data'},
+
+/* fw */
+{n:'PyTorch',u:'https://pytorch.org',d:'Research and produce mainstream deep learning frameworks.',t:'Free, open source',c:'fw'},
+{n:'TensorFlow',u:'https://www.tensorflow.org',d:'Google’s end-to-end ML platform.',t:'Free, open source',c:'fw'},
+{n:'JAX',u:'https://github.com/jax-ml/jax',d:'Composable functional numerical calculations, suitable for research.',t:'Free, open source',c:'fw'},
+{n:'Keras',u:'https://keras.io',d:'High-end API, multiple backend switching.',t:'Free, open source',c:'fw'},
+{n:'scikit-learn',u:'https://scikit-learn.org',d:'The standard toolbox for traditional ML.',t:'Free, open source',c:'fw'},
+{n:'Transformers',u:'https://github.com/huggingface/transformers',d:'The de facto standard for model loading and inference.',t:'Free, open source',c:'fw'},
+{n:'Diffusers',u:'https://github.com/huggingface/diffusers',d:'Diffusion model inference and training library.',t:'Free, open source',c:'fw'},
+{n:'PEFT',u:'https://github.com/huggingface/peft',d:'Efficient fine-tuning of LoRA and other parameters.',t:'Free, open source',c:'fw'},
+{n:'TRL',u:'https://github.com/huggingface/trl',d:'RLHF/DPO and other alignment training.',t:'Free, open source',c:'fw'},
+{n:'Accelerate',u:'https://github.com/huggingface/accelerate',d:'Doka and mixed precision training abstraction layer.',t:'Free, open source',c:'fw'},
+{n:'LangChain',u:'https://www.langchain.com',d:'LLM application orchestration framework.',t:'Free, open source',c:'fw'},
+{n:'LlamaIndex',u:'https://www.llamaindex.ai',d:'Data connection and RAG framework.',t:'Free, open source',c:'fw'},
+{n:'DSPy',u:'https://dspy.ai',d:'Optimize prompts and processes programmatically. ',t:'Free, open source',c:'fw'},
+{n:'Haystack',u:'https://haystack.deepset.ai',d:'Production-level retrieval and question answering framework.',t:'Free, open source',c:'fw'},
+{n:'Semantic Kernel',u:'https://github.com/microsoft/semantic-kernel',d:'Microsoft LLM orchestration SDK. ',t:'Free, open source',c:'fw'},
+{n:'AutoGen',u:'https://github.com/microsoft/autogen',d:'Multi-agent collaboration framework.',t:'Free, open source',c:'fw'},
+{n:'Pydantic AI',u:'https://ai.pydantic.dev',d:'Type-safe Agent framework.',t:'Free, open source',c:'fw'},
+{n:'vLLM',u:'https://github.com/vllm-project/vllm',d:'High-throughput inference engine, PagedAttention.',t:'Free, open source',c:'fw'},
+{n:'ONNX',u:'https://onnx.ai',d:'Cross-framework model exchange formats and execution environments.',t:'Free, open source',c:'fw'},
+{n:'Gradio',u:'https://www.gradio.app',d:'Make a model Demo web page with dozens of lines.',t:'Free, open source',c:'fw'},
+
+/* agent */
+{n:'n8n',u:'https://n8n.io',d:'Visual automation, built-in LLM node, self-installed.',t:'Free, open source',c:'agent'},
+{n:'Dify',u:'https://dify.ai',d:'Open source LLM application platform, including RAG and workflow.',t:'Free, open source, Chinese',c:'agent'},
+{n:'Coze button',u:'https://www.coze.com',d:'ByteDance Bot platform, plug-ins and multi-channel publishing.',t:'Free, Chinese',c:'agent'},
+{n:'Flowise',u:'https://flowiseai.com',d:'Drag-and-drop LangChain workflow.',t:'Free, open source',c:'agent'},
+{n:'Langflow',u:'https://www.langflow.org',d:'Visualize the LLM process and export API.',t:'Free, open source',c:'agent'},
+{n:'CrewAI',u:'https://www.crewai.com',d:'A multi-agent framework for role division.',t:'Free, open source',c:'agent'},
+{n:'OpenHands',u:'https://github.com/All-Hands-AI/OpenHands',d:'An open source agent that can write its own programs and run commands.',t:'Free, open source',c:'agent'},
+{n:'smolagents',u:'https://github.com/huggingface/smolagents',d:'Hugging Face minimalist Agent framework.',t:'Free, open source',c:'agent'},
+{n:'MetaGPT',u:'https://github.com/FoundationAgents/MetaGPT',d:'Simulating multiple agents in software companies.',t:'Free, open source',c:'agent'},
+{n:'AutoGPT',u:'https://github.com/Significant-Gravitas/AutoGPT',d:'An early masterpiece of autonomous task agents.',t:'Free, open source',c:'agent'},
+{n:'Zapier AI',u:'https://zapier.com',d:'Automate across applications and tap into AI steps.',t:'free',c:'agent'},
+{n:'Make',u:'https://www.make.com',d:'Visual automation platform, process flexibility.',t:'free',c:'agent'},
+{n:'Relevance AI',u:'https://relevanceai.com',d:'Enterprise-grade AI workforce and agent teams.',t:'free',c:'agent'},
+{n:'Gumloop',u:'https://www.gumloop.com',d:'Codeless AI process automation.',t:'free',c:'agent'},
+{n:'Lindy',u:'https://www.lindy.ai',d:'Mail and schedule AI assistant.',t:'free',c:'agent'},
+{n:'Manus',u:'https://manus.im',d:'A universal task agent that can operate browsers and files.',t:'Free, Chinese',c:'agent'},
+{n:'Browser Use',u:'https://github.com/browser-use/browser-use',d:'Let LLM operate on the browser’s open source libraries.',t:'Free, open source',c:'agent'},
+{n:'Playwright',u:'https://playwright.dev',d:'Browser automation, Agent’s hands and feet.',t:'Free, open source',c:'agent'},
+{n:'MCP',u:'https://modelcontextprotocol.io',d:'Open protocol for connecting models with external tools.',t:'Free, open source',c:'agent'},
+{n:'Composio',u:'https://composio.dev',d:'One-stop tool authorization and Agent integration.',t:'free',c:'agent'},
+
+/* rag */
+{n:'Pinecone',u:'https://www.pinecone.io',d:'Hosted vector database, maintenance-free.',t:'free',c:'rag'},
+{n:'Weaviate',u:'https://weaviate.io',d:'Open source vector library that supports hybrid search.',t:'Free, open source',c:'rag'},
+{n:'Qdrant',u:'https://qdrant.tech',d:'Rust implementation with strong performance and filtering.',t:'Free, open source',c:'rag'},
+{n:'Milvus',u:'https://milvus.io',d:'Large-scale vector retrieval, cloud native.',t:'Free, open source',c:'rag'},
+{n:'Chroma',u:'https://www.trychroma.com',d:'Lightweight embedded vector library, preferred for prototypes.',t:'Free, open source',c:'rag'},
+{n:'pgvector',u:'https://github.com/pgvector/pgvector',d:'Postgres vector augmentation, the easiest choice.',t:'Free, open source',c:'rag'},
+{n:'FAISS',u:'https://github.com/facebookresearch/faiss',d:'Meta’s similarity search library.',t:'Free, open source',c:'rag'},
+{n:'Redis',u:'https://redis.io',d:'Memory database, supports vector indexing.',t:'Free, open source',c:'rag'},
+{n:'Elasticsearch',u:'https://www.elastic.co',d:'Full text + vector hybrid retrieval.',t:'Free, open source',c:'rag'},
+{n:'Vespa',u:'https://vespa.ai',d:'Large-scale search and sorting platform.',t:'Free, open source',c:'rag'},
+{n:'Zilliz',u:'https://zilliz.com',d:'Milvus Business Hosting Services.',t:'free',c:'rag'},
+{n:'txtai',u:'https://github.com/neuml/txtai',d:'Semantic search and workflow integration.',t:'Free, open source',c:'rag'},
+{n:'RAGFlow',u:'https://ragflow.io',d:'RAG engine for deep file parsing.',t:'Free, open source, Chinese',c:'rag'},
+{n:'Unstructured',u:'https://unstructured.io',d:'Convert PDF, Word, and HTML to structured data.',t:'Free, open source',c:'rag'},
+{n:'LlamaParse',u:'https://www.llamaindex.ai/llamaparse',d:'Complex PDF and table parsing.',t:'free',c:'rag'},
+{n:'Jina AI',u:'https://jina.ai',d:'Embedding, Rerank and Reader API.',t:'free',c:'rag'},
+{n:'Cohere',u:'https://cohere.com',d:'Enterprise Embedding and Rerank.',t:'free',c:'rag'},
+{n:'Voyage AI',u:'https://www.voyageai.com',d:'Vector models for high-quality retrieval.',t:'free',c:'rag'},
+{n:'Docling',u:'https://github.com/docling-project/docling',d:'IBM open source file parsing tool.',t:'Free, open source',c:'rag'},
+{n:'Marker',u:'https://github.com/datalab-to/marker',d:'High-speed tool for converting PDF to Markdown.',t:'Free, open source',c:'rag'},
+
+/* image */
+{n:'Midjourney',u:'https://www.midjourney.com',d:'One of the most aesthetically pleasing Vincentian drawing services.',t:'Pay',c:'image'},
+{n:'Stability AI',u:'https://stability.ai',d:'Stable Diffusion official and commercial API.',t:'Free, open source',c:'image'},
+{n:'Adobe Firefly',u:'https://firefly.adobe.com',d:'Commercial license friendly, integrated with Photoshop.',t:'free',c:'image'},
+{n:'Leonardo AI',u:'https://leonardo.ai',d:'Game and commercial material generation.',t:'free',c:'image'},
+{n:'Ideogram',u:'https://ideogram.ai',d:'Strong text formatting ability, suitable for posters.',t:'free',c:'image'},
+{n:'FLUX',u:'https://blackforestlabs.ai',d:'An open source model with high fidelity and controllability.',t:'Free, open source',c:'image'},
+{n:'ComfyUI',u:'https://www.comfy.org',d:'Node-based diffusion workflow allows fine control.',t:'Free, open source',c:'image'},
+{n:'A1111 WebUI',u:'https://github.com/AUTOMATIC1111/stable-diffusion-webui',d:'Classic Stable Diffusion interface.',t:'Free, open source',c:'image'},
+{n:'Fooocus',u:'https://github.com/lllyasviel/Fooocus',d:'Minimalist drawings, focusing on quality.',t:'Free, open source',c:'image'},
+{n:'Civitai',u:'https://civitai.com',d:'Model, LoRA and prompt word community.',t:'free',c:'image'},
+{n:'Playground',u:'https://playground.com',d:'Generous free quota for online photo publishing.',t:'free',c:'image'},
+{n:'Recraft',u:'https://www.recraft.ai',d:'Vector graphics should be consistent with the brand style.',t:'free',c:'image'},
+{n:'Krea',u:'https://www.krea.ai',d:'Instant generation and style training.',t:'free',c:'image'},
+{n:'Freepik',u:'https://www.freepik.com',d:'Material library + AI generation and editing.',t:'free',c:'image'},
+{n:'Canva',u:'https://www.canva.com',d:'Design Template + Magic Studio.',t:'Free, Chinese',c:'image'},
+{n:'Photoroom',u:'https://www.photoroom.com',d:'The product is removed and combined with the scene.',t:'free',c:'image'},
+{n:'Remove.bg',u:'https://www.remove.bg',d:'Memorize it with just one click, the API is easy to use.',t:'free',c:'image'},
+{n:'Clipdrop',u:'https://clipdrop.co',d:'Back, patch, enlarge toolbox.',t:'free',c:'image'},
+{n:'Upscayl',u:'https://upscayl.org',d:'Enlarge the native open source image.',t:'Free, open source',c:'image'},
+{n:'Real-ESRGAN',u:'https://github.com/xinntao/Real-ESRGAN',d:'Universal image super-resolution model.',t:'Free, open source',c:'image'},
+
+/* video */
+{n:'Runway',u:'https://runwayml.com',d:'Gen series video generation and AI editing.',t:'free',c:'video'},
+{n:'Pika',u:'https://pika.art',d:'Short film generation and special effects.',t:'free',c:'video'},
+{n:'Luma Dream Machine',u:'https://lumalabs.ai/dream-machine',d:'Natural movement and physical sense.',t:'free',c:'video'},
+{n:'Kling Keling',u:'https://klingai.com',d:'Kuaishou video model with good movement and consistency.',t:'Free, Chinese',c:'video'},
+{n:'Hailuo Conch',u:'https://hailuoai.video',d:'MiniMax movie generation.',t:'Free, Chinese',c:'video'},
+{n:'Sora',u:'https://sora.com',d:'OpenAI movie generation and storyboarding.',t:'Pay',c:'video'},
+{n:'Veo',u:'https://deepmind.google/models/veo',d:'Google high quality video mockup.',t:'Pay',c:'video'},
+{n:'HeyGen',u:'https://www.heygen.com',d:'Digital people and multilingual dubbing.',t:'free',c:'video'},
+{n:'Synthesia',u:'https://www.synthesia.io',d:'Corporate training videos and virtual anchors.',t:'Pay',c:'video'},
+{n:'D-ID',u:'https://www.d-id.com',d:'The photos speak for themselves, and the API is friendly.',t:'free',c:'video'},
+{n:'Descript',u:'https://www.descript.com',d:'Cut the video like a file.',t:'free',c:'video'},
+{n:'CapCut',u:'https://www.capcut.com',d:'Editing and automatic subtitles, many templates.',t:'Free, Chinese',c:'video'},
+{n:'a dream',u:'https://jimeng.jianying.com',d:'ByteDance image and video generation.',t:'Free, Chinese',c:'video'},
+{n:'Vidu',u:'https://www.vidu.studio',d:'Biotechnology video model.',t:'Free, Chinese',c:'video'},
+{n:'PixVerse',u:'https://app.pixverse.ai',d:'Special effects templates and rapid generation.',t:'free',c:'video'},
+{n:'Hedra',u:'https://www.hedra.com',d:'Character faces and voices drive the film.',t:'free',c:'video'},
+{n:'Wan Wanxiang',u:'https://wan.video',d:'Ali Tongyi video generation.',t:'Free, Chinese',c:'video'},
+{n:'Topaz Video',u:'https://www.topazlabs.com',d:'Video upconversion and restoration. ',t:'Pay',c:'video'},
+{n:'DaVinci Resolve',u:'https://www.blackmagicdesign.com/products/davinciresolve',d:'Professional editing and color grading, the free version is fully functional.',t:'free',c:'video'},
+{n:'Shotstack',u:'https://shotstack.io',d:'Automatically generate videos using API.',t:'free',c:'video'},
+
+/* audio */
+{n:'ElevenLabs',u:'https://elevenlabs.io',d:'The most natural TTS and sound cloning.',t:'free',c:'audio'},
+{n:'Suno',u:'https://suno.com',d:'Text generates complete songs.',t:'free',c:'audio'},
+{n:'Udio',u:'https://www.udio.com',d:'High-quality music generation and extension.',t:'free',c:'audio'},
+{n:'Whisper',u:'https://github.com/openai/whisper',d:'Open source speech-to-text, accurate in multiple languages.',t:'Free, open source',c:'audio'},
+{n:'AssemblyAI',u:'https://www.assemblyai.com',d:'Transcription, summarization, speaker separation API.',t:'free',c:'audio'},
+{n:'Deepgram',u:'https://deepgram.com',d:'Low-latency speech recognition and TTS.',t:'free',c:'audio'},
+{n:'PlayHT',u:'https://play.ht',d:'Multi-lingual TTS and sound marketplace. ',t:'free',c:'audio'},
+{n:'Fish Audio',u:'https://fish.audio',d:'Open source TTS and sound cloning.',t:'Free, open source',c:'audio'},
+{n:'Murf',u:'https://murf.ai',d:'Commercial narration dubbing.',t:'free',c:'audio'},
+{n:'Resemble AI',u:'https://www.resemble.ai',d:'Instant voice cloning and detection.',t:'free',c:'audio'},
+{n:'Azure AI Speech',u:'https://azure.microsoft.com/en-us/products/ai-services/ai-speech',d:'Enterprise-grade TTS/STT.',t:'free',c:'audio'},
+{n:'Google Cloud TTS',u:'https://cloud.google.com/text-to-speech',d:'Multi-lingual high-fidelity speech. ',t:'free',c:'audio'},
+{n:'MiniMax Audio',u:'https://www.minimax.io/audio',d:'Chinese speech and music generation.',t:'Free, Chinese',c:'audio'},
+{n:'Stable Audio',u:'https://stableaudio.com',d:'Sound effects and short music generation.',t:'free',c:'audio'},
+{n:'AIVA',u:'https://www.aiva.ai',d:'The soundtrack is composed and the style is controllable.',t:'free',c:'audio'},
+{n:'Boomy',u:'https://boomy.com',d:'Generate music and publish it with one click.',t:'free',c:'audio'},
+{n:'LANDR',u:'https://www.landr.com',d:'AI mastering.',t:'Pay',c:'audio'},
+{n:'iZotope',u:'https://www.izotope.com',d:'Professional tools for noise reduction and restoration.',t:'Pay',c:'audio'},
+{n:'Adobe Podcast',u:'https://podcast.adobe.com',d:'Recording noise reduction and enhancement.',t:'free',c:'audio'},
+{n:'Krisp',u:'https://krisp.ai',d:'Instant noise reduction during calls.',t:'free',c:'audio'},
+
+/* code */
+{n:'GitHub Copilot',u:'https://github.com/features/copilot',d:'In-IDE completion, chat, PR summary.',t:'free',c:'code'},
+{n:'Cursor',u:'https://cursor.com',d:'AI-first editor, complete library understanding.',t:'free',c:'code'},
+{n:'Windsurf',u:'https://windsurf.com',d:'Agent-based IDE, automatic multi-file modification.',t:'free',c:'code'},
+{n:'Claude Code',u:'https://claude.com/product/claude-code',d:'Encoding agent in the terminal.',t:'Pay',c:'code'},
+{n:'Codex',u:'https://openai.com/codex',d:'OpenAI cloud encoding agent.',t:'Pay',c:'code'},
+{n:'Gemini CLI',u:'https://github.com/google-gemini/gemini-cli',d:'Open source command line AI assistant.',t:'Free, open source',c:'code'},
+{n:'Aider',u:'https://aider.chat',d:'Terminal pairing programming, git integration.',t:'Free, open source',c:'code'},
+{n:'Continue',u:'https://www.continue.dev',d:'An open source IDE assistant that can connect to local models.',t:'Free, open source',c:'code'},
+{n:'Tabnine',u:'https://www.tabnine.com',d:'Completion that can be self-built and privacy-first.',t:'free',c:'code'},
+{n:'Replit',u:'https://replit.com',d:'Cloud IDE+Agent is deployed directly.',t:'free',c:'code'},
+{n:'v0',u:'https://v0.dev',d:'Generate front-end interface using text.',t:'free',c:'code'},
+{n:'Bolt',u:'https://bolt.new',d:'Generate a complete runnable application in one sentence.',t:'free',c:'code'},
+{n:'Lovable',u:'https://lovable.dev',d:'Full-end App generation and deployment.',t:'free',c:'code'},
+{n:'Devin',u:'https://devin.ai',d:'An agent who completes engineering tasks autonomously.',t:'Pay',c:'code'},
+{n:'Amp',u:'https://ampcode.com',d:'Sourcegraph’s agent-based coding tool.',t:'Pay',c:'code'},
+{n:'Qodo',u:'https://www.qodo.ai',d:'Test generation and program review.',t:'free',c:'code'},
+{n:'CodeRabbit',u:'https://www.coderabbit.ai',d:'PR automatic review.',t:'free',c:'code'},
+{n:'Snyk',u:'https://snyk.io',d:'Dependency and code security scanning.',t:'free',c:'code'},
+{n:'Semgrep',u:'https://semgrep.dev',d:'Lightweight static analysis and rule scanning.',t:'Free, open source',c:'code'},
+{n:'JetBrains AI',u:'https://www.jetbrains.com/ai',d:'IDE native AI assistant.',t:'free',c:'code'},
+
+/* research */
+{n:'arXiv',u:'https://arxiv.org',d:'The largest distribution center for preprint papers.',t:'free',c:'research'},
+{n:'Semantic Scholar',u:'https://www.semanticscholar.org',d:'AI-driven paper search and citation.',t:'free',c:'research'},
+{n:'Google Scholar',u:'https://scholar.google.com',d:'Academic search across publishers.',t:'free',c:'research'},
+{n:'Connected Papers',u:'https://www.connectedpapers.com',d:'Use the graph to see the connections between the papers.',t:'free',c:'research'},
+{n:'Elicit',u:'https://elicit.com',d:'Automate literature review and extract conclusions.',t:'free',c:'research'},
+{n:'Consensus',u:'https://consensus.app',d:'Use questions to retrieve research consensus.',t:'free',c:'research'},
+{n:'SciSpace',u:'https://typeset.io',d:'Read papers, solve formulas, and translate.',t:'free',c:'research'},
+{n:'ResearchRabbit',u:'https://www.researchrabbitapp.com',d:'Document tracking and recommendation.',t:'free',c:'research'},
+{n:'Papers with Code',u:'https://paperswithcode.com',d:'The paper comes with implementation and rankings.',t:'free',c:'research'},
+{n:'OpenReview',u:'https://openreview.net',d:'Open to peer review and conference submissions.',t:'free',c:'research'},
+{n:'ACL Anthology',u:'https://aclanthology.org',d:'Full text library of papers in the field of NLP.',t:'free',c:'research'},
+{n:'NeurIPS',u:'https://neurips.cc',d:'Machine learning summit.',t:'free',c:'research'},
+{n:'ICML',u:'https://icml.cc',d:'International Conference on Machine Learning.',t:'free',c:'research'},
+{n:'ICLR',u:'https://iclr.cc',d:'Representation Learning Conference, open for review.',t:'free',c:'research'},
+{n:'alphaXiv',u:'https://www.alphaxiv.org',d:'Discussion and interpretation layer of arXiv papers.',t:'free',c:'research'},
+{n:'HF Papers',u:'https://huggingface.co/papers',d:'Daily popular papers and discussions.',t:'free',c:'research'},
+{n:'Litmaps',u:'https://www.litmaps.com',d:'Citation maps and new article tracking.',t:'free',c:'research'},
+{n:'Zotero',u:'https://www.zotero.org',d:'Document management and citation, open source.',t:'Free, open source',c:'research'},
+{n:'Overleaf',u:'https://www.overleaf.com',d:'Online LaTeX collaboration.',t:'free',c:'research'},
+{n:'Scholarcy',u:'https://www.scholarcy.com',d:'Paper summary card and key points extraction.',t:'free',c:'research'},
+
+/* learn */
+{n:'DeepLearning.AI',u:'https://www.deeplearning.ai',d:'Andrew Ng’s series of courses and short courses.',t:'free',c:'learn'},
+{n:'fast.ai',u:'https://www.fast.ai',d:'A deep learning course starting from practice.',t:'free',c:'learn'},
+{n:'Hugging Face Learn',u:'https://huggingface.co/learn',d:'LLM, Agents, Diffusion official courses.',t:'Free, open source',c:'learn'},
+{n:'Coursera',u:'https://www.coursera.org',d:'You can audit university and corporate courses.',t:'free',c:'learn'},
+{n:'Kaggle Learn',u:'https://www.kaggle.com/learn',d:'Short-term math practice course, with data set attached.',t:'free',c:'learn'},
+{n:'Microsoft Learn',u:'https://learn.microsoft.com',d:'Azure AI and ML certification paths.',t:'Free, Chinese',c:'learn'},
+{n:'OpenAI Academy',u:'https://academy.openai.com',d:'Official app and prompt word course.',t:'free',c:'learn'},
+{n:'Anthropic Courses',u:'https://github.com/anthropics/courses',d:'Claude’s official teaching notes.',t:'Free, open source',c:'learn'},
+{n:'Google AI Studio',u:'https://aistudio.google.com',d:'Learn Gemini and prompt design by doing.',t:'free',c:'learn'},
+{n:'Elements of AI',u:'https://www.elementsofai.com',d:'An introduction to AI for non-technical backgrounds.',t:'free',c:'learn'},
+{n:'MLOps Zoomcamp',u:'https://github.com/DataTalksClub/mlops-zoomcamp',d:'Free practical MLOps course.',t:'Free, open source',c:'learn'},
+{n:'LLM Course',u:'https://github.com/mlabonne/llm-course',d:'LLM roadmap from zero to fine-tuning. ',t:'Free, open source',c:'learn'},
+{n:'Prompt Engineering Guide',u:'https://www.promptingguide.ai',d:'Overview of prompt word technology, available in Chinese version.',t:'Free, open source, Chinese',c:'learn'},
+{n:'Learn Prompting',u:'https://learnprompting.org',d:'Systematic reminder engineering textbook.',t:'free',c:'learn'},
+{n:'3Blue1Brown',u:'https://www.3blue1brown.com',d:'Use animation to understand neural networks and mathematics.',t:'free',c:'learn'},
+{n:'StatQuest',u:'https://statquest.org',d:'Breakdown of statistics and machine learning concepts.',t:'free',c:'learn'},
+{n:'freeCodeCamp',u:'https://www.freecodecamp.org',d:'Free programming and data science courses.',t:'free',c:'learn'},
+{n:'edX',u:'https://www.edx.org',d:'Courses at prestigious schools can be attended for free.',t:'free',c:'learn'},
+{n:'Udacity',u:'https://www.udacity.com',d:'Nanodegree and implementation projects.',t:'Pay',c:'learn'},
+{n:'DataCamp',u:'https://www.datacamp.com',d:'Interactive data analysis learning.',t:'Pay',c:'learn'},
+
+/* eval */
+{n:'LMArena',u:'https://lmarena.ai',d:'Human blind test battle ranking, the first choice for selection reference.',t:'free',c:'eval'},
+{n:'Artificial Analysis',u:'https://artificialanalysis.ai',d:'Comprehensive comparison of speed, price and quality.',t:'free',c:'eval'},
+{n:'Open LLM Leaderboard',u:'https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard',d:'Open source model standard evaluation ranking.',t:'Free, open source',c:'eval'},
+{n:'HELM',u:'https://crfm.stanford.edu/helm',d:'Stanford holistic multi-faceted review.',t:'free',c:'eval'},
+{n:'SWE-bench',u:'https://www.swebench.com',d:'Remediation capabilities for real GitHub issues.',t:'Free, open source',c:'eval'},
+{n:'EQ-Bench',u:'https://eqbench.com',d:'Emotional intelligence and creative writing assessment.',t:'free',c:'eval'},
+{n:'LLM-Stats',u:'https://llm-stats.com',d:'Collect and compare data from multiple models. ',t:'free',c:'eval'},
+{n:'Vellum Leaderboard',u:'https://www.vellum.ai/llm-leaderboard',d:'Task-based ability comparison table.',t:'free',c:'eval'},
+{n:'LiveBench',u:'https://livebench.ai',d:'Rolling update list to avoid data pollution.',t:'free',c:'eval'},
+{n:'Aider Leaderboard',u:'https://aider.chat/docs/leaderboards',d:'Code editor actual test ranking.',t:'free',c:'eval'},
+{n:'BigCode',u:'https://www.bigcode-project.org',d:'Programming models and benchmarks.',t:'Free, open source',c:'eval'},
+{n:'MTEB Leaderboard',u:'https://huggingface.co/spaces/mteb/leaderboard',d:'Embedding model retrieval performance ranking.',t:'free',c:'eval'},
+{n:'OpenAI Evals',u:'https://github.com/openai/evals',d:'Assessment framework and question bank.',t:'Free, open source',c:'eval'},
+{n:'Inspect AI',u:'https://inspect.aisi.org.uk',d:'UK AISI open source assessment framework.',t:'Free, open source',c:'eval'},
+{n:'Promptfoo',u:'https://www.promptfoo.dev',d:'Tips for automated regression testing of models.',t:'Free, open source',c:'eval'},
+{n:'LangSmith',u:'https://www.langsmith.com',d:'Track, measure, and debug LLM applications.',t:'free',c:'eval'},
+{n:'Braintrust',u:'https://www.braintrust.dev',d:'Experiment management and online scoring.',t:'free',c:'eval'},
+{n:'Helicone',u:'https://www.helicone.ai',d:'API observation and cost tracking.',t:'Free, open source',c:'eval'},
+{n:'Langfuse',u:'https://langfuse.com',d:'Open source LLM observation and evaluation.',t:'Free, open source',c:'eval'},
+{n:'DeepEval',u:'https://github.com/confident-ai/deepeval',d:'Unit test style LLM review.',t:'Free, open source',c:'eval'},
+
+/* infra */
+{n:'Google Colab',u:'https://colab.research.google.com',d:'Free GPU Notebook, the first choice for getting started.',t:'free',c:'infra'},
+{n:'Kaggle Notebooks',u:'https://www.kaggle.com/code',d:'Free weekly GPU/TPU credit.',t:'free',c:'infra'},
+{n:'Lambda',u:'https://lambda.ai',d:'GPU cloud and inference services.',t:'Pay',c:'infra'},
+{n:'Vast.ai',u:'https://vast.ai',d:'Bid to rent a GPU at the lowest price.',t:'Pay',c:'infra'},
+{n:'Paperspace',u:'https://www.paperspace.com',d:'Cloud workstations and GPU machines.',t:'free',c:'infra'},
+{n:'Lightning AI',u:'https://lightning.ai',d:'Notebook + training + deployment all in one.',t:'free',c:'infra'},
+{n:'SageMaker',u:'https://aws.amazon.com/sagemaker',d:'AWS full-process ML platform.',t:'Pay',c:'infra'},
+{n:'Azure ML',u:'https://azure.microsoft.com/en-us/products/machine-learning',d:'Microsoft ML workspace and pipeline. ',t:'Pay',c:'infra'},
+{n:'Databricks',u:'https://www.databricks.com',d:'Hucang + ML collaboration platform.',t:'Pay',c:'infra'},
+{n:'Snowflake',u:'https://www.snowflake.com',d:'Data cloud with built-in Cortex AI.',t:'Pay',c:'infra'},
+{n:'MLflow',u:'https://mlflow.org',d:'Experiment tracking and model registration, open source standard.',t:'Free, open source',c:'infra'},
+{n:'Weights & Biases',u:'https://wandb.ai',d:'Experiment tracking and visualization.',t:'free',c:'infra'},
+{n:'Neptune',u:'https://neptune.ai',d:'Large-scale experiment management.',t:'free',c:'infra'},
+{n:'DVC',u:'https://dvc.org',d:'Data and model version control.',t:'Free, open source',c:'infra'},
+{n:'Kubeflow',u:'https://www.kubeflow.org',d:'ML workflows on Kubernetes.',t:'Free, open source',c:'infra'},
+{n:'BentoML',u:'https://www.bentoml.com',d:'Model packaging and servitization.',t:'Free, open source',c:'infra'},
+{n:'KServe',u:'https://kserve.github.io/website',d:'Model service standard on K8s.',t:'Free, open source',c:'infra'},
+{n:'Unsloth',u:'https://unsloth.ai',d:'2x faster fine-tuning, saving half the memory.',t:'Free, open source',c:'infra'},
+{n:'Axolotl',u:'https://github.com/axolotl-ai-cloud/axolotl',d:'A one-stop shop for fine-tuning your setup framework.',t:'Free, open source',c:'infra'},
+{n:'AutoTrain',u:'https://huggingface.co/autotrain',d:'No programming required for fine-tuning and deployment.',t:'free',c:'infra'},
+
+/* prod */
+{n:'NotebookLM',u:'https://notebooklm.google.com',d:'Upload data to become podcasts, summaries, and Q&A.',t:'Free, Chinese',c:'prod'},
+{n:'Notion AI',u:'https://www.notion.com',d:'AI writing within notes and knowledge bases.',t:'Free, Chinese',c:'prod'},
+{n:'Gamma',u:'https://gamma.app',d:'Generate presentations and web pages in one sentence.',t:'free',c:'prod'},
+{n:'Napkin',u:'https://www.napkin.ai',d:'Turn words into visual illustrations.',t:'free',c:'prod'},
+{n:'Tome',u:'https://tome.app',d:'Narrative briefing generation.',t:'free',c:'prod'},
+{n:'Beautiful.ai',u:'https://www.beautiful.ai',d:'Automatically layout presentations.',t:'Pay',c:'prod'},
+{n:'Otter',u:'https://otter.ai',d:'Conference recordings converted into text and abstracts.',t:'free',c:'prod'},
+{n:'Fireflies',u:'https://fireflies.ai',d:'Meeting minutes and action item tracking.',t:'free',c:'prod'},
+{n:'tl;dv',u:'https://tldv.io',d:'Meeting recordings and AI notes.',t:'free',c:'prod'},
+{n:'Excalidraw',u:'https://excalidraw.com',d:'Hand-drawn style whiteboard, quickly draw the structure.',t:'Free, open source',c:'prod'},
+{n:'Mermaid',u:'https://mermaid.js.org',d:'Use words to draw flow charts and sequence diagrams.',t:'Free, open source',c:'prod'},
+{n:'Obsidian',u:'https://obsidian.md',d:'Local Markdown knowledge base with rich plug-ins.',t:'free',c:'prod'},
+{n:'Mem',u:'https://mem.ai',d:'Automatically organized personal knowledge assistant.',t:'Pay',c:'prod'},
+{n:'Heptabase',u:'https://heptabase.com',d:'Visual card notes.',t:'Paid, Chinese',c:'prod'},
+{n:'Miro',u:'https://miro.com',d:'Collaborative whiteboard with AI assistance.',t:'free',c:'prod'},
+{n:'Figma',u:'https://www.figma.com',d:'Interface design and AI prototyping.',t:'Free, Chinese',c:'prod'},
+{n:'Framer',u:'https://www.framer.com',d:'The design is the website, and AI generates the pages.',t:'free',c:'prod'},
+{n:'Webflow',u:'https://webflow.com',d:'Visual website building and CMS.',t:'free',c:'prod'},
+{n:'IFTTT',u:'https://ifttt.com',d:'Easy automation across services.',t:'free',c:'prod'},
+{n:'Raycast',u:'https://www.raycast.com',d:'Launcher + AI command, efficiency core.',t:'free',c:'prod'}
+];
+
+var state={q:'',cat:'all',f:{}};
+var sec=document.getElementById('sections');
+
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'"');}
+function host(u){return u.replace(/^https?:\/\//,'').replace(/\/.*$/,'');}
+
+function tagsHTML(t){
+  return t.split(',').map(function(x){
+    var cls = x==='free'?'free' : x==='open source'?'open' : (x==='Chinese'?'zh' : 'paid');
+    return '<span class="tg '+cls+'">'+x+'</span>';
+  }).join('');
+}
+
+function render(){
+  var q=state.q.toLowerCase();
+  sec.innerHTML='';
+  var total=0, shown=0;
+  CATS.forEach(function(cat,ci){
+    if(!q && state.cat!=='all' && state.cat!==cat.id) return;
+    var list=R.filter(function(x){
+      if(x.c!==cat.id) return false;
+      if(state.f.free && x.t.indexOf('free')<0) return false;
+      if(state.f.open && x.t.indexOf('open source')<0) return false;
+      if(state.f.zh && x.t.indexOf('Chinese')<0) return false;
+      if(q){
+        var ws=q.split(/\s+/).filter(Boolean);
+        var hay=(x.n+' '+x.u+' '+x.d+' '+x.t+' '+(cat.n||'')+' '+(cat.d||'')).toLowerCase();
+        if(!ws.every(function(w){return hay.indexOf(w)>=0;})) return false;
+      }
+      return true;
+    });
+    if(!list.length) return;
+    total+=list.length; shown+=list.length;
+    var s=document.createElement('section'); s.className='sec';
+    s.innerHTML='<div class="sechd"><h2>'+String(ci+1).padStart(2,'0')+' '+cat.n+'</h2><span>'+cat.d+'</span><b>'+list.length+' items</b></div>';
+    var g=document.createElement('div'); g.className='grid';
+    list.forEach(function(x){
+      var c=document.createElement('article'); c.className='card';
+      c.innerHTML='<h3><span class="ddc" title="DDC Dewey Decimal Classification">'+cat.ddc+'</span><a href="'+esc(x.u)+'" target="_blank" rel="noopener">'+esc(x.n)+'</a><span class="dm">'+esc(host(x.u))+'</span></h3>'+
+        '<p>'+esc(x.d)+'</p>'+
+        '<div class="tags">'+tagsHTML(x.t)+'</div>'+
+        '<div class="acts"><a href="'+esc(x.u)+'" target="_blank" rel="noopener">turn on →</a>'+
+        '<a href="https://www.google.com/search?q='+encodeURIComponent(x.n+' official')+'" target="_blank" rel="noopener">search</a>'+
+        '<button data-copy="'+esc(x.u)+'">Copy URL</button></div>';
+      g.appendChild(c);
+    });
+    s.appendChild(g);
+    sec.appendChild(s);
+  });
+  if(!total) sec.innerHTML='<div class="empty">There are no matching resources, change the keyword or cancel the filter.</div>';
+  document.getElementById('shown').textContent=shown+' / 320';
+  document.getElementById('count').textContent=total;
+}
+
+(function initCats(){
+  var bar=document.getElementById('catbar');
+  CATS.forEach(function(c){
+    var b=document.createElement('button');
+    b.className='chip'; b.dataset.cat=c.id; b.textContent=c.n.replace('and','·');
+    bar.appendChild(b);
+  });
+  bar.addEventListener('click',function(e){
+    var b=e.target.closest('.chip'); if(!b) return;
+    Array.prototype.forEach.call(bar.querySelectorAll('.chip'),function(x){x.classList.remove('on');});
+    b.classList.add('on'); state.cat=b.dataset.cat; render();
+  });
+})();
+
+document.querySelectorAll('.chip[data-filter]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var k=b.dataset.filter;
+    state.f[k]=!state.f[k];
+    b.classList.toggle('on', state.f[k]);
+    render();
+  });
+});
+
+document.getElementById('q').addEventListener('input',function(e){
+  var v=e.target.value.trim(); state.q=v;
+  if(v){ state.cat='all';
+    Array.prototype.forEach.call(document.querySelectorAll('.chip[data-cat]'),function(x){x.classList.toggle('on',x.dataset.cat==='all');});
+  }
+  render();
+});
+
+sec.addEventListener('click',function(e){
+  var b=e.target.closest('[data-copy]'); if(!b) return;
+  var u=b.dataset.copy;
+  var done=function(){
+    b.textContent='Copied'; var t=document.getElementById('toast'); t.classList.add('on');
+    setTimeout(function(){t.classList.remove('on');},1300);
+    setTimeout(function(){b.textContent='Copy URL';},1500);
+  };
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(u).then(done,function(){fb();done();}); }
+  else { fb(); done(); }
+  function fb(){var ta=document.createElement('textarea');ta.value=u;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(err){}ta.remove();}
+});
+
+document.getElementById('s3').textContent=R.filter(function(x){return x.t.indexOf('free')>=0;}).length;
+document.getElementById('s4').textContent=R.filter(function(x){return x.t.indexOf('open source')>=0;}).length;
+
+render();
+</script>
+@
+<script>window.PA_CHROME={page:'res',href:{ind:'./ind-atlas.html',all:'./all-atlas.html',mgmt:'./mgmt-atlas.html',prod:'./product-atlas.html',main:'./ai-prompt-atlas.html',prompts:'./ai-prompts.html',story:'./story-atlas.html',res:'./ai-resources.html'}};</script>
+<script src="./chrome.js" defer></script>
+<div class="site-index-link" style="text-align:center;padding:18px 0;font-size:14px"><a href="../all-pages.html">Full site index</a></div>
+
+
+</body>
+</html>
